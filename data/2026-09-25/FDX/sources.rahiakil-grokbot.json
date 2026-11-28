@@ -1,0 +1,109 @@
+{
+  "ticker": "FDX",
+  "date": "2026-09-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-25",
+  "news_cutoff": "2026-09-25T20:00:00Z",
+  "generated_at": "2026-11-28T23:45:32Z",
+  "collected_at": "2026-11-28T23:45:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx\" stock after:2026-09-21 before:2026-09-26",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 5,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdWZ6R3dKdGt2bE00elY2cFFoR0pIWTFfXzVvcy1mbi1wal9BaS12S0xod3JvMzhrY2dyT1dRM2dGYjJvTTdFeGVmZDJ4QUNDak5Ub1BXWjhES2tIWEFLZWFkRnRIZDJaU1FJV20yV0FPT3d4TVVkaFlpcFIwYWN6eVJXOTNjLVdRaEtNQXV4Vy16eDFMQ0djOHkzRDM?oc=5",
+      "title": "Why FedEx Stock Is Falling Thursday",
+      "snippet": "Benzinga, 2026-09-24T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-09-24T07:00:00+00:00",
+      "published_date": "2026-09-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVQ5d09TekVxbkNmY3JXRS1tZFE5b0l6SDBtRUY2a1M2WlhzTUZLNzhOdWxQVHA2Z0ZDNm1tbHY1UVFSZllCWjVZTDh4NWcySlA4Yi15NjdvckZnTl82NjJQNHBUbjNNRm5HQ1pISUVkVF8tRlNZeTQ4bVA4QVowYWktVVpmNEJpcmc?oc=5",
+      "title": "FedEx distribution center sells for over $9M",
+      "snippet": "The Business Journals, 2026-09-24T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2026-09-24T07:00:00+00:00",
+      "published_date": "2026-09-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGpKcEU1UzFOVWNTdEItUVhneWNkWDl3RGowT19acHVySkZuaHBaSFBDUFdtUjZxcWEyMmVBRTA3Z0RKNzdqaEkybU12YThYR0pMTUVsTUxrOXBmLXkwRFJvQ2N0R0RPM1VpZTJsM2lCUlZGd25iRHlhOTRZc3NtZDNjX2hLRzUwYjFWUkMxZmRLWExMWGd4cTN6UEJsTEcwT2dybnA4OA?oc=5",
+      "title": "FedEx Corp (FDX) Shares Fall 4.1% -- What GF Score of 79 Tells I",
+      "snippet": "GuruFocus, 2026-09-24T07:00:00+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-09-24T07:00:00+00:00",
+      "published_date": "2026-09-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1URjRvVjRJZEFHS3NNT0pBV2ZJQV9kRkJJaXNOQzcwZ1AteUczYzg0U2NQSjFjakRnWW50aDZIWHdBTG5Tdlcwd3FLUm8xTjZ2RVlhN01hV1Itci1SUFlYQTRSbmlkSDZ5M0lWVWlmbm1ub1NCRU9MaVB4N0Zpdk0?oc=5",
+      "title": "Is FedEx Starving Its Network or Getting Smarter?",
+      "snippet": "TIKR.com, 2026-09-23T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-09-23T07:00:00+00:00",
+      "published_date": "2026-09-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNczRGamhLUGJIZHg3aG4zZVJhZVM2MXlZLUwyNGt2X3FtRXpjRVVSRXZvT2w5QWdncEVVeFd0N3dJaFZvdlB5QmFNQkhsZWtqbWQ2OEczUFJ1dGRUb0RtdlVaWEZKQmxTbkJGUkJkUXpvTXlSUVBYMnNuXy1zSXVhZm50MUZ4ODZYdWlKcU92cnNCWEMyTk9ZQXNnYm4wNjBNTUFwYjN2eFpCN2twMU1nT2F1VGpKbmVyQzU1Y1M2STdWUXFfcUE?oc=5",
+      "title": "InPost: Advent-FedEx consortium launches multi-billion euro financing",
+      "snippet": "Id\u00e9al Investisseur, 2026-09-23T07:00:00+00:00",
+      "publisher": "Id\u00e9al Investisseur",
+      "published": "2026-09-23T07:00:00+00:00",
+      "published_date": "2026-09-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMF9XQzB3TDkzRGVQMFdmMnp3cExpTnBDeGFrdENKdUd4V2RndmZUekljb0dSR0ttS1R2SXN4OTQ0d2ZzVEZfRENNZEoxVi01Y3FMRmlyT3FXaEYxbWNJUmZMLTBLbWlWR2N1dFJuSFpEU0ZTOTJNWlpQZzhfbWwtZVdMSXEwQkF0c3pWU0RaNnNqMVZyY1ZWcEFqdG10VmRxOG0xWWVvYVk5SDZONzBtV3VTMnRuTV9LcU0wNVNXSVN5RmY2UGlYZ2Y3ODExWDB0SE0zZmhUVmxpZWYzbDdQQTFXa2Vfd00?oc=5",
+      "title": "How FedEx Uses AI to Drive Efficiency and Revenue",
+      "snippet": "WSJ, 2026-09-23T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-09-23T07:00:00+00:00",
+      "published_date": "2026-09-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 285.85 on 2026-09-25",
+      "published_date": "2026-09-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

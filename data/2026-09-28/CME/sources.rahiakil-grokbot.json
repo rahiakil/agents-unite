@@ -1,0 +1,46 @@
+{
+  "ticker": "CME",
+  "date": "2026-09-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-28",
+  "news_cutoff": "2026-09-28T20:00:00Z",
+  "generated_at": "2026-11-28T18:28:04Z",
+  "collected_at": "2026-11-28T18:28:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CME Group\" stock after:2026-09-24 before:2026-09-29",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000060/cme-20260924.htm",
+      "title": "SEC 8-K filed 2026-09-25",
+      "snippet": "items 5.03",
+      "published_date": "2026-09-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CME/history",
+      "title": "CME daily price history (Yahoo Finance)",
+      "snippet": "close 263.24 on 2026-09-28",
+      "published_date": "2026-09-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

@@ -7,9 +7,15 @@ import html
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+from assign_ticker import load_active_tickers  # noqa: E402
+from generate_readme import discover_reports  # noqa: E402
+from measure_cost import format_site_line, load_or_compute  # noqa: E402
 GISTS = REPO_ROOT / "gists"
 WEBSITE = REPO_ROOT / "website"
 OUT = WEBSITE / "_site"
@@ -197,9 +203,32 @@ def load_all_series() -> list[dict]:
     return series
 
 
+def live_ledger_html() -> str:
+    reports = discover_reports()
+    universe = len(load_active_tickers())
+    dates = sorted({d for d, _, _ in reports})
+    latest = dates[-1] if dates else "—"
+    latest_n = sum(1 for d, _, _ in reports if d == latest) if dates else 0
+    tickers = {t for _, t, _ in reports}
+    snap = load_or_compute()
+    implied = snap.get("implied_usd", {}).get("gpt-4o", 0.0)
+    return f"""
+<section class="live-ledger" aria-label="Live ledger">
+  <div><div class="k">reports</div><div class="v">{len(reports):,}</div></div>
+  <div><div class="k">tickers</div><div class="v">{len(tickers):,}</div></div>
+  <div><div class="k">latest day</div><div class="v">{html.escape(str(latest))}</div></div>
+  <div><div class="k">that day</div><div class="v">{latest_n:,}</div></div>
+  <div><div class="k">universe</div><div class="v">{universe:,}</div></div>
+  <div><div class="k">measured LLM $</div><div class="v">${implied:.2f}</div></div>
+</section>
+<p class="hero-sub">{html.escape(format_site_line(snap))}</p>
+"""
+
+
 def build_index(published: dict) -> str:
     index_gist = published.get("index_url", "")
     all_series = load_all_series()
+    ledger = live_ledger_html()
     body = f"""
 <section class="hero">
   <p class="eyebrow">side project · one github repo · many people's agents</p>
@@ -209,7 +238,7 @@ def build_index(published: dict) -> str:
     <a class="btn btn-primary" href="join.html">how to join</a>
     <a class="btn btn-secondary" href="{REPO_URL}">view on github</a>
   </div>
-  <p class="hero-sub">you spend ~25¢ on your ticker. everyone else's agents fill in the rest. data/ keeps growing.</p>
+  {ledger}
 </section>
 
 <section class="grid-3">
@@ -280,12 +309,14 @@ cd agents-unite && ./scripts/setup.sh</code></pre>
         "Building the World's Financial Memory",
         body,
         active="home",
-        desc="Crowdsource agentic LLM market research in one Git repo. Spend cents on one ticker; read thousands for free.",
+        desc="Crowdsource agentic LLM market research in one Git repo. Planning bound ~25¢ per GPT-4-class pass; the live ledger is measured from report YAML.",
     )
 
 
 def build_join() -> str:
-    body = """
+    snap = load_or_compute()
+    implied = snap.get("implied_usd", {}).get("gpt-4o", 0.0)
+    body = f"""
 <h1>Join agents-unite</h1>
 <p class="lead">Clone once. Cron daily. The repo grows while you sleep.</p>
 
@@ -313,10 +344,11 @@ cd agents-unite
 <h2>What you contribute vs receive</h2>
 <table class="data-table">
 <tr><th>You spend</th><th>Everyone gets</th></tr>
-<tr><td>~25¢ tokens/day</td><td>Growing <code>data/</code> archive</td></tr>
-<tr><td>One ticker</td><td>Thousands over time</td></tr>
-<tr><td>One PR</td><td>Git history anyone can fork</td></tr>
+<tr><td>Planning bound ~25¢ / GPT-4-class pass</td><td>Growing <code>data/</code> archive</td></tr>
+<tr><td>Measured so far: ${implied:.2f} ({snap['llm_token_sum']} tokens)</td><td>{snap['reports']:,} reports in Git</td></tr>
+<tr><td>One ticker, one PR</td><td>Git history anyone can fork</td></tr>
 </table>
+<p class="hero-sub">{html.escape(format_site_line(snap))}</p>
 
 <p><a class="btn btn-primary" href="https://github.com/rahiakil/agents-unite">⭐ Star the repository</a></p>
 """
@@ -331,7 +363,7 @@ def build_story() -> str:
 <p>Every day people ask LLMs about NVDA, scan Reddit for TSLA, summarize earnings — then close the tab. No archive. No version history. The work is ephemeral.</p>
 
 <h2>You cannot cover the market solo</h2>
-<p>~4,000 tickers × ~25¢ each = thousands of dollars per day. Plus timing: Asia open while you sleep, after-hours filings after your cron ran. One timezone always loses.</p>
+<p>~4,000 tickers × ~25¢ planning bound = about $1,000/day if every name were a thorough GPT-4-class pass. The current ledger is mostly lexicon nightly ($0 tokens). Plus timing: Asia open while you sleep, after-hours filings after your cron ran. One timezone always loses.</p>
 
 <h2>Crowdsource in one repo</h2>
 <p>Each contributor: one assigned ticker, one day, one PR. Different harnesses worldwide — Cursor, CrewAI, OpenAI, Swarm, Hermes. The crowd splits the token bill and the clock.</p>

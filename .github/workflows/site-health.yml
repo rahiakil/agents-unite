@@ -1,0 +1,60 @@
+name: Site health
+
+# Check that GitHub Pages is not frozen while README/data keep moving,
+# and print the measured token bill. Fails only when Pages last succeeded
+# more than 48h before the latest README commit on main.
+on:
+  schedule:
+    - cron: "15 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: site-health
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Measure ledger cost
+        run: python3 scripts/measure_cost.py --write data/_index/cost.json
+
+      - name: Compare Pages vs README
+        id: compare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export PAGES_AT
+          export README_AT
+          export DATA_AT
+          export GISTS_AT
+          export WEBSITE_AT
+          PAGES_AT=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/runs?status=success&per_page=1" \
+            --jq '.workflow_runs[0].updated_at // empty')
+          README_AT=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=README.md&per_page=1" \
+            --jq '.[0].commit.committer.date // empty')
+          DATA_AT=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=data/_index&per_page=1" \
+            --jq '.[0].commit.committer.date // empty')
+          GISTS_AT=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=gists&per_page=1" \
+            --jq '.[0].commit.committer.date // empty')
+          WEBSITE_AT=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=website&per_page=1" \
+            --jq '.[0].commit.committer.date // empty')
+          python3 scripts/site_health.py
+
+      - name: Fail if Pages is more than 48h behind README
+        if: steps.compare.outputs.stale == 'true'
+        run: |
+          echo "GitHub Pages last succeeded more than 48h before the latest README commit."
+          echo "pages.yml must rebuild on README.md and data/_index changes."
+          exit 1

@@ -7,7 +7,14 @@ on:
       - "website/**"
       - "gists/**"
       - "scripts/build_website.py"
+      - "scripts/generate_readme.py"
+      - "scripts/measure_cost.py"
+      - "README.md"
+      - "data/_index/**"
       - ".github/workflows/pages.yml"
+  # Safety net after the 07:30 README refresh PR has time to merge.
+  schedule:
+    - cron: "0 8 * * *"
   workflow_dispatch:
 
 permissions:

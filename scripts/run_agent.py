@@ -26,7 +26,7 @@ from harness.artifacts import SYSTEM_PROMPT, extract_json, write_outputs  # noqa
 from harness.context import build_search_query, build_user_content  # noqa: E402
 from harness.paths import STATE_DIR  # noqa: E402
 from harness.state import assign_and_scaffold, resolve_state  # noqa: E402
-from llm_client import LLMError, chat_completion  # noqa: E402
+from llm_client import LLMError, chat_completion_with_usage  # noqa: E402
 
 
 def run_llm(meta: dict, user_prompt: str, cfg: dict) -> dict:
@@ -42,7 +42,7 @@ def run_llm(meta: dict, user_prompt: str, cfg: dict) -> dict:
         {"role": "user", "content": user_content},
     ]
 
-    raw = chat_completion(
+    result = chat_completion_with_usage(
         provider=settings["provider"],
         model=settings["model"],
         api_key=settings["api_key"],
@@ -51,7 +51,9 @@ def run_llm(meta: dict, user_prompt: str, cfg: dict) -> dict:
         temperature=settings["temperature"],
         max_tokens=settings["max_tokens"],
     )
-    return extract_json(raw)
+    data = extract_json(result.text)
+    data["_llm_tokens"] = result.total_tokens
+    return data
 
 
 def validate_output(meta: dict) -> None:

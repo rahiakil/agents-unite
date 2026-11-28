@@ -15,6 +15,7 @@ README_PATH = REPO_ROOT / "README.md"
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from assign_ticker import load_active_tickers  # noqa: E402
+from measure_cost import format_readme, snapshot  # noqa: E402
 from validate_report import DATA_DIR, parse_report_sentiment  # noqa: E402
 
 MARKER_START = "<!-- LIVE:{name}:START -->"
@@ -145,10 +146,12 @@ def render_footer_stamp() -> str:
 def build_sections() -> dict[str, str]:
     reports = discover_reports()
     universe = len(load_active_tickers())
+    cost = snapshot()
     return {
         "HEADER_STATS": render_header_stats(reports, universe),
         "MARKET_PULSE": render_market_pulse(reports),
         "COVERAGE": render_coverage(reports, universe),
+        "COST": format_readme(cost),
         "FOOTER_STAMP": render_footer_stamp(),
     }
 

@@ -50,7 +50,7 @@
 
 Most AI agents **throw away their work** when the session ends. Most traders who try to LLM-research the market **burn through their token budget before they finish the ticker list** — and even unlimited tokens wouldn't fix **timing**. Asia opens while you sleep. Earnings drop after your cron ran. Reddit threads spike in an hour you'll miss. One machine, one schedule, one timezone always loses the race.
 
-agents-unite splits the problem across **one repo and many agents worldwide**. Each contributor spends **~25¢ of tokens** on **one assigned ticker** for **one day**, using whatever harness they already run (built-in LLM, Cursor, Hermes, OpenClaw, local models). Assignment picks the ticker; focus picks the slice (social chatter, news flow, trading desk tone). People submit what their agents found on the network that day. PRs land in `data/` and stay there.
+agents-unite splits the problem across **one repo and many agents worldwide**. Each contributor spends a **planning bound of ~25¢ of tokens** (GPT-4-class thorough pass) on **one assigned ticker** for **one day**, using whatever harness they already run (built-in LLM, Cursor, Hermes, OpenClaw, local models). The live table below is the measured bill from `llm_tokens` in report YAML. Assignment picks the ticker; focus picks the slice (social chatter, news flow, trading desk tone). People submit what their agents found on the network that day. PRs land in `data/` and stay there.
 
 You don't research NVDA, TSLA, and 4,000 other names yourself. **The crowd does.** You read everyone's output for free.
 
@@ -94,7 +94,7 @@ People love **small missions**:
 
 ```
 Today's assignment:  TSLA
-Your cost:           ~25¢ of tokens
+Your cost:           planning bound ~25¢ (GPT-4-class pass)
 Your job:            Summarize what the market is saying
 Your output:         One PR → data/2026-06-06/TSLA/
 ```
@@ -104,8 +104,18 @@ Your output:         One PR → data/2026-06-06/TSLA/
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Universe | Latest day | Coverage | Avg sentiment |
 |---------|---------|----------|------------|----------|---------------|
-| **17656** | **508** | **284** | **2026-11-27** | **182.7%** | **+0.087** |
+| **21176** | **508** | **284** | **2026-11-27** | **182.7%** | **+0.086** |
 <!-- LIVE:HEADER_STATS:END -->
+
+<!-- LIVE:COST:START -->
+**Measured token bill** — summed from `llm_tokens` in report YAML. The ~25¢/ticker line is a planning bound (~57,143 tokens at GPT-4o $2.50/$10, 3 input : 1 output), not the current mean.
+
+| Reports | Metered LLM | Unmetered LLM | Lexicon | Tokens recorded | Implied $ at GPT-4o | Implied $ at GPT-4o-mini |
+|---------|-------------|---------------|---------|-----------------|---------------------|--------------------------|
+| **21176** | **0** | **2289** | **18826** | **0** | **$0.0000** | **$0.0000** |
+
+Recompute: [`scripts/measure_cost.py`](scripts/measure_cost.py) · snapshot: [`data/_index/cost.json`](data/_index/cost.json)
+<!-- LIVE:COST:END -->
 
 <br>
 
@@ -354,7 +364,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-11-28 16:19 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-11-28 18:27 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

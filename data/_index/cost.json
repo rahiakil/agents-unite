@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-11-28T18:27:07Z",
+  "planning_bound_usd_per_pass": 0.25,
+  "blend": "3 input : 1 output",
+  "price_table_usd_per_million": {
+    "gpt-4o": {
+      "input": 2.5,
+      "output": 10.0
+    },
+    "gpt-4o-mini": {
+      "input": 0.15,
+      "output": 0.6
+    }
+  },
+  "planning_tokens": {
+    "gpt-4o": 57143,
+    "gpt-4o-mini": 952381
+  },
+  "reports": 21176,
+  "with_llm_tokens_field": 18823,
+  "llm_token_sum": 0,
+  "reports_metered": 0,
+  "reports_unmetered_llm": 2289,
+  "reports_lexicon": 18826,
+  "recorded_llm_cost_usd_sum": 0.0,
+  "recorded_llm_cost_reports": 0,
+  "implied_usd": {
+    "gpt-4o": 0.0,
+    "gpt-4o-mini": 0.0
+  },
+  "score_source": {
+    "lexicon": 18826,
+    "llm-review": 2089,
+    "agent-review": 200,
+    "unspecified": 61
+  },
+  "methods": {
+    "lexicon-vader-fin-v1+nightly-script-v1": 18823,
+    "lexicon-vader-fin-v1+backfill-pit-v1": 2092,
+    "lexicon-vader-fin-v1": 200,
+    "unspecified": 61
+  },
+  "llm_models": {
+    "openai/gpt-oss-120b": 1041,
+    "openai/gpt-oss-20b": 1028,
+    "qwen/qwen3.8-27b": 20
+  },
+  "note": "25\u00a2 is a planning bound for a GPT-4-class thorough pass (~57,143 tokens at $2.50/$10, 3:1 blend). Measured cost is the sum of llm_tokens in report YAML, priced at the table above. Lexicon nightly is $0. LLM-tagged reports with llm_tokens: 0 are unmetered, not free."
+}

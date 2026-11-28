@@ -39,6 +39,28 @@
       "minimum": 0,
       "maximum": 1,
       "description": "Model confidence in the sentiment score (0–1)."
+    },
+    "llm_tokens": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Prompt plus completion tokens for this report. 0 means lexicon or unmetered."
+    },
+    "llm_cost_usd": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Optional provider-reported USD cost. Prefer llm_tokens when this is absent."
+    },
+    "llm_model": {
+      "type": "string",
+      "description": "Model id when an LLM produced or reviewed the score."
+    },
+    "score_source": {
+      "type": "string",
+      "description": "How the sentiment score was produced (lexicon, llm-review, agent-review)."
+    },
+    "method": {
+      "type": "string",
+      "description": "Collector or scoring method identifier."
     }
   }
 }

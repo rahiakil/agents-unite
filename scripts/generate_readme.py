@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import re
 import sys
-from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -15,6 +14,12 @@ README_PATH = REPO_ROOT / "README.md"
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from assign_ticker import load_active_tickers  # noqa: E402
+from corpus import (  # noqa: E402
+    build_corpus,
+    format_readme_chain,
+    format_readme_charts,
+    format_readme_corpus,
+)
 from measure_cost import format_readme, snapshot  # noqa: E402
 from validate_report import DATA_DIR, parse_report_sentiment  # noqa: E402
 
@@ -76,65 +81,48 @@ def render_header_stats(reports: list[tuple[str, str, float | None]], universe: 
     )
 
 
-def render_market_pulse(reports: list[tuple[str, str, float | None]]) -> str:
-    if not reports:
+def render_market_pulse(corpus: dict) -> str:
+    pulse = corpus.get("latest_pulse") or []
+    if not pulse:
         return "_No reports yet — be the first contributor._"
-
-    dates = sorted({d for d, _, _ in reports})
-    latest = dates[-1]
-    day_rows = sorted(
-        [(t, s) for d, t, s in reports if d == latest],
-        key=lambda item: item[1] if item[1] is not None else -999,
-        reverse=True,
-    )
-
+    latest = corpus.get("last_day") or "—"
     lines = [
-        f"**Latest pulse — {latest}** · updated automatically on every push",
+        f"**Latest pulse — {latest}** · updated automatically from `data/`",
         "",
         "| Ticker | Score | Mood |",
         "|--------|-------|------|",
     ]
-    for ticker, score in day_rows[:12]:
+    for row in pulse:
+        score = row.get("score")
         score_txt = f"{score:+.2f}" if score is not None else "n/a"
-        lines.append(f"| `{ticker}` | {score_txt} | {sentiment_label(score)} |")
-
-    if len(day_rows) > 12:
-        lines.append(f"| _+{len(day_rows) - 12} more_ | | |")
-
+        lines.append(f"| `{row.get('ticker', '')}` | {score_txt} | {sentiment_label(score)} |")
+    extra = int(corpus.get("latest_pulse_extra") or 0)
+    if extra:
+        lines.append(f"| _+{extra} more_ | | |")
     return "\n".join(lines)
 
 
-def render_coverage(reports: list[tuple[str, str, float | None]], universe: int) -> str:
-    if not reports or not universe:
+def render_coverage(corpus: dict, universe: int) -> str:
+    week = corpus.get("week") or []
+    if not week or not universe:
         return "_Coverage tracking starts with the first report._"
-
-    by_date: dict[str, set[str]] = defaultdict(set)
-    for date, ticker, _ in reports:
-        by_date[date].append(ticker) if False else by_date[date].add(ticker)
-
-    dates = sorted(by_date)
-    latest = dates[-1]
-    latest_cov = len(by_date[latest]) / universe * 100
-    total_cov = len({t for _, t, _ in reports}) / universe * 100
-
+    latest = week[-1]
+    latest_cov = latest["tickers"] / universe * 100
+    total_cov = corpus["tickers"] / universe * 100
     lines = [
-        f"**Universe progress** — {len({t for _, t, _ in reports})} / {universe} tickers ever covered",
+        f"**Universe progress** — {corpus['tickers']} / {universe} tickers ever covered",
         "",
-        f"Today ({latest}): {coverage_bar(latest_cov)}",
+        f"Today ({latest['date']}): {coverage_bar(latest_cov)}",
         f"All-time:       {coverage_bar(total_cov)}",
         "",
         "| Date | Reports | Coverage | Avg sentiment |",
         "|------|---------|----------|---------------|",
     ]
-
-    for date in dates[-7:]:
-        tickers = by_date[date]
-        day_scores = [s for d, _, s in reports if d == date and s is not None]
-        cov = len(tickers) / universe * 100
-        avg = sum(day_scores) / len(day_scores) if day_scores else None
+    for day in week:
+        cov = day["tickers"] / universe * 100
+        avg = day.get("avg")
         avg_txt = f"{avg:+.3f}" if avg is not None else "n/a"
-        lines.append(f"| {date} | {len(tickers)} | {cov:.1f}% | {avg_txt} |")
-
+        lines.append(f"| {day['date']} | {day['reports']} | {cov:.1f}% | {avg_txt} |")
     return "\n".join(lines)
 
 
@@ -144,13 +132,15 @@ def render_footer_stamp() -> str:
 
 
 def build_sections() -> dict[str, str]:
-    reports = discover_reports()
+    corpus = build_corpus()
     universe = len(load_active_tickers())
     cost = snapshot()
     return {
-        "HEADER_STATS": render_header_stats(reports, universe),
-        "MARKET_PULSE": render_market_pulse(reports),
-        "COVERAGE": render_coverage(reports, universe),
+        "HEADER_STATS": format_readme_corpus(corpus),
+        "CHARTS": format_readme_charts(),
+        "CHAIN": format_readme_chain(corpus),
+        "MARKET_PULSE": render_market_pulse(corpus),
+        "COVERAGE": render_coverage(corpus, universe),
         "COST": format_readme(cost),
         "FOOTER_STAMP": render_footer_stamp(),
     }

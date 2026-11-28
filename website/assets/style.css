@@ -218,6 +218,77 @@ nav {
   font-weight: 600;
 }
 
+.live-ledger .v.hash {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  margin: 1.5rem 0;
+  max-width: var(--wide);
+}
+
+.chart-frame {
+  margin: 0;
+  border: 2px solid var(--rule);
+  background: var(--paper-dark);
+  padding: 0.4rem 0.4rem 0.65rem;
+}
+
+.chart-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-frame figcaption {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--muted);
+  padding: 0.35rem 0.35rem 0;
+}
+
+.chain-proof { max-width: var(--wide); }
+
+.hash-line {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  word-break: break-all;
+  margin: 0.65rem 0;
+}
+
+.chain-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  border-left: 2px solid var(--rule);
+}
+
+.chain-block {
+  padding: 0.45rem 0 0.45rem 1rem;
+  display: grid;
+  gap: 0.1rem;
+  font-size: 0.88rem;
+}
+
+.chain-block a { font-family: var(--mono); }
+
+.chain-head {
+  border-left: 3px solid var(--stamp);
+  margin-left: -2px;
+}
+
+.chain-block .muted {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
 /* sections */
 section {
   margin: 2rem 0;
@@ -694,6 +765,10 @@ pre code {
 
 /* series grid cards — two columns on wide screens */
 @media (min-width: 700px) {
+  .chart-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .article-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

@@ -14,7 +14,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from assign_ticker import load_active_tickers  # noqa: E402
-from generate_readme import discover_reports  # noqa: E402
+from charts import CHART_DIR  # noqa: E402
+from corpus import load_corpus  # noqa: E402
 from measure_cost import format_site_line, load_or_compute  # noqa: E402
 GISTS = REPO_ROOT / "gists"
 WEBSITE = REPO_ROOT / "website"
@@ -145,6 +146,7 @@ def shell(
     meta = desc or title
     nav = [
         ("home", "Home", rel("index.html", depth)),
+        ("ledger", "Ledger", rel("ledger.html", depth)),
         ("story", "Story", rel("story.html", depth)),
         ("series", "Series", rel("series.html", depth)),
         ("join", "Join", rel("join.html", depth)),
@@ -203,43 +205,110 @@ def load_all_series() -> list[dict]:
     return series
 
 
-def live_ledger_html() -> str:
-    reports = discover_reports()
+def live_ledger_html(corpus: dict | None = None) -> str:
+    corpus = corpus or load_corpus()
     universe = len(load_active_tickers())
-    dates = sorted({d for d, _, _ in reports})
-    latest = dates[-1] if dates else "—"
-    latest_n = sum(1 for d, _, _ in reports if d == latest) if dates else 0
-    tickers = {t for _, t, _ in reports}
+    week = corpus.get("week") or []
+    latest_n = week[-1]["reports"] if week else 0
     snap = load_or_compute()
     implied = snap.get("implied_usd", {}).get("gpt-4o", 0.0)
+    chain = corpus.get("chain") or {}
+    head = (chain.get("head") or "—")[:12]
     return f"""
 <section class="live-ledger" aria-label="Live ledger">
-  <div><div class="k">reports</div><div class="v">{len(reports):,}</div></div>
-  <div><div class="k">tickers</div><div class="v">{len(tickers):,}</div></div>
-  <div><div class="k">latest day</div><div class="v">{html.escape(str(latest))}</div></div>
+  <div><div class="k">reports</div><div class="v">{corpus.get('reports', 0):,}</div></div>
+  <div><div class="k">tickers</div><div class="v">{corpus.get('tickers', 0):,}</div></div>
+  <div><div class="k">session days</div><div class="v">{corpus.get('session_days', 0)}</div></div>
+  <div><div class="k">source URLs</div><div class="v">{corpus.get('source_urls', 0):,}</div></div>
+  <div><div class="k">latest day</div><div class="v">{html.escape(str(corpus.get('last_day') or '—'))}</div></div>
   <div><div class="k">that day</div><div class="v">{latest_n:,}</div></div>
   <div><div class="k">universe</div><div class="v">{universe:,}</div></div>
+  <div><div class="k">HEAD</div><div class="v hash">{html.escape(head)}</div></div>
   <div><div class="k">measured LLM $</div><div class="v">${implied:.2f}</div></div>
 </section>
 <p class="hero-sub">{html.escape(format_site_line(snap))}</p>
 """
 
 
+def chart_block(name: str, caption: str) -> str:
+    return (
+        f'<figure class="chart-frame">'
+        f'<img src="assets/charts/{html.escape(name)}" alt="{html.escape(caption)}">'
+        f"<figcaption>{html.escape(caption)}</figcaption>"
+        f"</figure>"
+    )
+
+
+def chain_html(corpus: dict) -> str:
+    chain = corpus.get("chain") or {}
+    analogy = corpus.get("analogy") or {}
+    head = chain.get("head") or ""
+    parent = chain.get("parent") or ""
+    genesis = chain.get("genesis") or ""
+    sample = chain.get("sample_path") or ""
+    sample_sha = chain.get("sample_sha256") or ""
+    items = []
+    for commit in chain.get("recent") or []:
+        cls = " chain-head" if commit.get("head") else ""
+        items.append(
+            f'<li class="chain-block{cls}">'
+            f'<a href="{html.escape(commit.get("url") or "#")}">{html.escape(commit.get("short") or "")}</a>'
+            f'<span class="muted">{html.escape(commit.get("date") or "")}</span>'
+            f'<span>{html.escape(commit.get("subject") or "")}</span>'
+            f"</li>"
+        )
+    blocks = "".join(items)
+    return f"""
+<section class="chain-proof">
+  <h2>Proof: Git is the chain</h2>
+  <p>Not a coin. Same structure as a blockchain: hash-linked commits, append-only history, independent verification. Clone the repo and the proof comes with it.</p>
+  <table class="data-table">
+    <tr><th>Blockchain</th><th>This ledger</th></tr>
+    <tr><td>Block</td><td>{html.escape(analogy.get("block") or "git commit")}</td></tr>
+    <tr><td>Transaction</td><td><code>{html.escape(analogy.get("transaction") or "report.md")}</code></td></tr>
+    <tr><td>Parent hash</td><td><code>{html.escape(analogy.get("parent_hash") or "commit parent")}</code></td></tr>
+    <tr><td>Validators</td><td>{html.escape(analogy.get("validator") or "CI")}</td></tr>
+    <tr><td>Finality</td><td>{html.escape(analogy.get("finality") or "merged PR")}</td></tr>
+    <tr><td>State root</td><td><code>git rev-parse HEAD</code></td></tr>
+  </table>
+  <p class="hash-line">HEAD <a href="{REPO_URL}/commit/{html.escape(head)}"><code>{html.escape(head[:12])}</code></a>
+     · parent <a href="{REPO_URL}/commit/{html.escape(parent)}"><code>{html.escape(parent[:12])}</code></a>
+     · genesis <a href="{REPO_URL}/commit/{html.escape(genesis)}"><code>{html.escape(genesis[:12])}</code></a></p>
+  <p class="hash-line">SHA-256 of <code>{html.escape(sample)}</code><br><code>{html.escape(sample_sha)}</code></p>
+  {chart_block("git-chain.svg", "Hash-linked Git chain (newest at right)")}
+  <ol class="chain-list">{blocks}</ol>
+  <pre><code>git clone {REPO_URL}.git
+cd agents-unite
+git log --oneline -- data/ | head
+git rev-parse HEAD
+sha256sum {html.escape(sample)}</code></pre>
+  <p>If HEAD still parents the hash above, and the sample file still hashes to that SHA-256, the chain has not been silently rewritten.</p>
+</section>
+"""
+
+
 def build_index(published: dict) -> str:
     index_gist = published.get("index_url", "")
     all_series = load_all_series()
-    ledger = live_ledger_html()
+    corpus = load_corpus()
+    ledger = live_ledger_html(corpus)
     body = f"""
 <section class="hero">
-  <p class="eyebrow">side project · one github repo · many people's agents</p>
+  <p class="eyebrow">append-only git chain · crowd-researched sentiment</p>
   <h1>Building the World's Financial Memory</h1>
-  <p class="lead">Millions run LLM stock research alone and close the tab. This repo saves one ticker per day as permanent Git history — crowd-researched sentiment anyone can fork.</p>
+  <p class="lead">Millions run LLM stock research alone and close the tab. This repo is a hash-linked ledger of those reports — one ticker per day, permanent Git history anyone can fork and verify.</p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="join.html">how to join</a>
-    <a class="btn btn-secondary" href="{REPO_URL}">view on github</a>
+    <a class="btn btn-primary" href="ledger.html">see the ledger</a>
+    <a class="btn btn-secondary" href="{REPO_URL}">verify on github</a>
   </div>
   {ledger}
 </section>
+
+<section class="chart-grid">
+  {chart_block("daily-volume.svg", "Reports collected per session day")}
+  {chart_block("cumulative.svg", "Corpus size over time")}
+</section>
+<p><a href="ledger.html">Full corpus, sentiment mix, and chain proof →</a></p>
 
 <section class="grid-3">
   <article class="card">
@@ -269,8 +338,8 @@ def build_index(published: dict) -> str:
 
 <section>
   <h2>Git is the ledger</h2>
-  <p>Every report is a commit. Verifiers check the work. Consensus picks a canonical view. Prompts are locked — you can't silently change the rules in your PR.</p>
-  <p><a href="story.html">read the longer version →</a></p>
+  <p>Every report is a commit. Parent hashes link the chain. Contributor Guard + schema CI are the validators. A merge to <code>main</code> is finality. Prompts are locked — you cannot silently change the rules in your PR.</p>
+  <p><a href="ledger.html">inspect HEAD, parent, genesis, and a file SHA-256 →</a></p>
 </section>
 
 <section>
@@ -309,7 +378,69 @@ cd agents-unite && ./scripts/setup.sh</code></pre>
         "Building the World's Financial Memory",
         body,
         active="home",
-        desc="Crowdsource agentic LLM market research in one Git repo. Planning bound ~25¢ per GPT-4-class pass; the live ledger is measured from report YAML.",
+        desc="Hash-linked Git ledger of crowd-researched market sentiment. Live corpus charts and chain proof.",
+    )
+
+
+def build_ledger() -> str:
+    corpus = load_corpus()
+    mood = corpus.get("mood") or {}
+    methods = corpus.get("score_source") or {}
+    models = corpus.get("llm_models") or {}
+    leaders = corpus.get("contributor_leaders") or []
+    model_rows = "".join(
+        f"<tr><td><code>{html.escape(name)}</code></td><td>{n:,}</td></tr>" for name, n in list(models.items())[:8]
+    ) or "<tr><td colspan='2'>none recorded</td></tr>"
+    leader_rows = "".join(
+        f"<tr><td><code>{html.escape(str(name))}</code></td><td>{n:,}</td></tr>" for name, n in leaders[:8]
+    )
+    method_rows = "".join(
+        f"<tr><td>{html.escape(str(k))}</td><td>{int(v):,}</td></tr>" for k, v in methods.items()
+    )
+    body = f"""
+<h1>The ledger</h1>
+<p class="lead">What has been collected, what sits in the corpus, and the Git chain that proves it.</p>
+{live_ledger_html(corpus)}
+<section class="chart-grid">
+  {chart_block("daily-volume.svg", "Reports collected per session day")}
+  {chart_block("cumulative.svg", "Corpus size (cumulative reports)")}
+  {chart_block("sentiment-mix.svg", "Sentiment mix")}
+  {chart_block("method-mix.svg", "How it was collected")}
+</section>
+<h2>What's in the corpus</h2>
+<table class="data-table">
+<tr><th>Field</th><th>Now</th></tr>
+<tr><td>Reports</td><td>{corpus.get("reports", 0):,}</td></tr>
+<tr><td>Tickers</td><td>{corpus.get("tickers", 0):,}</td></tr>
+<tr><td>Session days</td><td>{corpus.get("session_days", 0)} ({html.escape(str(corpus.get("first_day") or "—"))} → {html.escape(str(corpus.get("last_day") or "—"))})</td></tr>
+<tr><td>Cited source URLs</td><td>{corpus.get("source_urls", 0):,}</td></tr>
+<tr><td>Contributors in frontmatter</td><td>{corpus.get("contributors", 0)}</td></tr>
+<tr><td>Avg sentiment</td><td>{corpus.get("avg_sentiment", 0):+.3f}</td></tr>
+<tr><td>Bullish / neutral / bearish</td><td>{mood.get("bullish", 0):,} / {mood.get("neutral", 0):,} / {mood.get("bearish", 0):,}</td></tr>
+</table>
+<h2>Collection methods</h2>
+<table class="data-table">
+<tr><th>score_source</th><th>Reports</th></tr>
+{method_rows}
+</table>
+<h2>Models seen in YAML</h2>
+<table class="data-table">
+<tr><th>llm_model</th><th>Reports</th></tr>
+{model_rows}
+</table>
+<h2>Who wrote the files</h2>
+<table class="data-table">
+<tr><th>github_username</th><th>Reports</th></tr>
+{leader_rows}
+</table>
+<p class="hero-sub">A lopsided leaderboard is still a public chain: every file is a commit, every commit has a parent, CI gated the merge.</p>
+{chain_html(corpus)}
+"""
+    return shell(
+        "Ledger",
+        body,
+        active="ledger",
+        desc="Live corpus metrics, collection charts, and Git chain proof for agents-unite.",
     )
 
 
@@ -372,7 +503,7 @@ def build_story() -> str:
 <p>127 contributors researching 127 tickers = 127 permanent artifacts in <code>data/</code>, verifiable and mergeable into consensus. Nobody burned tokens on all 127 alone.</p>
 
 <h2>Pipeline, not chat</h2>
-<p>Research → verify → consensus. Verifiers audit URLs and claims like network validators. Consensus uses weighted median, not vibes. Raw reports stay forever.</p>
+<p>Research → verify → consensus. Verifiers audit URLs and claims like network validators. Consensus uses weighted median, not vibes. Raw reports stay forever. The Git history is the chain of custody.</p>
 
 <h2>What compounds</h2>
 <p>Today: sentiment pulse. Tomorrow: longitudinal dataset for backtests, RAG, fine-tunes, reputation scoring. How you use <code>data/</code> is yours. Maintenance is crowdsourced.</p>
@@ -457,8 +588,14 @@ def main() -> None:
     (OUT / "articles").mkdir()
 
     shutil.copy(WEBSITE / "assets" / "style.css", OUT / "assets" / "style.css")
+    charts_out = OUT / "assets" / "charts"
+    charts_out.mkdir(parents=True, exist_ok=True)
+    if CHART_DIR.is_dir():
+        for svg in CHART_DIR.glob("*.svg"):
+            shutil.copy(svg, charts_out / svg.name)
 
     (OUT / "index.html").write_text(build_index(published), encoding="utf-8")
+    (OUT / "ledger.html").write_text(build_ledger(), encoding="utf-8")
     (OUT / "join.html").write_text(build_join(), encoding="utf-8")
     (OUT / "story.html").write_text(build_story(), encoding="utf-8")
     (OUT / "series.html").write_text(build_series_index(published), encoding="utf-8")

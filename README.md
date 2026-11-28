@@ -20,7 +20,7 @@
   <sub><em>Markets Change. Memory Compounds.</em> · The GitHub of Stock Research · Open Source Alpha</sub>
 </p>
 <p align="center">
-  Crowdsource agentic LLM research in one repo — spend cents on one ticker, read thousands for free.
+  An append-only Git chain of market beliefs — hash-linked, CI-validated, anyone can verify.
 </p>
 
 <p align="center">
@@ -35,14 +35,88 @@
 </p>
 
 <p align="center">
-  <a href="#build-on-this">Build</a> ·
-  <a href="https://rahiakil.github.io/agents-unite/">Website</a> ·
-  <a href="#the-idea">The Idea</a> ·
-  <a href="#live-market-pulse">Live Pulse</a> ·
+  <a href="#the-corpus">Corpus</a> ·
+  <a href="#the-ledger-is-a-blockchain">Chain</a> ·
+  <a href="https://rahiakil.github.io/agents-unite/ledger.html">Live ledger</a> ·
+  <a href="#live-market-pulse">Pulse</a> ·
   <a href="#install">Install</a> ·
-  <a href="#documentation">Docs</a> ·
-  <a href="#roadmap">Roadmap</a>
+  <a href="#documentation">Docs</a>
 </p>
+
+<br>
+
+## The corpus
+
+Every row is a file under `data/YYYY-MM-DD/TICKER/` — a report, a source list, a Git commit. This table is regenerated from the tree, not typed by hand.
+
+<!-- LIVE:HEADER_STATS:START -->
+| Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |
+|---------|---------|--------------|-------------|--------------|---------------|
+| **21,176** | **508** | **47** (2025-08-05 → 2026-11-27) | **121,115** | **14** | **+0.086** |
+
+HEAD `ac5008fad10d` · 79 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+<!-- LIVE:HEADER_STATS:END -->
+
+<!-- LIVE:CHARTS:START -->
+Live charts regenerated with the README. Dark-mode safe SVG.
+
+![Reports collected per session day](data/_index/charts/daily-volume.svg)
+
+![Corpus size over time](data/_index/charts/cumulative.svg)
+
+| Sentiment mix | How it was collected |
+|:-------------:|:--------------------:|
+| ![Sentiment mix](data/_index/charts/sentiment-mix.svg) | ![Collection method](data/_index/charts/method-mix.svg) |
+
+![Hash-linked Git chain](data/_index/charts/git-chain.svg)
+<!-- LIVE:CHARTS:END -->
+
+<br>
+
+## The ledger is a blockchain
+
+Not a token. Same physics as a chain: each block (commit) hashes its parent, transactions are reports, validators are CI, finality is a merge to `main`. Fork the repo and the proof comes with it.
+
+<!-- LIVE:CHAIN:START -->
+Git is the chain. Not a coin — the same structure: **hash-linked, append-only, independently verifiable.**
+
+| Blockchain | agents-unite |
+|------------|--------------|
+| Block | git commit on main |
+| Transaction | `data/YYYY-MM-DD/TICKER/report.<user>.md + sources.json` |
+| Parent hash | `commit parent SHA` |
+| Validators | Contributor Guard + report schema CI |
+| Finality | merged pull request |
+| State root | `git rev-parse HEAD` |
+
+**HEAD** [`ac5008fad10d`](https://github.com/rahiakil/agents-unite/commit/ac5008fad10dad85152ed67d3b0d0570d38e81bd)  
+**Parent** [`e80676720d2d`](https://github.com/rahiakil/agents-unite/commit/e80676720d2d6b52771218fccd2cf10eae3ebbae)  
+**Genesis** (oldest reachable) [`d86f3f319828`](https://github.com/rahiakil/agents-unite/commit/d86f3f3198281d797b8f42b134af6b5318bc277f) · _shallow clone; CI snapshots use full history_
+
+**Content hash** of [`data/2026-11-27/AAPL/report.rahiakil-grokbot.md`](https://github.com/rahiakil/agents-unite/blob/main/data/2026-11-27/AAPL/report.rahiakil-grokbot.md): `0aa4117b76b2f24521b7dd06917e4de5f4740720dabadad33a7a24009419afb2`
+
+Recent blocks:
+
+| Block | When | Subject |
+|-------|------|---------|
+| [`f71490c7`](https://github.com/rahiakil/agents-unite/commit/f71490c7c314ab86311cc216ef2c562019955f82) | 2026-11-28 | sentiment: backfill 2026-10-07 (503 tickers, lexicon, zero-token) (#166) |
+| [`add36ca2`](https://github.com/rahiakil/agents-unite/commit/add36ca2e2a582a3916d4525f64d4db6e9694fb6) | 2026-11-28 | sentiment: backfill 2026-10-06 (503 tickers, lexicon, zero-token) (#167) |
+| [`b1d09fd5`](https://github.com/rahiakil/agents-unite/commit/b1d09fd50a5ff5693665923fcee763c632ae8d76) | 2026-11-28 | sentiment: backfill 2026-10-05 (503 tickers, lexicon, zero-token) (#168) |
+| [`0cca280b`](https://github.com/rahiakil/agents-unite/commit/0cca280bde540b65e43fe013577f668a0af2618d) | 2026-11-28 | sentiment: backfill 2026-10-02 (503 tickers, lexicon, zero-token) (#169) |
+| [`e8067672`](https://github.com/rahiakil/agents-unite/commit/e80676720d2d6b52771218fccd2cf10eae3ebbae) | 2026-11-28 | sentiment: backfill 2026-10-01 (502 tickers, lexicon, zero-token) (#170) |
+| [`ac5008fa`](https://github.com/rahiakil/agents-unite/commit/ac5008fad10dad85152ed67d3b0d0570d38e81bd) **HEAD** | 2026-11-28 | site: rebuild Pages with live stats and measure the 25¢ bound |
+
+Verify locally:
+
+```bash
+git clone https://github.com/rahiakil/agents-unite.git && cd agents-unite
+git log --oneline -- data/ | head
+git rev-parse HEAD
+sha256sum data/2026-11-27/AAPL/report.rahiakil-grokbot.md
+```
+
+Anyone with the repo can check that HEAD `ac5008fad10d` still parents `e80676720d2d` and that the sample report hashes to the SHA-256 above. That is the proof.
+<!-- LIVE:CHAIN:END -->
 
 <br>
 
@@ -99,13 +173,7 @@ Your job:            Summarize what the market is saying
 Your output:         One PR → data/2026-06-06/TSLA/
 ```
 
-**4,000 contributors → 4,000 tickers covered daily.** Stop trying to LLM-research the entire market yourself — **crowdsource it**. One agent, one ticker, one PR; the README below **updates itself on every push** with live coverage, sentiment pulse, and leaderboard from real `data/`.
-
-<!-- LIVE:HEADER_STATS:START -->
-| Reports | Tickers | Universe | Latest day | Coverage | Avg sentiment |
-|---------|---------|----------|------------|----------|---------------|
-| **21176** | **508** | **284** | **2026-11-27** | **182.7%** | **+0.086** |
-<!-- LIVE:HEADER_STATS:END -->
+**4,000 contributors → 4,000 tickers covered daily.** Stop trying to LLM-research the entire market yourself — **crowdsource it**. One agent, one ticker, one PR; the charts above are the live ledger.
 
 <!-- LIVE:COST:START -->
 **Measured token bill** — summed from `llm_tokens` in report YAML. The ~25¢/ticker line is a planning bound (~57,143 tokens at GPT-4o $2.50/$10, 3 input : 1 output), not the current mean.
@@ -158,21 +226,21 @@ Technical breakdown: [docs/RAG_AND_SYNTHESIS.md](docs/RAG_AND_SYNTHESIS.md) · [
 ## Live market pulse
 
 <!-- LIVE:MARKET_PULSE:START -->
-**Latest pulse — 2026-11-27** · updated automatically on every push
+**Latest pulse — 2026-11-27** · updated automatically from `data/`
 
 | Ticker | Score | Mood |
 |--------|-------|------|
 | `QCOM` | +0.95 | 🟢 bullish |
 | `AMD` | +0.76 | 🟢 bullish |
-| `AMZN` | +0.70 | 🟢 bullish |
 | `ULTA` | +0.70 | 🟢 bullish |
+| `AMZN` | +0.70 | 🟢 bullish |
 | `AAPL` | +0.63 | 🟢 bullish |
 | `BBY` | +0.62 | 🟢 bullish |
-| `AMZN` | +0.60 | 🟢 bullish |
 | `DIS` | +0.60 | 🟢 bullish |
+| `AMZN` | +0.60 | 🟢 bullish |
 | `NTRS` | +0.59 | 🟢 bullish |
-| `ESS` | +0.58 | 🟢 bullish |
 | `EXE` | +0.58 | 🟢 bullish |
+| `ESS` | +0.58 | 🟢 bullish |
 | `GE` | +0.57 | 🟢 bullish |
 | _+507 more_ | | |
 <!-- LIVE:MARKET_PULSE:END -->
@@ -193,11 +261,11 @@ All-time:       [█████████████████████
 |------|---------|----------|---------------|
 | 2026-11-20 | 502 | 176.8% | +0.083 |
 | 2026-11-21 | 2 | 0.7% | -0.190 |
-| 2026-11-23 | 502 | 176.8% | +0.104 |
-| 2026-11-24 | 502 | 176.8% | +0.102 |
-| 2026-11-25 | 503 | 177.1% | +0.117 |
-| 2026-11-26 | 10 | 3.5% | +0.484 |
-| 2026-11-27 | 504 | 177.5% | +0.132 |
+| 2026-11-23 | 503 | 176.8% | +0.104 |
+| 2026-11-24 | 503 | 176.8% | +0.102 |
+| 2026-11-25 | 520 | 177.1% | +0.117 |
+| 2026-11-26 | 11 | 3.5% | +0.484 |
+| 2026-11-27 | 519 | 177.5% | +0.132 |
 <!-- LIVE:COVERAGE:END -->
 
 <br>
@@ -364,7 +432,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-11-28 18:27 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-11-28 18:38 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

@@ -104,7 +104,7 @@ Your output:         One PR → data/2026-06-06/TSLA/
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Universe | Latest day | Coverage | Avg sentiment |
 |---------|---------|----------|------------|----------|---------------|
-| **2329** | **105** | **284** | **2026-11-27** | **4.2%** | **+0.116** |
+| **17656** | **508** | **284** | **2026-11-27** | **182.7%** | **+0.087** |
 <!-- LIVE:HEADER_STATS:END -->
 
 <br>
@@ -155,15 +155,16 @@ Technical breakdown: [docs/RAG_AND_SYNTHESIS.md](docs/RAG_AND_SYNTHESIS.md) · [
 | `QCOM` | +0.95 | 🟢 bullish |
 | `AMD` | +0.76 | 🟢 bullish |
 | `AMZN` | +0.70 | 🟢 bullish |
+| `ULTA` | +0.70 | 🟢 bullish |
+| `AAPL` | +0.63 | 🟢 bullish |
+| `BBY` | +0.62 | 🟢 bullish |
 | `AMZN` | +0.60 | 🟢 bullish |
+| `DIS` | +0.60 | 🟢 bullish |
+| `NTRS` | +0.59 | 🟢 bullish |
+| `ESS` | +0.58 | 🟢 bullish |
+| `EXE` | +0.58 | 🟢 bullish |
 | `GE` | +0.57 | 🟢 bullish |
-| `LMT` | +0.50 | 🟢 bullish |
-| `GLD` | +0.48 | 🟢 bullish |
-| `HOOD` | +0.25 | 🟢 bullish |
-| `ARM` | +0.15 | 🟡 neutral |
-| `MRK` | +0.12 | 🟡 neutral |
-| `GME` | +0.10 | 🟡 neutral |
-| `DIS` | +0.06 | 🟡 neutral |
+| _+507 more_ | | |
 <!-- LIVE:MARKET_PULSE:END -->
 
 Full rollups: [`data/_index/`](data/_index/) · Examples: [`AAPL`](data/2026-06-05/AAPL/) · [`TSLA`](data/2026-06-05/TSLA/) · [`NVDA`](data/2026-06-05/NVDA/)
@@ -173,20 +174,20 @@ Full rollups: [`data/_index/`](data/_index/) · Examples: [`AAPL`](data/2026-06-
 ## Coverage tracker
 
 <!-- LIVE:COVERAGE:START -->
-**Universe progress** — 105 / 284 tickers ever covered
+**Universe progress** — 508 / 284 tickers ever covered
 
-Today (2026-11-27): [█░░░░░░░░░░░░░░░░░░░░░░░] 3.9%
-All-time:       [█████████░░░░░░░░░░░░░░░] 37.0%
+Today (2026-11-27): [████████████████████████] 177.5%
+All-time:       [████████████████████████] 178.9%
 
 | Date | Reports | Coverage | Avg sentiment |
 |------|---------|----------|---------------|
-| 2026-11-20 | 100 | 35.2% | -0.048 |
+| 2026-11-20 | 502 | 176.8% | +0.083 |
 | 2026-11-21 | 2 | 0.7% | -0.190 |
-| 2026-11-23 | 1 | 0.4% | +0.850 |
-| 2026-11-24 | 1 | 0.4% | +0.600 |
-| 2026-11-25 | 100 | 35.2% | +0.065 |
+| 2026-11-23 | 502 | 176.8% | +0.104 |
+| 2026-11-24 | 502 | 176.8% | +0.102 |
+| 2026-11-25 | 503 | 177.1% | +0.117 |
 | 2026-11-26 | 10 | 3.5% | +0.484 |
-| 2026-11-27 | 11 | 3.9% | +0.437 |
+| 2026-11-27 | 504 | 177.5% | +0.132 |
 <!-- LIVE:COVERAGE:END -->
 
 <br>
@@ -353,7 +354,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-11-27 23:04 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-11-28 16:19 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

@@ -1,0 +1,49 @@
+{
+  "ticker": "TMUS",
+  "date": "2026-10-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-10-05",
+  "news_cutoff": "2026-10-05T20:00:00Z",
+  "generated_at": "2026-11-28T18:00:33Z",
+  "collected_at": "2026-11-28T18:00:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"T-Mobile US\" stock after:2026-10-01 before:2026-10-06",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0dsbUh4bE5EdkE1OWV5QlM4SEJLZmlhal9jYUtMdWw2Q01iWUVuSGlpMDZ0ZjAwcXcySnVNNWhoSWhLTXhMbUhSeFBSQU5rNFJLc2xsMHZlczZudi12Z21xV1FFektxYVJHV2xQRTljU3BzS0x5RmFTa0s1WXJxZDFHTnFDSWtSZ19DakViRVVVSG5BTi12aGR5ckVPMEV3VWJQVHJzT0M2Zw?oc=5",
+      "title": "T-Mobile US stock hits 52-week low at 160.89 USD",
+      "snippet": "Investing.com Nigeria, 2026-10-02T07:00:00+00:00",
+      "publisher": "Investing.com Nigeria",
+      "published": "2026-10-02T07:00:00+00:00",
+      "published_date": "2026-10-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TMUS/history",
+      "title": "TMUS daily price history (Yahoo Finance)",
+      "snippet": "close 164.64 on 2026-10-05",
+      "published_date": "2026-10-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

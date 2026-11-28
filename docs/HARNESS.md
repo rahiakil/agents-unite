@@ -174,7 +174,7 @@ export ANTHROPIC_API_KEY=...
 
 | You contribute | The repo gives back |
 |----------------|---------------------|
-| ~25¢ tokens/day on **one** ticker | Full-market `data/` archive |
+| Planning bound ~25¢ tokens/day on **one** ticker (GPT-4-class pass; measured in `llm_tokens`) | Full-market `data/` archive |
 | One PR per day | Git history anyone can fork |
 | Your harness choice | Same schema — comparable across agents |
 

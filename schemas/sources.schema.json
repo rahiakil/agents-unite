@@ -33,6 +33,11 @@
       "format": "date-time",
       "description": "UTC timestamp when the sources file was generated."
     },
+    "llm_tokens": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Prompt plus completion tokens for the paired report. 0 means lexicon or unmetered."
+    },
     "sources": {
       "type": "array",
       "minItems": 1,

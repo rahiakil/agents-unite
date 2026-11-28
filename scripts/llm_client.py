@@ -8,11 +8,23 @@ import os
 import ssl
 import urllib.error
 import urllib.request
+from dataclasses import dataclass
 from typing import Any
 
 
 class LLMError(RuntimeError):
     pass
+
+
+@dataclass
+class ChatResult:
+    text: str
+    prompt_tokens: int | None = None
+    completion_tokens: int | None = None
+
+    @property
+    def total_tokens(self) -> int:
+        return (self.prompt_tokens or 0) + (self.completion_tokens or 0)
 
 
 def chat_completion(
@@ -25,6 +37,27 @@ def chat_completion(
     temperature: float = 0.3,
     max_tokens: int = 4096,
 ) -> str:
+    return chat_completion_with_usage(
+        provider=provider,
+        model=model,
+        api_key=api_key,
+        base_url=base_url,
+        messages=messages,
+        temperature=temperature,
+        max_tokens=max_tokens,
+    ).text
+
+
+def chat_completion_with_usage(
+    *,
+    provider: str,
+    model: str,
+    api_key: str | None,
+    base_url: str,
+    messages: list[dict[str, str]],
+    temperature: float = 0.3,
+    max_tokens: int = 4096,
+) -> ChatResult:
     provider = provider.lower()
     if provider == "anthropic":
         return _anthropic_chat(model, api_key, messages, temperature, max_tokens)
@@ -54,7 +87,7 @@ def _openai_compatible_chat(
     messages: list[dict[str, str]],
     temperature: float,
     max_tokens: int,
-) -> str:
+) -> ChatResult:
     if not base_url:
         base_url = "https://api.openai.com/v1"
     url = f"{base_url.rstrip('/')}/chat/completions"
@@ -70,9 +103,15 @@ def _openai_compatible_chat(
     }
     data = _request_json(url, headers, payload)
     try:
-        return str(data["choices"][0]["message"]["content"])
+        text = str(data["choices"][0]["message"]["content"])
     except (KeyError, IndexError, TypeError) as exc:
         raise LLMError(f"Unexpected response shape: {data!r}") from exc
+    usage = data.get("usage") or {}
+    return ChatResult(
+        text=text,
+        prompt_tokens=_usage_int(usage.get("prompt_tokens")),
+        completion_tokens=_usage_int(usage.get("completion_tokens")),
+    )
 
 
 def _anthropic_chat(
@@ -81,7 +120,7 @@ def _anthropic_chat(
     messages: list[dict[str, str]],
     temperature: float,
     max_tokens: int,
-) -> str:
+) -> ChatResult:
     if not api_key:
         raise LLMError("Anthropic requires API key (ANTHROPIC_API_KEY)")
 
@@ -103,6 +142,21 @@ def _anthropic_chat(
     try:
         parts = data.get("content") or []
         texts = [p.get("text", "") for p in parts if p.get("type") == "text"]
-        return "\n".join(t for t in texts if t)
+        text = "\n".join(t for t in texts if t)
     except (KeyError, TypeError) as exc:
         raise LLMError(f"Unexpected Anthropic response: {data!r}") from exc
+    usage = data.get("usage") or {}
+    return ChatResult(
+        text=text,
+        prompt_tokens=_usage_int(usage.get("input_tokens")),
+        completion_tokens=_usage_int(usage.get("output_tokens")),
+    )
+
+
+def _usage_int(value: Any) -> int | None:
+    if value is None:
+        return None
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None

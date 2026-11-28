@@ -71,21 +71,56 @@ def extract_json(text: str) -> dict:
     raise ValueError("unbalanced JSON in LLM response")
 
 
+def upsert_frontmatter(text: str, fields: dict[str, str]) -> str:
+    """Insert or replace YAML frontmatter keys without rewriting the body."""
+    if not text.startswith("---") or not fields:
+        return text
+    parts = text.split("---", 2)
+    if len(parts) < 3:
+        return text
+    seen: set[str] = set()
+    lines: list[str] = []
+    for line in parts[1].splitlines():
+        if ":" in line:
+            key = line.partition(":")[0].strip()
+            if key in fields:
+                lines.append(f"{key}: {fields[key]}")
+                seen.add(key)
+                continue
+        lines.append(line)
+    extras = [f"{key}: {value}" for key, value in fields.items() if key not in seen]
+    if extras:
+        if lines and lines[-1].strip():
+            lines.extend(extras)
+        else:
+            insert_at = len(lines)
+            while insert_at > 0 and not lines[insert_at - 1].strip():
+                insert_at -= 1
+            lines[insert_at:insert_at] = extras
+    return "---" + "\n".join(lines) + "\n---" + parts[2]
+
+
 def write_outputs(meta: dict, data: dict) -> list[Path]:
     written: list[Path] = []
     output_dir = REPO_ROOT / meta.get("output_dir", "")
     output_dir.mkdir(parents=True, exist_ok=True)
     role = meta.get("daily_role", "research")
+    tokens = data.get("_llm_tokens")
+    token_fields = {"llm_tokens": str(int(tokens))} if tokens is not None else {}
 
     if role in ("research", "submitter"):
         report = data.get("report_markdown") or data.get("report_md")
         sources = data.get("sources")
         if not report:
             raise ValueError("LLM response missing report_markdown")
+        if token_fields:
+            report = upsert_frontmatter(report, token_fields)
         rp = output_dir / meta["report_filename"]
         rp.write_text(report.strip() + "\n", encoding="utf-8")
         written.append(rp)
         if sources:
+            if token_fields and isinstance(sources, dict):
+                sources = {**sources, "llm_tokens": int(tokens)}
             sp = output_dir / meta["sources_filename"]
             sp.write_text(json.dumps(sources, indent=2) + "\n", encoding="utf-8")
             written.append(sp)
@@ -105,6 +140,8 @@ def write_outputs(meta: dict, data: dict) -> list[Path]:
 
     if not text:
         raise ValueError(f"LLM response missing content for role {role}")
+    if token_fields:
+        text = upsert_frontmatter(text, token_fields)
     path.write_text(text.strip() + "\n", encoding="utf-8")
     written.append(path)
     return written

@@ -22,6 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
@@ -30,6 +32,9 @@ jobs:
       - name: Regenerate live README sections
         run: python3 scripts/generate_readme.py
 
+      - name: Measure ledger token cost
+        run: python3 scripts/measure_cost.py --write data/_index/cost.json
+
       - name: Regenerate daily index summaries
         run: python3 scripts/aggregate.py --all
 
@@ -37,10 +42,10 @@ jobs:
         id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
-          commit-message: "docs: refresh live README stats and daily index"
-          title: "docs: refresh live README stats and daily index"
+          commit-message: "docs: refresh live README stats, charts, cost, and daily index"
+          title: "docs: refresh live README stats, charts, cost, and daily index"
           body: |
-            Automated refresh from scripts/generate_readme.py and scripts/aggregate.py.
+            Automated refresh from scripts/generate_readme.py, scripts/corpus.py, scripts/measure_cost.py, and scripts/aggregate.py.
           branch: bot/readme-refresh
           delete-branch: true
           add-paths: |

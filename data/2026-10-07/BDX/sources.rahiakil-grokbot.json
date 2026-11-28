@@ -1,0 +1,109 @@
+{
+  "ticker": "BDX",
+  "date": "2026-10-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-10-07",
+  "news_cutoff": "2026-10-07T20:00:00Z",
+  "generated_at": "2026-11-28T17:50:01Z",
+  "collected_at": "2026-11-28T17:50:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Becton Dickinson\" stock after:2026-10-03 before:2026-10-08",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNanZGRV9OVUVuRWZTMUdqdkVqaEl0bTBEcXl1Q2htc1VfWE85aF9FVWo3cF9ZeGZJQ25mUE1Mb01yQUhIeV9XUlJyb0hmR3JScnF1dURwRmJ0NHRtLXFDMzFCLXdqWTAzSXdGVXFEM0pSVlZWZEVmM2lidjQ4YnFSRzNCTnMyYkxPZ3VNT2tQbVB2RFZjUGFybGhXM2FNTUxmRDZueXo0cEZ6RE1JOUd2ZWRkejRRTXF2ZjF5R0NlU01hclhPWDhLNHdPRUZzWFNhWElfajZrRzVRSGpxMFdoRkJsSzR3dmVhaGRsUldzXzhiMDBZOUFkcHNoSTBGLXVEbkhlNg?oc=5",
+      "title": "Trump Says Becton Dickinson to Invest $3 Billion in US Manufacturing as 'Strong' Medical Device Tariffs L",
+      "snippet": "Benzinga, 2026-10-06T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-10-06T07:00:00+00:00",
+      "published_date": "2026-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.738,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUpSZTYtYk9HcDJtam5qZk9xNE1wS2RWaDlzMVpENWpOR3EzUlpUTDFTOTc0a1N6ZXEzNEwzR0FOVUlMcHZ5LTFneEh3dHVtS0l2aDJXdEJ4aEpkNTBDald6bk5nNDFHdHd1ZHlscnU1OVU4MDdVN0Mwa1RLUEJtWk9TaFc5S0g3cE8xd0NzM0JaakN4T0pBTTR0eXcwdldYdmZjdk55M0NPYWFH?oc=5",
+      "title": "Becton Dickinson to Invest $19 Billion in U.S. in Exchange for Tariff Relief",
+      "snippet": "WSJ, 2026-10-06T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-10-06T07:00:00+00:00",
+      "published_date": "2026-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdU9Xd2FrT1FUSDBZejhlZFZrbnVMMVVWWklYSkhkTFN1YUh3ZTFMWUhrdjJPbGxTX1lxbHY2MkV1d3VqU0FZdnNJdWhiZkE4NVI5VmRDQ2F0M2xZOHhFNm1tQjJnTlZJbUJ3OXBPZ0Z1UnBQbDduX2Fwamp0aGNxaFgzNW45SjhSU2JDMl9OQ0V1Q01ZWHk0Z1RUSEl4OU5wb3R3c09lUmRIV1Q3ZXc?oc=5",
+      "title": "Becton Dickinson pledges $19 billion US investment in deal with government",
+      "snippet": "Reuters, 2026-10-06T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-10-06T07:00:00+00:00",
+      "published_date": "2026-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT05JbFpiVlNwNERUc3pSdHk5U0lYeTg1S2UtZnlTQVp2UVR5Z0hGS1dyZEdnT0czZTF2VlN1Q2p2ajRlLUJseDAzSmo2V3VxY3BOS0JpZnc0YmVQSkw0WU5KNm1QczhHb2xuc1RuM1lzaTI2SjdYckhmNFBfbzR6V25xV2JuSEl5WlhIbzJCamQxQ3hvVEVaQTVDc2NCVjFHRUVTT3E1a05DajdIdXdjMTFnQ0VvRFBkTWJ2amJ0cEpaOGUyNzlYQktscFVsclXSAdQBQVVfeXFMTXZKSXQxQUNBVmE1cDN6RVZqM0FqSHJWMkJOUUEtTkpPSEllSUx1TzcxMktKenM4VUgwMk1BZFlndmZXSmd1NEpobDdELUNOcUlURThxT0ZaVEt1SXFrRUhwb3BpN0F3dGxKTjJVWEdLQ2pXcjZBSU9DY19uMkU5bFpSTTZiMHBiSUpfQzFvX3I4Ri1FNjNmQ25iX1IxbUp3QnNUREJuZlo4bTJDcDJpeHNOd0NDVUlvU0E2WVd0X05pZFdBSFNIZXk3Ul9XOXpNYXFwbDc?oc=5",
+      "title": "Becton Dickinson (BDX) Starts Global ForeSight Elite Cable Recall Over Labeling Issues",
+      "snippet": "Simply Wall St, 2026-10-06T07:00:00+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-10-06T07:00:00+00:00",
+      "published_date": "2026-10-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnoxMXluOUwwWUo0SjR5SEp4bko0eG1ZV05sZmR2cGw5ZU1SYjJwdWtPamhHUkViUU9iSnotQmoxNnVCd2xlbzRBb1NfdGVBUkRzMWM2eEdOYjcwd281NXg4UVZkSnB1dkVqdU5CRUNlQ3dSZEhTLWFSNDVjT1FuQzE1SkFsYWdMSVY3UmN6REZJQUNYYmZacWE3QlhTVnBrN2J4ME1XLW96MHJZOTUyTWRTcw?oc=5",
+      "title": "Becton Dickinson (BDX) Joins Trump Tariff Exemption Scramble with $19B Investment Plan",
+      "snippet": "TipRanks, 2026-10-06T07:00:00+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-10-06T07:00:00+00:00",
+      "published_date": "2026-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkl5bmJBaEJZNDJyQ2FucWFyRFA1aXRZdFlOV1VmMlNMWEtiSFEyTGtBVDBZQmVaWTB5cmFZaEE5ZmFub2x0TklzVTRJLS1BNGpxcEp3Z3Fnb2VlWHBoY1lGdjRlT3FZU2JINHM0NFlfTlU4aTRuWHR5dnZ6bzJJWkJHZVlpdi04ZlYzWW1NeFkxcXZqYXUtMzFxTlRRVlZxZ1l3YzBVVEFDLVB6ZVVZWjVB?oc=5",
+      "title": "Trump says Becton Dickinson to invest $3 billion to expand US medical product manufacturing",
+      "snippet": "Reuters, 2026-10-05T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-10-05T07:00:00+00:00",
+      "published_date": "2026-10-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BDX/history",
+      "title": "BDX daily price history (Yahoo Finance)",
+      "snippet": "close 180.16 on 2026-10-07",
+      "published_date": "2026-10-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

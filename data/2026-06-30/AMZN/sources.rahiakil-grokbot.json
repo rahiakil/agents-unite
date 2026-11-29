@@ -1,0 +1,288 @@
+{
+  "ticker": "AMZN",
+  "date": "2026-06-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-30",
+  "news_cutoff": "2026-06-30T20:00:00Z",
+  "generated_at": "2026-11-29T21:29:39Z",
+  "collected_at": "2026-11-29T21:29:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amazon\" stock after:2026-06-26 before:2026-07-01",
+  "news_stats": {
+    "raw": 57,
+    "no_date": 0,
+    "after_cutoff": 21,
+    "before_window": 12,
+    "irrelevant_or_spam": 3,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0hJS1BHRGdjY1N1V2ZDWmVWY0JHd25qLWFTLXpKWEEwY2w5Wm5fSjA1LTNPeVhqUXNmWkJOaEx4YlAwV0xOYUhPOGw2ZlE2cDZJamVFT3MxcXVReGFVQjg3aV9WMHV6N0lqdTJDMXRMa0dxUktybzd3QWlOYzVDMXk3aHEtSDcyWnVOTW03U0x0ZHlRMVE?oc=5",
+      "title": "Why is Amazon stock up 5% today? By Investing.com",
+      "snippet": "Investing.com Canada, 2026-06-29T07:00:00+00:00",
+      "publisher": "Investing.com Canada",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQS00UHJaTEs1RDhpdG1mOEg2UjA0YjJDMXVuUHpaWURJNi15TENTckFxaW42TXVEOXlNaFhOTkcwV2Z0enI1ZEZBYzRDeTBrUTB5dTFRQ0ExdG1FbUJ1cmh1YWROOGs3RXpSdnFmdGRfT3BkbVlkZkNQU1pGOXVqNnZ6NFBMQ2N3eDJfSmxqeVI?oc=5",
+      "title": "Why Amazon, Alphabet, and Other Tech Stocks Popped Today",
+      "snippet": "The Motley Fool, 2026-06-29T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU9TNE0xZWhndXRpNC1TM2tDZDZaU1NaWU1BZ3BJYVZWbFFLdmJ3OVRYZUFnMElQY0xwWEFBcW83SjN1eEN3RHJTd1N2ZFczSjVOYndON1Rrc3dENENRaFRDV0o5NnllTHFHemNuYkRJTHJMTXhfb2dnX1h2VkdMajdVNXlXNTM4RGJCSw?oc=5",
+      "title": "Wells Fargo Assigns New Price Target For Amazon Stock (AMZN)",
+      "snippet": "Watcher Guru, 2026-06-29T07:00:00+00:00",
+      "publisher": "Watcher Guru",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVEZzbWYzdDlZLUozQlZqSHd6NU0zVG0xUUhRSmg5WUtqWTZDUXdFdlhFYmVUWno0SkxTdUhOaUJjZzBMRVB5a3Y0dHVVUjdHaEpzMEc3TWZ1RkVGR004bC0zR1ZVWDdra05ZOWJwZGJCZC1ZUHUxeUI0RlBtMEpRV252WndrYVgtQnZZVVdwa2xGWWZDWjk2VHRTckVtSFk?oc=5",
+      "title": "Talen Energy, Stock Of The Day, Delivers For Amazon, AI Data Centers",
+      "snippet": "Investor's Business Daily, 2026-06-29T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZk12Vmp0V3BneFRmVkpLNlU2MjVkaWJrWkxvanhfYUxoOFFQZWtPaExha19Ca3dwSGYydVZhdnBzd2lEdHNRWm1mNEtoT2k2LXc2UzEySmViZ1pNLXRaZW0ycjlnS2tyS0V6UmVlQ0V3S0Q0d09NVmpiVUlLd3FZVlZfLVpNV1RDYlV3ZVZzRzJGWXBXRW5UanVZamlaS1JWREhyNWFFNjlYYjJpQS1BS0hwaFlFdzFqR1ZZLXkwQU5tRTVLNWdQUEMydDl2dFZaVW9RLXhwb3RWSDBaOWRuVw?oc=5",
+      "title": "Optimize LLM Costs on Amazon Bedrock: From Billing Attribution to Operational Telemetry | Amazon Web Services",
+      "snippet": "Amazon Web Services, 2026-06-29T07:00:00+00:00",
+      "publisher": "Amazon Web Services",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTm9wMDRtWkVWTEZyZE5TaEVDSEw5dWx6Y2lmZjhTa0tacXBBN1lnYU5oZUo0MkxIUGZOMmxNT2ZqckoyOHpldjNKMjUwMGtIclRySkdsZ0VQTTJwOEtyd3VDWnBibGdDdFJfTFc1QmhPNjhOdDJMQWpQWkdzLWFVSktiNWpxWDFGUjdIa3lHaXhnMUZyNmJWTVJtdVBBQWY3by1ERnJrOEcza2lYNUQzUEpVd29mb2dELWpfRlJn?oc=5",
+      "title": "Citizens reiterates Amazon stock rating on AI demand strength",
+      "snippet": "Investing.com, 2026-06-29T07:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVFCN0ZtUmM1WXpOVThvQUJkeWJGM1dDTktUMmdOdFlPQXUyR2VYMHp4algzTnVCckUxOU5OeTM3cDVjWkVoOE81UFJUVU9OQXZwWXZqSGFmSEpVU2hITzhsTzJRMjV3azRhZUViZUgyXy1NNDE0clJ5Nl9QWlNlMmxMLXp3aENZTGc?oc=5",
+      "title": "Amazon: Next Month Could Decide Everything",
+      "snippet": "Seeking Alpha, 2026-06-29T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2ozSFpsOWlKdHBJRG9Mbl9Xbm45ajhvU1ZBeVJtaXQ1RldTUjJmenZUakFRSUE4VVA2d2NoZUVGZks2UEVGdWlrOHpsMkRBZ3p0Wmhyc0tiN01JVlNzWHpWOWhqVS1CdllNb0NSeWNrc1BUQURvOXdTZk9DdUxfZjNCVGhiNjhPbmIw?oc=5",
+      "title": "Amazon.com Inc Stock (AMZN) Moved Up by 3.80% on Jun 29: A Full Analysis",
+      "snippet": "TradingKey, 2026-06-29T07:00:00+00:00",
+      "publisher": "TradingKey",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcl9XNnhzR0NEYnZTTFZUdmlBeGVxQldGUGFOcTNIR253WEJ3dk5McG03VTNNSTZqd09JZjFUTDlTcHU0RVlTRmZIdDFwOW5BVG9obXNNZ0ZSNXFEYk9TdjFRUWpDUDBKM3JsR0hVd2VibVRxRXlFaW1abkhqRmtfbGh2UDhTNnVuUnRSc3BtdEljMHQ4S05RNVZ0OVJNSnNhc2hnOWJ2UUJNM3dOUEdrcXVJdzlPR1dIVUd5aS12QUkzbHU4ZnRwSkcyckxZRGRU?oc=5",
+      "title": "Amazon's Stock Is On the Rise. It's Hiking Cloud Prices, and Prime Day Sales Likely Topped Estimates.",
+      "snippet": "Investopedia, 2026-06-29T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHFNcDJ1ZlZZOHlxam9mM0gtSHVhVzFGMmJpX1p2S3M5R0JvcFBhWThUNXF3dU5vX0NTRHI3cWxVUFdhTDNEcDB0bXZrSUo2QjRFb1hVMjhWbl9EMEI1QTl5MzBqUkZQN2NSQnpoTnU2VVlMdWZiUkJ0V0hZVjBBV2FXLVNJRUp0RTBCM3daM1p6M2I2YVBJV09nX2JHZkxKQmx0eDJicVhhRVY5TzRPUGlPTkowSzR2Y0hYNDQ2cTJWV2NSQXlFLXNjR21mVEo3T25wN0w0R3B0a3VNNmIwTQ?oc=5",
+      "title": "Amazon Stock Surges 4%: Record $26.4 Billion Prime Day Blowout Crushes Wall Street Estimates",
+      "snippet": "Benzinga, 2026-06-29T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 238.34 on 2026-06-30",
+      "published_date": "2026-06-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 62379880,
+      "volume_vs_avg_20d": 1.06,
+      "return_20d_pct": -8.77,
+      "return_5d_pct": 1.81
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 24,
+      "10-Q": {
+        "filing_date": "2026-04-30",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2026-06-30",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 181519000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 742776000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 30255000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 90798000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY ended 2026-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2.82,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.49,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 10757109436,
+        "as_of": "2026-04-22",
+        "filed": "2026-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14655000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 119074000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2563849462976,
+      "pe_ttm": 28.07
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

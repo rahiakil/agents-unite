@@ -1,0 +1,49 @@
+{
+  "ticker": "F",
+  "date": "2026-09-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-01",
+  "news_cutoff": "2026-09-01T20:00:00Z",
+  "generated_at": "2026-11-29T08:21:02Z",
+  "collected_at": "2026-11-29T08:21:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ford Motor\" stock after:2026-08-28 before:2026-09-02",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0tMWHEtdWhQQWM1YlBySEJWMnZjSjFFYXBoLVE2eXp4bWFHdGJvcXB2a2x0bXJENVlnZmVTQUl0eU9WWUx6QTItbkF5MkU5ek9RS2g0b2lOTTktVnA3Y280angzcjJOaXY0WjJCRFBldmNfN0RzZ2taX3BudElrQkZBU1dBS05DbG0zX0dySzYwRGdHLUFpVkgwSXFPako2Y21oLWRxOExHd0VIcWJXNFBWSGJLdXpkMGJkWG5pUl9rdVZuQVVjTEd5bkI?oc=5",
+      "title": "Ford Motor Is Paying Up Front For A Payoff Management Will Not Yet Promise",
+      "snippet": "Trefis, 2026-08-31T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.241,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/F/history",
+      "title": "F daily price history (Yahoo Finance)",
+      "snippet": "close 13.84 on 2026-09-01",
+      "published_date": "2026-09-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

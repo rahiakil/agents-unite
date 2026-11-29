@@ -1,0 +1,186 @@
+{
+  "ticker": "CLX",
+  "date": "2026-06-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-09",
+  "news_cutoff": "2026-06-09T20:00:00Z",
+  "generated_at": "2026-11-29T22:50:17Z",
+  "collected_at": "2026-11-29T22:50:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Clorox\" stock after:2026-06-05 before:2026-06-10",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1ZfSGJrYUxqd1V0Yzd4ZXZRSk9GYkxEeTNFTVozUzAxRDNNTXVJa1B3QU83dzQtdlNLUFdwcjlWeDRzQXBBUDk5Zm9HRmUzZnI4ejNzMks5Mmp4V3VmbUhyalZBLXBKd0tPdy1oUmxmVjdGX1ppeE9YbV9UbHpuYW1R?oc=5",
+      "title": "Clorox: Don't Fall For The Value Trap (NYSE:CLX)",
+      "snippet": "Seeking Alpha, 2026-06-07T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-06-07T07:00:00+00:00",
+      "published_date": "2026-06-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.298,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CLX/history",
+      "title": "CLX daily price history (Yahoo Finance)",
+      "snippet": "close 98.48 on 2026-06-09",
+      "published_date": "2026-06-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021076.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000021076.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2842 Specialty Cleaning, Polishing and Sanitation Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000019/clx-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107625000039/clx-20250630.htm",
+      "title": "SEC 10-K filed 2025-08-08",
+      "published_date": "2025-08-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000016/clx-20260430.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2658735,
+      "volume_vs_avg_20d": 1.0,
+      "return_20d_pct": 10.78,
+      "return_5d_pct": 9.87,
+      "dividend_last": {
+        "ex_date": "2026-04-22",
+        "amount": 1.24
+      },
+      "dividends_ttm": 4.96,
+      "dividend_yield_ttm_pct": 5.04
+    },
+    "company": {
+      "sic": "2842",
+      "industry": "Specialty Cleaning, Polishing and Sanitation Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000021076.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2026-04-30",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000019/clx-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-30",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000016/clx-20260430.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-08-08",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/21076/000002107625000039/clx-20250630.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021076.json",
+      "point_in_time": "facts filed on or before 2026-06-09",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1670000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6760000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 191000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 770000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.54,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.17,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 120921351,
+        "as_of": "2026-04-16",
+        "filed": "2026-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1187000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2487000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 11908334646,
+      "pe_ttm": 15.96
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "tier": "sp500"
+    }
+  }
+}

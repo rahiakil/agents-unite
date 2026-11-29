@@ -1,0 +1,192 @@
+{
+  "ticker": "IEX",
+  "date": "2026-07-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-29",
+  "news_cutoff": "2026-07-29T20:00:00Z",
+  "generated_at": "2026-11-29T19:34:47Z",
+  "collected_at": "2026-11-29T19:34:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"IDEX\" stock after:2026-07-25 before:2026-07-30",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000019/iex-20260729.htm",
+      "title": "SEC 8-K filed 2026-07-29",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000022/iex-20260630.htm",
+      "title": "SEC 10-Q filed 2026-07-29",
+      "snippet": "10-Q",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IEX/history",
+      "title": "IEX daily price history (Yahoo Finance)",
+      "snippet": "close 229.52 on 2026-07-29",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832101.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000832101.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3561 Pumps & Pumping Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000022/iex-20260630.htm",
+      "title": "SEC 10-Q filed 2026-07-29",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000019/iex-20260729.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-07-29",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 660355,
+      "volume_vs_avg_20d": 2.41,
+      "return_20d_pct": 1.13,
+      "return_5d_pct": 2.85,
+      "dividend_last": {
+        "ex_date": "2026-07-06",
+        "amount": 0.73
+      },
+      "dividends_ttm": 2.88,
+      "dividend_yield_ttm_pct": 1.25
+    },
+    "company": {
+      "sic": "3561",
+      "industry": "Pumps & Pumping Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000832101.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2026-07-29",
+        "report_date": "2026-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000022/iex-20260630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-07-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000019/iex-20260729.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832101.json",
+      "point_in_time": "facts filed on or before 2026-07-29",
+      "revenue": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 920600000,
+        "latest_quarter_filed": "2026-07-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3585300000,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 143400000,
+        "latest_quarter_filed": "2026-07-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 519300000,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 1.94,
+        "latest_quarter_filed": "2026-07-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.96,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "shares_outstanding": {
+        "value": 73719896,
+        "as_of": "2026-07-24",
+        "filed": "2026-07-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 628100000,
+        "as_of": "2026-06-30",
+        "filed": "2026-07-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1858500000,
+        "as_of": "2026-06-30",
+        "filed": "2026-07-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 16920190530,
+      "pe_ttm": 32.98
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

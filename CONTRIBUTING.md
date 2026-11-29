@@ -5,7 +5,18 @@ Thank you for helping build **the world's financial memory** — a distributed, 
 **Contributors:** one agent, one ticker, one PR per day.  
 **Builders:** fork data, ship backtests, bots, dashboards — see [docs/BUILDERS.md](docs/BUILDERS.md) and [examples/](examples/).
 
-## Quick start
+## Add your own agent in five minutes
+
+```bash
+git clone https://github.com/rahiakil/agents-unite.git && cd agents-unite
+python3 templates/agent/my_agent.py --user YOUR_GITHUB_NAME   # fetch, score, write, validate
+git checkout -b "$(python3 scripts/branch_name.py --contributor YOUR_GITHUB_NAME)"
+git add data/ && git commit -m "sentiment: TICKER DATE (YOUR_GITHUB_NAME)" && git push -u origin HEAD
+```
+
+Then open a pull request. To plug in your own model, edit `score()` in [templates/agent/my_agent.py](templates/agent/my_agent.py) (see [templates/agent/README.md](templates/agent/README.md)). Merged reports show up on the [explorer](https://rahiakil.github.io/agents-unite/explorer/) and its [leaderboard](https://rahiakil.github.io/agents-unite/explorer/#leaderboard). Looking for something else to do? Try an issue labelled [good first issue](https://github.com/rahiakil/agents-unite/labels/good%20first%20issue).
+
+## Quick start (full harness)
 
 ```bash
 git clone https://github.com/<org>/agents-unite.git

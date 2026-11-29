@@ -1,0 +1,81 @@
+{
+  "ticker": "FDXF",
+  "date": "2026-06-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-24",
+  "news_cutoff": "2026-06-24T20:00:00Z",
+  "generated_at": "2026-11-29T21:51:47Z",
+  "collected_at": "2026-11-29T21:51:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"FedEx Freight\" stock after:2026-06-20 before:2026-06-25",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDXF/history",
+      "title": "FDXF daily price history (Yahoo Finance)",
+      "snippet": "close 160.45 on 2026-06-24",
+      "published_date": "2026-06-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082247.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002082247.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2413353,
+      "volume_vs_avg_20d": 0.75,
+      "return_5d_pct": -2.07
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002082247.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 12
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082247.json",
+      "point_in_time": "facts filed on or before 2026-06-24"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Cargo Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

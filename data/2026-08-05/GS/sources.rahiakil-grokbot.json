@@ -1,0 +1,58 @@
+{
+  "ticker": "GS",
+  "date": "2026-08-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-08-05",
+  "news_cutoff": "2026-08-05T20:00:00Z",
+  "generated_at": "2026-11-29T19:06:58Z",
+  "collected_at": "2026-11-29T19:06:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goldman Sachs\" stock after:2026-08-01 before:2026-08-06",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlpmSUl0alIycjNkSk5MVlgtUVNHYjZwQnpDeFhyX04xNFhScWZGMDZOYjZLeERncnFud1kwNzQ3SGtMNTRVQWMza2dpRGtjQkZIUGljQm53dEZKbjB6OTg4OVJpcDBFWmdJZk0wVk0wOWxzaHVxd3pPYUFYdS1IdS05VzFOVVdBLVRwVy1JZHd6eUxrem9MVTVnQUdPLWt0?oc=5",
+      "title": "Goldman Sachs Adds Financial Giant to the August Conviction List of Top Stock Picks",
+      "snippet": "Yahoo Finance, 2026-08-03T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-08-03T07:00:00+00:00",
+      "published_date": "2026-08-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000297/gs-20260630.htm",
+      "title": "SEC 10-Q filed 2026-08-03",
+      "snippet": "10-Q",
+      "published_date": "2026-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GS/history",
+      "title": "GS daily price history (Yahoo Finance)",
+      "snippet": "close 1060.38 on 2026-08-05",
+      "published_date": "2026-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

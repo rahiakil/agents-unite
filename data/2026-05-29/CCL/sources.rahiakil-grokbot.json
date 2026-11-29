@@ -1,0 +1,294 @@
+{
+  "ticker": "CCL",
+  "date": "2026-05-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-29",
+  "news_cutoff": "2026-05-29T20:00:00Z",
+  "generated_at": "2026-11-29T23:32:10Z",
+  "collected_at": "2026-11-29T23:32:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Carnival\" stock after:2026-05-25 before:2026-05-30",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUo3RThibVhWWmFyenJsaC1SRHo2bnJNbXNNOHQ0a2QwOU9RbkxRM29NeEFkT09ZVUtWaG5XY003NGVMb2xtbzNjM2lRbjdxUzNyUWZWaG5EalZiUEtkYmJQWXdZRnVfYk9Ldlh4NTNEeWlrYmRvTkRxSTV3eWVDczRTV2hQMi1XSUlkQ3ZzZjhueTNjVmQxWVFuX0IyRlRPVzBhc3lyV0Zzdw?oc=5",
+      "title": "Carnival cruise line confirmed as latest ShinyHunters victim",
+      "snippet": "Computer Weekly, 2026-05-28T07:00:00+00:00",
+      "publisher": "Computer Weekly",
+      "published": "2026-05-28T07:00:00+00:00",
+      "published_date": "2026-05-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1Rsb0NnYzNuZGVYQTNodDlSTDRDQ3FyaDRnYjBJQlRONERvU1dQQ0huVkVwdl83Q010NjMtc196MDctNGo4MWNuLTVtUWlQZlBKdE11SG5tR1RHU3VkUWFGSFlzWFdtWng0clFfcmtFYXVockZMMmdQSFlPSFZPY2ppZ1ozQ1BfTWU4QXVPbHBvQmdWNXpvTA?oc=5",
+      "title": "Carnival Corporation Discloses Details of Data Breach",
+      "snippet": "Travel Pulse, 2026-05-28T07:00:00+00:00",
+      "publisher": "Travel Pulse",
+      "published": "2026-05-28T07:00:00+00:00",
+      "published_date": "2026-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTBnaXF1Z1ZMU0dIX1ZqR2M3cWtDUW5jZnpOWTB0MlNrWjBvME9IbUlVSjFob0NwS0x3UF9IcjdvSldVQXhFbGRKcGdVZmZvVl9IeG5nY25Od19TWjcyd25UMnBhcGptYmtoeFVlYW9hLVNDaHM2T3JIbzBYV3R5LUJkazNLQjUza09uNU15U0k0MUN2ajZnMGhoLUJta0h2Mi1hRjBn?oc=5",
+      "title": "Bucked Up\u00ae Brings the Carnival to the Snack Aisle With Two New Launches",
+      "snippet": "Yahoo Finance, 2026-05-28T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-28T07:00:00+00:00",
+      "published_date": "2026-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQajdYY1YyaEk3NU53cTU5SWMzUUxTcVhFRFQyZkhBRlBhdGkzWVZxLWYyOE9wTG55WnZnNmxoZkxQczdPM3NXY3RDc3pVcG54SmZTOUFsYnZzQ2xHYlItMzZBaEt5cEUzdTNnMXJpdlo3OU8xdjNLSjN4TFVLd2J6Qnh6WFltcFVkaEpqcFM1N3J5N09rYzl1SzBLeVFWT3hoWlRVMGtDUG5qdEVEZHZ2Sm9yeTd1eWR2R0dWT3Btb2NNVFNGSEdpT1hBX1RFM01VUy14MnR5UdIB6wFBVV95cUxNM1pLbF85YW1jNEprOUNfbXlzeVJfY1QyT3lrdVhRRXd0OUU0dWM0N05GSkF1TkV4MWJWaTlMU3NSQ3hIdFpLR2tCbFp5S0h1aWp1TUNiZEhWOUJrS2s2VEREWk4tRGY0b2RzaEc4SFdMaGw4dWhEeG1wYV9fWHRwd2NBaWN0Z1d5ek5NVDlLb1lfMkwxNXJIVWg4dEpXSEJzdGVhN1laTXBkMFNQNGRjekFlZ0lRYUZ5bEFxdDRfMS13UXZBdW1kQXNxN2FYdkZHVHRJQWZ4R2lWbXlER1VNQU9mSExpNDdTeWtj?oc=5",
+      "title": "Teen accused of killing stepsister on Carnival cruise remains free after Miami hearing",
+      "snippet": "WFTV, 2026-05-27T07:00:00+00:00",
+      "publisher": "WFTV",
+      "published": "2026-05-27T07:00:00+00:00",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzlzSmNpS01hS0hWOWFXN0UyYVhENi1zajY1TmVtVXRrUmYyRjFFTkVkV1lBNjB2MzdwdGg5YnpYUVRQTVl6WGRWeUZpT0ZLVTk3S3NLUGhMMUtpdWFySkthSDV2SU9pV3FVTGVTTTAwQ0ZaTl96a0d5cE5CSVFFNEpvcks4cEdIaHhDa1k5NWJ2VHFlcUVPbHpMY3NZaWpZclk4WEtBLW1NX2dHSjUyM3cyWFI?oc=5",
+      "title": "Shoe Carnival reaffirms full-year outlook despite soft first quarter",
+      "snippet": "World Footwear, 2026-05-27T07:00:00+00:00",
+      "publisher": "World Footwear",
+      "published": "2026-05-27T07:00:00+00:00",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcl82bVdKOHlmUzc1ckJ0ejVpaF83cDVtbnQzLVV0ejZDWThZd3hPclB6RzlhbjZXcXVXWi1wZGZFLWdQdzN1a2Z2d2dPalRvNEFKVG1uUGZKaS1FaEM2NTczNWdSMFJPN1JiZndlVkRYemlFeDZpYm00ZGhVUjkzeG0tRnJDR1VKZXJUWndNWldQSkFSSlBfRzhfbG84NTVqRlpWelhDdEVhYVdo?oc=5",
+      "title": "Cruise operator Carnival discloses personal data breach",
+      "snippet": "Reuters, 2026-05-27T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-05-27T07:00:00+00:00",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFJuZFVNcjJBMFVnTWZVOXdMUWFtR3VmRjB1YmpFWlprc1dKUFEzRTlVR0RDaERUNGNNR0RxaWphNEJlbXBpclJuNndEYUw1S05CbTB0Vkd3czVMeV9xT1NXUTdMX1dnSEN6U2xyd1g1d00teHlfaUVnbGpsX0tnWQ?oc=5",
+      "title": "Carnival cruise ships get patriotic new look ahead of America250 events",
+      "snippet": "https://travelhost.com/, 2026-05-27T07:00:00+00:00",
+      "publisher": "https://travelhost.com/",
+      "published": "2026-05-27T07:00:00+00:00",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3dRZ3dnTkN3RUpqbmhrNEFBY2c1TE1kQkc1NWlxS2JIUWdlT25TUWNmelZvZ01RbWJhQlAxRXVMZkFEQTRNQUNucVRvSnBYUU9PdUQ1Ykc5czJsUDhBUTBQYUctVXpuc0NBTmRZVTVFT0hCV0l0WjNRaDVrLVdYTFhJUm55VG94aUkxWEZfQ1FOUVByT3E3SmxhSnNXYzRwTFpXelVERXgtM1VIeDhNTnZ1dTEyTndQY3lDcThTMi1ySFU4YjJIVg?oc=5",
+      "title": "Florida man sues Carnival for $5M after suffering 2nd-degree burns on cruise's hot pool deck",
+      "snippet": "New York Post, 2026-05-26T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYlo1WUljRDI4WlFvenhWdDJaQkthOEc5V1NsWmhpeHZOaExZRWZpZWJSazNhWjhpRUR5U2NncGVYc3otakpNSmNtNThWT1ZYTy1VQUpMQndNQl9fY2hST2N2cFNKclBFQ0NtX2hzb1dLY29xa2VlU00zbDFLUDZRNkhTVjE5dkxrLUI2THZGeDdRR2dlMTg5RTBTbDk2b0ZCaWFCWjQ3M2t0T21VcUJDWVBleFhVY185QU9xV3lCd3RqMUVQQjd5Ug?oc=5",
+      "title": "Carnival Corp. Ltd. stock outperforms competitors on strong trading day",
+      "snippet": "MarketWatch, 2026-05-26T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFZLNjR4YjhZaklMVlBXcVlST3Z0ZFE0Y01FVTlLRUs2VjJqRTMwTW1rNFFqRnB6aVNNQ0h6Vk4wYkZ2V0lLU240ekdlUDd4WWQySjZQeEJlZDRYMDZ2SFRuMlVzT0ZLcU9GdTByV3JOaVBBTXpJVHZSeWRaVV9VbF9PeDYzLWtKeWl5MU5TWWlDTkFuYUQ3dXVYTU8tOTB2?oc=5",
+      "title": "Carnival (CCL) Outpaces Stock Market Gains: What You Should Know",
+      "snippet": "Yahoo Finance, 2026-05-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CCL/history",
+      "title": "CCL daily price history (Yahoo Finance)",
+      "snippet": "close 28.06 on 2026-05-29",
+      "published_date": "2026-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000815097.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000037/ccl-20260228.htm",
+      "title": "SEC 10-Q filed 2026-03-27",
+      "published_date": "2026-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
+      "title": "SEC 10-K filed 2026-01-27",
+      "published_date": "2026-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000034/ccl-20260327.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-27",
+      "published_date": "2026-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 32035870,
+      "volume_vs_avg_20d": 1.15,
+      "return_20d_pct": 5.85,
+      "return_5d_pct": 7.18,
+      "dividend_last": {
+        "ex_date": "2026-05-18",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.3,
+      "dividend_yield_ttm_pct": 1.07
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1130",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0000815097.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2026-03-27",
+        "report_date": "2026-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000037/ccl-20260228.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-03-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000034/ccl-20260327.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-27",
+        "report_date": "2025-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "point_in_time": "facts filed on or before 2026-05-29",
+      "revenue": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 6165000000,
+        "latest_quarter_filed": "2026-03-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 26977000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 263000000,
+        "latest_quarter_filed": "2026-03-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3098000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 0.19,
+        "latest_quarter_filed": "2026-03-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.35,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "shares_outstanding": {
+        "value": 1239000212,
+        "as_of": "2026-03-19",
+        "filed": "2026-03-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1457000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-03-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 23788000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-03-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 34766345949,
+      "pe_ttm": 11.94
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

@@ -121,7 +121,8 @@ def a_differential(api, p, plt, out):
     if len(p["tickers"]) > 1:
         bb = res[res.period == "B"].set_index("ticker")
         top_s, top_r = bb["avg_score"].idxmax(), bb["return_pct"].idxmax()
-        md += ["", f"In period B, {top_s} had the highest average score and {top_r} the highest return."]
+        md += ["", f"In period B, {top_s} had both the highest average score and the highest return." if top_s == top_r
+               else f"In period B, {top_s} had the highest average score and {top_r} the highest return."]
     data = pd.concat(frames)
     fig, ax = plt.subplots(1, 2, figsize=(11, 4))
     x = range(len(p["tickers"]))

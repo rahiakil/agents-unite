@@ -22,7 +22,7 @@ TYPES = {
 }
 # Keyword table, checked in order. Keep in sync with website/ask/ask.js.
 KEYWORDS = [
-    ("backtrace", r"\b(backtrace|known on|knew on|as of|what did .* know|point[- ]in[- ]time|on that day)\b"),
+    ("backtrace", r"\b(backtrace|back[- ]trace|known (on|about|by)|knew|what was known|as of|what did .* know|point[- ]in[- ]time|on that day|what happened (next|after))\b"),
     ("event_study", r"\b(event study|earnings|10-?q|10-?k|8-?k|filing|filings|around (the )?(report|results))\b"),
     ("sector", r"\b(sector|sectors|industry|industries)\b"),
     ("sentiment_returns", r"\b(predict|predictive|correlat\w*|sentiment (vs|versus|and) (returns?|price)|next[- ]day|hit rate|returns?)\b"),
@@ -97,6 +97,8 @@ def parse(title: str, body: str, known: set[str], first: str, last: str) -> tupl
     if not atype:
         m = re.search(r"\btype:\s*(" + "|".join(TYPES) + r")\b", question or free)
         atype = m.group(1) if m else None
+    if not atype and DATE_RE.search(pick(f, "as of", "backtrace date", "known on")):
+        atype = "backtrace"
     if not atype:
         atype = guess_type(question or free) or ("differential" if len(tickers) > 1 else "sentiment_returns")
 

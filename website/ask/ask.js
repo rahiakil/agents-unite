@@ -4,7 +4,7 @@
   const REPO = "rahiakil/agents-unite";
   const MAX_T = 10, MAX_S = 260;
   const KEYWORDS = [
-    ["backtrace", /\b(backtrace|known on|knew on|as of|what did .* know|point[- ]in[- ]time|on that day)\b/i],
+    ["backtrace", /\b(backtrace|back[- ]trace|known (on|about|by)|knew|what was known|as of|what did .* know|point[- ]in[- ]time|on that day|what happened (next|after))\b/i],
     ["event_study", /\b(event study|earnings|10-?q|10-?k|8-?k|filing|filings|around (the )?(report|results))\b/i],
     ["sector", /\b(sector|sectors|industry|industries)\b/i],
     ["sentiment_returns", /\b(predict|predictive|correlat\w*|sentiment (vs|versus|and) (returns?|price)|next[- ]day|hit rate|returns?)\b/i],

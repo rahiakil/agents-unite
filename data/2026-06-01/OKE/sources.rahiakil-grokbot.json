@@ -1,0 +1,195 @@
+{
+  "ticker": "OKE",
+  "date": "2026-06-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-01",
+  "news_cutoff": "2026-06-01T20:00:00Z",
+  "generated_at": "2026-11-29T23:26:49Z",
+  "collected_at": "2026-11-29T23:26:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Oneok\" stock after:2026-05-28 before:2026-06-02",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/OKE/history",
+      "title": "OKE daily price history (Yahoo Finance)",
+      "snippet": "close 84.95 on 2026-06-01",
+      "published_date": "2026-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039684.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001039684.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4923 Natural Gas Transmisison & Distribution",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000017/oke-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000015/oke-20260428.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-28",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000176886026000006/wk-form4_1780345045.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4118605,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": -5.99,
+      "return_5d_pct": -9.66,
+      "dividend_last": {
+        "ex_date": "2026-05-04",
+        "amount": 1.07
+      },
+      "dividends_ttm": 4.2,
+      "dividend_yield_ttm_pct": 4.94
+    },
+    "company": {
+      "sic": "4923",
+      "industry": "Natural Gas Transmisison & Distribution",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OK",
+      "source_url": "https://data.sec.gov/submissions/CIK0001039684.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2026-04-29",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000017/oke-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-28",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000015/oke-20260428.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1039684/000176886026000006/wk-form4_1780345045.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039684.json",
+      "point_in_time": "facts filed on or before 2026-06-01",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 9618000000,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 35204000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 774000000,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3531000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.23,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.62,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 630032852,
+        "as_of": "2026-04-20",
+        "filed": "2026-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 172000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 30764000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 53521290777,
+      "pe_ttm": 15.12
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "tier": "sp500"
+    }
+  }
+}

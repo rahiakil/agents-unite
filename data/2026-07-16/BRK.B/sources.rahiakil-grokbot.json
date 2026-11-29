@@ -1,0 +1,301 @@
+{
+  "ticker": "BRK.B",
+  "date": "2026-07-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-16",
+  "news_cutoff": "2026-07-16T20:00:00Z",
+  "generated_at": "2026-11-29T20:25:28Z",
+  "collected_at": "2026-11-29T20:25:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2026-07-12 before:2026-07-17",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 33,
+    "before_window": 4,
+    "irrelevant_or_spam": 30,
+    "dup": 3,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGFfZUp5TXpvWjYwSW9nbFhBS2JXVE9weWpoaHlCMmQ1Z2FBa1d5VFJENEplYW80Wi1INEMxVWdOZ1FCb3FIRjA0YnYzSWtkV25MTjJwVnVhMVhFMDF5WUVQdFdSX1VhZXJfcDluMUhacnlzb3hEdElwMjE4ZkVLWDV2TjU1UllKd2I3ODRsSVM4MW05ZG1iaGcxYWZ6NWJRRFRGX1dqYW5VRVhFanRaUkFBeVlHVHlR?oc=5",
+      "title": "Watch CNBC's full interview with Berkshire Hathaway Chairman Warren Buffett",
+      "snippet": "CNBC, 2026-07-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGh0RDlJRUVUNzdSeGtpUUhHLWRZTHRHeUxKT2tRdjF5d1RyUnd6T2pLSm1jT3hfLXdlT2gtWTBzN3hLdFZhMUVfZXlrcnpXSS00cms3dzUwVzhaUmEtX0dPQTkzVjZPS1pjMUZ3MFhya3F1alM3OUN6OEozRGtaOUw0Z3dXZTZPa0xaWmVCcDlDVm9hX0lDRTJCbjlSdU01UmtWYTRLY19nM29NUm03U25n?oc=5",
+      "title": "Warren Buffett: I initiated Berkshire Hathaway's investment in Alphabet",
+      "snippet": "CNBC, 2026-07-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeE9KODkyUzNfeUExb1lNQkxWQU5ROTFVbkRac3BhdExWNWlCeUR4U2RqTTJCc2pheTJvdFA1emZ1akk4SF8tSnNkYUF5Vk1fTzdoQTVTeXQ5MmFlc1FycUxPc080cU9wNDFjdUhMZUJOMTh2ODBPWGttbm1oMWNDX1g5dGJzUlZDYnpnMVRwaUZSWWRuVGRvZw?oc=5",
+      "title": "Warren Buffett's Hand-Picked Successor, Greg Abel, Revamped Berkshire Hathaway's Portfolio. Should You Buy the Only Berkshire Dividend Stock Left That Yields Over 6%?",
+      "snippet": "The Motley Fool, 2026-07-15T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblpuNWdHOUdHMUw2c3ctbkZtczFlYVlwMHBMZERiV3JHdi1pWUdNaHF0d0RPR3pZdGtoVjYwRkNHMTZmZVNrYTZsX2hPdXZfMEptNExQWGNTWnliNUMxS1F0U0pDNjhJeGRSRUExMUxTQWhvdEdYTHJiTVlLVjF3UFJWYVdoX2xvbDBLT2ZSTkdIZWNpMHNqQThHYTJrdUphdnQwNDA1Q1BqaEdLeXktdHdYbWRNUjVMaFHSAb8BQVVfeXFMTUdiSnhjeFFlUDJUZGY2LWU5U1pUTEZaZi1OYWppZEpKRTNXdWtRa1FXTE5mc3p3cEdlOHF6WkE0MWNVeDNKX3pNbG1lWnF1X2h5UWZqeEFKejNQTmxDQ05CMWh1YWVXajU3S24wcmZiR09HOWx2Y1JkLXBlN20yZFl1QjNCNG5qM0hDLU05OTdSdjQ1YVpVZ1p3am1ZWFhJS0RXNVNmaVdPbmFpWno0VjV1X2ZMQ0xrdE5uLW5YMjg?oc=5",
+      "title": "Warren Buffett tells CNBC he initiated Berkshire Hathaway's investment in Alphabet",
+      "snippet": "CNBC, 2026-07-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDFLc2N5eUNGcXpqOU9HT1o5VFZZX0NVSjlSazB5b0lLc3I5SzJ4RlA0SXVuQ3NVSDVoaml0T2U5ancwZElzVWlDLUplVGdRbjVMVFFIbUwxck95NDNuUkhuTzlBMWpmaHYyTDh1eUw2ZVQtT0FielgyU2pzSlB4VmhPbnNubFRxMUs4MF9ya0N2S0xaSGRqcm5VTDFjSjhOMnFoclVR?oc=5",
+      "title": "Warren Buffett says he made the call for Berkshire invest in Alphabet, but regrets not getting in earlier",
+      "snippet": "Business Insider, 2026-07-15T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.502,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOR2N3SThMLThKRUxCeVdzX0lETnk2djY4NWxPaDdaWE40VGxJMFNXbk1VeG9PVWNtRUhpeVpKYXc1OFJ1MU9sSnhwWUFUdXd6LURPdk5RTkFLUThOOFRQbUJ4UE0yQVR6SzFyUDUxZTZlM2c?oc=5",
+      "title": "Warren Buffett says he drove Berkshire Hathaway's bet on Google - not Greg Abel",
+      "snippet": "Quartz, 2026-07-15T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNHVFS3BoUXNXejZ2TTZCbzVSelJ6VHJtc3N6cWxZNHJJcFd5ZUJrWWNtQTZrREVIM3RhZmdMQVpEZmlRUWVBb2xwZlBQQ3RVeGJnN2lQT08wZENhamVOeEdBMWlBcHNCSkpEa3VRNm1COWFrd0R4WGhLZS1INURDY0M2b0tHN1NzUlhfcEdlNnhWVnN1d2FVUnZTNXZnWlRpd0xtcjNpaw?oc=5",
+      "title": "Warren Buffett on Berkshire Hathaway's Game-Changing Google Investment: It Was Me.",
+      "snippet": "Yahoo Finance, 2026-07-15T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTGNkRVlCb3VzamViUV93Yk9vM0FUWmFsakI2c2dwbWtral8tSy1SXzZrb2cyOFA2TFlLYUtFUGw1RHRFeFBKOVJXOS04dHZ4dE1RZzIza21IWXlfaFdMeXBJRmRBNE5mZXl6U0EyYW1FbFNHSXpNaWRHOGJRQktfWWZwZ0IwUGd4THJJRDFGZE1abi1mMURWWU5SR0JxY2VPZFFHaTc1RkRHWnRNTzRpVFhkVTFfZWZBN1RnWVFGNVpfR0hTck5aR0VjWm5OeXBUVnpMSEZhQmM?oc=5",
+      "title": "Warren Buffett Takes Credit for Berkshire\u2019s Alphabet Stock Buy: \u2018I Initiated It\u2019 - Apple (NASDAQ:AAPL), A",
+      "snippet": "Benzinga, 2026-07-15T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdnhOenhLU3pQcFVjdWVJSy1Xb2FOeEQtYlV3M2EwZW4zVHlOUnFOMVhQWTVyRmFuQVF1SmRtQ2V3cmdyZDhNRVlCbFhmb1dENnFMc1A1Ujk3Y3d1VmtqNFlLOVhNLW5VS3NoeUNfZE1sNFhEdHhoUVFkMFNfRGNfVENfWVpmV0RmOHhua0o2SHk5bURaYlAtU3M3Mk9nQUxtMUJvNzB6TWxpdC1aNzdWeTExeE5tb1Vaa0M1Q0Z1anF6aEJhZEE?oc=5",
+      "title": "Warren Buffett Plans to Dump All His Berkshire Hathaway Stock. Should You Still Hold?",
+      "snippet": "24/7 Wall St., 2026-07-15T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZEtMMWFxNlhPZ0MyWEZUT05CWEVqRWpVN3ZKUml3anlrSV9GdkRCcEI3UnlSR1FxZ1FKRUZpbVIwT1plY1ZNcDZ4d3UyYkZ3Q1F6RUJnME82UWd3eGFrNWl3aGw3d003WDBVdUFpT01UbHRXdDFCOWo4THNFM2hrTWVoeDRpaHA0NU5wR2NBZjJ3aVF1N1RiNWpOa0NGMlE2R0NxUWYxZHA0bHhnOGczRGlFanM2NWY3NC0wTlZ5eDMza3c0SDNVN2JTa1VpeFJENWd1UkwxcmxWZDhrMjJ4blZMbjVtY18tYXk1bVE2TE4zY2lhNkJLU0xFV1RCdw?oc=5",
+      "title": "Larry Page\u2019s Fortune Hits $300 Billion As Buffett Takes Credit For Berkshire Investment",
+      "snippet": "Forbes, 2026-07-15T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 493.12 on 2026-07-16",
+      "published_date": "2026-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-04",
+      "published_date": "2026-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "title": "SEC 10-K filed 2026-03-02",
+      "published_date": "2026-03-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526212148/d74313d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-07",
+      "published_date": "2026-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526304843/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4933860,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": -0.37,
+      "return_5d_pct": -0.47
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 7,
+      "earnings_8k": {
+        "filing_date": "2026-05-07",
+        "items": "2.02,5.02,5.03,5.07,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526212148/d74313d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-05-04",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-02",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526304843/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2026-07-16",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 93675000000,
+        "latest_quarter_filed": "2026-05-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 375394000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 10179000000,
+        "latest_quarter_filed": "2026-05-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 72767000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 58810000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "ticker": "JNJ",
+  "date": "2026-07-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-30",
+  "news_cutoff": "2026-07-30T20:00:00Z",
+  "generated_at": "2026-11-29T19:28:52Z",
+  "collected_at": "2026-11-29T19:28:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Johnson & Johnson\" stock after:2026-07-26 before:2026-07-31",
+  "news_stats": {
+    "raw": 40,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 2,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3Z4OFZwcGxYMWx4Nkp4VkdPM095NHRMRnoxRm05MWhBSWJkT1ZuRjlqSG02cjh4Y3hJZjZTR0M0aGRXS3NyVzV1d2lGTXlmdzNvRzNyT085UlgwMUQta3JUOU95Z2pqN2JvVGpUbWQ0cWNXVU5fR3FsdjV2NEt4S3lwdEJSVmNxczRLaWRLRmlPX2ZMMFRYQjJJNzJXZy02Ymg5OExWSjlqR1RKRlFjVnR0WWZUbmpZQkhSZlBmb9IBxAFBVV95cUxOMGY4OExFdFU3TWRZMjQwTmxPWVJxSUFUWDBqcUVBVmxIRkVncDJMMzZtZ0wtdEdlekxrcXp3LVJuYi0xdU5XX2tEV3Z2c3cwV0VpandtYmNBbkZEZUJxNkZkUEt2WGk3LXdOeXkzdEhQVG9ISGVmaGxuVUZTSHBJNzNPTmJwelcwS2Vjamx5WFplQVRmYU9uUUNxTHliT014a3RDRzRUa1RTZGV0dmlRN0tBYlUxSmZpV0VkZDc2OEZra1Yx?oc=5",
+      "title": "Why Johnson & Johnson plans to pay $5.5 bn after insisting talc was safe",
+      "snippet": "Business Standard, 2026-07-29T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDcweG11NzQ5ZTI1VG1qRnR5SWFIeUxnZDhsVlE2SHc3MlhjZHcxbWtLcVJBc1ZaNHI1NGdEdldCaDZtTTR1QlZKdU55Sk9tVXowc0dBYkotNGNUXzk1T01kNzE3ZXRaVzZ5aGV6b1ZkbkxpemtOTVZoN3pIbmRYcUcxRVB1TjExdTFjZlBfZ0FGVFFFeVpNMA?oc=5",
+      "title": "Meet the Stock That's Obliterating Eli Lilly, Johnson & Johnson, and AbbVie Right Now",
+      "snippet": "The Motley Fool, 2026-07-29T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWZyOFo3aXdKeGt2RVY3cnFlTFdQTzE1dXExaVdTTHRqUGo1MUstS1c0YUppMkpZNHpqMnU1TlUyZnR6RWpjdUwteUpyLUZobnJSazJLdFNuVl9sSklxNGFKU0dMVk5UWEVLOHZJaXFlNjNwVG1nYTJQUDR1RjhyNV9DTDRXMWppcTNqWUd1OFRRZExGTG11eVdBNGg4NDY3RFJkNFMtVk5tSXlDRmhSa1dNLXdGRFhfQVZpUHlEbjV3QQ?oc=5",
+      "title": "Johnson & Johnson vs. Eli Lilly: Reliable Stability vs. Rapid Revenue Growth",
+      "snippet": "The Motley Fool, 2026-07-29T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZkstUEJiVDNZQlVLMEdrXzJFU0gxNHJKVUwyRHYtVTlKSFpKcTBBeC1VSjBsd3ZtSjRSUEdJZ0V1UnNRTTFLd2hnRjJsRzR1b3d5VnduTm5Gcy1tOTJkdWkxNE8tNWJ6TWVQRmJadmRucTBHclp1NGZUaVdhZ3luYzg4WVE4U2FtdWJrcTljczFFbDFBd1ZSNzlrdG1rZmNfVXo2OVlaYUdvZERVYWpMS0duRnFJZw?oc=5",
+      "title": "Johnson & Johnson gets $2.58B option to acquire Sail in vivo CAR-T therapies push",
+      "snippet": "Seeking Alpha, 2026-07-29T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWRVNUlrSFJjVUdUVDF2NGVnMjNWMjdqOXVYV1U5Vmtrb0c5aTFqUGNSbHJ3VkJWdmI3a3ZVcXpWck85QnNYaE10bGgtYXpEUGRldGV1M1NZREFadnV1VFVWRzFTeThaZzE1dGlSWWtuTGRnN1dxVVNPNENvTFdyRjM4OWwzb1hYYlhXTXE3ZjZqTXhtc19V?oc=5",
+      "title": "Johnson & Johnson (JNJ) Seeks $5.5 Billion Talc Lawsuit Settlement",
+      "snippet": "Yahoo Finance, 2026-07-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUp5b1lmZmk3VVJFdUl2WGRmNzNrWWpOSUY3SFlDVkVsdHRidW40SVMxb0JMZFNVZ0RJT2pxcG5weEY5VmpibjFVZ184T2p0RGxxYnJEajFYbkRVbjNxVWVNdUFiVTU2S016dVVfQ2dvQnEzQzltWmN0WlE3eHM2dUdWdnZVT19ILUtSRzBiWTZ5Zm5EdWxKRXJ5a0pwXzZab1FuYkRmNWpOS0pqM3ZmMGtEYXctQQ?oc=5",
+      "title": "J&J lowers 2026 profit forecast on deal costs, sees further hit in 2027",
+      "snippet": "Reuters, 2026-07-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2ZUclF4Z2xJUjdsamF4SnFVbjRsUTA5U0hRZm9FVGRxMGVYV3doc25IeVplZGFOZ2tFTjdSOXE5YXdzRlJUZWhRLWZOMEVoZmF5ZkZZQkhtT1dINzVzcm16ZC1tLWlrNld1UndYUnJUalJhaWtINDBwZzZBR01GdnNIakhDdGp1ZmRBZ0Q3aTRtY2w1WGpsRTBlMkhuWE5KZHF3LUM3eFJWTTFhRWhxRGFlVUwwTk0?oc=5",
+      "title": "Can J&J finally put the talc litigation behind it?",
+      "snippet": "Reuters, 2026-07-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMm5BbV84SFFzanFtYTliVVZObFlramlXMlpKajVVUkJXX2paREtZemhOUHpkcl81eWhRb0dsVmNLMV83VzhobmJ1SGk2aDVRNVl6YjdiR3FVVnBQNHR5UjlmUDRmVHBhZlJmYXp5MXFqNk9NZXZKXzVURWlNelRmMnk1ZFcxdjlJTVdtUHdGcVU2aVVLU1ZHRlBhWERGdGlKU21KRnl4RTI2QW5BdDhEZmVR?oc=5",
+      "title": "What Johnson & Johnson Stock Told You Before It Surged",
+      "snippet": "Trefis, 2026-07-28T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-07-28T07:00:00+00:00",
+      "published_date": "2026-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3R4WHk4Yk0yeHlHSklzZUxnUG94eVpXUG5CMUN6RFIxYVh4RVRnLVJDdW1NMWdaN0t1Nk1jc2tmbGVvQ2tCRDVYaFpMbUV3Zlp6NTc0RkN0WjBSQmpvWDlkQzl6Q1UxQW5WTnhBenlKY0JiVDNUR2kwTlBWengwVHk5bnJxT05STDZyeFRjZGYzaDg?oc=5",
+      "title": "Stocks making the biggest moves premarket: Coca-Cola, Sherwin-Williams, Johnson & Johnson & more",
+      "snippet": "CNBC, 2026-07-28T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-07-28T07:00:00+00:00",
+      "published_date": "2026-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUFoX0dKelB4U1pLZEpUWjhpM1M4VHRkemR0OXM0cW14MnRGcloyRkRHRUdNWU80LVQ4OGVhd0p2Y1EyRGhPVWZIY0x4S0RJdHg3bWw5SlBENVpBR1g5RmpJN2NRQ2JCWmlMRGxqWVJBTXd1VjNaOTYzUFNuMU91S2xsS3FlS24tTnY0NUxkWmtFZ9IBlwFBVV95cUxQZzRZb2NTWDlqN0Rmc0M2OFRhelI5MlRKYWdqSWFwM2pydVRSdG9qUVhhR3dYM3RuOU9GNkE1SUo0Q0JpQlF0Y29Ja1lXdEh0MjNZNWF0bU11SF9PeUZpOG0zc00zV1ZiUHhqNWpaaTZmUUhJdnV4LVBfTHFoUEd3YlpMY0V3UnRYdHJiRkF1ZlY3Xy14T1ZF?oc=5",
+      "title": "Johnson & Johnson agrees to pay $5.5B to settle talc lawsuits",
+      "snippet": "Fox Business, 2026-07-28T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2026-07-28T07:00:00+00:00",
+      "published_date": "2026-07-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000163/jnj-20260729.htm",
+      "title": "SEC 8-K filed 2026-07-29",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000155/jnj-20260727.htm",
+      "title": "SEC 8-K filed 2026-07-28",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2026-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JNJ/history",
+      "title": "JNJ daily price history (Yahoo Finance)",
+      "snippet": "close 255.82 on 2026-07-30",
+      "published_date": "2026-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000200406.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000153/jnj-20260628.htm",
+      "title": "SEC 10-Q filed 2026-07-23",
+      "published_date": "2026-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000146/jnj-20260715.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-07-15",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8083090,
+      "volume_vs_avg_20d": 1.02,
+      "return_20d_pct": 0.72,
+      "return_5d_pct": -1.33,
+      "dividend_last": {
+        "ex_date": "2026-05-26",
+        "amount": 1.34
+      },
+      "dividends_ttm": 5.24,
+      "dividend_yield_ttm_pct": 2.05
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0103",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000200406.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-07-23",
+        "report_date": "2026-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000153/jnj-20260628.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-07-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000146/jnj-20260715.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "point_in_time": "facts filed on or before 2026-07-30",
+      "revenue": {
+        "latest_quarter_end": "2026-06-28",
+        "latest_quarter": 25310000000,
+        "latest_quarter_filed": "2026-07-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 97929000000,
+        "ttm_end": "2026-06-28",
+        "ttm_basis": "FY 2025-12-28 + YTD 2026-06-28 - YTD 2025-06-29"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-06-28",
+        "latest_quarter": 5534000000,
+        "latest_quarter_filed": "2026-07-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 21037000000,
+        "ttm_end": "2026-06-28",
+        "ttm_basis": "FY 2025-12-28 + YTD 2026-06-28 - YTD 2025-06-29"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-06-28",
+        "latest_quarter": 2.3,
+        "latest_quarter_filed": "2026-07-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.73,
+        "ttm_end": "2026-06-28",
+        "ttm_basis": "FY 2025-12-28 + YTD 2026-06-28 - YTD 2025-06-29"
+      },
+      "shares_outstanding": {
+        "value": 2409898597,
+        "as_of": "2026-07-17",
+        "filed": "2026-07-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 20422000000,
+        "as_of": "2026-06-28",
+        "filed": "2026-07-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 37344000000,
+        "as_of": "2026-06-28",
+        "filed": "2026-07-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 616500259085,
+      "pe_ttm": 29.3
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

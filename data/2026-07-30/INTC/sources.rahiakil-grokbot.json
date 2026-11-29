@@ -1,0 +1,289 @@
+{
+  "ticker": "INTC",
+  "date": "2026-07-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-30",
+  "news_cutoff": "2026-07-30T20:00:00Z",
+  "generated_at": "2026-11-29T19:28:52Z",
+  "collected_at": "2026-11-29T19:28:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intel\" stock after:2026-07-26 before:2026-07-31",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 29,
+    "before_window": 8,
+    "irrelevant_or_spam": 4,
+    "dup": 4,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenZ3SmxXRngtNER4UlNXLW9kUUd4dFhmM2ZKM0h4eE5md3dHTUVyTmsteXVydGFzQW9sNHlzeFVDTmVMSjdXS1JaS3dMeDVIZnU0U3ZnbUVVOE9hVmFCQkl6VlUzdDk3a1U5ZkVncWR4WjBUY1liRmVNRFdHcWV6ZGtpaWFqekFqOE5heHdhcw?oc=5",
+      "title": "Why is Intel stock down today? Earnings outlook cut and key support levels to watch",
+      "snippet": "Traders Union, 2026-07-29T07:00:00+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQW9KeHFUVjEzcGsxR19Lb21ObldJYmV6azdGWTY3cDV6UEZIWUctQUJFdTMxWURsRkFka1NGZ0NEeHNRYzVwQUlsUG9kM0hSN01zQWJJaW1pSUdsM0UwcFdhXzFoLU1nemYxMUt4b2ZLWTVGT09jVzhZLV81WkNRM1pjY01kU1hmRUFJclVfdXZTVF8zaHc?oc=5",
+      "title": "Tech ETFs to Buy as Intel Shares Sink Despite Q2 Earnings Beat",
+      "snippet": "Yahoo Finance, 2026-07-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.507,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zN3ZHcmJLb180ZkhHYlFLblNjTXYtUzVtOWJFR3dNUkIxNHNYT3F2TXRsenJVZmVIcUtPZGZkaTR0cGprMkxNTlUyTWh4VHgxNVFaZ3h0ZUNFNnBvU0JJUUFfUFIzRkF2QWh5bERMZnppS01CTFlMQzZ1aw?oc=5",
+      "title": "Jim Cramer Just Dumped Tech Stocks. He\u2019s Loading Up on Intel Instead of Cerebras.",
+      "snippet": "AOL.com, 2026-07-29T07:00:00+00:00",
+      "publisher": "AOL.com",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUE5Ea2dLcGxxaER6clZRUTZsTHRKVENyUW5ETlFOZmQ1RWRvZnJBUmFhQ2g0UV9RWXU5SzBiRUIydFVwVnZTbERUUU82RmlxZ3ROOWdzVnFHRm13VGdQcFZoOFA2cDR5bjdYVE1MQzVVLXZnYTRLTTRNX2JPWjVsU3puNUw3ajFBeFBvcnJSZjdhMnlDdmViSlhRak90VmQwaVAtdG1qN3FqUFBqV3E4eVZGNVJyZw?oc=5",
+      "title": "Intel\u2019s Data Center Revenue Just Jumped 59%, But the Stock Has Pulled Back 30% From Its Highs",
+      "snippet": "TIKR.com, 2026-07-29T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjY2cEZYWnpFc3R3TnpkM3I1LXdqRXBxaWYwRWVucHRnRVJCYXJSano1LVJTNFFEWE9SaTFHOUwwaGxhOGpxQzZRM2NkN2d1NXNQMjNBZHlQc2RtRFRhdlFXNDU3dUZkWURaXzBlbzIzbDlIc1RSYnpnWVR0VHlMNGhSbGEzLU1xNGRDa19qelM?oc=5",
+      "title": "Intel's Turnaround Is Finally Backed By Results (Rating Downgrade) (NASDAQ:INTC)",
+      "snippet": "Seeking Alpha, 2026-07-29T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnhQT3AteEhQY01lYWVDZFZyb0xMQUQ5RlNnaFJiSFhhUVREbW5Qc3E5ZHJpTmNZWXNJQUhvck5CUmgyelpuSUpfMjFZNmJQb25nR0syQXFQYVlrNllSRGREX29zOEt5d0JoNV8wYktRX3dORGkwTlliZVllenRUaHVJTHhyRVZjUm1KQWVGWlpNMDdFQXNGZXoybnlwcVE?oc=5",
+      "title": "Intel's Data Center Revenue Soared 59% in the Second Quarter. So, Why Did Wall Street Sell the Stock?",
+      "snippet": "Yahoo Finance, 2026-07-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVE4SnJxME9qRm9XRmZwU1NnUXhzaEFxWlJBN3VJam5iXzBFSlVOemxrOGk0UVI3cFV3bEY2SmkxOFpxVkYxSXRFU0M5X3ZlbVpMSGRaMmNkR2ZMMGh4ZG1YbWxaT0NkclBfMlJ1Umc3QVZOQnctRXJJQm80UzBzdUNwWTNoREttR3B0ZmZVMGRpa09oM2pNeVpDNXBiZnpEYWJoWExEV0JWNjhhZlU0eEJPVURnZHdMOVFYOQ?oc=5",
+      "title": "Intel gives startup RosaicLabs its Atom chip blueprints in a rare break from its IP playbook",
+      "snippet": "Startup Fortune, 2026-07-29T07:00:00+00:00",
+      "publisher": "Startup Fortune",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObTFmRXhJQnNJdEV3bTZfR2VQbXRuSkd4OTNuQTZMVU41S0JuMG45YUhZOTVpYkRMejFfWjNJYWduaFhuUlVGWE84OGFCb1E1V2N4ZDdSNURSa2JSNUp0WGlmT3lEV0pJTFVWTDJoODZjWEp4eS14LVpRdzhaMzh1amVpYzRJb2Znd040UTFXSnZPTVBp?oc=5",
+      "title": "Intel Stock Sinks 40%, But Most Analysts Still Aren\u2019t Bullish on INTC",
+      "snippet": "Yahoo Finance, 2026-07-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.579,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbEtYNXR3c3ByUDktSFNRbENrQ2lzcW1WemNFUmUtMm16bVJDOGF0U0w1ZmtldXc0YzFhVjBaYjZWRmw2Q3Bydk90cGp4bzVRakZleW5ucmRPaGRXS3hzM2t4MHpURWJmWi03LVBZLURtcGMxY2xDVnlYVFJhVGpjTFlTTEtvd1ROUzBJWllzYUVGUQ?oc=5",
+      "title": "Intel Stock Is Up 124% This Year and AMD Is Up 100%: Is the NASDAQ Correction a Take-Profit Signal?",
+      "snippet": "Yahoo Finance, 2026-07-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2UxMXhNVGdQWTJGZEx4Zlg4SklXSFl1WXYzNWFrZHdSZWEyTWkwYzJsYW14MEZpUW1SX0lJRkFZd1V4LWd1YlVIeHFTNkdMSkpxdzdodTlmcFRaVUtFS2RGSDNMLWl3U1g0NzRiTWt4ejIxbGo0T3Zkank4YmdjQkNtUjlLbEtXQUxjZEFXek9RYTRxWGVsYzdqOFVnZy1zaWFyU1QtM0JFeUNO?oc=5",
+      "title": "Intel Stock Is Gaining Wednesday: What's Going On? - Intel (NASDAQ:INTC)",
+      "snippet": "Benzinga, 2026-07-29T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-07-29T07:00:00+00:00",
+      "published_date": "2026-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTC/history",
+      "title": "INTC daily price history (Yahoo Finance)",
+      "snippet": "close 91.13 on 2026-07-30",
+      "published_date": "2026-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+      "title": "SEC 10-Q filed 2026-07-24",
+      "published_date": "2026-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      "title": "SEC 10-K filed 2026-01-23",
+      "published_date": "2026-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/intc-20260723.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-07-23",
+      "published_date": "2026-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 116176190,
+      "volume_vs_avg_20d": 1.21,
+      "return_20d_pct": -28.26,
+      "return_5d_pct": -9.08
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000050863.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 26,
+      "10-Q": {
+        "filing_date": "2026-07-24",
+        "report_date": "2026-06-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-07-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/intc-20260723.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-23",
+        "report_date": "2025-12-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "point_in_time": "facts filed on or before 2026-07-30",
+      "revenue": {
+        "latest_quarter_end": "2026-06-27",
+        "latest_quarter": 16128000000,
+        "latest_quarter_filed": "2026-07-24",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 57032000000,
+        "ttm_end": "2026-06-27",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-06-27 - YTD 2025-06-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-06-27",
+        "latest_quarter": -10848000000,
+        "latest_quarter_filed": "2026-07-24",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -11192000000,
+        "ttm_end": "2026-06-27",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-06-27 - YTD 2025-06-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-06-27",
+        "latest_quarter": -2.16,
+        "latest_quarter_filed": "2026-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -2.09,
+        "ttm_end": "2026-06-27",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-06-27 - YTD 2025-06-28"
+      },
+      "shares_outstanding": {
+        "value": 5044000000,
+        "as_of": "2026-07-17",
+        "filed": "2026-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 12874000000,
+        "as_of": "2026-06-27",
+        "filed": "2026-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 48549000000,
+        "as_of": "2026-06-27",
+        "filed": "2026-07-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 459659720000,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

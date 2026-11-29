@@ -1,0 +1,195 @@
+{
+  "ticker": "CINF",
+  "date": "2026-06-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-11",
+  "news_cutoff": "2026-06-11T20:00:00Z",
+  "generated_at": "2026-11-29T22:38:58Z",
+  "collected_at": "2026-11-29T22:38:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Cincinnati Financial\" stock after:2026-06-07 before:2026-06-12",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CINF/history",
+      "title": "CINF daily price history (Yahoo Finance)",
+      "snippet": "close 168.3 on 2026-06-11",
+      "published_date": "2026-06-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000020286.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000020286.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000026/cinf-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-27",
+      "published_date": "2026-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-23",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000025/cinf-20260427.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-27",
+      "published_date": "2026-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000114126826000008/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 620460,
+      "volume_vs_avg_20d": 2.07,
+      "return_20d_pct": 3.09,
+      "return_5d_pct": 4.76,
+      "dividend_last": {
+        "ex_date": "2026-03-24",
+        "amount": 0.94
+      },
+      "dividends_ttm": 3.55,
+      "dividend_yield_ttm_pct": 2.11
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000020286.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2026-04-27",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000026/cinf-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000025/cinf-20260427.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-23",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/20286/000114126826000008/primarydocument.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000020286.json",
+      "point_in_time": "facts filed on or before 2026-06-11",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2863000000,
+        "latest_quarter_filed": "2026-04-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 12928000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 274000000,
+        "latest_quarter_filed": "2026-04-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2757000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.77,
+        "latest_quarter_filed": "2026-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.66,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 154686742,
+        "as_of": "2026-04-22",
+        "filed": "2026-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1210000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 859000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 26033778679,
+      "pe_ttm": 9.53
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

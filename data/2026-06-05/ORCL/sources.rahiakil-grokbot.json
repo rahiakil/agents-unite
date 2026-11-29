@@ -1,0 +1,365 @@
+{
+  "ticker": "ORCL",
+  "date": "2026-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-05",
+  "news_cutoff": "2026-06-05T20:00:00Z",
+  "generated_at": "2026-11-29T23:04:40Z",
+  "collected_at": "2026-11-29T23:04:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Oracle\" stock after:2026-06-01 before:2026-06-06",
+  "news_stats": {
+    "raw": 74,
+    "no_date": 0,
+    "after_cutoff": 20,
+    "before_window": 14,
+    "irrelevant_or_spam": 3,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOU9SUXNxY3FGaHNzbHVBZC1CeWgyU0NSRndqLVBaR2hCbEJvLU01dWpWTDNxZ1ZYeGJvZks2UVZoVEJXQ1V2emxpOTZMZG9TUy1CYnVmX1NDaUJTTWdPbTNVLUpBdXVvbUUwSG1FdHFTUVV6emwtYzYwT3cyMVY3cFNXdjZXX0NSbXEydnViRnpOSm1DNjcycFl6Ujd5WXBXdjBhZFNrZmt1LXlVLURwOVIzTzRSTHdVTFNlNTROUXV1RV9pVDVQRnJWYWRsM05GY3Y4MTZKTEZydXRVazJ5X21aY29tc0hpcFdTUUZqeExsOTV1aWVrcWU2cG9DaW8?oc=5",
+      "title": "Zacks Investment Ideas feature highlights: Nvidia, Alphabet, Meta, Dell, Hewlett and Oracle",
+      "snippet": "The Globe and Mail, 2026-06-04T07:00:00+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGZ4UmNnNzdadmxUZnQycXFacW5QckEzSi1OeF9INjVBUzA0VzVaaU9lLUk0REMtZFltbWw5SEFsNG9Sc0ZzT2pXSFZfRXB4MVZJcnlnSmI5TVVJcXJfenRwUHlFa0Ita0hHNDZhVkc1di1CbDZWZW1zaGhaSW9ucjJhZExxZV90VUJ2T09ZQkY1X0czQzVxcFVqRURRZTZLMmNn?oc=5",
+      "title": "Oracle (ORCL) Stock: 40% May Rally on AI Momentum - Is Now the Right Time to Invest?",
+      "snippet": "Blockonomi, 2026-06-04T07:00:00+00:00",
+      "publisher": "Blockonomi",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmkzdExkYU5iZktlaVBvZjlLY1dqVmR5MDUxTy0tZDJqOGpWMjExbjdLOUg2X214RjUyNGlWbk5RaWlDOHlzSUxzbGhPSTJTT3Y1TkNXYU01S1JxazUxSUs0WHlJOGc0bkhkQTd4QnBiaWludHVVbk5WZFRTb2ZlSy15TGM5NkdnUTV3R3Z6T05OSTI2WHk1c0VtNnlYU05IdDRHV1hIdFBrSEZmZ2lXSWt3?oc=5",
+      "title": "Options Bulls Target Oracle Stock Before Earnings",
+      "snippet": "Schaeffer's Investment Research, 2026-06-04T07:00:00+00:00",
+      "publisher": "Schaeffer's Investment Research",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZWhvQWlNQ1FtUkI2dzh4YTdMYzV1UkYzaldjbXgxNHB0d1VFcHpLWWhmTVBnUURLNXJRMTd5Tm9ZYlNHTVJUMzUtS1M5WkFBSEhGNHhEWXNqTWpqNjZMWFRsMGtpT1ZzaXY5RldhclJMTEF3ZDZKemZLUjhxZjl2STg3NW5zX19JcXZ5NlhqRE9tOE8xOTAtVXdqcFNBaVl1M2F5cFdtVV9UejVMSTJiNmFYdXB4MUVLVkFzMlI3ZVkxUG9CZTNCQlI1ZE51Q1NPNW16dVpsMGpVZ3NUS0JUYkhsc2U1T3l5SUlJUUZWbFl1Q1JIUWZF0gH8AUFVX3lxTE1GXzNDbWd1b3pvMmJTZHJLRHI4RUQ3enVFNFJRZmtrY0NZT1pPdGJPUThXeDV4VDNIc3NTM0dUamFvRUVFekdHdjNHSkxZM1JqSlVaV240U1hsNGZqSmdHWUw4WHlpbzRsQjVtZmdrZXI5U0lwbVRvQnlTWmV3d1h6aEwxbHZCZHVoT0d1V2o2V0d5a0dzcm9ULUhxQ0Z3dkJYbTZWTjRXYmZNX3FLY1Q4NE03RWlfTXVCcHJQX1FQY1oxVnNTZUN3eXR4VHphRDVuMGJONlpTUlBBZEhwRnBZR3c1WS1GTzR4alFzQ0c1YTlRQUtLcFZuZW5Vcg?oc=5",
+      "title": "Laid-off Oracle techie lands job in 45 days; shares blueprint to beat market slump - \u2018Soak knowledge like sponge\u2019",
+      "snippet": "Livemint, 2026-06-04T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPallYYnFvZXNQelBoclJfN2lhQms0UWl0aVFsRDRRbVJrQ01XNEJ6ZTlmVUlUbWV1eHYtUktrdUpxdUJ1MlNXT0ZhcnJ5N1l5WmtZNm1QcnR4QV80R09WQUE0am5OMEdoQjVyck16WVoycVQzYUdySFVmX1V2cVpwUTJsUUpUYnI5RVVRNDh6WUhFR2lnWUFaMXdxcjhfSEwwRUFqMkFkRXIycTR5NXoxTkZUcmJfOFlXMHdBMWE3elFKbkFJNXkxbVBDWEE2Z0s4bk1VcGRxY3pFVjJmYXY1TTc4WXFDaUpWRjlZWlZxTUoxVW9kOEhJNG13ZmNNN3hLOVBwb9IBigJBVV95cUxPRVJNbGxRcHAwUy1KNGltWkF6bDRjZ0NRSjJBdVEwQl84WlVuUDhTLWlzX1dtS1NubnoyOGFaUlMyZ1BsbzgyakctbTkzN0ViQnROR256SkJfeFFmRmt2YzhfOC1QZFlYeVBqeW1MdHAzMHktWXFpZ1dqZVlKZVpEd3lqSGFmVVRFLTNzQktuLXVfSU1KVzFPUXlZZEluVkJkQ3FFRm9yMzVlNXNtSXp0a0ctXzIzQUdiQklGNzk1ZjVNOWJLSmgtOUlXemFDbUpJcUVjZHlZNF9fODJMb3hEbzF2Y3JCeTBBTjZQd0lvMjdYVlRhZTM0Y0FlODR3RmJPdjViRkhybXdrdw?oc=5",
+      "title": "Laid off by Oracle, engineer gets 3 job offers in 45 days: Techie shares job strategy that worked for him",
+      "snippet": "The Economic Times, 2026-06-04T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOakdZbkFMUzVKS0FUQVhwMTZLZHk4cWlZaEs2dUs2U2w0enBFS1RLQ1lEY3d3aDkzdEtUNEh3cVBzMEV2ZWtjZkFXWkpJWG52QjhvbXhyT0pSaVM0dGF0VDlNWnRiVW13bTdjMXItRmtSalFlRmRmMUpZUENwdG1OblpRVkEybV9nSXJUeXp6NlQ1OEliZndKNkpsQ0s3ZHJEdXdTQ2xPZkJFV3RGVmN1Nl9obHAxdGp6Mkd2Tzc5WmNVakFNcG9hVklzTER6VzNnVlJmVE9XWkJMMzBic3JuM0F3ckUtVGRrbWFVM0N4MWdtSExm0gH6AUFVX3lxTE1MREtKNmpkYnlEeTczdmhRb0N0anRLZVFWZldpbmVkTFpJWWQ1MS1XNmV1b1hPdTlLcF83Y2NYVm1obmx3a3VyblZCdEdJNTRmWEF3OXowbDBYVVVCOUVWeHYxSEdfX3JvVGdIcmR1R1p4VHkweGhQdnhFOW9RYXh1RFk5cURja2lVWjBHV3RWT0RaX0JuT2syQTFHVElCUjZHeDhjRmUwRHNtMnBIaTNOWGNWb0pLeGFoelU2ZTkwUDdxSTFXQjZLZ1V5RG5LZE9zVW0xTFhHc3A0ZWd4WnMyU09Uc2lZSW9DUjZvNndWMnpSemE0QmR1YkE?oc=5",
+      "title": "Laid off by Oracle, Indian techie gets 3 new jobs in 45 days. He shares how he bagged the offers faster t",
+      "snippet": "The Economic Times, 2026-06-04T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEVFTnNVX0RIWlpsdHdjV2V2eFNxS2VLSC1IQkZydUh1S1o1UHoxTXotaldSeWJ3cDRDcE1qZy1yTDhZWDUyS3FmNU4tQkR3ck1CQnAxaHo4a1l2cFRhaUNPZS14aUJsR3lIQ1VYc1VGYmpVNXRoc3owTTl6d3VzcmtTVUNpSnBPUVhXZ3QyUXZBOTVSSDF0alg1bw?oc=5",
+      "title": "Is Oracle Stock A Smart Buy At $230?",
+      "snippet": "Trefis, 2026-06-04T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdm5vR2NkRW9jd1FPRVk1MWhvSk1va1plWVpHS1BoVHQ0eW96R2NKQW12UHdQVnliVTZ2Qzc5NnJfTlZxc1Z5WGdQSDRtV2gwQjRacnFCazBCVUZ2VkIwajZ1d0VBekJLX1lVZEQtcVI1YWlzNXFqQl92eUE5R29QNGVTVV9RMGptai0yeDEza3U4VF9DbVN5OTFjUlp6X3hLajJHQWtqQjNDRkJlb0Z6N0tRVVNFSE9PU3ZMMHJkTGNDZ9IBygFBVV95cUxNZGxScG9tX2lkWHJoU2kweGtEVGNKMVBwcG5KZElXVEJwcG5VelNYUk0tZ1RadFdwcEZRTTRFZktyMEdMZGlYVWhBRW5UVnVYM2Facm45ekRoY1hiNlR2bUdjNXQzMGlaallaUFBVODBCek8yMDhBZGpBT1lSRWplWkVkeFZzRVU0dWJJYkFvaFF4NUdkb3lwSWwzQWlTbFdqOUpLTm1zZkF5NmFfa0ppdFBETjhGQThEdkl1WlNrdXQyRzFobDFudVpR?oc=5",
+      "title": "Fired By Oracle, Techie Lands Multiple Jobs Within 45 Days, Shares Tips: 'Here's What I Did'",
+      "snippet": "NDTV, 2026-06-04T07:00:00+00:00",
+      "publisher": "NDTV",
+      "published": "2026-06-04T07:00:00+00:00",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNzVVZ0p0aGpQOFIyZ0RLWTlCS1ZJNThMYW9SNmdWVTB2Sy0ySFR2eElaZjFpX1J1LWZpbnFyVXlQVldDY3BoeGRMaFZENUV5N1hVMTV2VXZld1pzcTVMOWhDYlhnakQ2RmUzZF9FaTQ1YUx1Z0VsZFhOTGJ1TzF3d0tBMmRjS19uVEc1dw?oc=5",
+      "title": "Why Oracle Stock Zoomed 39.9% Higher in May",
+      "snippet": "The Motley Fool, 2026-06-03T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-06-03T07:00:00+00:00",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmdi1lU1BsQk9kUjdSMGNtV3pXdFYzZGpkdE1FbHMtcHdmNlBQM3gzcEYwc3FfazRiZDV1V2lROWNOUUYtZUVXWXVkN21fWDJzVWVBNzQ0SUVrTkVxSWFrZDZYM09rai1qZElVYjRuSDc5dzlTdEJVUHhnblFtMFU?oc=5",
+      "title": "Why Did Oracle Stock Drop Today?",
+      "snippet": "The Motley Fool, 2026-06-03T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-06-03T07:00:00+00:00",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORCL/history",
+      "title": "ORCL daily price history (Yahoo Finance)",
+      "snippet": "close 213.68 on 2026-06-05",
+      "published_date": "2026-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm",
+      "title": "SEC 10-Q filed 2026-03-11",
+      "published_date": "2026-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+      "title": "SEC 10-K filed 2025-06-18",
+      "published_date": "2025-06-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526100148/orcl-20260310.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-10",
+      "published_date": "2026-03-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000054/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000052/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000050/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000048/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000046/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000044/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000042/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000040/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 21756455,
+      "volume_vs_avg_20d": 1.33,
+      "return_20d_pct": 9.81,
+      "return_5d_pct": -5.36,
+      "dividend_last": {
+        "ex_date": "2026-04-09",
+        "amount": 0.5
+      },
+      "dividends_ttm": 2.0,
+      "dividend_yield_ttm_pct": 0.94
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001341439.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-03-11",
+        "report_date": "2026-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526101045/orcl-20260228.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-03-10",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526100148/orcl-20260310.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-06-18",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000054/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000052/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000050/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000048/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000046/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000044/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000042/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000040/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "point_in_time": "facts filed on or before 2026-06-05",
+      "revenue": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 17190000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 64076000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 3699000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 16372000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 1.29,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.69,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "shares_outstanding": {
+        "value": 2876046000,
+        "as_of": "2026-03-05",
+        "filed": "2026-03-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 38455000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-03-11",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-05-31",
+        "filed": "2022-06-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 614553509280,
+      "pe_ttm": 37.55
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

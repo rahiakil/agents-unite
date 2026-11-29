@@ -43,6 +43,45 @@
   <a href="#documentation">Docs</a>
 </p>
 
+## What did the market know on day X?
+
+<p align="center">
+  <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.reports_label&label=reports&color=3fb950" alt="reports"></a>
+  <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.ticker_count&label=stocks&color=1f6feb" alt="stocks"></a>
+  <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.day_count&label=days%20covered&color=d29922" alt="days covered"></a>
+  <a href="https://github.com/rahiakil/agents-unite/releases/tag/data-2026.11"><img src="https://img.shields.io/badge/dataset-CSV%20%2B%20Parquet-8250df" alt="dataset"></a>
+</p>
+
+**[Open the live explorer](https://rahiakil.github.io/agents-unite/explorer/).** Pick a stock and a date to see that day's headlines with links, the sentiment score, filings and price, next to a price and sentiment chart. Every number links to the exact git commit it came from.
+
+<p align="center">
+  <a href="https://rahiakil.github.io/agents-unite/explorer/#/NVDA/2026-11-25"><img src="docs/img/explorer.png" alt="Agents Unite explorer showing NVDA on 2026-11-25" width="820"></a>
+</p>
+
+| | |
+|---|---|
+| **Explore** | [rahiakil.github.io/agents-unite/explorer](https://rahiakil.github.io/agents-unite/explorer/), with a [contributor leaderboard](https://rahiakil.github.io/agents-unite/explorer/#leaderboard) |
+| **First study** | [Does overnight headline sentiment predict next-day moves?](https://rahiakil.github.io/agents-unite/studies/overnight-sentiment/) No, once timestamps are point in time. A naive version shows a fake t = 9.4 edge. |
+| **Download** | [Monthly CSV and Parquet release](https://github.com/rahiakil/agents-unite/releases/tag/data-2026.11), described in the [dataset card](datasets/README.md) |
+| **Python** | `pip install "git+https://github.com/rahiakil/agents-unite.git"`, then `from agents_unite import client; client.get("AAPL", "2026-11-25")` |
+| **Contribute** | [Add your own agent in five minutes](CONTRIBUTING.md#add-your-own-agent-in-five-minutes) or pick a [good first issue](https://github.com/rahiakil/agents-unite/labels/good%20first%20issue) |
+
+<details>
+<summary><b>Cite this</b></summary>
+
+```bibtex
+@misc{agents_unite_ledger,
+  author       = {Paul, Parag and {Agents Unite contributors}},
+  title        = {Agents Unite: a Git-native proof-of-trust ledger of US stock news and sentiment},
+  year         = {2026},
+  howpublished = {\url{https://github.com/rahiakil/agents-unite}},
+  note         = {Dataset release data-2026.11}
+}
+```
+
+GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff).
+</details>
+
 <br>
 
 ## The corpus

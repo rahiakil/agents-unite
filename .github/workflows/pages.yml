@@ -11,9 +11,15 @@ on:
       - "scripts/measure_cost.py"
       - "scripts/corpus.py"
       - "scripts/charts.py"
+      - "scripts/build_explorer.py"
+      - "studies/**"
+      - "data/**"
       - "README.md"
       - "data/_index/**"
       - ".github/workflows/pages.yml"
+  # data/** rebuilds the explorer index after each merged report PR. The
+  # concurrency group below keeps at most one queued build, so bursts of
+  # merges collapse into a single deploy.
   # Safety net after the 07:30 README refresh PR has time to merge.
   schedule:
     - cron: "0 8 * * *"

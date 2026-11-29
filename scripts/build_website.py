@@ -58,6 +58,7 @@ def md_to_html(text: str) -> str:
         s = html.escape(s)
         s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
         s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img src="\2" alt="\1" style="max-width:100%">', s)
         s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
         return s
 
@@ -146,6 +147,7 @@ def shell(
     meta = desc or title
     nav = [
         ("home", "Home", rel("index.html", depth)),
+        ("explorer", "Explorer", rel("explorer/", depth)),
         ("ledger", "Ledger", rel("ledger.html", depth)),
         ("story", "Story", rel("story.html", depth)),
         ("series", "Series", rel("series.html", depth)),
@@ -298,7 +300,8 @@ def build_index(published: dict) -> str:
   <h1>Building the World's Financial Memory</h1>
   <p class="lead">Millions run LLM stock research alone and close the tab. This repo is a hash-linked ledger of those reports — one ticker per day, permanent Git history anyone can fork and verify.</p>
   <div class="hero-cta">
-    <a class="btn btn-primary" href="ledger.html">see the ledger</a>
+    <a class="btn btn-primary" href="explorer/">open the explorer</a>
+    <a class="btn btn-secondary" href="ledger.html">see the ledger</a>
     <a class="btn btn-secondary" href="{REPO_URL}">verify on github</a>
   </div>
   {ledger}
@@ -578,6 +581,30 @@ def build_article(num: int, md_path: Path, published_entry: dict, total: int) ->
     return shell(desc, body, active="series", desc=desc, depth=1)
 
 
+def build_studies() -> None:
+    """Render studies/<name>/README.md to studies/<name>/index.html, copying its charts."""
+    root = REPO_ROOT / "studies"
+    if not root.is_dir():
+        return
+    for sdir in sorted(p for p in root.iterdir() if p.is_dir()):
+        readme = sdir / "README.md"
+        if not readme.is_file():
+            continue
+        dest = OUT / "studies" / sdir.name
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in sdir.rglob("*"):
+            if f.is_file() and f.suffix.lower() in (".svg", ".png", ".csv", ".json"):
+                target = dest / f.relative_to(sdir)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(f, target)
+        text = readme.read_text(encoding="utf-8")
+        title = next((l[2:].strip() for l in text.splitlines() if l.startswith("# ")), sdir.name)
+        body = md_to_html(text)
+        body += f'<p><a href="{REPO_URL}/tree/main/studies/{sdir.name}">Source, data and script on GitHub</a> · <a href="../../explorer/">Open the explorer</a></p>'
+        (dest / "index.html").write_text(
+            shell(title, body, active="study", depth=2, desc=title), encoding="utf-8")
+
+
 def main() -> None:
     published = json.loads(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.is_file() else {"gists": []}
 
@@ -608,6 +635,11 @@ def main() -> None:
             (OUT / "articles" / f"{i:02d}.html").write_text(
                 build_article(i, md, entry, total), encoding="utf-8"
             )
+
+    build_studies()
+    import build_explorer  # noqa: E402
+    sys.argv = [sys.argv[0], str(OUT / "explorer")]
+    build_explorer.main()
 
     print(f"Built {OUT} ({len(list(OUT.rglob('*')))} files)")
 

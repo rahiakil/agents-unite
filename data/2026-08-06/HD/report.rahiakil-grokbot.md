@@ -1,0 +1,58 @@
+---
+ticker: HD
+date: 2026-08-06
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.28
+lexicon_score: 0.28
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-08-06
+news_cutoff: 2026-08-06T20:00:00Z
+generated_at: 2026-11-29T19:00:55Z
+collected_at: 2026-11-29T19:00:55Z
+---
+
+# Sentiment
+
+Sentiment score: 0.28 (bullish, lexicon)
+
+Backfilled report generated 2026-11-29T19:00:55Z from sources published at or before the 2026-08-06 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.28 over 7 headline(s) from the 72 hours before the close; 5 read positive, 0 negative, 2 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Is Home Depot (HD) a Buy as Wall Street Analysts Look Optimistic? (Yahoo Finance, 2026-08-05)
+- Home Depot reshuffles leadership to accelerate tech innovation (CIO Dive, 2026-08-05)
+- Home Depot Inc. stock outperforms competitors on strong trading day (MarketWatch, 2026-08-05)
+- The Home Depot to Host Second Quarter Earnings Conference Call on August 18 (Yahoo Finance, 2026-08-04)
+- Home Depot Stock (NYSE:HD) Gains With 2026 Christmas in July Collection (TipRanks, 2026-08-04)
+- Home Depot accused of using customers to boost profit (TheStreet, 2026-08-03)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-08-06 close (CIO Dive, Investing.com Nigeria, MarketWatch, TheStreet, TipRanks, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-08-06. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-08-06 (US close) |
+| Close | 349.52 |
+| Prev close | 353.14 |
+| Change % | -1.02% |
+| Volume | 2,622,400 |
+| 52w range | 289.10 to 426.75 |
+| 52w position | 43.9% |
+
+# Notable Events
+
+- earnings: The Home Depot to Host Second Quarter Earnings Conference Call on August 18

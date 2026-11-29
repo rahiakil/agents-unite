@@ -1,0 +1,207 @@
+{
+  "ticker": "EIX",
+  "date": "2026-07-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-17",
+  "news_cutoff": "2026-07-17T20:00:00Z",
+  "generated_at": "2026-11-29T20:20:05Z",
+  "collected_at": "2026-11-29T20:20:05Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Edison International\" stock after:2026-07-13 before:2026-07-18",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbndkUWhyaUc4ZGZaLVRWMm50YTc2QmVLdjB2Rkh1Uk9jTHBkWFBPeUZDQ0NJOXNrbVVjYUdMY29reEFWRUMtcFVqSE5CTkEyenVzRU53QjlMTW8zUGFnM1U4bzVfdGNVd3I1eUZ0cG4wLUsxcHpYZGdxaFRpV1NGdFJZTm5pQ0JjZ1RvM2tJU0lMNE5jelE?oc=5",
+      "title": "EIX or OGE: Which Is the Better Value Stock Right Now?",
+      "snippet": "Yahoo Finance, 2026-07-15T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-15T07:00:00+00:00",
+      "published_date": "2026-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.649,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EIX/history",
+      "title": "EIX daily price history (Yahoo Finance)",
+      "snippet": "close 77.63 on 2026-07-17",
+      "published_date": "2026-07-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000827052.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000042/eix-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-28",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000041/eix-20260428.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-28",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000153652826000008/form4-07152026_080753.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2449150,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 9.49,
+      "return_5d_pct": 3.23,
+      "dividend_last": {
+        "ex_date": "2026-07-07",
+        "amount": 0.878
+      },
+      "dividends_ttm": 3.462,
+      "dividend_yield_ttm_pct": 4.46
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000827052.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2026-04-28",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000042/eix-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-28",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000041/eix-20260428.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-18",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 500,
+      "value_bought": 0,
+      "value_sold": 37700,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/827052/000153652826000008/form4-07152026_080753.xml"
+      ],
+      "net_shares": -500,
+      "net_value": -37700,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "point_in_time": "facts filed on or before 2026-07-17",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 4103000000,
+        "latest_quarter_filed": "2026-04-28",
+        "concept": "us-gaap:Revenues",
+        "ttm": 19609000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 531000000,
+        "latest_quarter_filed": "2026-04-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3553000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.38,
+        "latest_quarter_filed": "2026-04-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.23,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 384793941,
+        "as_of": "2026-04-21",
+        "filed": "2026-04-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 771000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 37311000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 29871553640,
+      "pe_ttm": 8.41
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

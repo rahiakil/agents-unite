@@ -1,0 +1,294 @@
+{
+  "ticker": "ABBV",
+  "date": "2026-06-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-26",
+  "news_cutoff": "2026-06-26T20:00:00Z",
+  "generated_at": "2026-11-29T21:41:02Z",
+  "collected_at": "2026-11-29T21:41:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AbbVie\" stock after:2026-06-22 before:2026-06-27",
+  "news_stats": {
+    "raw": 43,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 24,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdS1HUk9YRkNRdmdtU3Mta2dPVk1zSV85ZEl5Y0JoSW53SUNLWmVMQmxNZUUwVGhya2ZaT2dKYTZFbTdGUWpkWmZiOUtLR29Gcm80WEFLQ0FjOVhmV0owb2wwUU95Yzg1RzBDX1lRSVU0cFRHaG82M19VQ3BHVEZfb0JrN2R1RE81cmJZbFBra2lXMEEzWXQwVnZyek9SZ090QUFJ?oc=5",
+      "title": "Will AbbVie's (ABBV) Pediatric Expansions Reveal a Deeper Shift in Its Growth Mix?",
+      "snippet": "Yahoo Finance, 2026-06-25T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUMwOGlfUDFSelNpRUcxd2t0eGpCNThuckloUDQwSVZyZVRONkZmU0FubzJqQ21qUkhsYjdHcTUyWWJhZHVIODRjNjlLRXMwMEVpa1FUZFVOSzBKRmRkRE5ydmJHN3JVdVNrVWM4bkYwYlVGNXVMbEpCYll0RlpscGdVaWs1TFVJMU5WdXNEYnI?oc=5",
+      "title": "Is AbbVie a Buy After Its Purchase of Apogee?",
+      "snippet": "The Motley Fool, 2026-06-25T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGRLc1ZXM2FBLTROUUlMQ0NWMWY1c0U4SlI5YnVKMmdETVJkQXROM3JxaUl4TTRvRlFsUUZMc29QTWY2akZJX0t5ZG5XZW9FQVQ2S3VCa2oyWUUxTlhEdm5VWVlqMnVNdHlIM2h2RzVIZUJMWTNPUXg4Q3EyeUk2Zk1aeFVZNUJ3Uko4QklLZTcxMF9hSTVFZ0hneDRCM29zV2ZJRjhxZ0RIbkF4VnBHdEdRUVMxdEs2N0E?oc=5",
+      "title": "AbbVie vs. Pfizer: Which Pharma Giant Stock Is a Better Buy in 2026?",
+      "snippet": "The Motley Fool, 2026-06-25T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHUwdGhPbG9ETGV5aXJjS0JTR0R4eEZYOFl3cGZhZVZOb2RLaFFwOVhzQTgzRS0wY2stQ3hwRU1oclg0UVZoSFRweU1hYW9lZVpXNWJxSHdyTVMxUkNFY2V3UXV3bmVqY2dab1RzdmlzSFE1Ulk5d0dMWXlhR3BISjNRM0RGdzZPNkV2UW54a3N1ckU3VkU1YnY1LUJEUFdPeVUxcGR6VURxYWpBTHNJRG1FVlB2ZlFZcEZfRzBWWXVrUTRBVkkycjZkNNIB0AFBVV95cUxQeUxDQmZsM2pPWXlmdTBlMmVHdjJ6bTE1c3FNR3FsLVpUNlMtcERLMFpWaV9KZkhISnV2ZHVuQ1pLRGh2R0FpdWd4dTdsR3kyWUd5b0MxdlNWRl9ZREhzTmZwdzFHT3pXc2lqamQ3b2VfX0ZGS1R0WjIxQl9uRWdIYk9uNElacVBxckNwS2pUWmFJcUJBTlVZSFZCMDR0LWZReXJWZnFaaURTZC1IQVpEVnpON1h4U0djZ0prTGh3cEJBTS12R0RjWFZhMmtCZ0JB?oc=5",
+      "title": "AbbVie Stock Leads 3 Cash Flow Picks Trading Below Estimated Value",
+      "snippet": "Simply Wall St, 2026-06-25T07:00:00+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2UwRnpuUmRCYTBsS3BmVDEzbVEyMmRlR0F6OHhPTDluVmQtZXptTDlMUU1fdFRoSHVRelg5eGNXR3MxZTBjdjk0RDk3d2tGMGlwbW1yanA3QjE2MzhmS3RIZHBGaU91UGZRZURnemhpTEM0THhKalE4bU41MEVIbkRacV8tX0hlM1hCbWtuTmpHNFpZT2FYU0FMYkNBUUhNN0J0MTNGS1BBOFpERU1vdWFxQ1hzUGI2dWtwVHRuMVlPaXVJM0d4SGVqT0M3ZEZqclZjQlZwOVhhY015VGZhMFFmZUc1Z9IB6wFBVV95cUxObWMyRHRHTHFHVGtUVXRqblNNNzRKdkQ0eDg2dkZuVVlBd3BmUGM4WkdES1F6bE5pN3VFY3U2YUF4VERuYTZKU20tbXNLZER5Yzl0N2oxN3hrWVd5eFJCV2pxVlZJNElhb2NCVktPa0xZYTNlMFp4c043V05zRTZrNFZEY1o4V1VRUXU4dnN5dnlzMFpxOWxiYU9HenVQcnlxLW9mZ2hBWUJpaEpxLXk3NmEtd3hQeTZYcDBiMnJwOG5SU0VkSlRTak5DeFBsa3FaR25hRzBGLXBubGZBaWVEQUdfM0d0cy1DYS1R?oc=5",
+      "title": "3 Psychedelic Stocks In The Space AbbVie Bet A Billion Dollars On",
+      "snippet": "Simply Wall St, 2026-06-25T07:00:00+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMy1SbTRlRWZMcXlUZklwVE1iaEZxeUVPdjlMYy1RMXhQVnFzWGdDQXJPNFRHX2puSUlYTkc5RXZCcGVTYmthcjVqd0VTdTcyakM3WHNSU1hsU2k4Nk52NUlwOWRsTGFsSW5MNFNISjlTR2l6RFlJazFuaW9nM2pYTGZfQU1rdTl5cnBVUWUxUDQ1d2FseVhoTmpwa0pPOWs3YVE?oc=5",
+      "title": "The Number That Could Test AbbVie Stock",
+      "snippet": "Trefis, 2026-06-24T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-06-24T07:00:00+00:00",
+      "published_date": "2026-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTThub0wyWHVFUFV0Xy1Vck8yOWhxQkdSTlI1M09Jdm1KRzM3ZkFVZ0pQV2MyR0FEemxuZTNfaENJaFpaRmpIdDB6czZHWS1XbTdPSG9BclVxUHFRVDV3SlNoTjRfUnhXNFpxeW5NS181bXNpdXhtQjhtR1lqSVh4bkJIMkFIM0JURFRSTElfZjBrUU1rVmd5aDB3?oc=5",
+      "title": "AbbVie (ABBV) Stock Draws Fresh Price Target Split After Apogee Deal",
+      "snippet": "Yahoo Finance, 2026-06-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-24T07:00:00+00:00",
+      "published_date": "2026-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTU1mVkRTaThhNlVrTVpReVp0aVFqVFB6RWhqYUtpSms4YmZ5QUg2bk96MEJOOVJzZU1ndjdYV1pvMkVxYmRrckdLVVVqd2hkYU11Y1pUbnFRQ1diN0hNZ0lHTjZYRmU1S0NYVHh5Zm1ZSW15ZWpBOFhwa1A0alBzcUJydDkwa0V5YjctUzdLMFBmaFMwMk9iZG1OYkI5RUo2cGtYYVNR?oc=5",
+      "title": "Should You Buy Or Sell AbbVie Stock At $230?",
+      "snippet": "Trefis, 2026-06-23T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-06-23T07:00:00+00:00",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWEs1MWJBVi01dW9kWXJRRlZ4VUpYaGlhb2tRaVIwTGc5Zk1zQ3ZieHVYTU1RczVvMDdCaUs1SXB1V1hzamx0b3JEQi1CaEhSVktzZ2lKaGM1dFJveGIyZ0t0aUg4LTRNSW05UDQyYXRveHFNVS1Hay1rQnRmUi1IeGhBQkVGYWY4akYwZVU4ZVpkT20wU3M5Zjl4VnBKNW9pWkZnVksyTFBLYVpfYkRNU3pCSi1LZVVGUXI1QmthWEw?oc=5",
+      "title": "AbbVie\u2019s $11B Apogee Acquisition Brings an Eczema Drug With an Edge",
+      "snippet": "MedCity News, 2026-06-23T07:00:00+00:00",
+      "publisher": "MedCity News",
+      "published": "2026-06-23T07:00:00+00:00",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQVg4YXR2MWpSVmxwdHVWQlJyRHlRZHFEMTRXRE9DOWRPSmF1MDRJWlZHR1hWOUhUZjNFeFA5VnRWMXlDZVQ3WWt3Um5UbTJKSWZNMTUyc0pCak1sb2syVWZyRDBmZlJLU3Vnc015Z2h6eEtxczFpRU81dGJtemktVy1KWUg5TUpTMGdZNXp4dno4RDlTV1VVR1dNSHIyZkJIMzVnZmQ5c2VXbkNBcGNzSnY3S1ZNZHc?oc=5",
+      "title": "AbbVie Stock Rose 6% After Its $11 Billion Apogee Deal: What a $347 Target Means for Investors",
+      "snippet": "TIKR.com, 2026-06-23T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-06-23T07:00:00+00:00",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABBV/history",
+      "title": "ABBV daily price history (Yahoo Finance)",
+      "snippet": "close 253.35 on 2026-06-26",
+      "published_date": "2026-06-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001551152.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000017/abbv-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-08",
+      "published_date": "2026-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-20",
+      "published_date": "2026-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000013/abbv-20260429.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6277375,
+      "volume_vs_avg_20d": 8.38,
+      "return_20d_pct": 15.88,
+      "return_5d_pct": 17.03,
+      "dividend_last": {
+        "ex_date": "2026-04-15",
+        "amount": 1.73
+      },
+      "dividends_ttm": 6.74,
+      "dividend_yield_ttm_pct": 2.66
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001551152.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2026-05-08",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000017/abbv-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000013/abbv-20260429.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-20",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+      "point_in_time": "facts filed on or before 2026-06-26",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 15002000000,
+        "latest_quarter_filed": "2026-05-08",
+        "concept": "us-gaap:Revenues",
+        "ttm": 62819000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 685000000,
+        "latest_quarter_filed": "2026-05-08",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3595000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.39,
+        "latest_quarter_filed": "2026-05-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.04,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1766792821,
+        "as_of": "2026-04-28",
+        "filed": "2026-05-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9391000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 64532000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-08",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 447616961200,
+      "pe_ttm": 124.19
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

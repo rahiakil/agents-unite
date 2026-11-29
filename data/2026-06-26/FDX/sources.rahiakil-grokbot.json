@@ -1,0 +1,386 @@
+{
+  "ticker": "FDX",
+  "date": "2026-06-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-26",
+  "news_cutoff": "2026-06-26T20:00:00Z",
+  "generated_at": "2026-11-29T21:41:02Z",
+  "collected_at": "2026-11-29T21:41:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx\" stock after:2026-06-22 before:2026-06-27",
+  "news_stats": {
+    "raw": 59,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 8,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUhEblhpOW9wenFPYllrdFliaUN3cmhmTGtwemZEUUk5Q2p6NmlEQTRWQUVZdnBya09PcV9Obm9KLURTTlhiWUlxeDVxLVdfMzNXdHdaMWxHOEJZNXJOUmlfNGtvNDkzbE9yQ1VxQl90UWdFQVAyQWVnTEJxQWcxUkRLdXRUcERZSy1LcWp1ZlRuQ1lQVEVpTGNsNmQ?oc=5",
+      "title": "FedEx\u2019s Earnings Drop May Be Missing the Bigger Freight Story",
+      "snippet": "Yahoo Finance, 2026-06-25T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.572,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHNaTHIxOERMM3pRakVZTTg5bzlpdFI1SVZLZk92eDZLMjFYS2pfaDFtd0ZXdDVMU3RHbEJvR241TTRzQUtDNVlFblRYZ2JRczdpZWkweE5yZjd4b0hCSkkwTFhJbnFlR1Z5YVBCLWs4X0dMT1F2MDcwX2ljZ3pEYmNhQ0JZOFg0TE5SNEFTNmFlM2pQNktmc3g3YWZQcE12SFNkWl9vbUdtTmRYOC03Znl1VXFITHlFR2I0Rk5XS3BtQXEzTTl0bUp1M3ZKamZpODdURGFwQQ?oc=5",
+      "title": "FedEx Freight takes a step forward in its independent journey. Here's why we like the stock",
+      "snippet": "CNBC, 2026-06-25T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUlpVU5uRldNdFVLWWdTbDJPUFhNa0tCQldrWVNDdzhpSXZ1anBQeFZ2TTNIZE5UQ3J4RFY2eXB3NkNmeDFIb1hpdFUyUEZORHF4UDR4LXNPeHUwWTdzbFZZYkFyS2p4RUZDUk5XM1VtallvNDFxNHN6dXM2SEw4RzVLZ2g1a3hHYlZaMjRwbTVpbGZPXzh2TW1WMENqNkhJQ2NGQnF0OA?oc=5",
+      "title": "FedEx Freight posts first earnings report since FedEx spinoff",
+      "snippet": "CNBC, 2026-06-25T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbV9JSGRBazVuc3pEdE93UzRDZmVHM0c4ZExkeWpiYXBBNlBZSXUxQ3V5bkFYWHBuYXZDMnBNVjZHYl9od0ZWamxENGRQM2ppUkdGYnRfeG5lMXhHOGl3MGFYamhNT3lfV1czQ2hvWnZMazVIZWNKamJSeHZDNUhkYWhILVQzcWRWUUxWOW53RkM1dzhtWjljNzl2eUg2MDg?oc=5",
+      "title": "FedEx Freight forecasts up to 6% revenue growth for rest of 2026",
+      "snippet": "Reuters, 2026-06-25T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUFDNktSeXpWdFY0TnNRTlo2M3lXQjMtNG54U1VYM01BejdlU2xSVGpsNXZWRHpIZ2RxQVdtMDR2WlZPTWE4TTF1UnlXYkluSmdlYUhfWklZcmVocmFxZWNHY0kxcm9Fc3phR2dacjZ4R1lnamYwLVpfMXlUdEZtVzU0eGZDYzFldjJHUXJRTQ?oc=5",
+      "title": "FedEx Freight forecasts growth as standalone company",
+      "snippet": "FreightWaves, 2026-06-25T07:00:00+00:00",
+      "publisher": "FreightWaves",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPclBJMzgxb0k4SmRkbmJMQnFZaTRXR3JDMlE4MnJFV0lFRzNoMk9IQXJBOXBkQm1BME5LU1pibWwwZGFWbnF5NEFNbEZwZEl4UGpxQXdlaGpaV1BCUE9IODRNcTNxUVNfMVNsY044Q2hfYkJ4dzNkVnUxWTJoZGxaV0ZQVjFaUzRvMG8wVks0dUQ1YWpiUHV3ek1MSDRmcHFmTmhaTkdWNXdyZjA5YjlxS3NB?oc=5",
+      "title": "FedEx Freight Targets Gains in Data Centers, Health After Spin Off",
+      "snippet": "Bloomberg.com, 2026-06-25T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUURKWTVCaFJwZUxSZDZuWlg0b3pObHpucE9tcjBlMjJNY09KTmRaMFVCdVA3dDdHUllqVmowS0F3T1FDVFh5NFBTWmU3M1U1N1V6V2dmLVlJaXVnWEFHbEJiVzRYLWV3Wl9KU213cExqdkxuOGxzaGR3X09KMnRrYjBFMUtqQlFfNGNUd2hPVEZCYjlXTUswUjc5eGZNTWhVRVNF?oc=5",
+      "title": "FedEx Freight Reports Fourth Quarter and Full Fiscal Year 2026 Financial Results",
+      "snippet": "Yahoo Finance, 2026-06-25T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwZ0ZNRFR6dTNHZFhKb3ZVYXdSN2hNZTlMcXgxOVhYYUFQeEhSaUt6c3p5ZksyUUQ0dUU5d3Nyb0JwZDB3dnRvVHJfWnlJcjN0ZXVhcHVETXVlbjN2M2dmSG04RWdoVS04aHhFcnlLUQ?oc=5",
+      "title": "FedEx Freight Reports First Earnings as Stand-Alone Company",
+      "snippet": "Transport Topics, 2026-06-25T07:00:00+00:00",
+      "publisher": "Transport Topics",
+      "published": "2026-06-25T07:00:00+00:00",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0JiSGpJTmtLUzJmdXJ4cmJfcjJTLXgzOV9vVE0wNUlNVUx6Z1R4dzdVSEtWYmM4bWlSWGNLdGl5RDlxUkFvVGl3R0MyaFM0LWdsTTY0WkQ1c01TeUJxWDJjZENhYUVTem5QR0ltUmJ1cUVxbEZwWF9rU09UbE1hampuOTNnUU5NWHJDemRvdEppNC1GUHpuR1RkakpUdDQzd1V1M3FzRkRJQ0xNUVR3dmxIT2JTdjZUb1NhZ3JwZWs?oc=5",
+      "title": "Why Is FedEx Stock Falling Wednesday? - FedEx (NYSE:FDX)",
+      "snippet": "Benzinga, 2026-06-24T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-06-24T07:00:00+00:00",
+      "published_date": "2026-06-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jcmhSRFpsTEU5WTZPMU5wU1RzMkxhOGxUUGpfSDJNTHN5Qms0Rk1vU0hYM3I0cWlHeHZ3MDVmY3ItM21qQ3NrZ1VEbXMyOGJmUjVTdW5TcHNHOTZtb0dRdWNaLTFNTUU3ckV3aG1oMVVCbHM2VGhV?oc=5",
+      "title": "Why FedEx Stock Is Falling Sharply After Earnings Beat Expectations",
+      "snippet": "Barron's, 2026-06-24T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-06-24T07:00:00+00:00",
+      "published_date": "2026-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926077558/tm2618879d1_8k.htm",
+      "title": "SEC 8-K filed 2026-06-25",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000050/fdx-20260623.htm",
+      "title": "SEC 8-K filed 2026-06-23",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 318.53 on 2026-06-26",
+      "published_date": "2026-06-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048911.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000011/fdx-20260228.htm",
+      "title": "SEC 10-Q filed 2026-03-19",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm",
+      "title": "SEC 10-K filed 2025-07-21",
+      "published_date": "2025-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000050/fdx-20260623.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-06-23",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000072/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000070/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000068/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000066/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000064/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000062/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000060/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000058/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2391682,
+      "volume_vs_avg_20d": 1.43,
+      "return_20d_pct": -3.91,
+      "return_5d_pct": -2.35,
+      "dividend_last": {
+        "ex_date": "2026-06-22",
+        "amount": 1.22
+      },
+      "dividends_ttm": 4.7252,
+      "dividend_yield_ttm_pct": 1.48,
+      "split_last": {
+        "date": "2026-06-01",
+        "ratio": "1241:1000"
+      }
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048911.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 23,
+      "earnings_8k": {
+        "filing_date": "2026-06-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000050/fdx-20260623.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-03-19",
+        "report_date": "2026-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000011/fdx-20260228.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-07-21",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/fdx-20250531.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000072/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000070/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000068/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000066/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000064/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000062/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000060/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000058/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "point_in_time": "facts filed on or before 2026-06-26",
+      "revenue": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 24000000000,
+        "latest_quarter_filed": "2026-03-19",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 91933000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 1054000000,
+        "latest_quarter_filed": "2026-03-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4477000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 4.46,
+        "latest_quarter_filed": "2026-03-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 18.88,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "shares_outstanding": {
+        "value": 238606756,
+        "as_of": "2026-03-17",
+        "filed": "2026-03-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8008000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-03-19",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 22831000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-03-19",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 76003409989,
+      "pe_ttm": 16.87
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "tier": "sp500"
+    }
+  }
+}

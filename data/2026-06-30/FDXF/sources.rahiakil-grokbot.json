@@ -1,0 +1,107 @@
+{
+  "ticker": "FDXF",
+  "date": "2026-06-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-30",
+  "news_cutoff": "2026-06-30T20:00:00Z",
+  "generated_at": "2026-11-29T21:29:39Z",
+  "collected_at": "2026-11-29T21:29:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx Freight\" stock after:2026-06-26 before:2026-07-01",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUlfSHBDZFJmLTBPbVh6VVBGOGkxMFZmM3Fsdk9iZG50OWRlYWJaR1dLR1RvTmtUQnF5QW9wSHJmeFdLdmpPU3JFbEVGOVpobGZCQ2pYQUNpVFR1MUpyalg1QlhySU8tNmlVR05aanZzekE1V2RzYzJ5ejNmM3ZabTNacjE0MW1FWW5rYjdtMlpSMjlnSkYwbzJQQQ?oc=5",
+      "title": "FedEx Freight CEO Sees Freight Demand Stabilizing",
+      "snippet": "Yahoo Finance, 2026-06-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-29T07:00:00+00:00",
+      "published_date": "2026-06-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDXF/history",
+      "title": "FDXF daily price history (Yahoo Finance)",
+      "snippet": "close 151.0 on 2026-06-30",
+      "published_date": "2026-06-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082247.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002082247.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026045515/fdxf-20260625.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-06-25",
+      "published_date": "2026-06-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2869205,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 0.98,
+      "return_5d_pct": -9.29
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002082247.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 12,
+      "earnings_8k": {
+        "filing_date": "2026-06-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026045515/fdxf-20260625.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002082247.json",
+      "point_in_time": "facts filed on or before 2026-06-30"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Cargo Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

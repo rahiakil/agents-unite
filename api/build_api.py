@@ -21,6 +21,7 @@ the numbers against the raw ledger.
 from __future__ import annotations
 
 import csv
+import html
 import json
 import re
 import shutil
@@ -37,7 +38,7 @@ PRIMARY = "rahiakil-grokbot"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NUM_RE = re.compile(r"[-+]?\d[\d,]*\.?\d*")
 COLS = ["date", "score", "headlines", "close", "chg", "volume", "vol_ratio", "pos52", "mcap", "pe", "rev_ttm",
-        "ni_ttm", "eps_ttm", "form4_30d", "insider_net", "filings", "flags", "user"]
+        "ni_ttm", "eps_ttm", "form4_30d", "insider_net", "filings", "flags", "user", "commit", "verify_url"]
 DOC = {
     "date": "US session date (YYYY-MM-DD)",
     "score": "sentiment score in [-1, 1] (lexicon for the nightly collector)",
@@ -53,7 +54,26 @@ DOC = {
     "filings": "SEC forms filed in the report window (8-K, 10-Q, 10-K)",
     "flags": "b = backfilled after the fact, p = preliminary (no dated news)",
     "user": "contributor whose report the row comes from",
+    "commit": "newest commit that touched this report file (git show COMMIT:data/DATE/TICKER/report.USER.md)",
+    "verify_url": "the report file on GitHub at that commit",
 }
+
+
+def file_commits() -> dict:
+    """Map each data/ path to the newest commit that touched it (one git log pass)."""
+    try:
+        out = subprocess.run(["git", "log", "--format=C %H", "--name-only", "--", "data/"], cwd=ROOT,
+                             capture_output=True, text=True, check=True).stdout
+    except Exception:
+        return {}
+    seen: dict = {}
+    sha = ""
+    for line in out.splitlines():
+        if line.startswith("C "):
+            sha = line[2:].strip()
+        elif line and line not in seen:
+            seen[line] = sha
+    return seen
 
 
 def git(*args: str) -> str:
@@ -179,6 +199,7 @@ def main() -> int:
     for sub in ("ticker", "date", "screens"):
         (out / sub).mkdir(parents=True)
     head = git("rev-parse", "HEAD") or "main"
+    commits = file_commits()
     uni = load_universe()
     by_t: dict = defaultdict(dict)        # ticker -> date -> primary row
     personas: dict = defaultdict(list)    # ticker -> [date, user, score]
@@ -194,6 +215,9 @@ def main() -> int:
                 except OSError:
                     continue
                 row[0] = ddir.name
+                rel = f"data/{ddir.name}/{tdir.name}/report.{user}.md"
+                sha = commits.get(rel, head)
+                row += [sha, f"https://github.com/{REPO}/blob/{sha}/{rel}"]
                 rows[user] = row
                 total += 1
                 t = tdir.name
@@ -204,11 +228,12 @@ def main() -> int:
             if not rows:
                 continue
             prim = rows.get(PRIMARY) or rows[sorted(rows)[0]]
+            uidx = COLS.index("user")
             by_t[tdir.name][ddir.name] = prim
             by_d[ddir.name][tdir.name] = prim
             for u, rw in rows.items():
-                if u != prim[-1]:
-                    personas[tdir.name].append([ddir.name, u, rw[1]])
+                if u != prim[uidx]:
+                    personas[tdir.name].append([ddir.name, u, rw[1], rw[-2], rw[-1]])
 
     link = f"https://github.com/{REPO}/blob/{head}/data/{{date}}/{{ticker}}/report.{{user}}.md"
     raw = f"https://raw.githubusercontent.com/{REPO}/{head}/data/{{date}}/{{ticker}}/sources.{{user}}.json"
@@ -228,7 +253,7 @@ def main() -> int:
             "sub_industry": info.get("sub_industry", ""), "sic_industry": info.get("sic_industry", ""),
             "tier": info.get("tier", ""), "cik": info.get("cik", ""), "head": head,
             "report_url": link, "sources_url": raw, "cols": COLS,
-            "rows": [rows[d] for d in ds], "personas": {"cols": ["date", "user", "score"], "rows": personas.get(t, [])},
+            "rows": [rows[d] for d in ds], "personas": {"cols": ["date", "user", "score", "commit", "verify_url"], "rows": personas.get(t, [])},
         }, separators=(",", ":")), encoding="utf-8")
         tickers.append([t, info.get("name", ""), info.get("sector", ""), info.get("tier", ""), len(ds), ds[0], ds[-1]])
 
@@ -257,14 +282,14 @@ def main() -> int:
             c = [(t, rw) for t, rw in m.items() if key(rw) is not None and cond(rw)]
             c.sort(key=lambda x: key(x[1]), reverse=rev)
             return [{"ticker": t, "value": key(rw), "score": rw[1], "chg": rw[4], "close": rw[3],
-                     "headlines": rw[2]} for t, rw in c[:n]]
+                     "headlines": rw[2], "verify_url": rw[-1]} for t, rw in c[:n]]
 
         unusual = []
         for t, rw in m.items():
             a = hl_avg.get((t, d))
             if a is not None and rw[2] and rw[2] >= 5 and rw[2] >= 3 * max(a, 0.5):
                 unusual.append({"ticker": t, "value": round(rw[2] / max(a, 0.5), 2), "headlines": rw[2],
-                                "avg_20": round(a, 2), "score": rw[1], "chg": rw[4]})
+                                "avg_20": round(a, 2), "score": rw[1], "chg": rw[4], "verify_url": rw[-1]})
         unusual.sort(key=lambda x: -x["value"])
         scr = {"date": d, "head": head, "tickers": len(m),
                "top_gainers": top(lambda rw: rw[4]), "top_losers": top(lambda rw: rw[4], rev=False),
@@ -301,6 +326,22 @@ def main() -> int:
                 "screens": f"{base}/screens/{{YYYY-MM-DD}}.json", "screens_latest": f"{base}/screens/latest.json"},
             "verify": "report_url and sources_url in each file are templates pinned to the head commit"}
     (out / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    (out / "index.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
+    ex = latest["date"] if latest else (dates[-1] if dates else "")
+    links = "".join(f'<li><a href="{html.escape(u.replace(base + "/", ""))}">{html.escape(u.replace(base, ""))}</a></li>'
+                    for u in [f"{base}/meta.json", f"{base}/tickers.json", f"{base}/dates.json", f"{base}/ticker/AAPL.json",
+                              f"{base}/date/{ex}.json", f"{base}/screens/latest.json"])
+    (out / "index.html").write_text(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Agents Unite API v1</title>
+<style>body{{font:15px/1.5 system-ui,sans-serif;max-width:820px;margin:24px auto;padding:0 16px}}a{{color:#0b5cad}}code{{background:#f3f4f6;padding:1px 4px}}</style></head><body>
+<p><a href="../../">Agents Unite</a> · <a href="../../explorer/">Explorer</a> · <a href="../../ask/">Ask</a></p>
+<h1>Static JSON API v1</h1>
+<p>{total:,} reports, {len(by_t):,} tickers, {len(dates)} sessions ({html.escape(str(meta['first_session']))} to {html.escape(str(meta['last_session']))}).
+Built from ledger commit <a href="https://github.com/{REPO}/tree/{head}"><code>{head[:10]}</code></a> at {meta['generated_at']}. No key, no model.
+Every row has <code>commit</code> and <code>verify_url</code>.</p>
+<ul>{links}</ul>
+<p>Templates: <code>/ticker/{{TICKER}}.json</code>, <code>/date/{{YYYY-MM-DD}}.json</code>, <code>/screens/{{YYYY-MM-DD}}.json</code>.
+Docs: <a href="https://github.com/{REPO}/blob/main/API.md">API.md</a>.</p></body></html>""", encoding="utf-8")
     print(f"api: {total} reports, {len(by_t)} tickers, {len(dates)} sessions -> {out}")
     return 0
 

@@ -5,6 +5,8 @@
     client.history("AAPL")                    # one dict per report, every day
     client.tickers()                          # covered tickers
     client.download_dataset("./au-data")      # newest monthly CSV + Parquet release
+    client.series("AAPL")                     # static API: sentiment, price, fundamentals, verify_url per session
+    client.screens()                          # static API: movers, most bullish, unusual news, ...
 
 Data comes from the explorer index on GitHub Pages and from raw files at the
 exact commit, so every value can be checked with `git show <commit>:<path>`.
@@ -22,6 +24,7 @@ from typing import Any, Callable
 REPO = "rahiakil/agents-unite"
 INDEX_URL = os.environ.get("AGENTS_UNITE_INDEX", "https://rahiakil.github.io/agents-unite/explorer/data")
 RAW_URL = f"https://raw.githubusercontent.com/{REPO}"
+STATIC_API = os.environ.get("AGENTS_UNITE_API", "https://rahiakil.github.io/agents-unite/api/v1")
 API_URL = f"https://api.github.com/repos/{REPO}"
 USER_AGENT = "agents-unite-client"
 
@@ -101,6 +104,31 @@ def day(date: str, *, as_frame: bool = False):
     """One row per ticker for a date: ticker, score, chg, close, user."""
     j = _json(f"{INDEX_URL}/d/{date}.json")
     return _frame([dict(zip(j["cols"], r)) for r in j["rows"]], as_frame)
+
+
+def api_meta() -> dict:
+    """Static API metadata: counts, head commit, column docs, endpoints."""
+    return _json(f"{STATIC_API}/meta.json")
+
+
+def series(ticker: str, *, as_frame: bool = False):
+    """One row per session from the static API: score, headlines, close, chg, volume, vol_ratio, pos52,
+    mcap, pe, rev_ttm, ni_ttm, eps_ttm, form4_30d, insider_net, filings, flags, user, commit, verify_url."""
+    t = ticker.upper().strip()
+    j = _json(f"{STATIC_API}/ticker/{urllib.parse.quote(t)}.json")
+    rows = []
+    for r in j["rows"]:
+        d = dict(zip(j["cols"], r))
+        d["ticker"] = t
+        if not d.get("verify_url") and d.get("commit"):
+            d["verify_url"] = f"https://github.com/{REPO}/blob/{d['commit']}/data/{d['date']}/{t}/report.{d['user']}.md"
+        rows.append(d)
+    return _frame(rows, as_frame)
+
+
+def screens(date: str = "latest") -> dict:
+    """Daily screens from the static API (top_gainers, most_bullish, unusual_news_volume, ...)."""
+    return _json(f"{STATIC_API}/screens/{date}.json")
 
 
 def releases() -> list[dict]:

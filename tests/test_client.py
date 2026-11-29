@@ -17,7 +17,17 @@ RELEASES = [{"tag_name": "v0.1.5", "assets": []},
                 {"name": "reports.csv.gz", "browser_download_url": "https://dl/reports.csv.gz"}]}]
 
 
+API_T = {"ticker": "AAPL", "cols": ["date", "score", "close", "user", "commit", "verify_url"],
+         "rows": [["2026-11-25", 0.3, 355.58, "rahiakil-grokbot", "c" * 40,
+                   "https://github.com/rahiakil/agents-unite/blob/" + "c" * 40 + "/data/2026-11-25/AAPL/report.rahiakil-grokbot.md"]]}
+SCREENS = {"date": "2026-11-25", "top_gainers": [{"ticker": "AAPL", "value": 0.43}]}
+
+
 def fake_fetch(url: str) -> bytes:
+    if url.endswith("/api/v1/ticker/AAPL.json"):
+        return json.dumps(API_T).encode()
+    if url.endswith("/api/v1/screens/latest.json"):
+        return json.dumps(SCREENS).encode()
     if url.endswith("/t/AAPL.json"):
         return json.dumps(SHARD).encode()
     if "raw.githubusercontent.com" in url and url.endswith(".json"):
@@ -48,6 +58,14 @@ class ClientTest(unittest.TestCase):
         self.assertEqual(rows[0]["sources"][0]["title"], "Apple headline")
         self.assertIn("ticker: AAPL", rows[0]["body"])
         self.assertIn("/blob/" + "b" * 40 + "/", rows[0]["verify_url"])
+
+    def test_series_from_static_api_has_verify_url(self):
+        rows = client.series("aapl")
+        self.assertEqual(rows[0]["close"], 355.58)
+        self.assertIn("/blob/" + "c" * 40 + "/data/2026-11-25/AAPL/", rows[0]["verify_url"])
+
+    def test_screens(self):
+        self.assertEqual(client.screens()["top_gainers"][0]["ticker"], "AAPL")
 
     def test_download_dataset_picks_data_tag(self):
         import tempfile

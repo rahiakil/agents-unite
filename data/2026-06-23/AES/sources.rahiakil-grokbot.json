@@ -1,0 +1,168 @@
+{
+  "ticker": "AES",
+  "date": "2026-06-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-23",
+  "news_cutoff": "2026-06-23T20:00:00Z",
+  "generated_at": "2026-11-29T21:57:15Z",
+  "collected_at": "2026-11-29T21:57:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"AES\" stock after:2026-06-19 before:2026-06-24",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AES/history",
+      "title": "AES daily price history (Yahoo Finance)",
+      "snippet": "close 14.7 on 2026-06-23",
+      "published_date": "2026-06-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000874761.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4991 Cogeneration Services & Small Power Producers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000120/aes-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-05",
+      "published_date": "2026-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
+      "title": "SEC 10-K filed 2026-03-02",
+      "published_date": "2026-03-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476125000086/aes-20251104.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8038165,
+      "volume_vs_avg_20d": 1.08,
+      "return_20d_pct": 0.14,
+      "return_5d_pct": 0.14,
+      "dividend_last": {
+        "ex_date": "2026-05-01",
+        "amount": 0.176
+      },
+      "dividends_ttm": 0.704,
+      "dividend_yield_ttm_pct": 4.79
+    },
+    "company": {
+      "sic": "4991",
+      "industry": "Cogeneration Services & Small Power Producers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000874761.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-05-05",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000120/aes-20260331.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-02",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-04",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476125000086/aes-20251104.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json",
+      "point_in_time": "facts filed on or before 2026-06-23",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 3180000000,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 12487000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 275000000,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1248000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.87,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 713157713,
+        "as_of": "2026-05-01",
+        "filed": "2026-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2319000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 10483418381,
+      "pe_ttm": 7.86
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Independent Power Producers & Energy Traders",
+      "tier": "sp500"
+    }
+  }
+}

@@ -74,7 +74,7 @@ jobs:
           else
             git worktree add -q --detach ../res
             git -C ../res checkout -q --orphan analysis-results
-            git -C ../res rm -rq --cached . >/dev/null 2>&1 || true
+            git -C ../res read-tree --empty
             find ../res -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
             printf '# Analysis results\n\nOne folder per answered issue, published at https://rahiakil.github.io/agents-unite/results/. Written by .github/workflows/analysis-request.yml.\n' > ../res/README.md
           fi
@@ -82,7 +82,9 @@ jobs:
           mkdir -p ../res/results
           cp -r "out/results/$ISSUE" "../res/results/$ISSUE"
           cd ../res
-          git add -A
+          # The main checkout is sparse (analysis/ only) and worktrees share that
+          # setting, so add with --sparse to stage the results folder.
+          git add --sparse -A results README.md 2>/dev/null || git add --sparse -A results
           git commit -q -m "results: issue #$ISSUE" || true
           for i in 1 2 3 4 5; do
             git push -q origin HEAD:analysis-results && break

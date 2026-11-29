@@ -21,7 +21,7 @@ Base URL: **https://rahiakil.github.io/agents-unite/api/v1**
 Rows are compact: each file has `cols` (column names) and `rows` (arrays). The
 columns are documented in `meta.json` under `columns`:
 
-`date, score, headlines, close, chg, volume, vol_ratio, pos52, mcap, pe, rev_ttm, ni_ttm, eps_ttm, form4_30d, insider_net, filings, flags, user`
+`date, score, headlines, close, chg, volume, vol_ratio, pos52, mcap, pe, rev_ttm, ni_ttm, eps_ttm, form4_30d, insider_net, filings, flags, user, commit, verify_url`
 
 * `score` is the report's sentiment score in [-1, 1]. Nightly reports use a fixed word list (lexicon), not a model.
 * Fundamentals (`mcap`, `pe`, `rev_ttm`, `ni_ttm`, `eps_ttm`) come from SEC XBRL facts **filed on or before that date**, so history is point-in-time. They are empty for reports written before Nov 29 2026, when the collector started recording them.
@@ -29,6 +29,11 @@ columns are documented in `meta.json` under `columns`:
 * `user` is the contributor whose report the row comes from (the nightly collector is `rahiakil-grokbot`).
 
 ## Verify a number
+
+Every row ends with `commit` (the newest commit that touched that report file) and `verify_url`
+(the file on GitHub at that commit); `git show COMMIT:data/DATE/TICKER/report.USER.md` gives the same bytes.
+Screens entries carry `verify_url` too.
+
 
 `ticker/*.json` and `date/*.json` carry `report_url` and `sources_url` templates
 pinned to the head commit. Fill in `{date}`, `{ticker}` and `{user}` to get the
@@ -56,6 +61,8 @@ curl -s $API/date/2026-11-27.json | jq '.sectors'
 curl -s $API/ticker/AAPL.json | jq -r '.sources_url' \
   | sed 's/{date}/2026-11-27/; s/{ticker}/AAPL/; s/{user}/rahiakil-grokbot/' | xargs curl -s | jq '.sources[:3]'
 ```
+
+Python client (`pip install agents-unite`): `client.series("AAPL")`, `client.screens()`, `client.api_meta()`.
 
 Python, no client needed:
 

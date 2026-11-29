@@ -1,0 +1,97 @@
+{
+  "ticker": "XOM",
+  "date": "2026-08-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-08-07",
+  "news_cutoff": "2026-08-07T20:00:00Z",
+  "generated_at": "2026-11-29T18:55:37Z",
+  "collected_at": "2026-11-29T18:55:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2026-08-03 before:2026-08-08",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 10,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTBfNl9ZUndGZE9pNXRscFkycHAzM2lmTGhuMm53bFRBc19QdjV0bFl6UWY4NUlER2RKak1jaW9kUEt5ZThXbU03OW5mNnBfTlRra1NyWEJFbGZXQXJFTWhnQzdoMURRdEloQ1J2MXlIcEd0R0RldzZ2OXY4dEVlN0FmVXVjbFdNcmd4VkNzUzE5QQ?oc=5",
+      "title": "Trump rips Exxon, Chevron for \u2018making too much money\u2019 as US gas prices soar above $4 - but is Big Oil the bad guy?",
+      "snippet": "Yahoo Finance, 2026-08-05T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-08-05T07:00:00+00:00",
+      "published_date": "2026-08-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWWFnZHBHc1hrQU5XU3dETHF3X2JEMFVHeEp3VlRZRWNva1RsbjhBU0xkVGFYbGlMSXJYUC01VDRSRVhDWUJEU0lkQ2l5WENCeFA2UXozVWRBQ2FoZ3VfNVlMTTZzTlRjcXZCN21hemkybWhtSjlyaC1IMHF5aFZhVjVwcE9sazBlOF9mb3FpaENjcTZRQmNCQndxOFV2TEJ3TkJweHVSZHBuYVIza3p1MVZ4VWVGQ0k4R2d6Z2ZUWFU2VlRTRGdFc1RsT19KV0hkYVdMaGUwS0hlU2cwWmQ5R0pfbUp6dHRDTF85ZGZaai1scU9TY1NaRjRxZEdoMTJobWR5blEzbHJzMnlqcG9ZY3d0NNIBmAJBVV95cUxPV3dhYTZtSHNIUkJQZWNOZUN4Tk5jZjBXWmZzY050Vks3TFBlMGtoRGlBWm40Sk9pVzZYM21OSGtJZjNHOUJuaEdMVHc1Zmwzdy0ySEltY1hnNzJ3bEJJX3ZjcVhkdFItbGhIQkd5RTctOG5wLXNpcmVTd1ZoR2lKZmY3YlU1UWducTdpMnI0Zzc0TFpqVnd2QTZXQmRsZHA5eS1fSGtic3E5d3diQzdSZ3FEcHhhcjU1Z0t4aEpxYmNwclhHZ1VqanAyQmFNMDZzRHYxNHg2QXNKMlRuTllUMnB5RGtnWmJjRkd4My02SFVyRG5uQmhCZnI0NzFTbkJZQ2JyLW9nOUdZYl9iMWVOZlQyZzlZNTZI?oc=5",
+      "title": "Trump slams Exxon Mobil, Chevron for 'making too much money'; asks to give it back to consumers",
+      "snippet": "The Times of India, 2026-08-04T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2026-08-04T07:00:00+00:00",
+      "published_date": "2026-08-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFRUVjl5ajd4OVl6VUNwa0tuZXdfeWR0R0tEVmVSbDI5TlRFMG1KNjRTaTdBTm9HOFg1QzNTSUdvMFFQWi1RcjNQRnM4Tk5ZZXhRak1XSXZSdmw1ZlRWUFdxajZfWXBBRjAxOGR4dllQZU0tODBUa2JMTDFmaWNLQXd1cVp2WGw2cFdVMTJVUHJtTE1nbjFSbnJlZVrSAaIBQVVfeXFMTXZ0NTR1MjlwZGtGblRIdi1HaHpyenlhRUszNFJPS2xuN2pyVWNuc2ZCSkpRb3RBd0h4cFRONGlwd0UtMDdqUGZLNzNlSWdnNnZZZ0hGXzVlNmIwUjhLVXlXbnFQakp3WnN0Tll3MjFNX2M3UTl1UV9hd2hLeTR3c0N1aEpMMVh3QUNtTU1sRWNfbXd1WmRhaXhyTkwzNkhRbFp3?oc=5",
+      "title": "Trump says Exxon and Chevron are 'making too much money' on high oil prices amid Iran war",
+      "snippet": "ABC News - Breaking News, Latest News and Videos, 2026-08-04T07:00:00+00:00",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-08-04T07:00:00+00:00",
+      "published_date": "2026-08-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.599,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXNRS0o5WGRmSnp6S1FzLXd1U0JVS09lRmJacmYzSFhtSWpaczhfUHlpU2hHZ1Jnek1xNFJpTVU5N015TFFzNXNWbnQ3U0R3SzBvWkVwS1REUUhibWtUenhSc3R0OUJHc3oxYUl0elhIZk9zWXdESVlRd0pqbXl0UXVjdXV5dld6b2pVYjRuQVQ1UXJOS0FKT1MwVFBVeUdtdFNNRktJQ0FjQnoxQ1A1TlNwaDZVTUkzcEc40gHIAUFVX3lxTE1OQUFURGE4VV9YUWtyNldya3c4R3JHX2VuNTNTVEZlQWRDQWM2N0Q4c1lCaG1hRUVEdk1BSXBqbXV6NF80MTFiLVE1dENYUUV3NGdjV3dQeDNEVHVEOGcxOU1LZ19CbHNQTDBIZmlWbjRTVGpxTWllRVAxUDE2NGlkWVRHMDF4UVhmeWg4ZDBqVDRBZjBqbFNCX1o0STEzUzBnNm84S0NpOTI3QU1VX3lnWFNrVEpSU29EVTR0NDZxWE5fV0dTaWd3?oc=5",
+      "title": "President Trump Pressures Exxon, Chevron to Lower Gas Prices After Record Earnings",
+      "snippet": "Analytics Insight, 2026-08-04T07:00:00+00:00",
+      "publisher": "Analytics Insight",
+      "published": "2026-08-04T07:00:00+00:00",
+      "published_date": "2026-08-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUVzR3lncjhXNW9WbURyV1ZwenozRDg1RnFSOF8zUVh4TGFsZGl1WURSUVluczQybWo2TVNYWml5eThGOENOcGJyWEdXVjNONXRtMzBZTVhKbVNiTnpOb2R1TERMZTllOWYzZmN4NGstaTYwc05YSm5YRHFqRVhsTWNwTC1zUHVjR3piV1VBdGhieGtWYzlGV0MxaUctZExrX3JJT0NKdi10bk0ydElrZWI4UG9QR1FhOXM3c2hzdUYxY3lTVl9qa2EzUTM?oc=5",
+      "title": "Exxon CEO delivers blunt message on what\u2019s coming for gas prices",
+      "snippet": "TheStreet, 2026-08-04T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-08-04T07:00:00+00:00",
+      "published_date": "2026-08-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 153.04 on 2026-08-07",
+      "published_date": "2026-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

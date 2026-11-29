@@ -1,0 +1,109 @@
+{
+  "ticker": "BX",
+  "date": "2026-09-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-01",
+  "news_cutoff": "2026-09-01T20:00:00Z",
+  "generated_at": "2026-11-29T08:21:02Z",
+  "collected_at": "2026-11-29T08:21:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Blackstone\" stock after:2026-08-28 before:2026-09-02",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 4,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSWxuZnJadnR3bU5mZGRuZExxM05QTzB6Q2JoTVVMTmM5dWp4MU42X0FaNmlKU2lWRGdBWTlWeXlZanlCdE1pNVBVTGl2VXVpa01zdkZ0XzZOTmxNRy1MU2RpNHZZUk5wX0paRkd4UXFqQVVzcmFrelN5WUMwR2NXam53TGtYaFo2TzF4NW9kRG9PTjh5akRrSm1qcTFvcFdMNFpGcDBWeThEX0NfdlVEYy02dDZOaUNKeEFPZGpCTjh3NlhiRTNKeVlZamx2ODJhTGYxZE5LeHZWdEtfdlVMSG5GcnrSAeoBQVVfeXFMT2xPa2tsT2FpRVpMaXgxbUlnLUpqYzktQ2wwVnFKVXFkUG1Ob002ZzNUemY5Q2xSeDF3NWkxNWlEd3BUcHlnY1pRMnFsS1Q1U2x6cGtLcmxWb09Ha2RMUW05ZTF0eDhsTjBHRElZSkFaS1NDQldqa3kweHBROHFlRUp5M190S1pUcFN3aUc2WE82c0h4VmlSLVo4VEJJaEh2aVhiYk1aQnZ1Z2luUmdfMWVNU0d1LUN6UHFUSDN2QW9BeVNaWm5ERHVBOUFhTWZCV09uTmxvQXdWWGJkdF9RUDV3SEF5aE9CcEZ3?oc=5",
+      "title": "EPL Block Deal: Blackstone-owned Epsilon Bidco likely to sell 26% stake for \u20b9235/share",
+      "snippet": "CNBC TV18, 2026-08-31T07:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGlMa1NMWnl5LUxyU3JObzNGYUQtZWpMeHR4WWJ5S1Awa05VU0xoSlV3SjBMeTFhTHV0eHQ0bVRLdGFESUJhTUw2WXhtc1NNY1lhUGJIOXhLRnZORUc4VFd5dUNQZUFtVl9ueF9qSzRBRUJfdzBya2lkbWlieGstMUNVaHZMSkhrRW1QcWMzRVN6d3h0TnNkXzFDdzlFRlE5cnpXR1dDRjRudHc?oc=5",
+      "title": "Blackstone\u2019s Safe Harbor Marinas acquires MarineMax for 1.5 billion US Dollars",
+      "snippet": "BeBeez International, 2026-08-31T07:00:00+00:00",
+      "publisher": "BeBeez International",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV0ZKMmgtSjFMN2FLcHZpT2hoWXVxZGtod3pTR0tSQ2lCZzZYOW9XRDVlQ3BVQWFzTlN6aDNUU28zRWJvaUF2NkpLT2R4NzE5R09icy1qd2hXT3FOZ3o1emsxOVVGOVpoLVdKSV9xclFkdUs2clZwLWs5MzI0anBYaVpvQnlNbHhIX1RrU215TUFaV19lT1lFcGNHbVBObnV2dUdTdVpHTzl1NkF3S0R2cGFuWk44V1hvNmVXdWFFNDdrQkM4R0ZBRU12RlBvcHVMZXRpQUN2a1o1ZTZsZjFtQ1pXUmcwY0pwXzVvZ0NMY3VDMTdz0gH6AUFVX3lxTE84VFVEQjVFelVTV2pRWlVUcEFsTTV1Ulp6eDBmb1lNSjZXSGRBTkxHa0NKR29qcEJURTY3bkhrNDZkMHQ1Y3ZNcUV6ZFlacnNaMDBONWhJRlU5Si14TVZ4ZGR4Q0xseWFtZlliTUxueTRiakg5M0R6eTl0ZXZuLW1XVDROMzNUQ3VvOVplZG90VktfeFQ2Rm11WGJNZVZRa01hWnl0ZU5WZWxiYWw0eklub3dwR0ZGaWNRdG5YT2M3bmxNNkdYTnBDUG9YTS15LXRpRldVX1VKbXFRejVGR3hucmNLSDgtTXczczlsazA2UGcwaEUtd1RtaUE?oc=5",
+      "title": "Blackstone\u2019s Knowledge Realty Trust OFS subscribed 1.4 times on Day 1",
+      "snippet": "The Economic Times, 2026-08-31T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTVNZSDhMdGJzZEFrdFF6YkJuZi1RdzAwMXEwa0loY2c3NnZQdUJfLWREQW93Y19RR21CZkdSdnk5cGMya0JCbzJuemFrWUNVTnpLRWxzQk9QTXdsNUN1TTF5RGxBSFhEMnNyRDgzMTVJTVpBQ184NEdROWpfdlo0eUpYQXZIT0ttOFY4LUMyUDlwYjZmZGoxNGhaeDIzQXQ2VGF3X05uUFFsMG9sdU1ndXd3VzkyYTJDblJCWTFzX01WOUJiVDYtazhuSWdLVzlmaDJjd1c0TWdnMU1RUTJGUTJ5LVFEZ19yYWlQMFJ2MNIB9AFBVV95cUxQRWN3M0VObzJlQ3ZET3RsYWhFR3c4LUFaRkE4cnd5TmQ0dUdIR1F4ZlRDQm8teTlvZ0xPNlVvZlNfRUtpdGFOZlNZcHBxZUpoM29teVI0c3ZhYkVmQ3dNeTFpVXcwYXBybnE3OVAwZGZBcnoxWEh4R3RqOHF2czF5YmJ2R0JsM3ZMYVR2QTR0Wm5DRmFlSDNqQkV1Q1VuYTlGMXZnTE9Kc2Njci1pckVHNjhVb1Y2OWxGTXI5MjRPWG5kMHVUalhvajVCN1B3cjJPWFJmRzRPd1pzWm50QWZkelZpaGY5aFNUVEpWRG94RDRKc1lo?oc=5",
+      "title": "Blackstone-backed Epsilon Bidco may sell 26% stake in EPL in Rs 1,985-crore block deal",
+      "snippet": "The Economic Times, 2026-08-31T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUo4LTY4V0Q5TkM3QW1Wdjd4Skswa3ZUWW9xWllTdHdfdVVyelZsb3JRc3p4aDdNZ1NWeXJZUzlGc3YxQW8zMXJTTEJGYUxrLWMyRXY4QnNKNWhDQktvcDljSEhxUlhXMG5tTzNldjd2UmNNM19Pb09uaWUtc1g3QjFpQ0RmSDZyTWswOFhVeWotTnNMMEhPWEI4aGthcFRTbzJn?oc=5",
+      "title": "Blackstone (BX), What Is Behind The Fresh Attention Today?",
+      "snippet": "Yahoo Finance, 2026-08-31T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd25KenM1c1UxbE1pMlczN2taejBiQ0NQMFg5UV9kb25lTk5DZzNaWTJtYWdPekhnRUtCbEQ5R1FuSm5mejVJd1dzVzJCZzBNUUFEZU5rdTN3LVJGUHJoWHRFQmhuWW1nblZ6VE01alNuT2NqSHEzV2tWUDZRenlaWmtBaDRoSllnNksxclhDME5mc3RTdnRHcWR3?oc=5",
+      "title": "Blackstone (BX) Stock May Be Above Fair Value Despite Strong Earnings",
+      "snippet": "Yahoo Finance, 2026-08-31T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-08-31T07:00:00+00:00",
+      "published_date": "2026-08-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.38,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BX/history",
+      "title": "BX daily price history (Yahoo Finance)",
+      "snippet": "close 136.66 on 2026-09-01",
+      "published_date": "2026-09-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

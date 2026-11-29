@@ -1,0 +1,192 @@
+{
+  "ticker": "NEE",
+  "date": "2026-06-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-10",
+  "news_cutoff": "2026-06-10T20:00:00Z",
+  "generated_at": "2026-11-29T22:44:22Z",
+  "collected_at": "2026-11-29T22:44:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"NextEra\" stock after:2026-06-06 before:2026-06-11",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdHlJOTNQMGRxNVR2YUlTSzZGSHp4NXlqcFdvVHZ6VTBlOGxRM0E2UXkyRkM2T1ZaNWpFNlZQR0dhcmJNTVVfbnc0RzEzWFM0M2ZVUUxiU09qV2VzNDFGVmwwdWQ3b3lZRmZwQkhRTU51WlhHbzlBMUlmSFAxckNIRlp2VHdkbWdoQmlYVlNwQ0txSnotT0U5OU1jMA?oc=5",
+      "title": "NextEra Energy (NEE) Stock Sinks As Market Gains: What You Should Know",
+      "snippet": "Yahoo Finance, 2026-06-08T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-08T07:00:00+00:00",
+      "published_date": "2026-06-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NEE/history",
+      "title": "NEE daily price history (Yahoo Finance)",
+      "snippet": "close 85.12 on 2026-06-10",
+      "published_date": "2026-06-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000753308.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000031/nee-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-23",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000028/nee-20260423.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-23",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13853825,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": -10.01,
+      "return_5d_pct": 0.64,
+      "dividend_last": {
+        "ex_date": "2026-06-05",
+        "amount": 0.623
+      },
+      "dividends_ttm": 2.38,
+      "dividend_yield_ttm_pct": 2.8
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "FL",
+      "source_url": "https://data.sec.gov/submissions/CIK0000753308.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2026-04-23",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000031/nee-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000028/nee-20260423.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+      "point_in_time": "facts filed on or before 2026-06-10",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 6100000000,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 25900000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1688000000,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 6556000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.05,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.95,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2085000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-23",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2475000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 93948000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 177475200000,
+      "pe_ttm": 21.55
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

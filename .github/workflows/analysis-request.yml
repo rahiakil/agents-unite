@@ -1,0 +1,119 @@
+name: Analysis request
+
+# Answers 'Analysis request' issues with a deterministic analysis of the ledger
+# (analysis/run_analysis.py, no language model). The issue text is only parsed
+# by analysis/request.py against fixed fields; it is never executed or put on
+# a command line. Results go three places: a comment on the issue, a page at
+# https://rahiakil.github.io/agents-unite/results/<issue>/ (committed to the
+# analysis-results branch and published by pages.yml), and a workflow artifact.
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number to (re)answer
+        required: true
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: analysis-${{ github.event.issue.number || inputs.issue }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.pull_request == null &&
+       (contains(github.event.issue.labels.*.name, 'analysis-request') ||
+        startsWith(github.event.issue.title, 'Analysis:')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            analysis
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -q matplotlib==3.9.2 pandas==2.2.3 pyarrow==17.0.0
+
+      - name: Read the issue
+        run: |
+          set -euo pipefail
+          case "$ISSUE" in (*[!0-9]*|'') echo "bad issue number"; exit 1;; esac
+          gh issue view "$ISSUE" -R "$REPO" --json number,title,body,state > issue.json
+
+      - name: Run the analysis
+        run: python3 analysis/run_analysis.py --issue issue.json --out "out/results/$ISSUE"
+
+      - name: Publish to the analysis-results branch
+        id: pub
+        if: hashFiles(format('out/results/{0}/index.html', env.ISSUE)) != ''
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin analysis-results >/dev/null; then
+            git fetch -q --depth 1 origin analysis-results
+            git worktree add -q ../res FETCH_HEAD
+            git -C ../res checkout -q -B analysis-results
+          else
+            git worktree add -q --detach ../res
+            git -C ../res checkout -q --orphan analysis-results
+            git -C ../res rm -rq --cached . >/dev/null 2>&1 || true
+            find ../res -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+            printf '# Analysis results\n\nOne folder per answered issue, published at https://rahiakil.github.io/agents-unite/results/. Written by .github/workflows/analysis-request.yml.\n' > ../res/README.md
+          fi
+          rm -rf "../res/results/$ISSUE"
+          mkdir -p ../res/results
+          cp -r "out/results/$ISSUE" "../res/results/$ISSUE"
+          cd ../res
+          git add -A
+          git commit -q -m "results: issue #$ISSUE" || true
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:analysis-results && break
+            git fetch -q --depth 1 origin analysis-results && git rebase -q FETCH_HEAD || true
+            sleep $((i * 3))
+          done
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Comment and label
+        run: |
+          set -euo pipefail
+          SHA="${{ steps.pub.outputs.sha }}"
+          BASE="https://raw.githubusercontent.com/$REPO/$SHA/results/$ISSUE"
+          sed "s#{{ASSET_BASE}}#$BASE#g" "out/results/$ISSUE/summary.md" > comment.md
+          gh issue comment "$ISSUE" -R "$REPO" --body-file comment.md
+          gh label create analysis-request -R "$REPO" --color 1d76db --description "Answered by the analysis bot" 2>/dev/null || true
+          gh label create analysis-done -R "$REPO" --color 0e8a16 --description "The analysis bot answered" 2>/dev/null || true
+          gh label create analysis-needs-fix -R "$REPO" --color d93f0b --description "The analysis bot could not parse the request" 2>/dev/null || true
+          if python3 -c "import json,sys; sys.exit(0 if json.load(open('out/results/$ISSUE/status.json'))['ok'] else 1)"; then
+            gh issue edit "$ISSUE" -R "$REPO" --add-label analysis-request --add-label analysis-done --remove-label analysis-needs-fix || true
+          else
+            gh issue edit "$ISSUE" -R "$REPO" --add-label analysis-request --add-label analysis-needs-fix --remove-label analysis-done || true
+          fi
+
+      - name: Rebuild Pages so the results page goes live
+        if: steps.pub.outputs.sha != ''
+        run: gh workflow run pages.yml -R "$REPO" --ref main || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: analysis-${{ env.ISSUE }}
+          path: out/results/
+          if-no-files-found: ignore

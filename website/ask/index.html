@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the ledger · Agents Unite</title>
+<meta name="description" content="Ask a question about US stocks. A GitHub Action answers with tables, charts and data from the Agents Unite ledger. No AI, no account needed beyond GitHub.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="ask.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">Agents Unite</a>
+  <nav>
+    <a href="../explorer/">Explorer</a>
+    <a href="../results/">Results</a>
+    <a href="https://github.com/rahiakil/agents-unite/blob/main/API.md">API</a>
+    <a href="https://github.com/rahiakil/agents-unite">GitHub</a>
+  </nav>
+</header>
+<main>
+  <h1>Ask the ledger</h1>
+  <p class="lead">Type a question or fill the fields. The button opens a prefilled GitHub issue. A GitHub Action reads the
+  ledger's public data, runs a fixed Python analysis (no AI, zero tokens) and answers on the issue in a minute or two, with
+  a shareable results page and CSV / Parquet downloads.</p>
+
+  <section class="card">
+    <label for="q">Your question <span class="hint">optional; keywords fill the fields below</span></label>
+    <textarea id="q" rows="2" placeholder="AAPL vs MSFT sentiment and returns, last 60 sessions"></textarea>
+    <div class="examples">Try:
+      <button type="button" data-q="AAPL vs MSFT sentiment and returns, last 60 sessions">AAPL vs MSFT</button>
+      <button type="button" data-q="Does sentiment predict next-day returns for NVDA, AMD, AVGO? last 120 sessions">Does sentiment predict?</button>
+      <button type="button" data-q="Event study around earnings filings for JPM, BAC, WFC, C, last 120 sessions">Earnings event study</button>
+      <button type="button" data-q="Sector comparison, last 40 sessions">Sectors</button>
+      <button type="button" data-q="What was known about TSLA on 2026-10-15?">Backtrace TSLA</button>
+    </div>
+  </section>
+
+  <section class="card grid">
+    <div class="full">
+      <label for="tickers">Tickers <span class="hint">up to 10, comma separated</span></label>
+      <input id="tickers" list="tickerlist" placeholder="AAPL, MSFT" autocomplete="off">
+      <datalist id="tickerlist"></datalist>
+      <div id="tickerinfo" class="hint"></div>
+    </div>
+    <div class="full">
+      <label for="type">Analysis</label>
+      <select id="type">
+        <option value="differential">Differential: compare two periods (and the tickers against each other)</option>
+        <option value="sentiment_returns">Sentiment vs returns</option>
+        <option value="event_study">Event study around filings and earnings</option>
+        <option value="sector">Sector comparison</option>
+        <option value="backtrace">Backtrace: what was known on a date</option>
+      </select>
+    </div>
+    <div><label for="start">Start date</label><input id="start" type="date"></div>
+    <div><label for="end">End date</label><input id="end" type="date"></div>
+    <div><label for="sessions">Or last N sessions</label><input id="sessions" type="number" min="5" max="260" value="60"></div>
+    <div><label for="asof">As of (backtrace)</label><input id="asof" type="date"></div>
+    <div class="full"><label for="baseline">Baseline period A (differential, optional) <span class="hint">two dates, e.g. 2026-09-01 2026-09-30</span></label>
+      <input id="baseline" placeholder="empty = split the range in half"></div>
+  </section>
+
+  <section class="card">
+    <div id="preview" class="preview"></div>
+    <a id="go" class="btn" href="#" target="_blank" rel="noopener">Ask on GitHub</a>
+    <p class="hint">You need a free GitHub account to open the issue. Nothing runs in your browser and no token is used.
+    The issue text is only parsed against these fields, never executed. Answers are deterministic: the same question on
+    the same ledger commit gives the same numbers.</p>
+  </section>
+
+  <section>
+    <h2>What each analysis does</h2>
+    <ul class="docs">
+      <li><b>Differential</b>: average score, bullish share, headline volume, return and volatility in period A vs period B, per ticker and across tickers.</li>
+      <li><b>Sentiment vs returns</b>: correlation of the score with the same-day and next-day return, next-day hit rate, next-day return for the top and bottom third of scores.</li>
+      <li><b>Event study</b>: returns and scores from 3 sessions before to 5 after each 8-K, 10-Q and 10-K in the ledger.</li>
+      <li><b>Sector comparison</b>: equal-weight sector sentiment and return from every ledger ticker.</li>
+      <li><b>Backtrace</b>: the report, headlines (with publish times), filings and fundamentals the ledger had on a date, and what happened in the next 1, 5 and 20 sessions.</li>
+    </ul>
+    <p class="hint">Recent answers: <a href="../results/">results index</a>. Data: <a href="https://github.com/rahiakil/agents-unite/blob/main/API.md">static JSON API</a>. Not investment advice.</p>
+  </section>
+</main>
+<script src="ask.js"></script>
+</body>
+</html>

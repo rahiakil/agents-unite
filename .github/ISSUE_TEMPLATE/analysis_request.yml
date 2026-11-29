@@ -1,0 +1,63 @@
+name: Analysis request
+description: Ask the ledger a question. A GitHub Action runs a deterministic analysis (no AI) and answers on this issue with tables, charts and downloadable data.
+title: "Analysis: "
+labels: ["analysis-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The analysis bot reads the ledger's public JSON API and answers here in a minute or two, with a shareable results page at
+        https://rahiakil.github.io/agents-unite/results/ISSUE_NUMBER/ and CSV / Parquet downloads. Edit the issue to rerun.
+        Easier: use the [Ask page](https://rahiakil.github.io/agents-unite/ask/), which fills this form for you.
+        Only the fields below are read. Nothing in the issue is executed.
+  - type: input
+    id: tickers
+    attributes:
+      label: Tickers
+      description: Up to 10 symbols, comma separated. For a sector comparison this can be empty or one ticker from the sector.
+      placeholder: AAPL, MSFT
+  - type: dropdown
+    id: analysis
+    attributes:
+      label: Analysis type
+      description: Leave on Auto to let the bot read your question.
+      options:
+        - "Auto (read my question)"
+        - "Differential: compare two periods (and the tickers against each other)"
+        - "Sentiment vs returns"
+        - "Event study around filings and earnings"
+        - "Sector comparison"
+        - "Backtrace: what was known on a date"
+      default: 0
+  - type: input
+    id: start
+    attributes:
+      label: Start date
+      description: YYYY-MM-DD. Leave empty to use Sessions.
+  - type: input
+    id: end
+    attributes:
+      label: End date
+      description: YYYY-MM-DD. Empty means the latest session.
+  - type: input
+    id: sessions
+    attributes:
+      label: Sessions
+      description: Number of most recent sessions when no start date is given (5 to 260, default 60).
+      placeholder: "60"
+  - type: input
+    id: as_of
+    attributes:
+      label: As of date (backtrace)
+      description: For a backtrace, the date whose knowledge you want to see.
+  - type: input
+    id: baseline
+    attributes:
+      label: Baseline start and end (differential, optional)
+      description: "Period A as two dates, for example 2026-09-01 2026-09-30. Empty means: split the range in half."
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Optional plain-English question. Keywords fill any field you left empty.
+      placeholder: AAPL vs MSFT sentiment and returns, last 60 sessions

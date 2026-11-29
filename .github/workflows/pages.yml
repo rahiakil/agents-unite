@@ -12,6 +12,8 @@ on:
       - "scripts/corpus.py"
       - "scripts/charts.py"
       - "scripts/build_explorer.py"
+      - "api/**"
+      - "analysis/**"
       - "studies/**"
       - "data/**"
       - "README.md"
@@ -44,6 +46,14 @@ jobs:
 
       - name: Build site
         run: python3 scripts/build_website.py
+
+      # Static JSON API (api/build_api.py), the Ask page and the analysis
+      # results pages (analysis-results branch, written by analysis-request.yml).
+      - name: Build API, Ask page and results
+        run: |
+          python3 api/build_api.py website/_site/api/v1
+          git fetch -q --depth 1 origin analysis-results || true
+          python3 analysis/publish_site.py website/_site
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

@@ -1,0 +1,261 @@
+{
+  "ticker": "WDAY",
+  "date": "2026-06-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-04",
+  "news_cutoff": "2026-06-04T20:00:00Z",
+  "generated_at": "2026-11-29T23:10:23Z",
+  "collected_at": "2026-11-29T23:10:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Workday\" stock after:2026-05-31 before:2026-06-05",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaTBkOGZ3SjFIR0hiTWVTTkx2Y2JBdnJYZk9XOWdhbEEtSWxoYzY4MUhNMUZyd1p0VndOalRmTmRLd2x1RHcxMjNmQm9UODRCRzEyVjd6QV84b0F6TUN3RTBEaEhLRTVFY0RUUWFDWmxJUjZuMEVZZ0VOdWlTemc2UExfRzloZkVxenV6ME1ya05mbzJ4SV96SGtVd3BZUDY0V040?oc=5",
+      "title": "\u201cAI Loser\u201d Narrative Pressured Workday (WDAY) in Q1",
+      "snippet": "Yahoo Finance, 2026-06-03T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-03T07:00:00+00:00",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QT0VhZHd5U3E0Y09XbGNlTUg2MnRVSVZEWUozM1NuVjlYTi1YdkNOU0dweDJka2F4LXFqeERIZXAzZUxhQVNSMXFCR1I?oc=5",
+      "title": "Workday (WDAY): Company Profile, Stock Price, News, Rankings",
+      "snippet": "Fortune, 2026-06-03T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2026-06-03T07:00:00+00:00",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnZsVnVOcGg1c1NLOF84eVhZcmdtV19OQ1NkTjR5TWFpd3dRSTBjQnotMFFDcEZNUW9VWEJxckxsT29VcUxuc0NzTTlXUERjZ3M4REh0dTVOWkowdFUyaUM3ZnZ2aW5Xd3Z5U1diVnZWRWIycUNKTnJQRjFqZGxBN2ZsV0NhWW03UXBLeWx1N2dnWlMyUG9PN0I3Y2E4VWc?oc=5",
+      "title": "We Think Workday's (NASDAQ:WDAY) Robust Earnings Are Conservative",
+      "snippet": "Yahoo Finance, 2026-06-03T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-03T07:00:00+00:00",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTN1V09ORVZ6X1g2RkdrYWVpZlMzQzNhdXZvQkQyYmR4cmJHamhqSGtzeXVVblhROGNjV2dES3h0cWZ1d2ZwUnZXbDRKNzhCZGNUZl9IZnllQTZhLUVnV1E1aW9oTWV1NGtVaUR1YzFyYkM2MmJlbm5USTNHLU5YZUNmeHpNMHMxYVBKbV90U0NTb0FjM2ZzWW5KOUJBTHNxQUFJ?oc=5",
+      "title": "Workday and Sprout Social Shares Are Falling, What You Need To Know",
+      "snippet": "Yahoo Finance, 2026-06-02T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-02T07:00:00+00:00",
+      "published_date": "2026-06-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONEIya2QteGo1MVdla1ZhYXF0R2g1d0JXRDBUUjdGMXVBUHJSYnE5dDFXWWJPdVctLWhSSFlrWkF3Nm1TaUNnV1pNUHltdi1EOGU5cFJQOHdvaXVnMzY0aS1xdzAzNmtZOExTNGUxalFwdGtmVU9nVU1ieDluOWYwR1NJRVZremZOLWFBa3JtTlV6SVRDcG92Mk5BZkRnNVZtY2RmcDJFdzNtelJucnVBbENWaU5wRU84aWh6aXFLNS1FZU9rd1lhWmFYeElrLWpkQjhlaG4wNFVkYjRYMjFOTlhTdUhKM0s5N3JfaDRzbXNpdWpaZTBqOUJ0cWZWOFJxODZxTFZ4S29lUElZRktpYzNLSFMzS3lCMVBhSFdPelk?oc=5",
+      "title": "Workday Launches Agent Passport to Test, Verify, and Continuously Monitor Every AI Agent in the Enterprise",
+      "snippet": "Workday, 2026-06-02T07:00:00+00:00",
+      "publisher": "Workday",
+      "published": "2026-06-02T07:00:00+00:00",
+      "published_date": "2026-06-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEtqTXZlSGt0c1haSXQ3Z3dCVzdaalh0N0M1RkhnUUE5NjJYdmFEU1NHU3BHQmZ0VzhOV0ZUMm13a1ZLdGtYUG1BYnZHdEltdkdQUzRZYUJtMFlYd25SRHFneFVuTHNiMWhyTUUyZ1RZejZSUnkyemlob2lwckpmU29xaG5WZktTYVFVUWZwemJxUG8?oc=5",
+      "title": "Workday, Inc. (WDAY): One of the Top Jeff Bezos Stocks to Buy",
+      "snippet": "Yahoo Finance, 2026-06-01T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-06-01T07:00:00+00:00",
+      "published_date": "2026-06-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WDAY/history",
+      "title": "WDAY daily price history (Yahoo Finance)",
+      "snippet": "close 147.91 on 2026-06-04",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327811.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001327811.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7374 Services-Computer Processing & Data Preparation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000026/wday-20260430.htm",
+      "title": "SEC 10-Q filed 2026-05-22",
+      "published_date": "2026-05-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "title": "SEC 10-K filed 2026-03-06",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000024/wday-20260521.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-21",
+      "published_date": "2026-05-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000027/wk-form4_1780521120.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5740260,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": 20.61,
+      "return_5d_pct": 13.77
+    },
+    "company": {
+      "sic": "7374",
+      "industry": "Services-Computer Processing & Data Preparation",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001327811.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 26,
+      "10-Q": {
+        "filing_date": "2026-05-22",
+        "report_date": "2026-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000026/wday-20260430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000024/wday-20260521.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-06",
+        "report_date": "2026-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 9,
+      "shares_bought": 0,
+      "shares_sold": 107500,
+      "value_bought": 0,
+      "value_sold": 16838803,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1327811/000093807126000027/wk-form4_1780521120.xml"
+      ],
+      "net_shares": -107500,
+      "net_value": -16838803,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327811.json",
+      "point_in_time": "facts filed on or before 2026-06-04",
+      "revenue": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 2542000000,
+        "latest_quarter_filed": "2026-05-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 9854000000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 222000000,
+        "latest_quarter_filed": "2026-05-22",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 847000000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 0.87,
+        "latest_quarter_filed": "2026-05-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.23,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "shares_outstanding": {
+        "value": 220000000,
+        "as_of": "2018-11-30",
+        "filed": "2018-12-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 568000000,
+        "as_of": "2026-04-30",
+        "filed": "2026-05-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1990000000,
+        "as_of": "2026-04-30",
+        "filed": "2026-05-22",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 32540200000,
+      "pe_ttm": 45.79
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

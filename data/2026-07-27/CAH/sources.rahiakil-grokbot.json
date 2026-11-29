@@ -1,0 +1,186 @@
+{
+  "ticker": "CAH",
+  "date": "2026-07-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-27",
+  "news_cutoff": "2026-07-27T20:00:00Z",
+  "generated_at": "2026-11-29T19:45:44Z",
+  "collected_at": "2026-11-29T19:45:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cardinal Health\" stock after:2026-07-23 before:2026-07-28",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 4,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDNBa2JrYmdMUmcySEUzRGZUY3c0V1dmd3g1Q25RbjFtX0FTa0xGR2h1empSVFJULXo2Yll4WUN2N3pHcWdHLWdJZGpmSTVsandwaU1GN2dRdVpEXy15QUIweTA0bDFVejNnM0gycThjdEpVdTd3dXpNcWFZYUxSb2FPdGI1a2VuSFNXUDZTSGJqcTRFd3JnRzladjZzSUE?oc=5",
+      "title": "Ohio\u2019s Cardinal Health company acquires two medical supply companies for $360 million",
+      "snippet": "Yahoo Finance, 2026-07-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-24T07:00:00+00:00",
+      "published_date": "2026-07-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CAH/history",
+      "title": "CAH daily price history (Yahoo Finance)",
+      "snippet": "close 229.35 on 2026-07-27",
+      "published_date": "2026-07-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000721371.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000721371.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5122 Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000018/cah-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137125000079/cah-20250630.htm",
+      "title": "SEC 10-K filed 2025-08-12",
+      "published_date": "2025-08-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000017/cah-20260430.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2333320,
+      "volume_vs_avg_20d": 0.47,
+      "return_20d_pct": -3.6,
+      "return_5d_pct": 1.59,
+      "dividend_last": {
+        "ex_date": "2026-07-01",
+        "amount": 0.516
+      },
+      "dividends_ttm": 2.049,
+      "dividend_yield_ttm_pct": 0.89
+    },
+    "company": {
+      "sic": "5122",
+      "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000721371.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0,
+      "10-Q": {
+        "filing_date": "2026-04-30",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000018/cah-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-30",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000017/cah-20260430.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-08-12",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137125000079/cah-20250630.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000721371.json",
+      "point_in_time": "facts filed on or before 2026-07-27",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 65627000000,
+        "latest_quarter_filed": "2026-02-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 244673000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-12-31 - YTD 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 471000000,
+        "latest_quarter_filed": "2026-02-05",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1676000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-12-31 - YTD 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1.89,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.66,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 235316016,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2777000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8347000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-05",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 53969728270,
+      "pe_ttm": 34.44
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "tier": "sp500"
+    }
+  }
+}

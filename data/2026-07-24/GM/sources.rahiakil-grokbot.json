@@ -1,0 +1,306 @@
+{
+  "ticker": "GM",
+  "date": "2026-07-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-24",
+  "news_cutoff": "2026-07-24T20:00:00Z",
+  "generated_at": "2026-11-29T19:51:13Z",
+  "collected_at": "2026-11-29T19:51:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2026-07-20 before:2026-07-25",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaTRMUHBMczN5NnJfbS1EaVdUSzZpNlJ2cnJNVjJvalpzc19FOXZFc3c4bGE3aTlIYksyUmFsOGJNU2JzM3JLcUZvS1hRY0dHeXZJSlphUlpkZ251RzE0ZVI3aE9YMGlFZWRJbjY0WVIwcWVqeUlBdHJCM25VVnF0R2praDFzZElDblRhZnZ5NjdsWFkwN1hTMTF4bWdydnVWVzdKaQ?oc=5",
+      "title": "General Motors analyst sets new stock price target after earnings",
+      "snippet": "TheStreet, 2026-07-23T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-07-23T07:00:00+00:00",
+      "published_date": "2026-07-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzVWUXFmX1g3dEV0MjhrWkIxMm1LRWJyZzNyZ0dsUnpZMmc4MElPekN5NVRVWjhfMDhISXZaWTZpX040V1RtZ2lCQlBEdkVva1J6TFVRVUoxS3VyeE5PZF9neWprUy1ld0ZVTVFWaUo1aU0xUFRvV0JHbG1VMHN1SjhFNzJhMnU3bk9Oc1FEZUtmSTAyRkE?oc=5",
+      "title": "General Motors (GM) Could Be 40% Undervalued After Q2 Earnings Beat",
+      "snippet": "Yahoo Finance, 2026-07-22T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-22T07:00:00+00:00",
+      "published_date": "2026-07-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuZmo5OUZIUjBuWjJ4b0VzYU9xZDh0WU5YdHpvMVd5ZUxiSU1yWURzd0NhSnkxVV8xR3E5V25QOWE4QUNMSTJ6Mk1SSXRGV0xmV3BUQWw2ejJNaHhWQ1FwRjdmeG5GbVg4TVpIV05yRDU5dGc?oc=5",
+      "title": "GM Stock: The Auto Giant Is a Buyback Machine",
+      "snippet": "Barron's, 2026-07-22T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-07-22T07:00:00+00:00",
+      "published_date": "2026-07-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjZXNHdSZGJmMTBHYk1DSlZUTWhmQ1VmUTdta211a1F5YUp2bENaTVczanVyckp0RTZVck42eVhXVDA2ZURpQjNqTmR3OVB2NDBLTUNzZEY4cEw3dFNTNTZ6YTY4REpDUmQyS0tMWUU1TlIwRmFqcGVOMEpLUktoNGE5OXdOclVPcm5lN3JHTm9rZkk5NWdRLTN3?oc=5",
+      "title": "GM Raised Its 2026 Profit Outlook to as Much as $16 Billion -- the Second Raise This Year. Here's the Part of the Business That Turned.",
+      "snippet": "Yahoo Finance, 2026-07-22T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-22T07:00:00+00:00",
+      "published_date": "2026-07-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd2huR1dhUkFDdW5MaGhEUXFvWXhnUVlXOGM1U1MyMExwLVd4MVQ4aU81eC1teV9maW1id2txb3RkVDZRRlFqa1FvWXpWdnNaXy1WaGpzc1R2UFFiWWtpZmVNUVQ1eGxfd0l1S0pyWnRDMlgxLWVXX2JPZXg1M3otMXlEOUdlLU5QOTFKRFh3SHp0TTBENDFGSDRpS2pFWWZfMVRFcjlOQnpMOVFrdFBqdTJ0RVZ4SU11REFFaU9DTnlWODY2SWlWUnBxcng?oc=5",
+      "title": "Why Is General Motors Stock Gaining Tuesday? - General Motors (NASDAQ:GM)",
+      "snippet": "Benzinga, 2026-07-21T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQmxxbm5FR3dLQkc4Vks5dHFrSUxVT3NDMmZaZWsydWs1WG5JWklvR1VibkpCcU1mYVMzLUJyLU9UWGxPQk1zM3h0S0dDZHpDMno1Z3FYWnJoY2I5TXhDSVVDV1N4dGMzSDVySG5ZZzZVQTJCU1c4aHhIVmpIdVJVVWNuSXV1cm1EcWh2dGxxQkdfTzFVc0NDNndR?oc=5",
+      "title": "Stocks making the biggest moves premarket: General Motors, 3M, Novartis, Nebius & more",
+      "snippet": "CNBC, 2026-07-21T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTZOaXNkT2FzSUhNRkl2ZWRLcTVyQjE0NXJla2ZPVXZyNmh6N3Z5VlljT3B6cFFLSEZ2cjYtUGxRMU1wanRxdkRmUnJVNEpMS1NRSTlNVS1LRGYzZFM0UkNxb2VLMG9UX1ExbXlTWUt1RzYwdmFGRXhSM2dRWmJlWERLS2FLdjBiMTQ4OVNnbTJtSzd2dnlLY3NvRVd2WXdvSy1JUEl3OFk?oc=5",
+      "title": "General Motors earnings: here's an $11.5 billion reason to buy GM stock",
+      "snippet": "Invezz, 2026-07-21T07:00:00+00:00",
+      "publisher": "Invezz",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1h3a3FXSFEySTRqOThoam5zMy1Ccl9PdERORFlqNUczRThYV1lDa0UtbzQ1NVRqdTQyMjZpWG43THY1ZXRJTExoU2JXRml5UExwbUthbDBYRnRGTEh0dUpsRjZSTFY0WUVsNGYybFptZGJXdTJBc1ItaXduOW9oRHBmT3NUTDFPcmdNWF80aWthcnVfZnd0ZTB3?oc=5",
+      "title": "General Motors (GM) Q2 Earnings: How Key Metrics Compare to Wall Street Estimates",
+      "snippet": "Yahoo Finance, 2026-07-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLW16aE9ldW51RjZoSmtMaUhsbnZSQTQzVDBrMi1pYVZGR1RpRzM4ZmhaRmo5UTFITTM4Q0dNdDQ0N3E2bTh0eW9vSzNlU0NlQTZQLUxwZEtTcVR5Q010UTJUa2MycUhCWXp5VzVucXFpQ09MNElKenVCLVVnTG5BY2l1WVd5aU04aFJWbE9BeHlLNlV3SGoxbHV3?oc=5",
+      "title": "General Motors (GM) Q2 Earnings and Revenues Beat Estimates",
+      "snippet": "Yahoo Finance, 2026-07-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb0luallDY3BDNWEtNmg2N1FHb0NrOU40VGhJdU5VQmR0NGVhYVFDUE5hWjUxdURhb2tQVVJFc0VDbG5XUDc1LUpqR0V3Y0I0d3J3Q3pxOGUtMVhrTmgza1QyeUdFeGJQc3VzRmNRSW5vNW9FcWktRzZ5SlVZQTVTN2RRY0E0WmNnSlVmdjJJdlFjQ0N5WWlyN1lWM3VabExST1plYVRjMU9WUHR2MEtjUjhNMTZrTlRKTi02SE1QNkhHNjZtRS1fQnBBUFJJVi1LSnRCalB4cw?oc=5",
+      "title": "GM stock rises after automaker boosts full-year guidance, reports Q2 earnings",
+      "snippet": "Yahoo Finance, 2026-07-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-21T07:00:00+00:00",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gm-20260721.htm",
+      "title": "SEC 8-K filed 2026-07-21",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000051/gm-20260630.htm",
+      "title": "SEC 10-Q filed 2026-07-21",
+      "snippet": "10-Q",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 82.64 on 2026-07-24",
+      "published_date": "2026-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000051/gm-20260630.htm",
+      "title": "SEC 10-Q filed 2026-07-21",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-27",
+      "published_date": "2026-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gm-20260721.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-07-21",
+      "published_date": "2026-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7490765,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": 5.23,
+      "return_5d_pct": 8.64,
+      "dividend_last": {
+        "ex_date": "2026-06-05",
+        "amount": 0.18
+      },
+      "dividends_ttm": 0.66,
+      "dividend_yield_ttm_pct": 0.8
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2026-07-21",
+        "report_date": "2026-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000051/gm-20260630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-07-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gm-20260721.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-27",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2026-07-24",
+      "revenue": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 48026000000,
+        "latest_quarter_filed": "2026-07-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 185528000000,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 1287000000,
+        "latest_quarter_filed": "2026-07-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1457000000,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-06-30",
+        "latest_quarter": 1.44,
+        "latest_quarter_filed": "2026-07-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.3,
+        "ttm_end": "2026-06-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-06-30 - YTD 2025-06-30"
+      },
+      "shares_outstanding": {
+        "value": 877451541,
+        "as_of": "2026-07-10",
+        "filed": "2026-07-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 23576000000,
+        "as_of": "2026-06-30",
+        "filed": "2026-07-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 72512595348,
+      "pe_ttm": 35.93
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

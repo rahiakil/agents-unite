@@ -1,0 +1,97 @@
+{
+  "ticker": "MET",
+  "date": "2026-08-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-08-14",
+  "news_cutoff": "2026-08-14T20:00:00Z",
+  "generated_at": "2026-11-29T18:28:16Z",
+  "collected_at": "2026-11-29T18:28:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"MetLife\" stock after:2026-08-10 before:2026-08-15",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFEyTkEtWlVUSEUxX1poR0p2aDRTcF96SFdLU0R4dDRMTXVjamREUEtyRHlTTFBSbzlneXRqTGFWTHNVUHcxaWxfWWdsWXNtRHl1MFBqX2tYdnIxUXhGbmVOWUZJZ0M2Y3RmSWxWOVQ3LUpKNjNEdUlrXy1qWUFsOERpOXp0TFMxZHhkcjBaQVhJMElnTE9Kc19R?oc=5",
+      "title": "Watch CNBC's full interview with MetLife's Drew Matus",
+      "snippet": "CNBC, 2026-08-13T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-08-13T07:00:00+00:00",
+      "published_date": "2026-08-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXp6TEJnYzA2eUlJYTVtTDgtQ1Z5djVyZ2tLS2hqOWl2RElDQ0J6TkFWOHlOQmtyWWlUdTV2S2FSUlFhTE91MWFOMXlHYnBFY2N6Ny1CVE55UEk2WnlrTGNkTUxJcXMtUTNQNDlpbndmOW5iaml1NzhyeHlUc1RrRFh5dldsazM1aUZid2V5bTZZWGNiMmVxbg?oc=5",
+      "title": "MetLife\u2019s Q2 Earnings Call: Our Top 5 Analyst Questions",
+      "snippet": "Yahoo Finance, 2026-08-13T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-08-13T07:00:00+00:00",
+      "published_date": "2026-08-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaTdpWnRIREcyeF9jZ0dGNFAwNWhkMlpYZDNwZGVUQ2tCWERkb1Q5WmRkRk54RzhhMVRiXzVCN2pDX20yejVQNnFCYV9TQzg5RUMtQzlrVE1fMzlxZmdJanpFRzhDVWJMUzF2amlyakNGQlBiZ0hLMzlpbmQteno1Q0hSdDYwekV0LTFRenZGN0RzUGFjUC1EYzBwZ0g3Q1loWFBsQ2lGUlE0U3J4V1g2cWxsbmprRkcxVy1jN19n0gHDAUFVX3lxTE1lNXdyVTlyU0p5dXJlMGtQajBiRUF5ZmU3ck10UTUzUHFNVGFsbHR0SGVFN2Q3VmpNRU43RURvZnJHelJsNTlQZ3hTTnNGTE1GNXhSLS0wVkJfOHdxT0p1Z3pWRjZBbE5kUFEyYnJrdENobDFBZ0ZDeTBESHcwTElrYjZvMFNwSzhMQ3JCUkFNNVRfVE5BYXczelExUWtDMVQ0Y28zSUNPTDV0M0pqSGkzd0RyQUw4R0hiYnJoSFl5ZWt3SQ?oc=5",
+      "title": "MetLife: Retirement Revenue Excluding PRT Jumps 19% To $1.3 Billion As U.K. Longevity Reinsurance Expands",
+      "snippet": "Pulse 2.0, 2026-08-11T07:00:00+00:00",
+      "publisher": "Pulse 2.0",
+      "published": "2026-08-11T07:00:00+00:00",
+      "published_date": "2026-08-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ2VjbzFLYmctQktsWkctSmhJd1dETEtJY1NhZUxwanhjRWlpUm9TbkxRQUF6N1ozTFl6cXR4T1pXT0I1dWtvU2RNcE53TTdnZ2kzSG1ibEhhTjVzUmtqSkR5ZW5md1RlRVZvb1ZNWTFqakxSd1NxVnZQMk4zRDZCbGxsalAtX0ZNVTNTUXNSeUxXSWw2bWlHd1duYnZCdWllUXFnbUZfT3ZTSkFRMTUyZWYzeG1mU2w4NFNRaUpVOTVJYTZmTGNNZlJEWVRDcEFja0tDYmVoOTFHem01MmQtTkh6dnNNQUl6Zy1WRkxBNmVILTVyVlRtTVQxRWpHMzNCbjhlVk9qR3JOQWFLbVluWGxxYVNFd0xCdjNlbw?oc=5",
+      "title": "MetLife Pet Insurance and America's VetDogs Partner to Help Co-Raise Future Service Dog for Veteran or First Responder with Disabilities",
+      "snippet": "Business Wire, 2026-08-11T07:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2026-08-11T07:00:00+00:00",
+      "published_date": "2026-08-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNnBkR1ZGazFfY2hqQ3FXbnNtSWdETDd3OVFzaW5NVFVsTHp1UFVRRjJ5M1RIb0pOUDFuSXBQWU1ZSkc4WmpQajl0RTVnNGNtT1FCT2VReVMzeVU?oc=5",
+      "title": "MetLife CEO Michel Khalaf warns workers are feeling economic pinch",
+      "snippet": "Fox Business, 2026-08-11T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2026-08-11T07:00:00+00:00",
+      "published_date": "2026-08-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MET/history",
+      "title": "MET daily price history (Yahoo Finance)",
+      "snippet": "close 97.66 on 2026-08-14",
+      "published_date": "2026-08-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

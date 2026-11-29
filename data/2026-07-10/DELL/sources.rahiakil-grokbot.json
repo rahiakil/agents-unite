@@ -1,0 +1,364 @@
+{
+  "ticker": "DELL",
+  "date": "2026-07-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-10",
+  "news_cutoff": "2026-07-10T20:00:00Z",
+  "generated_at": "2026-11-29T20:47:23Z",
+  "collected_at": "2026-11-29T20:47:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dell\" stock after:2026-07-06 before:2026-07-11",
+  "news_stats": {
+    "raw": 72,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 30,
+    "irrelevant_or_spam": 4,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmY2MldtRHlfT3hjWnhkUURvQVpZc0cxMDNwUGwyWGdEbXMxX2R5U0htQjBKWTZ3TkxqRWdDbkxBYW5qNkdCbVM1a3NMd0lETkU4a1RKQnMtbnNmZnRWeHFnSnZFdUd6dHlDUjZMc2I1dzlyaDMwWC05UlhjN2wxLVVwSVZuRnc5NlViRWs2Wm11T1NYYUsteDdVaXBaSkhtMWVRU09kd0ZBMHpY?oc=5",
+      "title": "Why Is Dell Technologies Stock Surging Thursday?",
+      "snippet": "Benzinga, 2026-07-09T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEVWMktuNWJOQnUtOGZPVWwza3dOQmx2b1dudEEyNzNhRFFLWk1CU2JYWnI3dVlsaTRvZnNtbXpvR1NYVnFIa2pUNklQLUwtY0RMNnY3YWRRRnB5RkR0dE5uZTc2M1daT1Rya3N1MmstcVlEX0tWX2VSdkVzWUlSbDdB?oc=5",
+      "title": "Super Micro Stock Just Collapsed 29% in a Month: Is It Time to Switch to Dell or Hewlett Packard Enterprise?",
+      "snippet": "AOL.com, 2026-07-09T07:00:00+00:00",
+      "publisher": "AOL.com",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXVGZHotQWJrRUFja0R1SXBJOTBWYU85dGdNcWlBSmZ1U2pBdl9rOUlBVVRYSlU5NHRRX015ZUs5RVQwOTk0T29rRTZMeHRZWjdRbHJSb3pZWFF2M3hvRVRTUHNpYTdmdFFqT0t2VGZVSjk0LThHc1BTWFNOdDNMbTNSSXRqdklFQzdaOVNLbjRtcWNYbmF2c3NwNXZ5anM?oc=5",
+      "title": "Stocks making big moves yesterday: Penguin Solutions, Kirby, Dell, Broadcom, and Halliburton",
+      "snippet": "Yahoo Finance, 2026-07-09T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjNKTFBsVXVKVktoZ0dqUHI2Z0J4VmpjZGIzTjNzNlR0dS05c0tSYWVpUzU1Tm5leTh1aGhyNnFTaWNld0t0TEQwZ3IwUHVfSjFRbzdFSUppWG9ndEJkdkw4Sk13ZTcwa1NYWDBmOW1neFBnQmI3Q1NaVDNaM29IUTJieDFNUldxZlJrQ0pVMDFTQUNObkE?oc=5",
+      "title": "President Donald Trump Is Buying Dell. Should You?",
+      "snippet": "The Motley Fool, 2026-07-09T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTk1HUWYyRURMeTllSU5wYjFfZE9DVTVnby1YY2xEM3hZZ0pVVm1sTzRiOVhSVkNYR1RJN1V5R2YwbjlqUUJhNXBaY0NFYXQ3aThIbHVwYTdEaWk4anRtX0NIdXhvX3h5S1NhbUdLWXZNTFNuU3JtajVBa3hFamJZV0ZlZ1NpZnN5dU5r?oc=5",
+      "title": "Dell Technologies Inc Stock (DELL) Moved Up by 4.55% on Jul 9: A Full Analysis",
+      "snippet": "TradingKey, 2026-07-09T07:00:00+00:00",
+      "publisher": "TradingKey",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEd4SXZkX3BJR3RuUkxKbzZ1ZFU2aWVlclpuN2djc2xjOUtGeUdNNTJFOVJTdklFOFNjdVh3Wl9NX1k3NkNKZHN0emJjOG5nU0FYWGlTVUVLVWNGSWFubS1ORy1hdXBlUFpidGNiR3g4QW9JcFRGMnFsRmF1eU1neHZVdzd3aDk1?oc=5",
+      "title": "Dell Stock Nears Buy Point As Investors Heed Trump's Call",
+      "snippet": "Investor's Business Daily, 2026-07-09T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckZfMnVKQ3dKUzdmLWpiYlByM3JmazZYMUVkQVVveW4weHRBNERIRkloTWVLbEthaFM2UXo3TzhNb1BmbGdCTld1SURMTzdNTHlYWnBPU1RvVllYVFdTSkx0aVgwTWxZalJHRmE3clJKbldkLTFyVllsS2ptdVBRMFV0THFkYWgwUDRUUTFZQklQRTNkZ2J3?oc=5",
+      "title": "Dell (DELL) Stock Looks Cheap On Fair Value Despite Huge Returns",
+      "snippet": "Yahoo Finance, 2026-07-09T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-09T07:00:00+00:00",
+      "published_date": "2026-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.409,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzRBclA1bi1MN183OF9XQUozaGdoTHEwWmx2M2R0ZzlhQTg1aDloRkx0c1pKcUNOamlUVmJoSzc4bHRQcUFBbE9Eb1FnVXE2SjVaVDRsUURKbGNFYXd2X25oR085RnFOOHp0SXhqRlVtU1FPdk5nSUlZbmE4YzZpSk1nSUd1cHJmZFhWQzdvSjJaVWtOazZ3?oc=5",
+      "title": "Why Dell (DELL) Stock Is Up Today",
+      "snippet": "TradingView, 2026-07-08T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-07-08T07:00:00+00:00",
+      "published_date": "2026-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQajBhSXFETHFZRW9jcE1rdHRnM3RXZVpfQnVvd3cyclJtSWJMTTVJV3MwcTFSS21JOUdOSHg1QlF1clpXRkV6dHFuNzQ3N3pLSDZJRHZGbkpmV2h3YTRvSXBfTkNVWWdrbkg1Ul8wcUxDc0d4bEVOY1NmTWtTQ2NHUXZpTEJUSUZISlRoSWh3bVhhQ0pzWjlJSERQMFZqdkk?oc=5",
+      "title": "Silver Lake entities notify sales of DELL Class C stock (DELL)",
+      "snippet": "Stock Titan, 2026-07-08T07:00:00+00:00",
+      "publisher": "Stock Titan",
+      "published": "2026-07-08T07:00:00+00:00",
+      "published_date": "2026-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenFSSTl0TXlPbWhLeUJWdTVtd0lXaFZEWE9hUDhxRnpuNEJWZW5WZ0F2QVYtRWJmNjNhNnZ0dVd0MmNRYlNySmlZaVlwUzBRLWQ1cUR0STM1OWVvTEdyNVNFbXRSZ2psWlJuRFpIN0QtczdWLURPeHRlYU81eUU2aUNkamNUM3VKMnE5OENPWTRaaXpxM1Q4VkRwZU5VQnM3dmNN?oc=5",
+      "title": "Raymond James says Dell Technologies Inc. (DELL) Termination Earnings effect on Arrow \u2018likely immaterial\u2019",
+      "snippet": "Yahoo Finance, 2026-07-08T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-07-08T07:00:00+00:00",
+      "published_date": "2026-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DELL/history",
+      "title": "DELL daily price history (Yahoo Finance)",
+      "snippet": "close 434.97 on 2026-07-10",
+      "published_date": "2026-07-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001571996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000030/dell-20260501.htm",
+      "title": "SEC 10-Q filed 2026-06-09",
+      "published_date": "2026-06-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "title": "SEC 10-K filed 2026-03-16",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000021/dell-20260528.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-28",
+      "published_date": "2026-05-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301094/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301087/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301081/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301077/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301076/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298763/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298747/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298745/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8168615,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 17.61,
+      "return_5d_pct": 10.31,
+      "dividend_last": {
+        "ex_date": "2026-04-21",
+        "amount": 0.63
+      },
+      "dividends_ttm": 2.205,
+      "dividend_yield_ttm_pct": 0.51
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001571996.json"
+    },
+    "filings": {
+      "form4_30d": 54,
+      "form4_90d": 102,
+      "10-Q": {
+        "filing_date": "2026-06-09",
+        "report_date": "2026-05-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000030/dell-20260501.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000021/dell-20260528.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-16",
+        "report_date": "2026-01-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 134,
+      "shares_bought": 0,
+      "shares_sold": 240247,
+      "value_bought": 0,
+      "value_sold": 101537444,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301094/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301087/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301081/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301077/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526301076/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298763/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298747/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000119312526298745/ownership.xml"
+      ],
+      "net_shares": -240247,
+      "net_value": -101537444,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "point_in_time": "facts filed on or before 2026-07-10",
+      "revenue": {
+        "latest_quarter_end": "2026-05-01",
+        "latest_quarter": 43842000000,
+        "latest_quarter_filed": "2026-06-09",
+        "concept": "us-gaap:Revenues",
+        "ttm": 134002000000,
+        "ttm_end": "2026-05-01",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-05-01 - YTD 2025-05-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-05-01",
+        "latest_quarter": 3438000000,
+        "latest_quarter_filed": "2026-06-09",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8409000000,
+        "ttm_end": "2026-05-01",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-05-01 - YTD 2025-05-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-05-01",
+        "latest_quarter": 5.3,
+        "latest_quarter_filed": "2026-06-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.7,
+        "ttm_end": "2026-05-01",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-05-01 - YTD 2025-05-02"
+      },
+      "shares_outstanding": {
+        "value": 649000000,
+        "as_of": "2026-05-01",
+        "filed": "2026-06-09",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11578000000,
+        "as_of": "2026-05-01",
+        "filed": "2026-06-09",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 23611000000,
+        "as_of": "2026-05-01",
+        "filed": "2026-06-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 282295530000,
+      "pe_ttm": 34.25
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

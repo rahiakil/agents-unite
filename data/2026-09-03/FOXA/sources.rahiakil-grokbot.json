@@ -1,0 +1,49 @@
+{
+  "ticker": "FOXA",
+  "date": "2026-09-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-03",
+  "news_cutoff": "2026-09-03T20:00:00Z",
+  "generated_at": "2026-11-29T08:09:47Z",
+  "collected_at": "2026-11-29T08:09:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Fox Corp\" stock after:2026-08-30 before:2026-09-04",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaU9Scl9DVlhqQ19hZjlFS3pLdDVoclE0UVVWV1BlQXUxYlVQRVNyTk1HcE5wbTl1cVRReHFkU0s1YVcwWFdScFdxZDViNGRiZ1NkTjNWNWRnWm5QbTk1bnVwMjQxZXlBWkhLRW1zUnM5dHRBcXpDd280ZEwxSWJJTWkwYzlfc3JQUjdvS0UxUW15dUZZVXVRcjdkb0xZeUFBd1BWZlB4NVlmVW5hMlE?oc=5",
+      "title": "S&P 500 Futures Decline in Premarket Trading; Duolingo, Fox Corp Lead",
+      "snippet": "Barron's, 2026-09-01T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-09-01T07:00:00+00:00",
+      "published_date": "2026-09-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FOXA/history",
+      "title": "FOXA daily price history (Yahoo Finance)",
+      "snippet": "close 67.71 on 2026-09-03",
+      "published_date": "2026-09-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

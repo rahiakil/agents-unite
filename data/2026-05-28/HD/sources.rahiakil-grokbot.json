@@ -1,0 +1,334 @@
+{
+  "ticker": "HD",
+  "date": "2026-05-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-28",
+  "news_cutoff": "2026-05-28T20:00:00Z",
+  "generated_at": "2026-11-29T23:37:33Z",
+  "collected_at": "2026-11-29T23:37:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Home Depot\" stock after:2026-05-24 before:2026-05-29",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlVfb3lOaXptTklNRW9oanVOTXRUM05BYTRUUUgzTHV0WXlLR2s4S2J1TVozY3RlX2tMSlp5eGJONHZqZlYzcUN4ZHFkczY1M3JYYy1fRVBRbjUzYXFmdUZEay1mRW00ZTFScENBVEVkbVhINDAwS19TRHY5cjN2UndkZUpoWUdsY2lOM2xxZ2JXOTg1aTVYUm11NnVRYzNjS0QtbWkyTmsyRXBEX0k2MFZkXzFnQ2RUZERHXw?oc=5",
+      "title": "HOME DEPOT, INC. 1Q 2026: Revenue $41.77B, EPS $3.3 - 10-Q Summary",
+      "snippet": "TradingView, 2026-05-27T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-05-27T07:00:00+00:00",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2NrbGhpeV91dkxEcDNfRTNka3pDU0hic2dmeC03ckJLUENURFNicDdyUDRrZHphbTE4LVJaWE4zVnJRUUZZcjhtYWp2WVo0eGFPQXhTY1RieFhsdUFiSjk2SkNoakNYSlhJTmJjVTdfdzROYTREZlJlNno3TFFBX3pKcUlubjFMYVdvSFVYZkVkQ09peUJaX3Zn?oc=5",
+      "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
+      "snippet": "Yahoo Finance, 2026-05-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDl5NTlsYkwzU1NGbXlla2Q5YUlfVWFwS1VHQ21rSl9salQ5Ung0VnpjdzhnajFwWXNyTTZwSm1vMWJ4bnJmRzMzRTRKa0w2RU9EU3JwZ1NDSXNrUkdoLUZhbzlSdWJTSFZRaG1qNVNMOWdXdjN4NkRUbUE2bTZRMkVWLUJrTkJwWUIyczk1MU90UQ?oc=5",
+      "title": "Home Depot struggles to reverse a concerning customer trend",
+      "snippet": "TheStreet, 2026-05-26T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkdCdFlwYWpCeE84Y1NRQzg4UWY2WW93OVh0cW51YjJJVS1nSnNaYV9yOVJtUTdEOWIwVU9GNXpXcTdKa3l5cEMteXlFVHdzRHk5VUpkTUFiQm9TQU5uVmZHc256bGpwbE5UM3pSLUxtMmxTc3hKR0FHTWlLT0Y4VC13?oc=5",
+      "title": "Home Depot shoppers warned over price match policy as chain axes 'meet and beat'",
+      "snippet": "The Sun, 2026-05-26T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVlCU0wwSFprSkdqMjBxZ1BjSkxGVlRNZ2VXXy1lSnNPQnFoWmVhZVRNcklzM1YyOXFJd0lmR0djUWVWQzM2bm5oZGFwems4ZkNuZlJiMkZ6MjEtMHlhNFZHRUpLNW9VbmppQUd2V1MwYTktT3RGVzhjU1d1X0hjVVB2a1Q3eDJsZTZnNXIwMUJNTG8zU2xKRWNpVXRTWEtNTXVydTB1R3Uydw?oc=5",
+      "title": "Home Depot Foundation awards $5.5M in grants ahead of hurricane season",
+      "snippet": "The Business Journals, 2026-05-26T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1ZzZkN4UldqeGhXWEUxREF2cmlCODd3eVp1bE5GSkRvRnRoaDMtS0x6LUlKeVU2N04yR3RoMVZXandxdDhVckdaSk1USmQ5c2ljZ1RmSUFuY3RpcVh6M0F5NnRyd01NODNKUUhEbXN3c0szX1pLcU1uZ0dlVU1aWXcwMUlyTkotcjBZdVltUlVHVVE3SnppNnZXVVdoYkE?oc=5",
+      "title": "After Earnings, Is Home Depot Stock a Buy, a Sell, or Fairly Valued?",
+      "snippet": "Morningstar, 2026-05-26T07:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2026-05-26T07:00:00+00:00",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026038247/hd-20260503.htm",
+      "title": "SEC 10-Q filed 2026-05-27",
+      "snippet": "10-Q",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000105/hd-20260521.htm",
+      "title": "SEC 8-K filed 2026-05-26",
+      "snippet": "items 5.03,5.07,9.01",
+      "published_date": "2026-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HD/history",
+      "title": "HD daily price history (Yahoo Finance)",
+      "snippet": "close 321.21 on 2026-05-28",
+      "published_date": "2026-05-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000354950.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5211 Retail-Lumber & Other Building Materials Dealers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026038247/hd-20260503.htm",
+      "title": "SEC 10-Q filed 2026-05-27",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+      "title": "SEC 10-K filed 2026-03-18",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000101/hd-20260519.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-19",
+      "published_date": "2026-05-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000127/wk-form4_1779827401.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000126/wk-form4_1779827273.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000125/wk-form4_1779827240.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000124/wk-form4_1779827208.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000123/wk-form4_1779827179.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000122/wk-form4_1779827143.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000121/wk-form4_1779827111.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000120/wk-form4_1779827073.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5368265,
+      "volume_vs_avg_20d": 1.27,
+      "return_20d_pct": -0.5,
+      "return_5d_pct": 3.42,
+      "dividend_last": {
+        "ex_date": "2026-03-12",
+        "amount": 2.33
+      },
+      "dividends_ttm": 9.23,
+      "dividend_yield_ttm_pct": 2.87
+    },
+    "company": {
+      "sic": "5211",
+      "industry": "Retail-Lumber & Other Building Materials Dealers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000354950.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2026-05-27",
+        "report_date": "2026-05-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026038247/hd-20260503.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000101/hd-20260519.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-18",
+        "report_date": "2026-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000127/wk-form4_1779827401.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000126/wk-form4_1779827273.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000125/wk-form4_1779827240.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000124/wk-form4_1779827208.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000123/wk-form4_1779827179.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000122/wk-form4_1779827143.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000121/wk-form4_1779827111.xml",
+        "https://www.sec.gov/Archives/edgar/data/354950/000035495026000120/wk-form4_1779827073.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "point_in_time": "facts filed on or before 2026-05-28",
+      "revenue": {
+        "latest_quarter_end": "2026-05-03",
+        "latest_quarter": 41765000000,
+        "latest_quarter_filed": "2026-05-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 166592000000,
+        "ttm_end": "2026-05-03",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-05-03 - YTD 2025-05-04"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-05-03",
+        "latest_quarter": 3289000000,
+        "latest_quarter_filed": "2026-05-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 14016000000,
+        "ttm_end": "2026-05-03",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-05-03 - YTD 2025-05-04"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-05-03",
+        "latest_quarter": 3.31,
+        "latest_quarter_filed": "2026-05-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.11,
+        "ttm_end": "2026-05-03",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-05-03 - YTD 2025-05-04"
+      },
+      "shares_outstanding": {
+        "value": 997116682,
+        "as_of": "2026-05-19",
+        "filed": "2026-05-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1601000000,
+        "as_of": "2026-05-03",
+        "filed": "2026-05-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 44828000000,
+        "as_of": "2026-05-03",
+        "filed": "2026-05-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 320283849425,
+      "pe_ttm": 22.76
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "tier": "sp500"
+    }
+  }
+}

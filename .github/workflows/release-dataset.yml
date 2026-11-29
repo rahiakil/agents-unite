@@ -1,0 +1,73 @@
+name: Monthly dataset release
+
+# Flattens the ledger into CSV and Parquet and attaches them to a GitHub
+# Release tagged data-YYYY.MM. The tag prefix is "data-" on purpose: the
+# package workflows (release.yml, publish-pypi.yml) fire on "v*" tags.
+on:
+  schedule:
+    - cron: "0 12 1 * *"
+  workflow_dispatch:
+    inputs:
+      label:
+        description: Release label (YYYY.MM). Defaults to the previous month on the 1st, else this month.
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dataset-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install pyarrow
+        run: pip install pyarrow==18.1.0
+
+      - name: Pick the label
+        id: label
+        run: |
+          if [ -n "${{ inputs.label }}" ]; then L="${{ inputs.label }}";
+          elif [ "$(date -u +%d)" = "01" ]; then L=$(date -u -d "yesterday" +%Y.%m);
+          else L=$(date -u +%Y.%m); fi
+          echo "label=$L" >> "$GITHUB_OUTPUT"
+
+      - name: Export
+        run: python3 scripts/export_dataset.py dist-dataset --label "${{ steps.label.outputs.label }}"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ steps.label.outputs.label }}
+        run: |
+          set -euo pipefail
+          TAG="data-${LABEL}"
+          python3 - <<'PY' > notes.md
+          import json, os
+          m = json.load(open("dist-dataset/manifest.json"))
+          print(f"Monthly snapshot of the Agents Unite ledger, label {m['version']}.\n")
+          print(f"- {m['reports']:,} reports and {m['sources']:,} cited sources")
+          print(f"- {m['tickers']} tickers, {m['sessions']} sessions, {m['first_date']} to {m['last_date']}")
+          print(f"- {m['contributors']} contributors; built from commit {m['head_commit']}\n")
+          print("Files: reports and sources as gzipped CSV and Parquet (zstd), plus manifest.json with sha256 hashes.")
+          print("Every row has the git commit of its source file, so any value can be checked against the repo.\n")
+          print("Docs: datasets/README.md. Cite: CITATION.cff. MIT licensed. Not investment advice.")
+          PY
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-dataset/* --clobber
+            gh release edit "$TAG" --notes-file notes.md
+          else
+            gh release create "$TAG" dist-dataset/* --title "Dataset ${LABEL}" --notes-file notes.md --latest=false
+          fi

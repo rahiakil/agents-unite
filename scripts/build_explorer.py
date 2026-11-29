@@ -223,6 +223,10 @@ def main() -> int:
         "tickers": sorted((t, len(r), r[-1][0]) for t, r in by_ticker.items()),
         "dates": [[d, len(by_date[d])] for d in dates],
         "contributors": len(contrib),
+        # Flat counts for README badges (shields.io dynamic JSON).
+        "ticker_count": len(by_ticker), "day_count": len(dates),
+        "first_day": dates[0] if dates else None, "last_day": dates[-1] if dates else None,
+        "reports_label": f"{total:,}",
     }
     (out / "data" / "meta.json").write_text(json.dumps(meta, separators=(",", ":")), encoding="utf-8")
     print(f"explorer index: {total} reports, {len(by_ticker)} tickers, {len(dates)} days -> {out}")

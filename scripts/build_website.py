@@ -148,6 +148,7 @@ def shell(
     nav = [
         ("home", "Home", rel("index.html", depth)),
         ("explorer", "Explorer", rel("explorer/", depth)),
+        ("ask", "Ask", rel("ask/", depth)),
         ("ledger", "Ledger", rel("ledger.html", depth)),
         ("story", "Story", rel("story.html", depth)),
         ("series", "Series", rel("series.html", depth)),

@@ -1,0 +1,227 @@
+{
+  "ticker": "MCHP",
+  "date": "2026-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-06",
+  "news_cutoff": "2026-07-06T20:00:00Z",
+  "generated_at": "2026-11-29T21:12:56Z",
+  "collected_at": "2026-11-29T21:12:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Microchip Technology\" stock after:2026-07-02 before:2026-07-07",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCHP/history",
+      "title": "MCHP daily price history (Yahoo Finance)",
+      "snippet": "close 87.59 on 2026-07-06",
+      "published_date": "2026-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000827054.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000009/mchp-20251231.htm",
+      "title": "SEC 10-Q filed 2026-02-05",
+      "published_date": "2026-02-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+      "title": "SEC 10-K filed 2026-05-21",
+      "published_date": "2026-05-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000012/mchp-20260507.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-07",
+      "published_date": "2026-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000118194526000022/wk-form4_1783370221.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000028/wk-form4_1783370146.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000203575426000018/wk-form4_1783370069.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000203544626000020/wk-form4_1783370006.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000145268126000030/wk-form4_1783369925.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14029830,
+      "volume_vs_avg_20d": 0.57,
+      "return_20d_pct": -9.04,
+      "return_5d_pct": -0.39,
+      "dividend_last": {
+        "ex_date": "2026-05-22",
+        "amount": 0.455
+      },
+      "dividends_ttm": 1.82,
+      "dividend_yield_ttm_pct": 2.08
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0331",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000827054.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 24,
+      "10-K": {
+        "filing_date": "2026-05-21",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000012/mchp-20260507.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-02-05",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000009/mchp-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/827054/000118194526000022/wk-form4_1783370221.xml",
+        "https://www.sec.gov/Archives/edgar/data/827054/000118192826000028/wk-form4_1783370146.xml",
+        "https://www.sec.gov/Archives/edgar/data/827054/000203575426000018/wk-form4_1783370069.xml",
+        "https://www.sec.gov/Archives/edgar/data/827054/000203544626000020/wk-form4_1783370006.xml",
+        "https://www.sec.gov/Archives/edgar/data/827054/000145268126000030/wk-form4_1783369925.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json",
+      "point_in_time": "facts filed on or before 2026-07-06",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1311200000,
+        "latest_quarter_filed": "2026-05-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2026-03-31 minus 9M to 2025-12-31",
+        "ttm": 4713100000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY ended 2026-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 227600000,
+        "latest_quarter_filed": "2026-07-06",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2026-03-31 minus 9M to 2025-12-31",
+        "ttm": 230000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY ended 2026-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.22,
+        "latest_quarter_filed": "2026-05-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2026-03-31 minus 9M to 2025-12-31",
+        "ttm": 0.22,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY ended 2026-03-31"
+      },
+      "shares_outstanding": {
+        "value": 542079281,
+        "as_of": "2026-05-14",
+        "filed": "2026-05-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 240300000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5496400000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 47480724223,
+      "pe_ttm": 398.14
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

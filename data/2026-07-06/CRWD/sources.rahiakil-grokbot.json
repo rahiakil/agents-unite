@@ -1,0 +1,229 @@
+{
+  "ticker": "CRWD",
+  "date": "2026-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-06",
+  "news_cutoff": "2026-07-06T20:00:00Z",
+  "generated_at": "2026-11-29T21:12:56Z",
+  "collected_at": "2026-11-29T21:12:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CrowdStrike\" stock after:2026-07-02 before:2026-07-07",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 4,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRWD/history",
+      "title": "CRWD daily price history (Yahoo Finance)",
+      "snippet": "close 199.38 on 2026-07-06",
+      "published_date": "2026-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001535527.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm",
+      "title": "SEC 10-Q filed 2026-06-04",
+      "published_date": "2026-06-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm",
+      "title": "SEC 10-K filed 2026-03-05",
+      "published_date": "2026-03-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000022/crwd-20260603.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-06-03",
+      "published_date": "2026-06-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000111/form4-07022026_080701.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000016/form4-07022026_080702.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000109/form4-07012026_080702.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000108/form4-07012026_080702.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326009731/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326009729/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13625455,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": 10.91,
+      "return_5d_pct": 13.75,
+      "split_last": {
+        "date": "2026-07-02",
+        "ratio": "4:1"
+      }
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001535527.json"
+    },
+    "filings": {
+      "form4_30d": 35,
+      "form4_90d": 78,
+      "10-Q": {
+        "filing_date": "2026-06-04",
+        "report_date": "2026-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000025/crwd-20260430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-06-03",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000022/crwd-20260603.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-05",
+        "report_date": "2026-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 126,
+      "shares_bought": 0,
+      "shares_sold": 17512,
+      "value_bought": 0,
+      "value_sold": 13004145,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000111/form4-07022026_080701.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000120132626000016/form4-07022026_080702.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000109/form4-07012026_080702.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000108/form4-07012026_080702.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010326009731/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010326009729/ownership.xml"
+      ],
+      "net_shares": -17512,
+      "net_value": -13004145,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+      "point_in_time": "facts filed on or before 2026-07-06",
+      "revenue": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 1385629000,
+        "latest_quarter_filed": "2026-06-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 5094200000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 45966000,
+        "latest_quarter_filed": "2026-06-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -10149000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 0.11,
+        "latest_quarter_filed": "2026-06-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.12,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "shares_outstanding": {
+        "value": 254564820,
+        "as_of": "2026-05-28",
+        "filed": "2026-06-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4715726000,
+        "as_of": "2026-04-30",
+        "filed": "2026-06-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 745843000,
+        "as_of": "2026-04-30",
+        "filed": "2026-06-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 50755133812,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

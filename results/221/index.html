@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Sentiment vs returns: AAPL, MSFT</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:24px auto;padding:0 16px;color:#222}
+table{border-collapse:collapse;margin:10px 0;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid #ddd;padding:4px 8px;text-align:right}
+th{background:#f4f4f4}td:first-child,th:first-child{text-align:left}img{max-width:100%;margin:10px 0;border:1px solid #eee}
+.meta{color:#666;font-size:13px}a{color:#0b5cad}</style></head><body>
+<p class="meta"><a href="../../">Agents Unite</a> · <a href="../">All results</a> · <a href="../../ask/">Ask another question</a></p>
+<h1>Sentiment vs returns: AAPL, MSFT</h1>
+<p class="meta">Analysis type: Sentiment vs returns. Request: <a href="https://github.com/rahiakil/agents-unite/issues/221">issue #221</a>.
+Data: ledger commit <a href="https://github.com/rahiakil/agents-unite/tree/9183eed7784b12def758d1c89d8babd3d53677e4"><code>9183eed778</code></a>. Deterministic script, no language model.
+Downloads: <a href="data.csv">data.csv</a> · <a href="data.parquet">data.parquet</a> · <a href="request.json">request.json</a></p>
+<p>Next-day return is the following ledger session&#x27;s close-to-close move. A score is graded only when |score| &gt;= 0.05.</p><table><tr><th>Ticker</th><th>Sessions</th><th>Corr(score, same-day return)</th><th>Corr(score, next-day return)</th><th>Next-day hit rate</th><th>Next-day return, top third of scores</th><th>bottom third</th></tr><tr><td>AAPL</td><td>60</td><td>-0.27</td><td>-0.00</td><td>46% (52)</td><td>-0.09%</td><td>+0.68%</td></tr><tr><td>MSFT</td><td>60</td><td>0.14</td><td>-0.03</td><td>45% (49)</td><td>-0.19%</td><td>+0.05%</td></tr></table><p>Same-day correlation mostly reflects headlines reacting to the move. The next-day columns are the test of whether the score knew something first.</p><img src="scatter.png" alt="scatter.png"><img src="timeline.png" alt="timeline.png">
+<p class="meta">Generated 2026-11-29 18:55 UTC by analysis/run_analysis.py. Not investment advice.</p>
+</body></html>

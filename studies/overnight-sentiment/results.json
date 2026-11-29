@@ -1,0 +1,146 @@
+{
+ "generated_at": "2026-11-29T18:25:51Z",
+ "overnight": {
+  "observations": 24624,
+  "tickers": 503,
+  "sessions": 75,
+  "first": "2025-08-04",
+  "last": "2026-11-27",
+  "median_headlines": 2.0,
+  "gap": {
+   "ic": {
+    "days": 75,
+    "mean_ic": 0.0082,
+    "t": 0.84
+   },
+   "buckets": {
+    "bearish (< -0.1)": {
+     "n": 3540,
+     "mean_bp": -3.06,
+     "se_bp": 3.71
+    },
+    "neutral": {
+     "n": 7047,
+     "mean_bp": -4.31,
+     "se_bp": 1.86
+    },
+    "bullish (> 0.1)": {
+     "n": 14037,
+     "mean_bp": -0.42,
+     "se_bp": 1.42
+    }
+   },
+   "hit": {
+    "n": 17577,
+    "hit": 0.5045
+   }
+  },
+  "intraday": {
+   "ic": {
+    "days": 75,
+    "mean_ic": -0.0015,
+    "t": -0.19
+   },
+   "buckets": {
+    "bearish (< -0.1)": {
+     "n": 3540,
+     "mean_bp": 3.78,
+     "se_bp": 3.47
+    },
+    "neutral": {
+     "n": 7047,
+     "mean_bp": -1.17,
+     "se_bp": 2.27
+    },
+    "bullish (> 0.1)": {
+     "n": 14037,
+     "mean_bp": -0.68,
+     "se_bp": 1.66
+    }
+   },
+   "hit": {
+    "n": 17577,
+    "hit": 0.4976
+   }
+  },
+  "placebo_intraday_ic": {
+   "days": 75,
+   "mean_ic": 0.0065,
+   "t": 0.99
+  }
+ },
+ "report_level": {
+  "observations": 28733,
+  "sessions": 73,
+  "next_close_to_close": {
+   "ic": {
+    "days": 73,
+    "mean_ic": -0.0017,
+    "t": -0.2
+   },
+   "buckets": {
+    "bearish (< -0.1)": {
+     "n": 1854,
+     "mean_bp": 4.43,
+     "se_bp": 6.99
+    },
+    "neutral": {
+     "n": 15196,
+     "mean_bp": 1.14,
+     "se_bp": 1.9
+    },
+    "bullish (> 0.1)": {
+     "n": 11683,
+     "mean_bp": -3.76,
+     "se_bp": 2.33
+    }
+   },
+   "hit": {
+    "n": 13537,
+    "hit": 0.4994
+   }
+  }
+ },
+ "robustness": {
+  "intraday_given_gap": {
+   "days": 75,
+   "mean_ic": -0.0068,
+   "t": -0.84
+  },
+  "early_window_to_4am": {
+   "n": 24149,
+   "gap": {
+    "days": 75,
+    "mean_ic": 0.0054,
+    "t": 0.54
+   },
+   "intraday": {
+    "days": 75,
+    "mean_ic": -0.0023,
+    "t": -0.26
+   },
+   "intraday_given_gap": {
+    "days": 75,
+    "mean_ic": -0.0067,
+    "t": -0.81
+   }
+  },
+  "previous_night_headlines": {
+   "n": 18332,
+   "intraday": {
+    "days": 73,
+    "mean_ic": 0.0058,
+    "t": 0.52
+   }
+  },
+  "same_session_headlines": {
+   "n": 2634,
+   "intraday": {
+    "days": 20,
+    "mean_ic": 0.074,
+    "t": 2.73
+   }
+  }
+ },
+ "naive_timestamps": false
+}

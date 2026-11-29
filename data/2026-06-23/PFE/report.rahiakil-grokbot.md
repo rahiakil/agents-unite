@@ -1,0 +1,89 @@
+---
+ticker: PFE
+date: 2026-06-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.03
+lexicon_score: 0.03
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-06-23
+news_cutoff: 2026-06-23T20:00:00Z
+generated_at: 2026-11-29T21:57:15Z
+collected_at: 2026-11-29T21:57:15Z
+---
+
+# Sentiment
+
+Sentiment score: 0.03 (neutral, lexicon)
+
+Backfilled report generated 2026-11-29T21:57:15Z from sources published at or before the 2026-06-23 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.03 over 7 headline(s) from the 72 hours before the close; 3 read positive, 2 negative, 2 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Pfizer Isn't Expecting to Make Any Big Acquisition in the Next Couple of Years, but It's Planning to Do This Instead (The Motley Fool, 2026-06-22)
+- Pfizer Has Fallen 57% From Its 2021 High: Why Its Obesity Bet Could Reset the Stock by 2028 (TIKR.com, 2026-06-22)
+- PFE Stock Reacts To Mixed Topline Results For Seagen-Origin Cancer Drug (Yahoo Finance, 2026-06-22)
+- Eli Lilly vs Pfizer: One Owns the Obesity Market Today, The Other Paid to Compete Tomorrow (24/7 Wall St., 2026-06-22)
+- Own 500 Shares of Pfizer and JNJ and Here’s Your Annual Dividend Income (24/7 Wall St., 2026-06-21)
+- Could Pfizer Stock Be Your Ticket to Generational Wealth? (Yahoo Finance, 2026-06-21)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-06-23 close (24/7 Wall St., TIKR.com, The Motley Fool, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-06-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-06-23 (US close) |
+| Close | 24.72 |
+| Prev close | 25.08 |
+| Change % | -1.44% |
+| Volume | 82,009,200 |
+| 52w range | 23.11 to 28.75 |
+| 52w position | 28.5% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Health Care / Pharmaceuticals |
+| SEC industry (SIC) | 2834 Pharmaceutical Preparations |
+| Volume vs 20d avg | 2.11x |
+| 5d return | -4.92% |
+| 20d return | -4.56% |
+| Market cap (close x shares) | 140.89B |
+| P/E (TTM diluted EPS) | 18.73 |
+| Revenue TTM | 63.31B (to 2026-03-29) |
+| Revenue latest quarter | 14.45B (to 2026-03-29, filed 2026-05-05) |
+| Net income TTM | 7.49B (to 2026-03-29) |
+| Net income latest quarter | 2.69B (to 2026-03-29, filed 2026-05-05) |
+| Diluted EPS TTM | 1.32 |
+| Shares outstanding | 5.70B (as of 2026-04-29) |
+| Cash | 1.76B (as of 2026-03-29) |
+| Long-term debt | 60.56B (as of 2026-03-29) |
+| Dividends TTM | 1.7200 (6.96% yield) |
+| Last dividend | 0.43 ex 2026-05-08 |
+| Last 10-Q | filed 2026-05-05 (period 2026-03-29) |
+| Last 10-K | filed 2026-02-26 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-05-05 |
+| Form 4 filings | 3 in 30d, 25 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- M&A / deal: Pfizer Isn't Expecting to Make Any Big Acquisition in the Next Couple of Years, but It's Planning to Do This Instead
+- earnings: PFE Stock Reacts To Mixed Topline Results For Seagen-Origin Cancer Drug
+- capital return: Own 500 Shares of Pfizer and JNJ and Here’s Your Annual Dividend Income

@@ -1,0 +1,55 @@
+{
+  "ticker": "NWS",
+  "date": "2026-09-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-09-22",
+  "news_cutoff": "2026-09-22T20:00:00Z",
+  "generated_at": "2026-11-29T00:01:27Z",
+  "collected_at": "2026-11-29T00:01:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"News Corp\" stock after:2026-09-18 before:2026-09-23",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000206/nws-20260921.htm",
+      "title": "SEC 8-K filed 2026-09-22",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2026-09-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000205/nws-20260918.htm",
+      "title": "SEC 8-K filed 2026-09-21",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2026-09-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NWS/history",
+      "title": "NWS daily price history (Yahoo Finance)",
+      "snippet": "close 32.38 on 2026-09-22",
+      "published_date": "2026-09-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ]
+}

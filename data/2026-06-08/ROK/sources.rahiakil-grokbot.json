@@ -1,0 +1,202 @@
+{
+  "ticker": "ROK",
+  "date": "2026-06-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-06-08",
+  "news_cutoff": "2026-06-08T20:00:00Z",
+  "generated_at": "2026-11-29T22:57:54Z",
+  "collected_at": "2026-11-29T22:57:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Rockwell Automation\" stock after:2026-06-04 before:2026-06-09",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ROK/history",
+      "title": "ROK daily price history (Yahoo Finance)",
+      "snippet": "close 451.66 on 2026-06-08",
+      "published_date": "2026-06-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-06-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001024478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3829 Measuring & Controlling Devices, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000022/rok-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-05",
+      "published_date": "2026-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447825000116/rok-20250930.htm",
+      "title": "SEC 10-K filed 2025-11-12",
+      "published_date": "2025-11-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000020/rok-20260505.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-05",
+      "published_date": "2026-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000197929526000012/wk-form4_1780607040.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000197929526000010/wk-form4_1780524368.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 729025,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -0.49,
+      "return_5d_pct": -1.11,
+      "dividend_last": {
+        "ex_date": "2026-05-18",
+        "amount": 1.38
+      },
+      "dividends_ttm": 5.45,
+      "dividend_yield_ttm_pct": 1.21
+    },
+    "company": {
+      "sic": "3829",
+      "industry": "Measuring & Controlling Devices, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001024478.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-05-05",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000022/rok-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000020/rok-20260505.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-11-12",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447825000116/rok-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 595,
+      "value_bought": 0,
+      "value_sold": 273094,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1024478/000197929526000012/wk-form4_1780607040.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000197929526000010/wk-form4_1780524368.xml"
+      ],
+      "net_shares": -595,
+      "net_value": -273094,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "point_in_time": "facts filed on or before 2026-06-08",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2239000000,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 8804000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-09-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 349000000,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1086000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-09-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 3.11,
+        "latest_quarter_filed": "2026-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.67,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-09-30 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 111273953,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 423000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2571000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 50257993612,
+      "pe_ttm": 46.71
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

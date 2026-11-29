@@ -1,0 +1,186 @@
+{
+  "ticker": "A",
+  "date": "2026-07-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-07-31",
+  "news_cutoff": "2026-07-31T20:00:00Z",
+  "generated_at": "2026-11-29T19:23:19Z",
+  "collected_at": "2026-11-29T19:23:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Agilent\" stock after:2026-07-27 before:2026-08-01",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR2NRR2VvZDl4RGdaWUxMclF0SExZQ0g0Z2FOZG51clhzOEcxNUNzTU1UWXYtSGY4d1hNdzVWVjd4OGxxWXdrVVJOX1E0TUx2Rm1KNWxvMUZjR1lqN3RMLTBFZnlWRS1xWTYxc1RMQ0pKRzVlcV93OTE5TzFvUjRadEJ3djdzSTJrZTJfSFR6SXdkaFpiUUUtbnBpZ3BCbE9JR2dQd21URFZ5MF9xUFhITk9ITHR3NHM5d3NDaHM2WnE0WUlVZnJEMTl0ZXc0c2J0U1E?oc=5",
+      "title": "Agilent to Announce Third-Quarter Fiscal Year 2026 Financial Results on Aug. 26",
+      "snippet": "Business Wire, 2026-07-28T07:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2026-07-28T07:00:00+00:00",
+      "published_date": "2026-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/A/history",
+      "title": "A daily price history (Yahoo Finance)",
+      "snippet": "close 138.37 on 2026-07-31",
+      "published_date": "2026-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090872.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-07-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001090872.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3826 Laboratory Analytical Instruments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000055/a-20260430.htm",
+      "title": "SEC 10-Q filed 2026-06-01",
+      "published_date": "2026-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/a-20251031.htm",
+      "title": "SEC 10-K filed 2025-12-22",
+      "published_date": "2025-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000052/a-20260520.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-27",
+      "published_date": "2026-05-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2234505,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": 5.88,
+      "return_5d_pct": -0.14,
+      "dividend_last": {
+        "ex_date": "2026-06-30",
+        "amount": 0.255
+      },
+      "dividends_ttm": 1.013,
+      "dividend_yield_ttm_pct": 0.73
+    },
+    "company": {
+      "sic": "3826",
+      "industry": "Laboratory Analytical Instruments",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1031",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001090872.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-06-01",
+        "report_date": "2026-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000055/a-20260430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-05-27",
+        "items": "2.02,5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000052/a-20260520.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-12-22",
+        "report_date": "2025-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/a-20251031.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090872.json",
+      "point_in_time": "facts filed on or before 2026-07-31",
+      "revenue": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 1835000000,
+        "latest_quarter_filed": "2026-06-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7232000000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2025-10-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 339000000,
+        "latest_quarter_filed": "2026-06-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1414000000,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2025-10-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-04-30",
+        "latest_quarter": 1.2,
+        "latest_quarter_filed": "2026-06-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.0,
+        "ttm_end": "2026-04-30",
+        "ttm_basis": "FY 2025-10-31 + YTD 2026-04-30 - YTD 2025-04-30"
+      },
+      "shares_outstanding": {
+        "value": 282431944,
+        "as_of": "2026-05-27",
+        "filed": "2026-06-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1809000000,
+        "as_of": "2026-04-30",
+        "filed": "2026-06-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3051000000,
+        "as_of": "2026-04-30",
+        "filed": "2026-06-01",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 39080108091,
+      "pe_ttm": 27.67
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

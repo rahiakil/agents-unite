@@ -1,0 +1,195 @@
+{
+  "ticker": "AME",
+  "date": "2025-12-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-12",
+  "news_cutoff": "2025-12-12T21:00:00Z",
+  "generated_at": "2026-11-30T11:34:14Z",
+  "collected_at": "2026-11-30T11:34:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ametek\" stock after:2025-12-08 before:2025-12-13",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AME/history",
+      "title": "AME daily price history (Yahoo Finance)",
+      "snippet": "close 201.74 on 2025-12-12",
+      "published_date": "2025-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037868.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001037868.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3823 Industrial Instruments For Measurement, Display, and Control",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000077/ame-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000012/ame-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-20",
+      "published_date": "2025-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000075/ame-20251030.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000092/wk-form4_1765575044.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1455540,
+      "volume_vs_avg_20d": 1.02,
+      "return_20d_pct": 3.91,
+      "return_5d_pct": 0.97,
+      "dividend_last": {
+        "ex_date": "2025-12-05",
+        "amount": 0.31
+      },
+      "dividends_ttm": 1.24,
+      "dividend_yield_ttm_pct": 0.61
+    },
+    "company": {
+      "sic": "3823",
+      "industry": "Industrial Instruments For Measurement, Display, and Control",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001037868.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2025-10-30",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000077/ame-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000075/ame-20251030.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-20",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000012/ame-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 28390,
+      "value_bought": 0,
+      "value_sold": 5727966,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000092/wk-form4_1765575044.xml"
+      ],
+      "net_shares": -28390,
+      "net_value": -5727966,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037868.json",
+      "point_in_time": "facts filed on or before 2025-12-12",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1892641000,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7164270000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 371416000,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1468798000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1.61,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.36,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 230203873,
+        "as_of": "2025-10-27",
+        "filed": "2025-10-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 439237000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1426072000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 46441329339,
+      "pe_ttm": 31.72
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

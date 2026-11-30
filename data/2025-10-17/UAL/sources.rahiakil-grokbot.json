@@ -1,0 +1,282 @@
+{
+  "ticker": "UAL",
+  "date": "2025-10-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-17",
+  "news_cutoff": "2025-10-17T20:00:00Z",
+  "generated_at": "2026-11-30T18:21:31Z",
+  "collected_at": "2026-11-30T18:21:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"United Airlines\" stock after:2025-10-13 before:2025-10-18",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkJSUElUNTNGWFZLVGVmazdJR3FQNDJYSk82RWdEWFhlbFAwVkdnVmJLYjlYdkVlNGNWRFBmY1E2OF9nMFJoUmVBVnozNkQxWWNwNFplUkFyZHlLVVpObF9WdzFxdnJ1MkpQcVNBYkZXNHdsVEVSREhLdVRJU1h0dlhVTWN0dWQzWWttOGNtRnhiWlRISkFpYl9uN3psOUVtZEE?oc=5",
+      "title": "United Airlines sees US shutdown as risk to travel confidence",
+      "snippet": "Reuters, 2025-10-16T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzlleG5zOFJwNzI3ZDhYUGR3TlVGMWlVRlNrbVByUy1sTmltNDhFNm5nc2NDdVViWjFQRGRXY1VtOVVCZUtIRkJLbVhHQjdwOV85eVdYQ0ZPcXFPcDk0Z2hCdWpjMnVhc2NMbzBUTlluMTVDWHRrak1FSlZvZzVPQm5EOG82Tnhkb0xka0UtWHJjTUphSnpScjFwVjBNV2pCejBFSERrTDlpU2NjbWlIODNTdXgtMklVcFd6R0Z2TQ?oc=5",
+      "title": "United Airlines Posts $1.3 Billion Profit Amid Premium Push",
+      "snippet": "Travel Agent Central, 2025-10-16T07:00:00+00:00",
+      "publisher": "Travel Agent Central",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlRGNUJFaWE1VWJwcEtHVjlUcUhzXzRNSzYzWDY1UVpBRzRvcWhlMUNMVmVtNEdxRTBHOGhZRVpLTlBsaUdQTUJ6bzZFelNiOVFaWDV2bmhwNVdoeVY2dkcyM2ZlVnpoTlB0VmtaNTBYYnE4Q0NvYjFVbEZWdEdOR3FZYWdUYzJ6TTVFZjlXVS04UdIBlwFBVV95cUxNZzFFU0R6ZTFVR08yTFhKandUVkRRNm5YQW9iUXE0b1BPSDVmRmlQdENnUFU2ZzF1ekZRUVNXVGZGUXRrY1hHVUtuMlBLQ3RZMW1lNUk3UkRrT1VxRkR5cGl6NmxMN1EtM3JPeHZtRU5SN1YxUzlaSUtKcTBjSmppWFlWbENDdVhGb2lGbFlrN09GY01yc3ZN?oc=5",
+      "title": "United Airlines CEO warns an extended shutdown will hurt bookings",
+      "snippet": "CNBC, 2025-10-16T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faUlPZWV0MzU1YUhtMzVMVElIQWV3RGJGZGlkTmlIYWRTNGRfR0pGank1RncxbW1SaUhkOVo3enpQaThLUldlbXhXWnE2NUppNkRMWnhLQ0g5NS1GN1RKSF85Tm95Q3pvWUx4Skw4N0hwRmVVcFktSlNzdnhqUdIBgwFBVV95cUxNZzFaanFZQmVtTC1nWXFMYUVPRWF6S3lCWlItYW5JVDhFNU1LbFNYU2N6ZHpRYWJBZVI5YXAyYUo4TFJ4VXBDV1hxcHhiekdJMUFXWlEwbkw2cThZekkyYnhKQk5zZ2ZWNUpZbzg1SkhuWXlSemhXbDI4OG1uRWh3UDZLWQ?oc=5",
+      "title": "United Airlines' summer earnings and profit outlook top estimates, but revenue falls short",
+      "snippet": "CNBC, 2025-10-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZlc0MXlZS0VNc3kxWGhWOFNtbExvTDd5NWVqckVfYUxIbS1Ma1J6b0xpbWJGdTdweFVEYlV4Q2ltTG9oSUk2RmhRMEVGVks0YW5td1BsMnFQM1B3QWowZ2VoMTgyRnoyYnc?oc=5",
+      "title": "United Airlines reports mixed third-quarter earnings report",
+      "snippet": "Quartz, 2025-10-15T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Zsd0k3VHVVVENUV1pHMmtsUERtVXQwMGNrTUU0ZkxsMG9Mc0pVM2tHQ0RwbHprQWtRUkxnbTZkTzVUZlU5eFE4cWJKWTlWdWQ1ck9GbExKRUFzTlJQNmhjdTR3M19Sbl9oSGpsZGZucjRNcWQtMWlkb0prc0pwLVlDX0VwUnJPWFFYcmNTb2pwN0dNdmxCUU1iSEx3Vl96Zmk0?oc=5",
+      "title": "United Airlines Stock Prediction: Where Analysts See the Stock Going by 2027",
+      "snippet": "TIKR.com, 2025-10-15T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU05UVFUzcFZxZXBnRkV5alRYQ0JYc1BIX3ExbTBZMXUtLUhlZ3I4Ql9JTTVfX0lYN09jSkppLWZqaGhiYk9nNmdtc2s4blE2VW5mOHRrdl80R080OHlRVUtxOVRIV1pueDQxYzFyQjRtUmNpWEc1TlRvZnZNd2JGYTVjdllobTVFa1ZvaFVrZ0VZUjliYzk0QS1ZV20zWmh0MDA5MXRMa1lGUDlSai1rM3QxZlk3V1RVbjVLMmVnOVU?oc=5",
+      "title": "How Will United Airlines Stock React To Its Upcoming Earnings?",
+      "snippet": "Trefis, 2025-10-15T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWkNBd1hmYktXVkpORENKN1JyNlQ0aThfNkV5eWhDc0tkaFdaak1DNm44blV4NTBXWHRxVldYcHd4VFRINTZ5eE5iRFF3RDVJajZhN19UWjFhNTdpMkpwY1VZNU8ybHdUSXZpRE8zUDBYWjB6UDNwRlZGNTJuVkx6LWlBaV9PRHpmOE5iMnFyaVZXOXhRSmc4Ykoxd1pYU1NRT0xDV3JsZTA4ekpDNjhSamdDcm8?oc=5",
+      "title": "Candlestick\u2019s Woodruff Calls 150% Surge in United Airlines Stock",
+      "snippet": "Bloomberg, 2025-10-15T07:00:00+00:00",
+      "publisher": "Bloomberg",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000193/ual-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-16",
+      "snippet": "10-Q",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000190/ual-20251015.htm",
+      "title": "SEC 8-K filed 2025-10-15",
+      "snippet": "items 2.02,7.01,9.01",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UAL/history",
+      "title": "UAL daily price history (Yahoo Finance)",
+      "snippet": "close 99.14 on 2025-10-17",
+      "published_date": "2025-10-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100517.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000193/ual-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-16",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000190/ual-20251015.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-15",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6950030,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": -6.74,
+      "return_5d_pct": 2.56
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100517.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2025-10-16",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000193/ual-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-15",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000190/ual-20251015.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "point_in_time": "facts filed on or before 2025-10-17",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 15225000000,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 58368000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 949000000,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3294000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.93,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.1,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 323737989,
+        "as_of": "2025-10-09",
+        "filed": "2025-10-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6871000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20807000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-16",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 32095384229,
+      "pe_ttm": 9.82
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

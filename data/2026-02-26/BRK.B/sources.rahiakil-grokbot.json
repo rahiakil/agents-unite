@@ -1,0 +1,280 @@
+{
+  "ticker": "BRK.B",
+  "date": "2026-02-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-26",
+  "news_cutoff": "2026-02-26T21:00:00Z",
+  "generated_at": "2026-11-30T06:00:27Z",
+  "collected_at": "2026-11-30T06:00:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2026-02-22 before:2026-02-27",
+  "news_stats": {
+    "raw": 39,
+    "no_date": 0,
+    "after_cutoff": 19,
+    "before_window": 3,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQm1tcm9SV2xkZWZyQlFKS29SU3JVa3IwSThkdEEyWUl4MGl5X3owYVJzUDNJSXV0ZXdWLXRSYXFiTy02cVBWbVhudHBleU5Wazc3SWJXMjItZHJEc04yNHBGdUNoeFUyd3doZDZkWWJWUFpFSjNjdXRjb2V5Nk0wU2JaR0dNdE4yc3RhaER5YlhHRFE5ZjNFRA?oc=5",
+      "title": "Here's How Berkshire Hathaway Beats The Market From Here",
+      "snippet": "The Motley Fool, 2026-02-25T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMmw4UUFVRGVna0JCWnY4UV8taU1IdVNTVmR0b21HSjZiNU90WmJoRjk0Z1g4ZU1jYzdYS3lwRGlMNGIxZlVDYURfUjludllmSi14MUg2Rmp2SjJKNzRiUEc2WVpVQy1BalQtLTh2Y2txWjBHUHR3R21zU2hEVWcwUXJvdTYyNVRyVHFnTlY1OUd0WG15REJ5UFpDVUVodkhKTmxLOGtSUS04MUdXNkRPejBsc0Q4Q3V6b1l3NzEtc3pFWlRwT2Y2ZXRLQUJYbkd4ZWhFQjRuZWxLV2JrajBWUVdkSExHSGNWazljUmw5eFNmS2FXLWVpNTVzWTBnYXdKcFg2ODFzY2YtN1E3TnfSAZMCQVVfeXFMUENwQ3E5dEVRenNublJ5dzJBLVMzbGVEMHExNjA5a1A2YzBRVVJfSVBaSzNuMTdmNDBlcEsyNkc4TkpzU3FWOHRFZ1A4c0tINC00djhGTzBDYXY2aXU0U2w5TEpLU19GcTZRSjFLdWRkOEZFOXh1MEhvWTFOUVJvOFFoT3Bmb1d5cHdNTE1zN2FocW5zcExkQnBEVy15MXFZNEN6U3dFM0FrRjNFeFVYYW9vbFctWkNjN0JuR1lFaVAxN0FnRFlkZkw3aVc5dk1wczdSbGZxaE1IR3YxNzFMa29pNXZoVVNadFVmb3FBeG1vTE91YklESm9kU1BPS3FfVkFYV2JKZHJTbmhWa04xSmYxanM?oc=5",
+      "title": "Berkshire Hathaway\u2019s Ajit Jain buys \u20b985 crore flat at DLF's Camellias in Gurugram, sets \u20b91.10 lakh per sq ft benchmark | Real Estate News",
+      "snippet": "Hindustan Times, 2026-02-25T08:00:00+00:00",
+      "publisher": "Hindustan Times",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZHM1WlhTRTdYV0RLYUVjSzF5UnZYaEt4TmRCTm42MjFnV3VJTlhaNUNzd3hKeERrZUE0VHRORW9mNVBNb0ZLcEhlYWdZWFhGVjk1aWZTSnRhZGIweGs2Q1g3cFJkYUYwTWRLU3c0cnhlSWRnS0JycFlycVp6ZXRLUHQzOW9ZckJjcXZZaTgxWW5Lckc1SkVqa2xodTkwX29fal9pOGo5VjRLNVhZR25qU0pUNTBpSGdmT0doa0MyblFjMmNJOHBJVmMwTUJCY2NvTmpjckZ6U3hXTG5tN0NXMVpxRG4xMzRnZzBHVkh3RDZLVWfSAfgBQVVfeXFMUE1ZakEzSVA2Y1RDbk82dGhlWTh2TTBVbFdRMk1zOGFJWG1aQVhISjZWVVhrOXpBMDlRelNvOVZrU2hpdkhtUjN1NkxRTEJnMngwY3JBY25RNlpfalFiLW02RDd5UFdOSXNmRXVxV2hQV1lZMEcweWZmU21FMmRGNjBsVzBqWHRFNURnM19NVlBPQVNHNWRpWkNBS1d3RUxGS0xUeUhnU2tPRXd1Ri1WWWtsQnhoTnFyd1pLQzFzN21pbTdGOGlkSnRrb2dEcXlvUjdpdmFEXzVWcEJjbHpRS3JORWhlRnBJTC1JamZUOUwtYzlRS01xT2U?oc=5",
+      "title": "\u20b985 crore house? Berkshire Hathaway's Ajit Jain buys luxury apartment at Gurugram's DLF Camellias - Details",
+      "snippet": "Livemint, 2026-02-24T08:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRE5henE5ekZzNnhBSWlMOGF2emZGRVpWNEpNdTJlODd5UVBjWWM3Sjc3OVFmZFNMaFZhcEpyR1JQdXItZ2syek1MOGl2aVIyQ1c3em9RQU5lZ09LWFEwVVlBUHlNcnNJMUFNWWlFWl8wa3R4LTNHV0xuUmxwNllKenFfNl9oMlBjMWx5OER6YktVc2VHM0N3ZWh1N3YwamlVZ0E?oc=5",
+      "title": "Warren Buffett\u2019s Berkshire Hathaway Bought These Stocks. Should You?",
+      "snippet": "Morningstar, 2026-02-24T08:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1hkbWhfU2ZDam5GMjFaSW9Zb3pJTTIyY2hGeEpEYl8yNkFpN1NNRTNWZ244Wk5ZTFdjMFR6dW1KTlNnUjY0ai1QM0NyTFRPaDdxRzA5dXBFQUFXRmRwN3hkVnFRd3hlSlQwbDhHandYdFNMcFc4ZU5wZkkwSTVSc2k2QjhualhGUjU3RG9xdmZVT2dRMU9EWg?oc=5",
+      "title": "The Buffett Multiplier: How to Get 2X Exposure to Berkshire Hathaway's Value Play",
+      "snippet": "The Motley Fool, 2026-02-24T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.586,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYmw5U25YbHVQTG96TVVrZTBobTV0enQ2WmNXejdyNVVRZFVqcGdsTmx4ajBLU0I4ZTl5UFR3a0VGMVhRNVVfWDhZRllCVUgySEgyeGpOdk1FSXhDUjhqeEVyNGhKQTlTWTFwT0daSXEwYlFqdWlVRHZfc0E3MFB4cGYzZVRSMVlDQTBEa1ZDMEVoSmxJYUxkQm9VUUNMd2VhQklndTlkaTg0VVU3bXhmV0lyT3ZDenNrTjNYZ1VVbGlMUDZmek0yYzZCS29HZ1huSmZuc0VXeXdyMTRXQXJqSUZ0dGM1MkUtZll2bVZ2TWVZbnN5djljctIB_gFBVV95cUxQeHRlZ3Jaak5LUVF5WVhqR3V2NjdsWl9RUmZXSDY5RDZ6c2RkaDhjdllrd01hdGh4cVFOMkh1MXBLT09fdFJNRFczaUdxeEczNWFSbXVzWkt4d0NtbXQ4VVJZanJCLVJOeXVfVDVTMjA0ZzE0N2RXQWdqVjVYNHN3cmhHS1hmdUZIOFNUV2E2N3kyeDlUeTRuTjM3S1dRbGN4R0pDRmxKMjZJMTdUNWVCQzZyeERxWHFURDJ5elNUeGt0MlhfaEVLTURUaFphYXE0b251WHkyLU5VU3hLYmR5aGNkay1jWXJqMzlTSFdKRXdiNzY5R0tyS0doZHJsdw?oc=5",
+      "title": "Meet Ajit Jain of Berkshire Hathaway who bought apartment at DLF Camellias in Gurugram for Rs 85 crore",
+      "snippet": "Moneycontrol.com, 2026-02-24T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWpvYjN4SWk0LXNtYVZrRXZSeGZSYzA0akFMNFNfQWk0LUw2aXZlaVIzY2FUVk1xY2U3MElRdGNuTHB5ZDdxOG1uOTF1WXJwSWZoNkFaVHJiVzlLSXVEblBHMi16STZRRjhhdjJIN0U5dXV6a245eUNhcjZjVEE3eS1Lc0ZEeEU2TnczVEwwQ0x3dkxhdm0wQXdEQQ?oc=5",
+      "title": "Berkshire\u2019s $1.4B Bet: DPZ Looks Poised to Expand Market Share",
+      "snippet": "MarketBeat, 2026-02-24T08:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHkwRlNiX215SF95UVRjN3BPN1l2OV9QaDl6d0d2Q08tT1NKN0pNNUFrdVdyZjVlTDYxY2hEdTcyejBodGV2czZpUjBuVnNaSDVBRXpWWlV5aXo0WTBPUmdCX2xJZzN3elZwQngzdEJlcXBtU2lBa2ZISjZScEpuMVJTaUVvMGJzaG90NGNhVXRzdTktOEV3eTFxaFl3dkJMUU9JRDBDTGdzVWxlMmRXV09NRXNGSnRJSEY5Uzd2dzY3U05ucFY4bmJDVHVBX3NYeTN6WmtZdU5xSEZh0gHiAUFVX3lxTE1fa0plbnVKOXdxNHd0SGg3LXhTVGJ0ekMyLWJDdVFFYTNYUjRqWXBwMGM5MDBPcldxSzVHMDJ1M1lRRGRIai1RTE5BeENSTG9HRnVDZkRvaDM2Z1QxeVdFUHdobGNxbnBnN0VQc1ZJZDBSOXhjZEdSTWJxOFhtM01EVXFFT1VQNnVkM3YxREFJLXg3ZFRxZ2ptVWNDTUVZUm1aaUkxT1lzcXdCSnFROVlNNEFBTnVKZFJ4S0tPS2NpNUFQZ0pFUlo0TkRnSTV0T0Vic19ncmxKVGdvRFJpcFJVRVE?oc=5",
+      "title": "Berkshire's Ajit Jain buys \u20b985-cr Gurugram apartment",
+      "snippet": "The Economic Times, 2026-02-24T08:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVHJvT2J0amNPOFlqc21GcUptd0wxdWZ2Q0tCNmhHSDBTSXRtZURsczltUWM3ZmFsbnFvNHVqbWl4YzlWQ2dHaWZtR09RZzYxaWlSajBvcE9PX3BVdkY3d2RPaktSYzh3TEFyaHZBYU5pelFYOEhfalhQeGRQc2MwaXF4Y0E0cFJMM1RR?oc=5",
+      "title": "Berkshire Hathaway\u2019s cash reserves hit $382 billion",
+      "snippet": "UA.NEWS, 2026-02-24T08:00:00+00:00",
+      "publisher": "UA.NEWS",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGtIdWttSDgxS2h1OU82ejd2cmdhMjhVOTZxLXhySnNnME1DVjVobHBOa09ZQ2FLc2RPbUhVTERsWVN5YlRRQml6RjBMUjJibGkwdGNJSkFWVFR4ZzQ1VXJjMkRQdzZPcXZWSzRNWVlHMldldklxQmRlbUk3T1dNMG85S1FUektlaWJRY2ZlQk8?oc=5",
+      "title": "Before Retiring, Warren Buffett Dumped 77% of Berkshire's Stake in Amazon and Opened a New Position in a Stock That Has Become a Digital Media Juggernaut",
+      "snippet": "The Motley Fool, 2026-02-24T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 502.67 on 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525261548/brka-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-03",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-24",
+      "published_date": "2025-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525262260/d22917d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-03",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4666055,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": 6.16,
+      "return_5d_pct": 1.15
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 2,
+      "earnings_8k": {
+        "filing_date": "2025-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525262260/d22917d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-03",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525261548/brka-20250930.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-24",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2026-02-26",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 94972000000,
+        "latest_quarter_filed": "2025-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 372128000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 30864000000,
+        "latest_quarter_filed": "2025-11-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 67744000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 77111000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

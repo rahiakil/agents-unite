@@ -1,0 +1,262 @@
+{
+  "ticker": "BX",
+  "date": "2026-02-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-20",
+  "news_cutoff": "2026-02-20T21:00:00Z",
+  "generated_at": "2026-11-30T06:30:01Z",
+  "collected_at": "2026-11-30T06:30:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Blackstone\" stock after:2026-02-16 before:2026-02-21",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWtza1VRMUhyTGF5dDhBamMta2lpR0xhOWtyVE1nVmpNREo4Yzc1NGdSVUYyTmZ5VHJ1VEIyNV9oM1JwVFYzdHJjTE5CZXNEeU8xS1BlUXVieWo3S2J2NFE5WmJuc1JUZ0phTWdNYTRpQzQyNnpNMjhWMGE3bl9veHZBb1VWUzBNSVFqYkVtZ3hOaFpfV0ZDN1h1TmV1MDVwXzhuTE8tMA?oc=5",
+      "title": "New Mexico AG challenges TXNM stock sale to Blackstone over utility merger law",
+      "snippet": "Albuquerque Journal, 2026-02-19T08:00:00+00:00",
+      "publisher": "Albuquerque Journal",
+      "published": "2026-02-19T08:00:00+00:00",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYk1nVmFPSUVaZ3RmU1E3ZkNob1ZvWHRnQ3l6MVFxbUFKc2FFX1N1NEhYdXFYUWpoa0Z1cmlpb0NJYjhrclZvbFczLUFwZnc3ZDJPekRibVk1SUZ4cFpGd0lfOS1JZFZZa0Q0cGVTRmlaQ2JSMXRDczVMNzdkUG9mZkZqTngycUwtTnB6c1pzUHpIWXdhbl9zOGktUllVUWYtQ0QwTndpYUFjNm45bUR0S3BCb9IBuAFBVV95cUxPb0lQT1Y1N2prZHdNYUZrUXVhaWcwMU91UGVrbFhwdkpuWjNNc0lDQm54X0hHem1SWEkxb2ZWb3kwLTV2RmJsZ1ZzSHJkWXhnckF3OTctV1dzRXBQT0ZqUFlfZmZiY3pMTXYyQS0yS3NGTnJwbVAtZEpHOGpsMktaSXJFcHpvQ3pDVHFXZ0VmWUtPbE5oakRUVTU2cDJMcUVHMHZ5VjNxNzlCUHlISDI0OVpoVjV4NG5T?oc=5",
+      "title": "Macquarie, Blackstone among bidders for Welspun\u2019s green arm",
+      "snippet": "Livemint, 2026-02-19T08:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2026-02-19T08:00:00+00:00",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVJJaUNuQ3BJYmZwRVhwNzdyV0F1b01NMzFYdXZDMVpBb2p0c2pNQW9ZQXNrOUhjTUI5a3lfeERobUpRX09jVmxvM1I0dVNYRzA2WDFNUXBKcDJMbUtDeU1rbU91b0ttMURXNVY5LW1EUUlLMlU1NjRkUW9Jc3ZYS0tRMXZCdUVqTkp3aXo2d0pLOG5lQk85VFFWTWxnZW03QllqeTR0TEJsdmxKclA1ZUQ3OWtDM3c?oc=5",
+      "title": "Consumer Advocates Could Derail Blackstone\u2019s Utility Acquisition",
+      "snippet": "The American Prospect, 2026-02-19T08:00:00+00:00",
+      "publisher": "The American Prospect",
+      "published": "2026-02-19T08:00:00+00:00",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3dMTWx4Z3dtMkR0NEtSWV82UGNSbU5PLWFpTzBqUVFXckRTWUJUTXRwaEFLU0FuSHZ1ODM2dE9ZOHBrZTZUV0NkdGF0bXRTMElGdWpkMDJUVWJwTEJaMHhoZVFRMWdySHBMSVhVMDZQQVFsdjJ2Wngxak9HT0swM0xITU9iU3NJbWRNOENIdW9LY1lTNVdWeVBvODhqMGltSGRB0gGoAUFVX3lxTE5BRDhZNUx1QUF3R1ByNlhGLXU5MkZyWWJOb2pNNzZYR3h5QkNNaGU0N1RwQjBuY1ZJQlFfM21fQ2pualRtVjhlcHFRZFY5UFBKMk90RnprX2dHZjJRdEJfX2xqTGg0bGRKZVFCSU00alduRnFybk9pa3ZJNlFHbHhKMWhPU2J2X3pqVDNkWmxYc0RGRE5DeGtDc202OHdGdTBnSURJeUkxYw?oc=5",
+      "title": "IPL is new \u2018gold rush\u2019 for global equity firms: From Blackstone to Carlyle, investing giants eye a share of...",
+      "snippet": "Bhaskar English, 2026-02-18T08:00:00+00:00",
+      "publisher": "Bhaskar English",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2JZTDBXT1ZCbFhGR3d1MVlISnN3US04RjUxUkdnd3hZQWFRN2JOc1gyR04yMW5UY0NRbmg5ekx2WHpPYzdMcS0xSWdKTGV0S05jWDFqVFJEcFpPY2V1WFNpR1NlVTZaZkhHUUpQZVJaR0RLYVhmMTdwWGJtaVE4TklvbXNUOW9XZnZjVk5fc2lnQzJLMXAxWGVVLXFMUXRqMldJYld0RUZ5NUlhWFZ3SlA5bU1QUlRqR2dXMXpJUEdXQkR2cmhJbkVGWjVKc1pVMmFsRXM5cDN5QnZuLVBVdDRURDM1em5jZ2FUVk9uY2ZqQ2xicmfSAfsBQVVfeXFMTnZXaXI4TGxLRVkxZEY5YkctNGUyQld0czlDaDZiU3FkWXFEdG1Da0Y5TkxiUUlfbnUxaHJzVzl4RWVKaVY1OWxwZ0FINUZvLVd2WGRGSnhlbE4xMVdvU0RXck5rRUdnZ1FyMmNhSUVVZDBhTFZwcjJXc1oxdHVJclFhck9VQWFJQl9id0FUVmtyOE9qcklteXdlOTdEVlZ3UTVxdVlDcE8tc1ltSnBiM01wZi1KV1FlRjJEMy1HZ1U4UXhiRWQ5U240dExzWU9UOHdaUi16NUdibFdDWHBaeWZyQ2R0c3JpaXd1THdYYmlJcUJ0Y3VWQUtqcGM?oc=5",
+      "title": "Blackstone-backed ASK Asset & Wealth Management Group gets SEBI's nod to launch mutual fund business",
+      "snippet": "Moneycontrol.com, 2026-02-17T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BX/history",
+      "title": "BX daily price history (Yahoo Finance)",
+      "snippet": "close 121.27 on 2026-02-20",
+      "published_date": "2026-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001393818.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6282 Investment Advice",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525272343/d48696d10q.htm",
+      "title": "SEC 10-Q filed 2025-11-07",
+      "published_date": "2025-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525042469/d912273d10k.htm",
+      "title": "SEC 10-K filed 2025-02-28",
+      "published_date": "2025-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526028145/d92648d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526061364/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526051581/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7204265,
+      "volume_vs_avg_20d": 2.03,
+      "return_20d_pct": -21.72,
+      "return_5d_pct": -6.55,
+      "dividend_last": {
+        "ex_date": "2026-02-09",
+        "amount": 1.49
+      },
+      "dividends_ttm": 4.74,
+      "dividend_yield_ttm_pct": 3.91
+    },
+    "company": {
+      "sic": "6282",
+      "industry": "Investment Advice",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001393818.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 16,
+      "earnings_8k": {
+        "filing_date": "2026-01-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526028145/d92648d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-07",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525272343/d48696d10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-28",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312525042469/d912273d10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 3,
+      "sells": 0,
+      "shares_bought": 525,
+      "shares_sold": 0,
+      "value_bought": 68553,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1393818/000119312526061364/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1393818/000119312526051581/ownership.xml"
+      ],
+      "net_shares": 525,
+      "net_value": 68553,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json",
+      "point_in_time": "facts filed on or before 2026-02-20",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 3088635000,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 13172558000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1236925000,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5400658000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 0.8,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.48,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 738450871,
+        "as_of": "2025-10-31",
+        "filed": "2025-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2832248000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12126441000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-07",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 89551937126,
+      "pe_ttm": 34.85
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

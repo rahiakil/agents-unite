@@ -1,0 +1,190 @@
+{
+  "ticker": "AKAM",
+  "date": "2025-12-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-19",
+  "news_cutoff": "2025-12-19T21:00:00Z",
+  "generated_at": "2026-11-30T10:58:50Z",
+  "collected_at": "2026-11-30T10:58:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Akamai\" stock after:2025-12-15 before:2025-12-20",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AKAM/history",
+      "title": "AKAM daily price history (Yahoo Finance)",
+      "snippet": "close 89.22 on 2025-12-19",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001086222.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001086222.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000256/akam-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-07",
+      "published_date": "2025-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000028/akam-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-24",
+      "published_date": "2025-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000252/akam-20251106.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-06",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000176789425000004/wk-form4_1765833300.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1086222/000186720325000008/wk-form4_1765577995.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3460745,
+      "volume_vs_avg_20d": 1.55,
+      "return_20d_pct": 2.11,
+      "return_5d_pct": 3.89
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001086222.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2025-11-07",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000256/akam-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000252/akam-20251106.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-24",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622225000028/akam-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 6560,
+      "value_bought": 0,
+      "value_sold": 577477,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1086222/000176789425000004/wk-form4_1765833300.xml",
+        "https://www.sec.gov/Archives/edgar/data/1086222/000186720325000008/wk-form4_1765577995.xml"
+      ],
+      "net_shares": -6560,
+      "net_value": -577477,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001086222.json",
+      "point_in_time": "facts filed on or before 2025-12-19",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1054630000,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 4133202000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 140170000,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 506864000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 0.98,
+        "latest_quarter_filed": "2025-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.46,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 143865237,
+        "as_of": "2025-11-03",
+        "filed": "2025-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 931322000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 12835656445,
+      "pe_ttm": 25.79
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Internet Services & Infrastructure",
+      "tier": "sp500"
+    }
+  }
+}

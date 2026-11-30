@@ -1,0 +1,288 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-12-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-04",
+  "news_cutoff": "2025-12-04T21:00:00Z",
+  "generated_at": "2026-11-30T12:12:49Z",
+  "collected_at": "2026-11-30T12:12:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-11-30 before:2025-12-05",
+  "news_stats": {
+    "raw": 29,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPMWFHVmp3UFhMMEdmV3ZNcjgweE1od1lpWFBZWDI2VXFUTzhZQ0FLZExid3pUdHdBTnpLRHNrQ2libmFtQWVLSDBXa0drTG5SdjAzVUluekQ1c2ZSckNTbjFWbVc3aVpIekVsekU2U0hSOFBxNkg2YlEyTDF5WTA4bGwwLXZJYjl1ZkVLenJHNlpTQ0Y5dG94QkhpS2VxenR4U0hqR3VJUG1xVTdRdE9GUXJKNXJETk5wZGRuVnJrUHhtVW1wamtsUkdSQVRYVFVzTk1ESDdYYUFnd3lMZE9iUTdDN2xTY2pNRkg0Qzc0bGU1UE1mVTZEQTg4RnhWNnBPR1ZBVzc3WjZfZlp3SXFuTVlnT3B4c2JYc1E1TWw1WlJnZE95WEd0ZXlpN2xIb1nSAbQCQVVfeXFMTlJVUDI3ekZ2Y1M0dkxxNVlDcHUtb3JJWEVSRkxHZXdoVEhUTFlsRkxxeGptYlFaalNYSG85SXc2dlUyYzRESUp5WkstUDR0VUdCVnFpRnVPWkhKQS1taFNudS1MRkt1SVprb0RUSVltTzhlMGgxYXpSOUtycDVweWlSekJKOG1WalZZV1ZzVi1KTmJFSlRKNEJ0bGR6bTk3SktUd1Jpd3RGWXlLTnEtOFpuYl9WM1JxdjFxN3dVNWt5a2dHU1F3c0Rhd2tUVFRFM2JIN2J5bFBQdHRJZ21IR1pYb1VFNS03TGZQV21HMGdaLUp4MWJBOFU3VEpPUkNQMHF5aGs4RHJReXdMM2NlUkJ1ZUM5TnNGY0JYOTh6OXdSVVFJZEk5dTJLR2d6WDBnYmY0SXg?oc=5",
+      "title": "\u2018Tesla is ridiculously overvalued\u2019: Big Short investor Michael Burry warns Musk\u2019s $1 trillion payout will",
+      "snippet": "The Times of India, 2025-12-03T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDJXVkl4SUlwNnhBVVVWdUxDZjZEVkhJVGFYc0FTUTJqZnJ5dlI1dGNOX25aVTROY3E0bjBBLXU5MGRFbkt1UmRodENaTGxzd0g2RUE4ZVhmYXo3Y2MyQzRfTkptUlkxbXA4azVPVkxXQnlQV1hWbFZyN2JObmp4Tg?oc=5",
+      "title": "Why Tesla (TSLA) Stock Is Climbing Today",
+      "snippet": "Yahoo Finance, 2025-12-03T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSGZEbTE3OU1NOHd6ODFHSW9IVmRwOXVXSTBaRUJ6azlRY3RzQ3R0Q09TbU9VUi1EZW1BSmljRXdTdTBna1Q1cVBmVXhYLUNzYmxwQ0hSbDVkSlpweTFrbWJfTGs1VmZYQ01lOWRHV3dERVZ0RmJzZkdQM3RTYnN2eXJEOGhPTG85Z2hUdkpNMFVreV9CRV92R2UtVmZrZUg3eVEtR1lmdnhnWm9UVEFta3c3NlFVNkxyV0VrUEFCTWpJM0Y3bTg1aUVTT1VPbFk3ZlU3NDZQR2ZZSHgwTy1RdlBhLWZSRWtNeFpqX29tb29nQlFoQTVucDI0dTZXU3lRckk0Q0ZhSEVtcGY2Uk5HRNIBlgJBVV95cUxOTVFmSW90cG1acjVtQU54OHEtMGh6NDUybHE5RWVMMXZxWC02SEhpMmJNWTFOUDVwQ3E0YkFVbGZzY0ROc0dyWURaNUd3SmlCLTFDd1Z6Qk80eFZwcS1xYUtwV1F0TnZEak5VN1k3UFdNcVZJeFY3eFdDUDNXazVjcTh3RkVGZUxIOFE5SmJYTGhscGFWanU4ZUxmSUh3SlRpdEhudkp6UWlNamhQS29YNU93RWNQOG9QTWZBcXAzZnhBWmFSaTlrLW9fS3czbTVqQjl0aS1uRzdWTDFXellOTlR4bGE2c0NQcGp3NVZKcmMwRnZKNUE5Mk81R2FKVHVfc2EyeFkzakllay1BUUhYNkpKS29KQQ?oc=5",
+      "title": "Elon Musk shares update on Tesla robot's new ability, AI chief Ashok Elluswamy joins in with 3-word reply",
+      "snippet": "The Times of India, 2025-12-03T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVpJUzVMYlY2MFdKVXFZdU1oZE05ajQ5blRKTTFyQ19qeHFEX09zWk9xdjlHcUJTRjF2NVVEYXFDc3JRb3A3NVVuOWg3aGljTnBXUXEtMlY2NWNXTTBmTWRVMXIxWnJlY0pNTGtwRFdvUV9JVnNraEFHY1o3amhETTZCOXFXYlgwaktpYXg2N1FNOVNEZ2xSeXcxNA?oc=5",
+      "title": "What Is Happening With Tesla Stock?",
+      "snippet": "Trefis, 2025-12-02T08:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2025-12-02T08:00:00+00:00",
+      "published_date": "2025-12-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTdyb3dRUEg5b29hOF93ZzBsYkJFOVFsSlZsZnJYcGZlMS1XWV9MQmhOOGJ5V1hjYm1rTVNtdTJ2U1lCRllEUC15TktyQllMUnJrd3dkcG16MmFYSGdpb2RSV2ZQZWdTZFVCVWpwcTBDdVdfX0pkNklFU2tDV0Roc3pSTlkzSzhfaUlwcTRLZFZNZTdmSUJIZ0VpcEI3QQ?oc=5",
+      "title": "The 3 Best Magnificent 7 Stocks for 2026 (GOOGL, AAPL, TSLA)",
+      "snippet": "Zacks Investment Research, 2025-12-02T08:00:00+00:00",
+      "publisher": "Zacks Investment Research",
+      "published": "2025-12-02T08:00:00+00:00",
+      "published_date": "2025-12-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.844,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1POERfOTJjTWllYmtQX0o2OVZMOU5KMGtuSHEzZzhDdHQydk1jSjUxWGVoZ2VCY3JVWTNid3V3dHh3TnVuc1U2Q2ZvTGNlU1p6cVhubGFSNWtteEM1LTdkMDJlWkFFbUdHbkHSAW9BVV95cUxQakhmc2xsWnFLdEpiR1BpMGdacjVIYWU5NGI2NDc1dzg5Q05PamJMRl90OFhjc0JZOUgzaVhBTTBVZzY5MkpmanhaX1FYZEstcFgwZ0YxUE9IbTRLdWZFVGxoX2V4eWZVc3A4X0xTX3M?oc=5",
+      "title": "Michael Burry calls Tesla 'ridiculously overvalued' and knocks tech industry for a widely used practice",
+      "snippet": "CNBC, 2025-12-02T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-12-02T08:00:00+00:00",
+      "published_date": "2025-12-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FZGo2M3dCR25KdkJXZ3l1Z2taSHZNMjJHLXcyVzJ2Mnd6dDM2N2F1S21Pb1RBTXFlUkV6d3VkOGtBd1FWTldoRG4wZkMxSVIwN0c4S2d1MEhteGczdjB0SldUS1l0SzJKMkVPcjA1T3BkRzAwSnFBVlR6eDZ4OEU?oc=5",
+      "title": "Elon Musk Says These Mag 7 Stocks Not Named Tesla Are Set To Dominate",
+      "snippet": "Investor's Business Daily, 2025-12-02T08:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2025-12-02T08:00:00+00:00",
+      "published_date": "2025-12-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSThQX0U2MVVtTTJoNjRnZGJQaUhQY3JuSVBrN290VkNDQXdWTFNvbWhRREVMeDJBQ1NOWW5oNnd6TjVGdTF1Ui0tM0Q1MjFJeHZSbDhGYzdpM1NsWU9kalJVWUxWRzZSU2stZlJWa1hMbWdYZTlzTkVnMDFTMm9jNWdlQWtBbnFsbnEwNDJuN1NpY20tMkhqUDZMdXlBaC16VWFvTXlOeU02LU8zVW9rVUpYRkRxY242YU9lcy1yZGxGOWM?oc=5",
+      "title": "\u2018Big Short\u2019 icon Michael Burry unloads on Elon Musk, calls Tesla \u2018ridiculously overvalued\u2019",
+      "snippet": "New York Post, 2025-12-01T08:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2025-12-01T08:00:00+00:00",
+      "published_date": "2025-12-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZ5TDRtYmFHOXFKTDdINlVyZ1NyVWwxRXVCTmxrZGM3aVdaTjR4ZGVJUGtiaFdoaW9zNmg4YmlYOHNBQVJNa05yaXEzRlFXdFZVVzh3ZjBxTlJTaUhoazZXVnR4T2tka3dkNGd4NVY4Y09LcUFPc1FRMUh3ckV6OG16bkF2RG9NMG9mdmJaVG9Jc1J0SlBWR19MVFpseEp3SU9jTUNJUWhrYnhQN2lpRExPazVia3p2c3BoUw?oc=5",
+      "title": "Michael Burry says Tesla is 'ridiculously overvalued,' slams Musk pay package",
+      "snippet": "Yahoo Finance, 2025-12-01T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-12-01T08:00:00+00:00",
+      "published_date": "2025-12-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbjdhNWtkU2M0MGwtT3FSc1lrc3BTSmxzR2d1bE1PalVIUmdzc08wN2hhS1VhVHBuWGUwdktmVkpxNTRhUjY3ZjloQTdia09pRUpjZ0tjX0hwTGlSelEwOG5vYkVOdXVHaXlodC1wWl8yM2FmeXNicm9Hbnh1b3BrQl9STENTQUZxZGd6aWw0RXJyck9nZUlvVUhTRjhfQ1FzSnFYckNwbk1KV0M4QmtXZVR30gG3AUFVX3lxTFB3eUpBTWYwbmtoY0NSNXE1MXFpdTBGYk5zNmRFbkdYWlkyZ3FRYlFlVnljdFhpN3FmRE5oM3lma0laOE5YMVpDRG16clJWQ0MtWV85a0QtWkV2ZTlPYmM1TGZwUDc4MkdiY1hpZ1p5U19rN0N6VXBMOEY2dS1YWWxwUlBZU3MtWmJDSHJhRXhzRWNXdmxSS1RsdTFXS3RUc09yRXEyU01PdVo2YjE3MGhldkFDS1pZYw?oc=5",
+      "title": "Elon Musk\u2019s Tesla faces fresh criticism from \u2018Big Short\u2019 investor Michael Burry",
+      "snippet": "Fox Business, 2025-12-01T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2025-12-01T08:00:00+00:00",
+      "published_date": "2025-12-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 454.53 on 2025-12-04",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-30",
+      "published_date": "2025-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 83518290,
+      "volume_vs_avg_20d": 0.86,
+      "return_20d_pct": -1.63,
+      "return_5d_pct": 6.55
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-30",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-12-04",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 28095000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:Revenues",
+        "ttm": 95633000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1373000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5079000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 0.43,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.58,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3325819167,
+        "as_of": "2025-10-16",
+        "filed": "2025-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 18289000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5609000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1511684585977,
+      "pe_ttm": 287.68
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

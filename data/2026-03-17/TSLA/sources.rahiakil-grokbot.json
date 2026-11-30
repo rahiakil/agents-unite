@@ -1,0 +1,291 @@
+{
+  "ticker": "TSLA",
+  "date": "2026-03-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-17",
+  "news_cutoff": "2026-03-17T20:00:00Z",
+  "generated_at": "2026-11-30T04:37:43Z",
+  "collected_at": "2026-11-30T04:37:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2026-03-13 before:2026-03-18",
+  "news_stats": {
+    "raw": 56,
+    "no_date": 0,
+    "after_cutoff": 21,
+    "before_window": 11,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc1pzSXN4WUVPX3ZMUUh2a0JVNzFiUTd4NE1VeHBlcTZyOFZiRzcwcHdMM2pPeEl2eklzb0I5MUJyekFlQ0t2WUhSSXQ2TEt5c3RWX2RIczBJTjlVczlrU2M4NGllbUhQX19ab05peERtTnUtUUFLdzY3Uk9Rd3N1QTlrbndHUzBSRUdFZzF2WkJTYWU4R0hSYw?oc=5",
+      "title": "This Should Make Tesla Investors Extremely Nervous",
+      "snippet": "The Motley Fool, 2026-03-16T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.338,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdEEtWlcyRkstamczbGlHR3NMTUl6aUZQOVBqRExtUDZ1NzRvX2dkbzRlZU1rQ3FrVndmMUprWmU1NEdTM2ZROUZuT2pNaF94MWRoYjc2bzQ4ckhUZDBQYTZYckpXbnFWbFUtbjVLQ1RORU4xU2lkSmNlSk9Jd0VCQ2NzUElJRllPNlhjUU84R0V6MFpjZXdaUmMyM1BNLXBfcWhnTGRTQkFnSm5ZMWlqVWJRVTMzemlzeUE?oc=5",
+      "title": "Tesla\u2019s stock rises as investors embrace ambitious foray into making AI chips",
+      "snippet": "MarketWatch, 2026-03-16T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cFc4QnhBSmNXOGltd0dTMzBBaTZ6UTVJbGotelF0Si03dzRIQUVWbVk5dEh4NWhpLUcwaTJHeUQxMllmaVJKUDNqV2dLM2hoaGowQzdvSHZEX2tJbW9xTmlmRTBNdlpqZGNaaGRoUDk0UXlaV1ZxMU81OA?oc=5",
+      "title": "Tesla\u2019s $25B AI Chip Bet: A Game-Changer for Crypto Traders?",
+      "snippet": "Phemex, 2026-03-16T07:00:00+00:00",
+      "publisher": "Phemex",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3V3TEowc3cwM2FfX21jNmtjVmtWUlI2ajhlNnRSTDVKSF9uWHJQMzBFZFdQQWczbjUycHI4dWhNaGVmTmJUR215N0p3Zk1vNnBrTjVVOC1Zakx5UEtXenRzOHUxTGJHTGFaaE9ZemN0ajRZM29SQ0JBWG52Tm1FaWtuWFVyLVE?oc=5",
+      "title": "Tesla Stock Rises. Can Musk\u2019s 'Terafab' Be The Needed Catalyst?",
+      "snippet": "Barron's, 2026-03-16T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFRYbEdsdlR1UUV6eWtfX3dVZUdWa3REbnR5c1ZpR1R4OC1aRGxQd1R2ME5pMFd1RzFPZmYyYlhNcWxUMGZZbWpianp3Y016U3VkVzEtbGF2TWZzcDdybl9mNm02azh4Q2lSc3Nsd0FQVjdxZ1VUZl9aTUJnU2h6RlZmcU1BQ2tXWDZvMnR0R0NmWjFTTXJEdG1pc21oVW90NlpyaDFFT3k5OW5kcDFZemxFaE5QMFJjWGVR?oc=5",
+      "title": "Tesla Stock Rises as Musk Unveils Bold AI Chip Terafab Plan",
+      "snippet": "TradingView, 2026-03-16T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHhNRnhQdlg1VHRDMHdZd1A3eTlOX05yQld1QVBlVXhJQ2k5b195QnEwb2h0amtWVXF6RjRfX1I4ajUwUVh0azdjZzBtUTBaMlJQZkJyN2E2Njh3bDdhRHZYd0h2dW5qdUtYdTk5a3RqMm4zb3BZclBNUC1OS3JKb1dFaUZkUTVIZUh6SkJUanM1U3dKQndiWEh2dl82RUR0?oc=5",
+      "title": "Tesla Stock Is Climbing: What's Going On?",
+      "snippet": "Benzinga, 2026-03-16T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3JxM3RvOTNsQ1RBaC1Ha19DYm9MWDdCOGRVNWd1MFZrNGY4QVNCd3l5d05oN3NsLU9LSTMtQkRUOGp6cEJHYjU4Y05nSTRpMEQ1THRqWHR4eGtTTHJyZFBGWHk3dUhCUGpKY2EtY21Vd3dXd0FGclNwMHJvWjllSktRcFdhUUZ3aU9IZEV2VnY5T3ZpMFE?oc=5",
+      "title": "Tesla Rival BYD Sees 100,000 Vehicle Demand From Latin America. Stock Jumps.",
+      "snippet": "Investor's Business Daily, 2026-03-16T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeUJELVJISkk4VXhiY005Y2V6ZktMZmhxZGpkOFZBek5Ra1dnM1R2WVczZ3NjdzZCdXdMdEp4MzBFOVU4ZWtPb0V1YTc4YUpFbUtvaUhxcTBxSnhSYlF1R1ROVHd2WTVIQTFQNjFIc3NGSDBwcjVVTExIdUpyZVd4SQ?oc=5",
+      "title": "Is Warren Buffett Invested in Tesla?",
+      "snippet": "Yahoo Finance, 2026-03-16T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbHhLSFVzVFpmcGFoaVktWHdLa3BpV2dScWItZW1FUGxlTjNrbEIwaXpkYnE0YmlLaUtmc0VPQnlkN2tGU3UxMUkwek9NYmROdWlqaVhQWE9DelBydW1CNklhOHl0Tjl2czl6S1FnUEdyR0Yzc3JVWjlXYmVtWWV0TA?oc=5",
+      "title": "Is Tesla a Recession-Proof Stock?",
+      "snippet": "The Motley Fool, 2026-03-16T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN1o5NzVpb0h0a2g4UkktR3piajc3RXZmMkI0WnVvTTl4Wmk1WWFmcEY1VVNDYTc5dERXOUZFaVhyeVBROFBsd3JwMTZmTzhzNFZKVGU3S2dIdjBBSjR4TjVKd2V0VDJNTnNFXzVwcEJHSi1mWHM0UTlCaHI0a285OWVzbw?oc=5",
+      "title": "Is Tesla Stock a Millionaire Maker?",
+      "snippet": "The Motley Fool, 2026-03-16T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-16T07:00:00+00:00",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 399.27 on 2026-03-17",
+      "published_date": "2026-03-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/tsla-20260128.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-28",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 58823455,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -2.77,
+      "return_5d_pct": 0.01
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 5,
+      "10-K": {
+        "filing_date": "2026-01-29",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/tsla-20260128.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2026-03-17",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 24901000000,
+        "latest_quarter_filed": "2026-01-29",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 94827000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 840000000,
+        "latest_quarter_filed": "2026-01-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3794000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.26,
+        "latest_quarter_filed": "2026-01-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1.18,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 3752431984,
+        "as_of": "2026-01-23",
+        "filed": "2026-01-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16513000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-29",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 6584000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-29",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1498233518252,
+      "pe_ttm": 338.36
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

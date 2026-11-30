@@ -1,0 +1,376 @@
+{
+  "ticker": "IBM",
+  "date": "2026-02-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-27",
+  "news_cutoff": "2026-02-27T21:00:00Z",
+  "generated_at": "2026-11-30T05:54:13Z",
+  "collected_at": "2026-11-30T05:54:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"IBM\" stock after:2026-02-23 before:2026-02-28",
+  "news_stats": {
+    "raw": 30,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 10,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3REcnpGXzhyNG11WnFYUURvNkJqN3NRYXYteHU2TzN4clE1TUg0N29lQW56TTVwMFdRTi04Z0JBbGZJYjRGdDlZMlJlRFlOM2hmaEFScjZNRWFmdXB5dXdVbHBmSks2QUZWc3RvaENpUXotbXhoUHk2Qmp4eGdRUFVSdmVjY0ItcnpQX0x5d1JSbEdweXRPNEgxR1k?oc=5",
+      "title": "A Blog Post About COBOL Just Cost IBM $30 Billion. Here\u2019s What Actually Happened.",
+      "snippet": "DevOps.com, 2026-02-25T08:00:00+00:00",
+      "publisher": "DevOps.com",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDFpbWlxZ1dzUFFrdVd5TkNzZGttbVpRSV93SXo1WUR6b3pscUtramROWGxCNzVudWFHMnFMQUQtXzhUVjl6dFBjaXdsZXNNNk9wN29QY0I0YVdLVC1lWXExbzZrMXZfT0R0Y3dtZkNJRXlJUHZHMzJGeks4OUo4RmRHQWh5T0ZTbEN3?oc=5",
+      "title": "Is IBM stock in the dividend bargain bin?",
+      "snippet": "TheStreet, 2026-02-24T08:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3pQdEZhSExwWHBfLW96c3U3THFvTFA2aXk0ZEN3U1RmOG1vVXpHOXJXY29XMjBxWWZ2MW5vMXUwSkR4NDJFR1VFTmdIUl9WbWNEVGp4ekk2c0xKd1RhQlpRNy1hWVJsTHFXMmhLSXBDR09XalU4cWRyRUpQRHNTbVFQelRWR3ZtV3BtdDF3S1hFRG5Namw3WkhPNVo2enF0RnpDMDlfN2xMRWhEZ0hFZ1BnNXRVcE1pbDVjS3V3?oc=5",
+      "title": "IBM\u2019s stock bounces. Analysts say the company won\u2019t be so easily dismantled by AI.",
+      "snippet": "MarketWatch, 2026-02-24T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.479,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLU4wZ2hMTTJIQ3RuUi1aYUlxWjEwSTY1bkpva3otUHhQcGM5Mm1xTE1IZXVRYXdpRXFGYi1uWm44ZWxvMXFOZ0VtUXp0MGN6LW5iZjF4WHpDRkZES2o4NmE1Z0pYbEtDUE0xZFpHbjlTSmVLYzJHbkN4WDBPSDdBeC1WdFVRZ28?oc=5",
+      "title": "IBM stock remains weak below $230 for NYSE:IBM by FOREXcom",
+      "snippet": "TradingView, 2026-02-24T08:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEZjUE5XX0l0SDBLQ2ZSZkh3ZF9UNWdySnJCVnRtRUJCQ3dWY1EwQjdjRjJrT0c2OWlQYm1ZLUN0Ul9uVi1LUEp5ckExUWcwX2d2N05FcXVjUkNrTVV3NVN4YVhvdXFWeC1WVnItb3hSTk5UdV9wcTk3LXRsVE1fdXlkNWFBMUxpYW1OeU9DQzZrQUY2N1dxMWxra1dUTThFdk1ZS25JSm9YMjY0TFJMa2tRVDFCZHN3ZmllSDh3bXFNNVI5X1dPdg?oc=5",
+      "title": "IBM shares sink most in 25 years as company becomes the latest AI casualty",
+      "snippet": "The Straits Times, 2026-02-24T08:00:00+00:00",
+      "publisher": "The Straits Times",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFFUT212ZzZFLWRpeHAtSVBmMVU1OUFTQ01Md0xvQUpBc1BtaUZya2lsTFE5d2lFdVd0dmR4ekdVVDM0SGdJd2V5WlJCZWFNOUUwN2ZtZ3NVang4WDhzNmgwUTBSVG9RQ0lsanJUUVIyaDhnYjAxbE5XY3RZT1pDZkRmb0FLM18zV1VpYmZRQUZmU1VpQlE?oc=5",
+      "title": "IBM Stock: Should You Buy The Dip?",
+      "snippet": "Forbes, 2026-02-24T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZWQXQwZ3lVRGs0blBjZFNCc1Y4WnljUU41akRReFJIcWVpdXhlOXdFREZXTl8yNmpOZFNnOHc4a2RpY0s4U2NWMUtWOGFaYTJ6UWt0YWlYRVJQTGhMdS1Sd05MRmdZa0JaeGZQZUlhamdTVUhNNUNybXNwWUNad3R2c0Z0UTV3ZjA0WHRBMjVqVDZNb25EVjBKRk5odnNMNlFKSlotc0xKNnBtT0dFYkRxZHFsZw?oc=5",
+      "title": "IBM Stock Suffers Worst Single-Day Crash in 25 Years After Anthropic AI Announcement",
+      "snippet": "www.trendingtopics.eu, 2026-02-24T08:00:00+00:00",
+      "publisher": "www.trendingtopics.eu",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.872,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNjZjWkdIU2ZYV3NLZVZaZ1NjNjBVczllUEJaTFBqWjhESzB2eHpwUm9JbGEwb0ZJNDhEZ21kdU9fck90VGo0T25JMmdXSk80Zm9rbFNoN29HczVETHBNZlpHMWJfTi0yalVYMmdxYU53R2lRNnp3Q3ZQTWlZSnNVVDNxRzBPeFR6cC00a3p2RjBndnItWXc?oc=5",
+      "title": "IBM Stock Isn't Dying. It's On Sale",
+      "snippet": "Forbes, 2026-02-24T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUtKTExwamdlQUZaVkdvZmZBbldHai1rLUl4eDJ2OEJFdkl2SmRaLVNtSThsbEtmRUFILWJrUTVVWk5rQkl6X3BFN3UzZnVvazJUdUNEWXFTQTlSZksxcXJRUXNscjRSWUNaRk5LYWFldDFSUmpfM3Q1YVpWZC04X0NGMENZOVk2RGxlQW9nQ1ZndFVHYm9YVTIzb2tCODRjSFdPdGs0dXY?oc=5",
+      "title": "IBM Stock Crash: Overreaction Or A Real Threat?",
+      "snippet": "Trefis, 2026-02-24T08:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.778,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEZuOXc2d0ZCUEtrWjZvZWxraFhpdnRzSEdEUGNXYVdvSmtqdUFhOVY5cXFkYno2RVFmZW92bkxCRFFJaTZaRnFhSG9KS1FSUEFBd2VkaUUyZkdMN0RTNk1OcFJObGt6aEZkMm5ZZ0lKVXU2ODhEU0FqTmtla2dQVHRqQkI3ZGZvdzdWWjFXaTd2bENjRWZzTg?oc=5",
+      "title": "IBM Lost $31 Billion in 1 Day on AI Fears. Should You Buy the Dip?",
+      "snippet": "The Motley Fool, 2026-02-24T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.586,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "snippet": "10-K",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IBM/history",
+      "title": "IBM daily price history (Yahoo Finance)",
+      "snippet": "close 240.21 on 2026-02-27",
+      "published_date": "2026-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000051143.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3570 Computer & office Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000064/ibm-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000004/ibm-20260128.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-28",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000202659926000003/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000183751026000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000162989826000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000143364026000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000187541526000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000136694526000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000200500726000004/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000176938926000002/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7647570,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -22.32,
+      "return_5d_pct": -6.59,
+      "dividend_last": {
+        "ex_date": "2026-02-10",
+        "amount": 1.68
+      },
+      "dividends_ttm": 6.72,
+      "dividend_yield_ttm_pct": 2.8
+    },
+    "company": {
+      "sic": "3570",
+      "industry": "Computer & office Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000051143.json"
+    },
+    "filings": {
+      "form4_30d": 30,
+      "form4_90d": 42,
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000004/ibm-20260128.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114325000064/ibm-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 1,
+      "sells": 0,
+      "shares_bought": 50,
+      "shares_sold": 0,
+      "value_bought": 11891,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/51143/000202659926000003/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000183751026000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000162989826000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000143364026000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000187541526000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000136694526000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000200500726000004/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/51143/000176938926000002/primarydocument.xml"
+      ],
+      "net_shares": 50,
+      "net_value": 11891,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+      "point_in_time": "facts filed on or before 2026-02-27",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 19686000000,
+        "latest_quarter_filed": "2026-02-24",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 67535000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 5600000000,
+        "latest_quarter_filed": "2026-02-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10593000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 6.0,
+        "latest_quarter_filed": "2026-02-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 11.36,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 938034404,
+        "as_of": "2026-02-10",
+        "filed": "2026-02-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13640000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 54836000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-24",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 225325244185,
+      "pe_ttm": 21.15
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "ticker": "EIX",
+  "date": "2026-03-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-20",
+  "news_cutoff": "2026-03-20T20:00:00Z",
+  "generated_at": "2026-11-30T04:20:45Z",
+  "collected_at": "2026-11-30T04:20:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Edison International\" stock after:2026-03-16 before:2026-03-21",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUN0LWE3aUVYTWVoeFNKNldQUWFMR3lHV3hfRVRxYlhkZ2lELU45azdDdl9lTUowVEJ3cjdYb1d6VGxVNUxiYWpPM0VTNElPXzFwa1Y4djJwUERqdkFCX1N0QXl4WENoTFVQR1UwVVNiSkR2MEdBTWFwckJ4Zy1LdXF6U2NpeWdEcDJycWtUWWJIVGloLVdqYW1VRVBnZThqdmo2ZWJn?oc=5",
+      "title": "Edison International Opens Applications for Lineworker Scholarship",
+      "snippet": "Edison International | Newsroom, 2026-03-19T07:00:00+00:00",
+      "publisher": "Edison International | Newsroom",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EIX/history",
+      "title": "EIX daily price history (Yahoo Finance)",
+      "snippet": "close 69.75 on 2026-03-20",
+      "published_date": "2026-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000827052.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705225000100/eix-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-28",
+      "published_date": "2025-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000010/eix-20260218.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3587795,
+      "volume_vs_avg_20d": 2.34,
+      "return_20d_pct": -5.41,
+      "return_5d_pct": -2.76,
+      "dividend_last": {
+        "ex_date": "2026-01-07",
+        "amount": 0.878
+      },
+      "dividends_ttm": 3.362,
+      "dividend_yield_ttm_pct": 4.82
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000827052.json"
+    },
+    "filings": {
+      "form4_30d": 22,
+      "form4_90d": 34,
+      "10-K": {
+        "filing_date": "2026-02-18",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-18",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000010/eix-20260218.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-28",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705225000100/eix-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "point_in_time": "facts filed on or before 2026-03-20",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 5213000000,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 19317000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 1847000000,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 4457000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4.8,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 11.58,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 384790927,
+        "as_of": "2026-02-11",
+        "filed": "2026-02-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 720000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-18",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36070000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-18",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 26839167158,
+      "pe_ttm": 6.02
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

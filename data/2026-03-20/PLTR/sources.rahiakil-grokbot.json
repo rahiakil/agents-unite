@@ -1,0 +1,312 @@
+{
+  "ticker": "PLTR",
+  "date": "2026-03-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-20",
+  "news_cutoff": "2026-03-20T20:00:00Z",
+  "generated_at": "2026-11-30T04:20:45Z",
+  "collected_at": "2026-11-30T04:20:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Palantir\" stock after:2026-03-16 before:2026-03-21",
+  "news_stats": {
+    "raw": 42,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 8,
+    "irrelevant_or_spam": 2,
+    "dup": 3,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWVfekZMZUdISFVoWnN2ZkViUlZMNXZLSVhuTmpObkh2c2RxZ2R3RFlBSms4Um55NFVoZVJRRUtfcUZDQ0xqMFJyaHBlcjBuanNRUzM0aG8yb2hsQTRGVWRNcHZFT05NOGFySzlpY0h3U05PMGtDb3pVeXd0SWtrYXN4MHRFNFRVMkdacjdUaHl6Rzdjd2c?oc=5",
+      "title": "Where Could Palantir Be in 3 Years? The Base Case.",
+      "snippet": "The Motley Fool, 2026-03-19T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVll5OVZfTUkyMTUyZC1zcndVcjNYWnIzSG96THd5SzhiOTJLUEFmU0lrNk9GeHBEXzN1Z2lkdXhOdC1wemU0UmNfbjVNR1VUN0JJSEJtNGNUd1ItcV9DRkVXYXVpM1JUR1VnaDNzMUFWSjNSdlBKUS01cU9iVW5wQ2ZkUjZPLVJjSXZ3WDZBSTFJWkxUUTJz?oc=5",
+      "title": "Palantir Stock Is 2,500% More Expensive Than the S&P 500 Average. History Is Clear About What Happens Next.",
+      "snippet": "The Motley Fool, 2026-03-19T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQclZBZWVvVjlPYnRlbm5VLUNXbTB2b1VFUlZFSEF0QVV2SFpwejFJbXhrOEpPZU5NQXlNYktfT1lNREZNeEM5ako2aGFEcUJxMnQ5VllvMEphckZTTVMxd2dxTU5FeFFwWXhmbUQtNExfWTJEb3FETDV6Z0RGbzZRQUtKc2Rjdk1HaDhMV0JFeDNEa2tv?oc=5",
+      "title": "Palantir Stock Investors Just Got Great News from Wall Street",
+      "snippet": "The Motley Fool, 2026-03-19T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5THdzM2JKNmhoQWwtdHZaOUNuRng1dVFSOG9Lc0twelVnWHFDZXhKdy1FU21hUFBuX3Z0WG82T2llSzYxcnNDWDR2eUZrdVpLLTVqWThUdkdPMEVJMlNtbkhDTU1wZ2U3SGRiMUZBQlZPdVJ5?oc=5",
+      "title": "European funders bet big on tech giant Palantir despite concerns over human rights and democracy",
+      "snippet": "Follow the Money - Platform for investigative journalism, 2026-03-19T07:00:00+00:00",
+      "publisher": "Follow the Money - Platform for investigative journalism",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGo5REZTLThJeFc1ZHEzeEZ5VFBRbnlhUmhodlk1NGRiUDlNbm9NMGRybDA2dFdJY2hiWlBXblFGVi0xZnd3blZ6RVRRNHoyOWNuLXhVcGtiQ1BLTUJjTzQyY2NjbWFmODIyaWZUbWZwRmg0Z2I2b3ZvNmN5VC15eTVsd2lvbk8tcVd2M2JiSWVYVE1KOVBuQw?oc=5",
+      "title": "Something Big Is Happening Inside Palantir's Business",
+      "snippet": "The Motley Fool, 2026-03-18T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlNiN2MwOG5VbUJxc2lRTFNGbWM0d3l3TzVNZWlzYmExS2xadHlIMzF3Tk9DUkRDMUhZM09ZdHdsNjYxMGdJREF4N1I2X0ZzQVN2YjlONV9KTWNTclE0RXd3MzJxX2xUeVRreTNRRk0xamlRb041Q3ltQzFqbDFrLXh6NklRY3M?oc=5",
+      "title": "Palantir Is Launching New AI OS Reference Architecture with Nvidia. Should You Buy PLTR Stock?",
+      "snippet": "Yahoo Finance, 2026-03-18T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTl2eTBCSElVeWRYTUpJb1NaVnUtSThpVFFmRTVyN3BmNWRHMTFmU2Rfdk5YWjFYQVRkaDdCcW1wVEhlVDRMeE1ISlBUNUN5V3Eta0dFcXhmMHphMDVMNDJnX3FnNHplalJLd1p0Y3dXaThfa1dIOUNzYUh6V2ZlaXA5VVpKb2FtR1NIb040YkI?oc=5",
+      "title": "Palantir Hires Two New Lobbyists With Democratic Party Ties",
+      "snippet": "www.washingtonsun.com, 2026-03-18T07:00:00+00:00",
+      "publisher": "www.washingtonsun.com",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGtoYjFCcVFJcHg1UDk1RWNvM1RNNnhfLTRRQkJjSE1kb296MUtqbEZybjhSdlpIdFRvQ00zTVpIZTZOYTFFM182aktDd1VMN29IMEFOeWRkZXl4OE1iaFRRaE1zOUdpemczVGY2a2ItSkllVHh3YUJsT3NBa04zRmZsZzIxTlJ5bnRENUxHTzhhMDdjZXZONw?oc=5",
+      "title": "Palantir Has an $11.2 Billion Revenue Backlog, a $10 Billion Army Deal, and a 61% Growth Forecast. Is It a Buy for 2026?",
+      "snippet": "The Motley Fool, 2026-03-18T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TUkxOVlQyVk12ZGJnVkNRNVR1Z1R4SlNjNHNmQXB5d0hjb2JLOFRuYUx3MzZVRDh2OUl0X2d2UTM0cWRkcFRqNFp0bHRBdHF3VmlLTDhQS1lHNjVuV3lqQm1PU2Z0UEVsVDBQdGFwOHVGZlVSckE?oc=5",
+      "title": "Palantir CTO: U.S. Has Only 8 Days of Weapons for China War, Needs 800",
+      "snippet": "Yahoo Finance, 2026-03-18T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.778,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd0xMcjlOaVBpT0owdm12QUJnTXBSMGtvY2FmdG1DbUozM2RNenQ1dElTU1pMMlBFZ3ExYi16OEJyb3BKQTRkeS1FRkVZYjdaYkV6dlJ6SjI2ME5BRVdIUTBXb2pPR3ZSMW9sYm5jRmdQM3hJYkdpaGV1M0Zwdy16RjRfOXVXcU1UdndBSkswU09FRDQxNVZrSE12TzE3LTctbDRxZEtnclNVVTJxZGdwR0lKeC1pRjc5bzc1MWlGa0lKcm8?oc=5",
+      "title": "Is BigBear.ai the Next Palantir? What You Should Know Before Investing",
+      "snippet": "TradingView, 2026-03-18T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-03-18T07:00:00+00:00",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PLTR/history",
+      "title": "PLTR daily price history (Yahoo Finance)",
+      "snippet": "close 150.68 on 2026-03-20",
+      "published_date": "2026-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001321655.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/pltr-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-17",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/pltr-20260202.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-02",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000009/wk-form4_1773878819.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 49958235,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": 11.42,
+      "return_5d_pct": -0.18
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001321655.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 14,
+      "10-K": {
+        "filing_date": "2026-02-17",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-02",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/pltr-20260202.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-04",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/pltr-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 16000,
+      "value_bought": 0,
+      "value_sold": 2438623,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000009/wk-form4_1773878819.xml"
+      ],
+      "net_shares": -16000,
+      "net_value": -2438623,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "point_in_time": "facts filed on or before 2026-03-20",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 1406802000,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 4475446000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 611607000,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1634644000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.26,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 0.69,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 2391192000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-17",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1451425000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 360304810560,
+      "pe_ttm": 218.38
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

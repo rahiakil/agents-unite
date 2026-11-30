@@ -1,0 +1,265 @@
+{
+  "ticker": "MA",
+  "date": "2025-11-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-12",
+  "news_cutoff": "2025-11-12T21:00:00Z",
+  "generated_at": "2026-11-30T16:29:26Z",
+  "collected_at": "2026-11-30T16:29:26Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Mastercard\" stock after:2025-11-08 before:2025-11-13",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE11WDk4TThETmdEbUt0a3c1dUJuWXpnMnNzdFd4enhTOFJKaERJVHBUMURIMlNJbW1odUd2eXNIdWI1Wk1lZW9WTThTSlFpUHJZUlMycXc2dFR6ckU0TFlCOHR6OTR0ZlBFLXhpaUdPUDZYVU1MdHNBZHo4SHIyVWc2clJSZ0gwWkpZ?oc=5",
+      "title": "Visa, Mastercard agree to $38bn settlement over merchant fee dispute",
+      "snippet": "Yahoo Finance, 2025-11-11T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-11T08:00:00+00:00",
+      "published_date": "2025-11-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVhvb3JXSFkxaFprdUtjNXNRd0JKclBtZm1meWw0c1g0YjVwUEw3MzhTSGpMTktCSkg1TkdyS29aUFJQT3cyNVdybmJXSVdyYU5TbVVEbUdXanhKUjREMTM3RDdVaDk0dDY1cUtKVnN1d0JuNnU3N1dQTjd4eHFmOWNVbjVmVzdHbmxrSQ?oc=5",
+      "title": "Visa, MasterCard reach settlement agreement in swipe fee lawsuit",
+      "snippet": "Morning Brew, 2025-11-11T08:00:00+00:00",
+      "publisher": "Morning Brew",
+      "published": "2025-11-11T08:00:00+00:00",
+      "published_date": "2025-11-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMDd6V1BnTm1UUW5RWHB5MWtuZkE3VHZtbExlaE9vZHVZaUJwdU1GbTNOLUpCelRheW41emx5ejFKQzRQdV9lQngwWHBXYy1ZZE5vWU13UW8waklqeHBRNVB1NjFvZGluQ2tJNERvSnVKSEthQTh3MHJwTk02ZmxsUVoydW12M3pTZGQ2UlVnYkxzNWQwdFN0a1NhRmpvcG1MX0llUnFPTkhGUWxlVG5NRzBaTHhQNi1jbDY1c0xIZ084UFhvVmlnbE5SS1pMeWZvajg2NWhIb3hqS1N2ekhGOHJIZ1dVbnBROVJRalBnd0VjZ9IB9wFBVV95cUxOQ250aGJCd0U2d2xrVnVsTVFPX095N1Voano5bndjLXl6LV9kRXZpS09tU1hCVGpLUWJHQ2tzQ05YTV94N0FIeFpjdFozTDEwbmk4eGlIT1F4NlgxV09pcHZxOTc3RnRwakpkUE1pNzRiYkRXbkY1bHZHLTlqV3p0bGdfTzV6X0dWRVZDSFJodllmQmhPSURiM3E2aWhONzJIVVc0Q2xCZ0RQWGhoWWlfemZwOWJmVFpfTDg5di0wRzZDQTZmMVBSbGp2OVktWC1XN1pTOXBGZ1lkYS1aelFnNmo0dnRZeWM0Q1ZPUjNvVnhRQk13ZTNB?oc=5",
+      "title": "Major Visa and Mastercard deal sparks fears of card declines for shoppers everywhere",
+      "snippet": "The Economic Times, 2025-11-11T08:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-11-11T08:00:00+00:00",
+      "published_date": "2025-11-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.612,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmluNUU3TDd0SVVkcGYzVTJjamtiYWx1Yko0WVdNQmpxY0xfTnAtNTJYSFJyN3otX2V0VFY4U09saXNFNzFwSklUYVRHMDBDRmR3TnRJZHhERGZhYkhKaWt0SFVmZnBYVlUwQ2dSUmVkUUw0TE0tbzJSUjhiV1YyTGhlSHNNbmhPc1R4SHJ5ejZ2VWsxZHowcjVpU3FaU0NOZmlMdkFVZlpscXhWMlh1Z3VDZXVWZ2ZQR3M1c0hCRVY5cEg5QXI5UVprbFJVRFJBU0p0LWhwTXc?oc=5",
+      "title": "Visa, Mastercard reach $38 billion swipe fee settlement, draw opposition",
+      "snippet": "Reuters, 2025-11-10T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDJaUDZDekxkamgyNzJpa19YRFhjYjA0WHB5VDJyR0Z2NjBvQ2g2MDFIVE1GMjhFWmNteEs5dF9WcXFXT1lJUUhxRWZYRjB4Tl81Qk1nNjVLVVpRSXlLLUNkbXo0c20wXzhzY0RkMkdVWEF4WThGeWE3LVlwSmg4NWVjUFJ3dWJJc1RyUFBLMlRENlRF?oc=5",
+      "title": "Visa and Mastercard Strike a Fee Deal. The Winners and Losers.",
+      "snippet": "Barron's, 2025-11-10T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUmxsYm9DTmU3eVJPQjJOdll0cXlmZzhRZ3RhZm0wS1hGck1zZENQaEhKTWZyTVRydUkwaXNCZExLS25JUm9Wc1ZoQ0wzMHMxM19lX3pUeEJROGFmNXdIaXptUEtHRzZJMmpETXA1cEZ5UFVvNEx0R1VnaW0xOS1CSjVoYjMtZGN1Z0dIMWVBZzY4UWR1OU9vUC1GTnNZQTVZQmZqeXRLN09IYVdYaHhPOHJoOG9yRHg0Z1NFZ21PNXNsSnlaeHJiNDFEakt1WGxfbkQtS2dTNEk1QWxOZUg4QmVfVnFBSWxWSmxTSlgzc2R5eDDSAfgBQVVfeXFMTllrRHYzVERPSzVVSUlTX1lfa1NhWmdqdnhjT3FwcFpRRXcwMFR5SGVlS0p6OVU0b2VyRlZ1dElFc0F2OElBQlJUck9wS0ZDWUxaX2ZWR3VuOF9pNDRFTHFrTk1CNUNVUXhiMHpRUFdBaWJPbWpCd2VVYjAyRFVuM2NEX1l6NWpfYnJFYlM4VXhES21RR3pncDNzWW5rZjR4aDI1Z0JuX0xDOWwtTEtWU3dRZDJGTFRWYThsY1VoYkxDY09kak1OM0c1aHRnNHJWMHhqdlN1MTFYdm45a2ZpZDlQUFRDRk9Pb1Y2TGJGODhVOUVIb2F5elY?oc=5",
+      "title": "Visa and Mastercard to end 20-year legal feud? Credit card giants mull cutting interchange fees: Report",
+      "snippet": "Livemint, 2025-11-09T08:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-11-09T08:00:00+00:00",
+      "published_date": "2025-11-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000199/ma-20251107.htm",
+      "title": "SEC 8-K filed 2025-11-12",
+      "snippet": "items 1.01",
+      "published_date": "2025-11-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000197/ma-20251110.htm",
+      "title": "SEC 8-K filed 2025-11-10",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MA/history",
+      "title": "MA daily price history (Yahoo Finance)",
+      "snippet": "close 561.23 on 2025-11-12",
+      "published_date": "2025-11-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001141391.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000193/ma-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000011/ma-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000191/ma-20251030.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2665045,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": -0.28,
+      "return_5d_pct": 1.43,
+      "dividend_last": {
+        "ex_date": "2025-10-09",
+        "amount": 0.76
+      },
+      "dividends_ttm": 3.04,
+      "dividend_yield_ttm_pct": 0.54
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001141391.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2025-10-30",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000193/ma-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000191/ma-20251030.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000011/ma-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json",
+      "point_in_time": "facts filed on or before 2025-11-12",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 8602000000,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 31474000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 3927000000,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 14250000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 4.35,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.66,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 122530193,
+        "as_of": "2010-10-27",
+        "filed": "2010-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 12845000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 18983000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 35.84
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

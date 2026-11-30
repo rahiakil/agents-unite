@@ -1,0 +1,364 @@
+{
+  "ticker": "MAR",
+  "date": "2025-11-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-12",
+  "news_cutoff": "2025-11-12T21:00:00Z",
+  "generated_at": "2026-11-30T16:29:26Z",
+  "collected_at": "2026-11-30T16:29:26Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Marriott\" stock after:2025-11-08 before:2025-11-13",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeE5PV3ROaEpzbmpNOGNsd0V3aXlIWjBZbl91NmxUc2xfU0VhS0F6WWFTcE4tekVMSjh6VnZEcGtpTDdwVDcycDZtVmpLZ1RtaUI5c3BVbWVxUFhoRWdoZWg0WHhabUIxOFc1WFBBM2kyLWU4YkJyRWlMMno4bHRxcHM5VkRfSmlu?oc=5",
+      "title": "Marriott Vacations\u2019s Q3 Earnings Call: Our Top 5 Analyst Questions",
+      "snippet": "Yahoo Finance, 2025-11-11T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-11T08:00:00+00:00",
+      "published_date": "2025-11-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3lFc19zdzZKbkpVQkpZeFpNR0ZNOEgzQkRPNFlDamFwUG5KTFhWQVg4d3A3MGdCVlB6SVpxMUpuUmp5STgza1lISWQ4a25icTdwUnJELUF3cFpHNXBJbXAtS3ZwdzJrVTg1VnE4bjhmRjk5NDRhRzU0RUxfM2s1T2t3?oc=5",
+      "title": "Collapse of Sonder, a Marriott-backed hotel chain, leaves guests stranded mid-stay | CNN Business",
+      "snippet": "CNN, 2025-11-11T08:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2025-11-11T08:00:00+00:00",
+      "published_date": "2025-11-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUh5cVJ2V21vTmlScE16OWh0M0NzUWthdURBUWtBVnNQYTBfSHh3ZWJzS2pQNjVKX3ZtV1p6eXp1S291aGJ2T2NjY01meDJHZ3BSM0dISmpNZnZWTDVhVlFpbXlzSElSOTI0VnV3Z3FSZHRqNzdjbjVITjFGX1BmeENjeE1KTllIMk5SNFJ1QWNXcDVVSTVMdW40QmpjNGxIbmJKR3liVzJ2V2wySDNSejZSeGNnUQ?oc=5",
+      "title": "Sonder to File Bankruptcy and Liquidate After Marriott Cuts Ties",
+      "snippet": "Bloomberg.com, 2025-11-10T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclVHRHhBNkw1Z0g4d2lKWG9ZdUZ2QnUyT0JzZWdCZHdzWjViYVk5WjBKV0FtYTBwZjdHNnB0ZzM3WXZPOTMzSWxVWGNJYTZzYlBmOUEzMGVLUkpueVQ5Sl9BNWU3cFN5TXhCaTdhVFJwZFczU1NlMFVrNmctWHc0bTRXRzdtVE80dUhTT082VGc4X3M?oc=5",
+      "title": "News | Marriott ends agreement with Sonder over default",
+      "snippet": "CoStar, 2025-11-10T08:00:00+00:00",
+      "publisher": "CoStar",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkxoc0xIVUJ4VTNFOW9zNGhzTlQ5dk51emk3Zjc4MW5rR0dDbTh5aTN2X0M0QmdMdDdjZEpTSXpvOFZIeWZacVRsVEVrem5sX0xGakZDT19fZ3NiTTZZTHhPZndiX01DcGM1S2t4T28zWUhIUF9VYV9SdkVLUUs2SWhvSWpBNFc1Mmo1VnEyaUk4Szhxd2NseEVVZE5YRUxKaWdzTWNDMVNoOVhzcUFHM3FQMGF4aE0?oc=5",
+      "title": "Marriott-linked rental company to file for Chapter 7 bankruptcy and shut down, guests stranded",
+      "snippet": "TheStreet, 2025-11-10T08:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUVUOUR6VW9sYVFQdnhUNWs1U1ctRFcwaTFKMmtFbUhtVHVQdVVValpZOVhfOXBoVWxJeW03emVBekJONl9mMFdyNDhPTUkySFlqc2QzTEpKUjAwMU4yV2NZNGllMzBrNjBHRG1XaFVKa2d6N0dGMXBZYkEtcWUtdkhIZ2o5eWQ4bnB3bUVRbnpJSHF4a0prTXlKT2dXbVk3d3N3OVRNUndjM3JTZUE?oc=5",
+      "title": "Marriott broke up with apartment manager Sonder. Now, guests who've been booted are scrambling.",
+      "snippet": "Business Insider, 2025-11-10T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmxZVDB1RFpNQWFKYTlEdld1UjM5TjJEdVFMVVotVGpwZ3dCTG9LTHlGNkx0Q0VsTTR6TGNKN1RoWVZTXzZjSnc4XzkwLUpjSGxvWnpnZ3BvZzJ0TTdreGNxRk81UU9jb0N4d0lBdVlJTm9OeW1SNldWRkFuTUlmYVViTlBSbG5aeHhLR19KNmpKZ1RDSVY1ZUI3OHFrdWhrMFQ5ek9ZLXdlV1psellEdkFYSnBWSXBE?oc=5",
+      "title": "Marriott and Sonder just had a messy breakup - and guests are caught in the middle",
+      "snippet": "Fast Company, 2025-11-10T08:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdk5jVEkzSkwzS0pTd1NLVVIzbC1NeWw3QzVtelktMmZaaFFzTkdCb1ZyZ2tZUGM3STRsUGtyMEl6dmViUVZGd3AwNmZjS1hpSVhENHMzcnBNakJFZkwxWFNMelpKY0RzbDBRRkxLNVFwR2VLMkdHeFItLVk5Y0xwU3BIMzZlS0pSWXNTRFc0RElnb3dYVWNRVVc4SExIWklkNGJlSl9BZmZ1UW9aTkEydUIyYjFyWFJWOTRrU01PT29jRHU3dDhXMjNxNHA3N0UtT2psNFNlRnc0ejRCczdHVnpleW9HYXBUVTlDUHhMamEyOHo2T0RCZjFVRk1vQQ?oc=5",
+      "title": "Marriott Vacations Worldwide Announces Leadership Changes, Appoints Matthew E. Avril as Interim President and CEO",
+      "snippet": "Business Wire, 2025-11-10T08:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXBveTVscWJrVkU3LTR1bnVvOEFORVhsSTdBUFNocE0xbk12akdTbXZSU1BFbmJERFFjUkFVRW1pUWExQVJHSmZKaEYwNm5xN1lmSjNhWXozRkJReEF6M3RON24tRGNURkdtZjRKa1lGNUNkNkhreVdRdWh3TnBmV0dPWmE1Q3RXSVdEMkVWQllyRkE0bmg5U3ctd0p4VHcxQ1hLQi1QTlk5dw?oc=5",
+      "title": "Airbnb rival Sonder Holdings to file for bankruptcy after Marriott ends partnership",
+      "snippet": "Business Insider, 2025-11-10T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-11-10T08:00:00+00:00",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2JNVzdSMFM1YXduVVFwQVJuQWVqSVZlc2tUekV1TTJXb2ZoS1BhWmRhMlB6SXluZm5TdVdaUlN2Q2tLLS00NE9ndjFxaEVEYngyWlBxdFI2eTFBVTF3UFlQQVJ6N2ZNTGtwc1dIWlpHalREbXR0UTVqWUNzTE5BWmhYYndlUHdXOVBueGhuSUJMdGJiMVFhSGZqb0tkRW8zYWlrMEY1bjdUQWxXOUc4M25nMHF3bmZrR3JOdw?oc=5",
+      "title": "Marriott terminates licensing agreement with lodging rentals company Sonder",
+      "snippet": "Reuters, 2025-11-09T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-09T08:00:00+00:00",
+      "published_date": "2025-11-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MAR/history",
+      "title": "MAR daily price history (Yahoo Finance)",
+      "snippet": "close 291.67 on 2025-11-12",
+      "published_date": "2025-11-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048286.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7011 Hotels & Motels",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828625000013/mar-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-11",
+      "published_date": "2025-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828625000011/mar-20251104.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009112/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009113/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009111/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009110/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009084/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009082/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009083/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009065/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1625500,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": 9.57,
+      "return_5d_pct": 3.04,
+      "dividend_last": {
+        "ex_date": "2025-08-21",
+        "amount": 0.67
+      },
+      "dividends_ttm": 2.6,
+      "dividend_yield_ttm_pct": 0.89
+    },
+    "company": {
+      "sic": "7011",
+      "industry": "Hotels & Motels",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048286.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2025-11-04",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828625000013/mar-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828625000011/mar-20251104.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-11",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048286/000162828025004818/mar-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 6,
+      "shares_bought": 0,
+      "shares_sold": 85799,
+      "value_bought": 0,
+      "value_sold": 24911349,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009112/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009113/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009111/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009110/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009084/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009082/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009083/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048286/000122520825009065/doc4.xml"
+      ],
+      "net_shares": -85799,
+      "net_value": -24911349,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json",
+      "point_in_time": "facts filed on or before 2025-11-12",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 6489000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 25925000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 728000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2611000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.68,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.51,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 268351795,
+        "as_of": "2025-10-27",
+        "filed": "2025-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 694000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14442000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 78270168048,
+      "pe_ttm": 30.67
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "CASY",
+  "date": "2026-04-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-15",
+  "news_cutoff": "2026-04-15T20:00:00Z",
+  "generated_at": "2026-11-30T02:37:00Z",
+  "collected_at": "2026-11-30T02:37:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Casey's\" stock after:2026-04-11 before:2026-04-16",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFY2VXZJbjNzV21OcVNUYlRnQWJWLUlsWVhrTkE0cWtheGJoT2F0bklZNFVKRWlycGxsRkJDaFoyY0NNOVJlby01SHlYdGtXSDFTdTNQVEJnV1NnejB0YzItTU5BOEVLeU9OLVcxNWZ0U2VFRXNCWnRHUXJaZXhpMTNtckZsak8wSktzYmNwcGZPcDVNVmhJNERHOVJ5c0E0NEE?oc=5",
+      "title": "Casey's (CASY) is an Incredible Growth Stock: 3 Reasons Why",
+      "snippet": "Yahoo Finance, 2026-04-13T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-13T07:00:00+00:00",
+      "published_date": "2026-04-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.439,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CASY/history",
+      "title": "CASY daily price history (Yahoo Finance)",
+      "snippet": "close 736.83 on 2026-04-15",
+      "published_date": "2026-04-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726958.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000726958.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5500 Retail-Auto Dealers & Gasoline Stations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000010/casy-20260131.htm",
+      "title": "SEC 10-Q filed 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695825000065/casy-20250430.htm",
+      "title": "SEC 10-K filed 2025-06-23",
+      "published_date": "2025-06-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000012/casy-20260309.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 892525,
+      "volume_vs_avg_20d": 0.33,
+      "return_20d_pct": 6.51,
+      "return_5d_pct": -2.84,
+      "dividend_last": {
+        "ex_date": "2026-01-30",
+        "amount": 0.57
+      },
+      "dividends_ttm": 2.21,
+      "dividend_yield_ttm_pct": 0.3
+    },
+    "company": {
+      "sic": "5500",
+      "industry": "Retail-Auto Dealers & Gasoline Stations",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0430",
+      "state": "IA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000726958.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 3,
+      "earnings_8k": {
+        "filing_date": "2026-03-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000012/casy-20260309.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-03-09",
+        "report_date": "2026-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000010/casy-20260131.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-06-23",
+        "report_date": "2025-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695825000065/casy-20250430.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726958.json",
+      "point_in_time": "facts filed on or before 2026-04-15",
+      "revenue": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 3916132000,
+        "latest_quarter_filed": "2026-03-09",
+        "concept": "us-gaap:Revenues",
+        "ttm": 16982080000,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY 2025-04-30 + YTD 2026-01-31 - YTD 2025-01-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 130073000,
+        "latest_quarter_filed": "2026-03-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 650071000,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY 2025-04-30 + YTD 2026-01-31 - YTD 2025-01-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 3.51,
+        "latest_quarter_filed": "2026-03-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.51,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY 2025-04-30 + YTD 2026-01-31 - YTD 2025-01-31"
+      },
+      "shares_outstanding": {
+        "value": 36959030,
+        "as_of": "2026-03-05",
+        "filed": "2026-03-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 465019000,
+        "as_of": "2026-01-31",
+        "filed": "2026-03-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2331744000,
+        "as_of": "2026-01-31",
+        "filed": "2026-03-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 27232522075,
+      "pe_ttm": 42.08
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "tier": "sp500"
+    }
+  }
+}

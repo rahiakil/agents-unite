@@ -1,0 +1,316 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-09-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-09-12",
+  "news_cutoff": "2025-09-12T20:00:00Z",
+  "generated_at": "2026-11-30T21:00:11Z",
+  "collected_at": "2026-11-30T21:00:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-09-08 before:2025-09-13",
+  "news_stats": {
+    "raw": 37,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 7,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEtZMmhaMmpLQXlvaE53RmtvbDFvNFFMYjdNU2x2NG1kdThGeTYySEdBNjUwZk1PNmlOVlVuSFBmT2lMWS1qckRjb2RVR0ZMaHZhWVMzZnJmUS1yc0hDeWFlSjhIc3dQSmg0Njg1aXhKQzVrUkp4a1pBRE1fbmx1LVJSLVN4UnREbmx5cHNZbGNfTTlaTmNUSTlMWlpPZ2k3V3FmY2E0VXBSNVk?oc=5",
+      "title": "Wall Street indexes post record-high closes; Tesla and Micron rally",
+      "snippet": "Reuters, 2025-09-11T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-09-11T07:00:00+00:00",
+      "published_date": "2025-09-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3lTZ1p5QjBnRzVHSmNQYkFYUFVpbWNnSDhQemJ4Y3ZpRXpVQzdaWFVFYkUxMmN0R2ZDT0toN3BabjUtWFZkRzFyYkd6NGphZUczSUp5NjNhVVJnaTVueEtDdlJVTG5aLW1vSU04V1JXRWNEOVltcHBuTHROWmxpOGJLYTNyOUJZeW1CaVF4SEN0Q0llMDd3Rg?oc=5",
+      "title": "Tesla's Optimus AI Bet: Is the Robot Future Worth 80% of Its Valuation?",
+      "snippet": "The Motley Fool, 2025-09-11T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-09-11T07:00:00+00:00",
+      "published_date": "2025-09-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVk4xTTA3Vk5hMmg4dVVmNjFzZlkxdFJzLVNSYWV1UDF6UzNCaW1WY2Jmbl9zd3dGNzNmSnphT1N2YS1jUm5DemZReURpY0JFdlZ1ejZ6WHNyRVliNURweUlQUkxIejNxSkxXVWUwOW9CSXRZU0JySVdIdzVmN0lEdXZBZUY5Y1NyMUdETHB6Z1BlQU5ybW5lSFhWSUE2YkkzY2V5ak94cFNwUENvQXNtcThsN2dPRjFsMkVtbU9jWHZoamthNE0zSktVRTVBdzRmeFlqU09sQ25jbXZwb2tSMFFSVFdYQdIB6wFBVV95cUxPV0RWaVZlZnNKUTZPXzk1dDNHVy1VRlJ4bkZuRWJpVjNlLTVDbHBhZTVwam9zdmIwbV95VHRMdEROQ1gyblplZlYwVWxnd0s0QzBXanJTMmpySzFVelVBT0NCSXhMR3VsWVc4ckN4YU1zZjBlRTRPVkR6azVKQWlJY3JiX3JQUGtudlpmTzgwU1dPb1gwYWVyaEJLVklENkE0dnpObmpDUlkxSlkzSTItaWlzU0dWR1VPYldRZVhJd1ZseEJxS05QeEp0c1VsV09CNXcwd1F6MWUtamZPdnh3QTJiRHA3VXowQlRB?oc=5",
+      "title": "Tesla share price may fall 65%? Why analysts see a bumpy road for Elon Musk's EV maker",
+      "snippet": "Business Today, 2025-09-11T07:00:00+00:00",
+      "publisher": "Business Today",
+      "published": "2025-09-11T07:00:00+00:00",
+      "published_date": "2025-09-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yYjhiNzdFVHJnNVI2Z3RDNXJoRkFKWEdSN25WXy1DcGZhTW9tTkRGaTgyclVONjNpekoyWjFGX2RoWF9zOWc5azBhT0toSlJfR21xcGVMZTdVeTU0aUZpUWs5VGJhWGhBMXN5MllEbEVYcGc?oc=5",
+      "title": "Tesla Stock Rises. It\u2019s the Most Shorted Stock in the Mag 7.",
+      "snippet": "Barron's, 2025-09-11T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-09-11T07:00:00+00:00",
+      "published_date": "2025-09-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmxhcnZOb0E3X09MQ0RIcVRXakJzRjZrYVlhNHIwcnlhNi0ybnNMbVRBT2JDVG1pelZ5OVNtY0hPaURua1pLX0hsRVRxc096UUdtWElRc0lteXNjTFU3NDdnRzl5bFlEem5FVTlSTHhrWGFNWmI1V0diYjhPR2xIbjMwalpJa1ZsV2hXLUwtS3VkNEVScjY2VjdIUExZRER1N0k0QnpEMFZndUllUmphVndPV1hJbjB0b2JnaEZ1anZEdWJxbDh0aldpUHgydmZOWHlfOGF4SWJBcG9h0gHiAUFVX3lxTFBCanU3NmE0MUxlVnZmNHgwa3JpNVRQOXhlOE04ODVNZUdjUExuWmpidlRLNTNpbk1mMkZqM05xUzNvLTZDTlVjNkFiM0tvbV9Ld21UazlVM3FldkxlZ2xaOGtxZkt1NUR4NGNuTkV6NnRxZEdPZXBkN1cwZW8xcXhzTkxTbUFWbTNQZzJVWWI2U1h1QjJnUWZ2eExwXzY2R25wWEhVc1plS3llNjRBWWRXSU4tT1FNcDk2NlF2TDdfcWdJQkNnWlNSZUc4eXdHU0dsckJjR3NUMGZocnhGQ1ZGTHc?oc=5",
+      "title": "Oracles Larry Ellison Becomes Worlds Richest Man, Elon Musk Slips To Second Place Due To Dip In Tesla Shares",
+      "snippet": "Free Press Journal, 2025-09-11T07:00:00+00:00",
+      "publisher": "Free Press Journal",
+      "published": "2025-09-11T07:00:00+00:00",
+      "published_date": "2025-09-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHV2UjIyRHZVR3VZZWJYaFE2TEFjeDhidGNxWEJjR2toVmk1bXNEUFRxVWNlYTFMQ0ZjVG1LaXU2cWI4eWU4RjEwTnFURlRJSXZMY3RYSTlDaC1RVW1veFBGWjdmdTlNWnVEMER1R2lsTVUyQnNySmxkTkcwbl9NU1JwRWZwVS1BcmxIUGRtZ09zWHFlbVg4d1lvRmx5QQ?oc=5",
+      "title": "Tesla\u2019s AI5 Chip Challenges NVIDIA\u2019s Dominance in AI Hardware Innovation",
+      "snippet": "CarbonCredits.com, 2025-09-10T07:00:00+00:00",
+      "publisher": "CarbonCredits.com",
+      "published": "2025-09-10T07:00:00+00:00",
+      "published_date": "2025-09-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPUTJ1VHRyTndST3FtNzB0ZEtfUUVoRkJHTG5SVzdMZzh1N0hWOW03SUd1N1RHcElvS0hEeDA0X2tYUnBDYTdrdFhyaVRGV0pxU0xMZEl5dXFYUU5kYkxNanZqUk80UFNrck5WM3ktdDhsQzFUQUJRbQ?oc=5",
+      "title": "Tesla Stock Rises. Megablock Is a \u201cGame-Changer,\u201d Says Analyst.",
+      "snippet": "Barron's, 2025-09-10T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-09-10T07:00:00+00:00",
+      "published_date": "2025-09-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDNCRVlHamw1STZqMUpYaUFwaWV0WDB1ODRSSWR4MS1BZG9zanJwdGdVbnBFeFRWM1F5TXAwbDZXTzdhakl6ZWRjTFp3eGQxSEJJeno0QzBaRl9NYjhoVEg3RVJ6b0puNjlfc3hKOFpKRFdGWTdiaTJGQk1NM1NKNmtvd1g3eldrZDBqWklkY2JoRVVBWlFIYUNqZEhtNmhsTFAzSVZyVjhQd9IBrwFBVV95cUxNWTdtUHNOMWJIbmFmY3NFTks0cXVlcHBVUlEtaEZqbi1UbVgwMG1uZDU5VVpvTHZGSmplU0xKZTN4c21pdlNxVXFaSzhwX25MWkdoNzlqelpMaGpGZ1ljSWhxN2l1QWZ4bjlGZHB2djE4cXAzWWVoVXNLd3RtQUlyV1k2eDlRSzlYWTBUdVVEREU1NWVwSV9UZ2s4TnR1VjVnWXpILUFfY3hiNzNnNTBn?oc=5",
+      "title": "Oracle\u2019s Ellison surpasses Tesla\u2019s Musk to be world\u2019s richest man",
+      "snippet": "Al Jazeera, 2025-09-10T07:00:00+00:00",
+      "publisher": "Al Jazeera",
+      "published": "2025-09-10T07:00:00+00:00",
+      "published_date": "2025-09-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOTY3Y05oa0NiLURZRGpWMHBNaFU5THU0R2JLd0I5dWZJT3F4YWdZeXFsSVVlRFc5X2E2eS1FclZqQzZ2aHl2bzNzWE1fWXprWXk5Wk5rcllhSmY3YUE2NHZIZ2dwR2FtNXBaT0ZXWEZMbW5CaFBRTUVYTTV5OEVEdEU4MlVBQWhGLTZmT2lEQV9iRndCNjhvUU52N1JLb2J4UjlHMG1SeHU4dmtpZ2hNd21jNGNTNHFrdDJjNnd0ODJuOXRZdDQwOVNIV2pzZXE1QnZiZ2hoOEtzU1V1OEhnTVhzQ2t3dE01aTdINWNmUmlOYVV0RDNidmNZRG9BWUx1YzdXZXZ6VmRLSkZFRDhkTWFoWlcyeWIyWHR4V0s2VdIBpAJBVV95cUxOX0gtdGZQTlRHdExGQjRUelRhSXh4U1l5MFdpcmdaN2ViWHptQ1Rmb2R0NnBxdllkMFh0RFBfaW16MWx6NDhqSm5kNDQ0S01PV0hQYS11NWNmZXpQd3pNd3otUGhJSWpOSlozWVg1Mjh3VEt4RlBINktYak81dEhpUlBSNEN1ajl4b0p1bTNPazVQVUs0ZFZLMHJvTnlRSWNIZ3JEbEVOdDdvWmZpTGhJR0ZES1FNQXVfeXN5d21fWDE1Qm5ldGl2MWlzSmxkRGVUMzJ1ZGZXdUpTMmo0bk9vSUU0RGc5U09yMUU5VFZpYUQyazdOSDJuZkk4SnBGWG41VEhNcHVGZkhUUUtlLXY4ZF91QU51dWxvRkppdVNpTWEwRW1o?oc=5",
+      "title": "\u2018It\u2019s a fairy tale\u2019: How will Tesla reach $8.5 trillion valuation? Elon Musk\u2019s trillion dollar pay on car",
+      "snippet": "The Times of India, 2025-09-09T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-09-09T07:00:00+00:00",
+      "published_date": "2025-09-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hUjdabVlyYmRiNlAxT2xYTVgwaEZKUWFEVlVQaVRPd181V3FOeG5NUExxS3piOG1GZm1MZzlKVVJTWl8ySERzdFNXRHk1U0hhVXd1V1hkMXdmN25GZTRQVHRKVGw0V3JIR2F0ZHd0QVJUeFVDakpj?oc=5",
+      "title": "Was Cathie Wood Right About Tesla (TSLA)?",
+      "snippet": "Yahoo Finance, 2025-09-09T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-09-09T07:00:00+00:00",
+      "published_date": "2025-09-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 395.94 on 2025-09-12",
+      "published_date": "2025-09-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-09-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-24",
+      "published_date": "2025-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-30",
+      "published_date": "2025-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035738/tsla-20250723.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-23",
+      "published_date": "2025-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000197292825000004/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925088703/tm2525620-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 75454660,
+      "volume_vs_avg_20d": 2.23,
+      "return_20d_pct": 17.99,
+      "return_5d_pct": 12.85
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2025-07-24",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035738/tsla-20250723.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-30",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 22606,
+      "value_bought": 0,
+      "value_sold": 8193237,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000197292825000004/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000110465925088703/tm2525620-1_4seq1.xml"
+      ],
+      "net_shares": -22606,
+      "net_value": -8193237,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-09-12",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 22496000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 92720000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1172000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5879000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0.36,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.83,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3225448889,
+        "as_of": "2025-07-17",
+        "filed": "2025-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 15587000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 4994000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1277084233111,
+      "pe_ttm": 216.36
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

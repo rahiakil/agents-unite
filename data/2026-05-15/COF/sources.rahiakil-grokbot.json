@@ -1,0 +1,354 @@
+{
+  "ticker": "COF",
+  "date": "2026-05-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-15",
+  "news_cutoff": "2026-05-15T20:00:00Z",
+  "generated_at": "2026-11-30T00:25:30Z",
+  "collected_at": "2026-11-30T00:25:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Capital One\" stock after:2026-05-11 before:2026-05-16",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWE41cTE0b25MTzBhbHlqUERBUkNDRzh3czFjdmU1VjJ1ejhJNTJOZGlxN1F0SExSTzM5WlZoblVRWFdreUwzTW5UTjJVM3VHdU1GYVczaVRjVS1NNW5OdXREQmg2dFRaSGVabjY0dG91U093dXZQaE5pYm5RbndmMXNvTHlhS2NOeTRuMThrTDFzTWRaSXc?oc=5",
+      "title": "Here's Why We're Wary Of Buying Capital One Financial's (NYSE:COF) For Its Upcoming Dividend",
+      "snippet": "Yahoo Finance, 2026-05-14T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-14T07:00:00+00:00",
+      "published_date": "2026-05-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGMxdGFKa0c2VEt4NkNpLWVyVmlDN0hzTGZuR21TR3BDUGJJTlR4dVZFVk9vUktIWENPdDdxV1ptcms5NHZFMW52NDlSSk9SOHNPUTQ0eVVJeERqc2haTGNQMlI3emF0SFo3eHZONFAxaTVTaEMyMjhfVGpyMTg5LUFRSWhEcENBeUV0ZEswMl9EOFBJSDB4d0xWa213TmZmUElGY0dmU2V4Q1Fvb0J4NlY1TQ?oc=5",
+      "title": "Gov. Gianforte, Capital One Recognize Bozeman as National Entrepreneurship Hub",
+      "snippet": "State of Montana Newsroom (.gov), 2026-05-13T07:00:00+00:00",
+      "publisher": "State of Montana Newsroom (.gov)",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qVmhLYlpoZGtYUUtJXzFIY0pwazlSbzlMZFJ4M2dGWUJkVktVLUZQdk43bUVWdFVWdC1FMTNwYTRHMVl0bTZQaUtTNEJweW5GN3M2QUlza2Z5Z1V3SEhFWG5mOXhkRUHSAWxBVV95cUxNbGpsZnFCdEk3Tk4zNDAzZ0tITW1EOFY4TVNTVjMzU0JsX2VFQnhXbGV1WWFpSmpwZENJWF9tXy1nZi1XVVdDSHcyUE42RFAwd3dEQXdSMkwwbUwyOGJRUzdqMEp3SFdUY3BWRGg?oc=5",
+      "title": "Capital One files lawsuit against alleged 'scam campaign' operators - for trademark infringement",
+      "snippet": "CNBC, 2026-05-13T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.863,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObXNrN3ZrR3BqSmRBWUZMcUhLVWh5TXVNMUdJWHhjdEpaRDU4VWFjQVlfWEliX3Iwbm1INkpKbUVNSE1Xd3NUakVCbWVMUXNqVmtSRmpZQWFlNjVGWmM5S01JejBMTDQ5c0pKLW1KUDM2bVVKMzdNNEU3NDViZGI3elAyblJObm84RVpCdEpJYmFvMGlVZzJMeDkxaE0wOG4xOGpfV2pYcUNtSU9pTVlGbi1sZGZHY3RKWmdlR2VuUDJOU01IM0JJNTRyTzNnQmRWS0syc2pn0gHiAUFVX3lxTE5UMGRRRTViMW1FT2xoS3JJSnlzUEVuTnhZaWxIV1RoZ1dHNDcwRVZuYk5md2RuQm5xazN2QjFuRWlPVUtGenF0UVBUSktnX0txTzVGQVIwTDVHUGlxckxnOGs3ZDdtbXZBeXg2dzRBQ3NsSlJCTHJneUYwaWNmZ2RZb1VwQk5QU09kS2k5T3VlVUl4TmNoMU4wQ080dWtZcV9lTlFxWndhamtZSFlTRXczMU9nYl9QZDV4WjYzaDhwM0s0RUJ5ZVYzQ2NfVjZYRWQwcy1oVGpyXzVrUHF2ZE54dEE?oc=5",
+      "title": "MLB reveals 40+ former players attending Capital One All-Star Village, All-Star Week's ultimate fan festival",
+      "snippet": "MLB.com, 2026-05-12T07:00:00+00:00",
+      "publisher": "MLB.com",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2FmOFRibGpDSjhlSUUzbnNyRUxNTXFFQ3pNVGhPOVpwbW1EVC1Iam9Ua2VRRVJTQ2JsUFVYcE9VcjZ5bFFPVHFNMjI4UTNzcGQ3a0piRmptdENSSXNnaXhZRjlELWhGZmZNX3Rld25JcWhxelVMY3hJMjZ5QXZZMUprUUZLRy1WVGlHS1E0MUc3R0otUG1qRGcweUY?oc=5",
+      "title": "Discover Credit Cards Will Become Capital One Cards Starting This Year",
+      "snippet": "NerdWallet, 2026-05-12T07:00:00+00:00",
+      "publisher": "NerdWallet",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzV4dTJmdThuMFRITWtDaFVMclZaOHZjRUZZRmpEVzcyTTgtckoxeUxrVnVuaWYxVlpwYnBjdUk3VUNyZVN6d1MtQXhfemh3TnJ0X0oyUVNJQ1A4V3hlRXZTV25lcUF1M19EY3c0V3ZYOThxV1JGcUd4eVM4RlFLbENJRFBJYTVvUVNkcDdwZVhpdzFqVUhfZ0tMcjB5ZDJnOFhTMTE1aw?oc=5",
+      "title": "Capital One is Going to Have Some Banking Discrimination Explaining to Do",
+      "snippet": "NSSF | The Firearm Industry Trade Association, 2026-05-12T07:00:00+00:00",
+      "publisher": "NSSF | The Firearm Industry Trade Association",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yT0x3c3pDN2tkTFk5TWpreFMtdmdrMFIzUzBIZHc4VW5zOVVVTzVGVnlXQ2trTS1aWmdiT0RYU2g0c1E5MGpvakJXbmN6WFRlNkhVbnpucnVMYlk0Nl8wYzB2VnJOMXJwVG1SU2g5eWdsU1Q4RnFkbWJxeWpXMm_SAYQBQVVfeXFMTVJtbjUyMS10N3Z6cmU2cjhSWGlOVjlyRjdvb0xKc2l2dWtiS0ZvYTEyZlBqb2hzWnZvNjV6bW9iNnlyNHVWNC1hMlM4ZmxoWUdjb01qdktMa19ISVM3TDBxb0dxQl9PUHE4YU95c0FsLXJ4S01lWkIxamJJYXhRX3h5cE0y?oc=5",
+      "title": "Baseball fan? Here's how to get MLB tickets with a Capital One credit card",
+      "snippet": "CNBC, 2026-05-12T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3RwbFU0TGhsSnRmdFRGTkc4Mzd4d0dHVVhleWN2UEVMMTRPQ3NDOThuS2JlanROSnpNZzVkVE9RZ29EN2lEVUVRUS03VWVqMUhidExTUmdFWXZoTzd4TjEyaU5rVUpPVEtfNzlXUVJPUUJwUnpBWWppY1l5OTFuMl82NWZQMzE1aTVBa1FuU1NJY285UHNhUFVHQWlnXzlHaTQ4VEpvU2VtQ1I1?oc=5",
+      "title": "14 Benefits of Adding Authorized Users to the Capital One Venture X Business Card",
+      "snippet": "Upgraded Points, 2026-05-12T07:00:00+00:00",
+      "publisher": "Upgraded Points",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000053/cof-20260514.htm",
+      "title": "SEC 8-K filed 2026-05-15",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2026-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COF/history",
+      "title": "COF daily price history (Yahoo Finance)",
+      "snippet": "close 187.17 on 2026-05-15",
+      "published_date": "2026-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927628.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000927628.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000048/cof-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-07",
+      "published_date": "2026-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000039/cof-20260421.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-21",
+      "published_date": "2026-04-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000190589926000009/wk-form4_1778791181.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000172727726000010/wk-form4_1778791130.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000152662426000013/wk-form4_1778619809.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000159479626000002/wk-form4_1778619797.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000201586726000002/wk-form4_1778619774.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000154983826000002/wk-form4_1778619714.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000118166926000003/wk-form4_1778619633.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000184847626000003/wk-form4_1778619607.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4507600,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -9.35,
+      "return_5d_pct": -1.22,
+      "dividend_last": {
+        "ex_date": "2026-02-19",
+        "amount": 0.8
+      },
+      "dividends_ttm": 2.8,
+      "dividend_yield_ttm_pct": 1.5
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000927628.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 53,
+      "10-Q": {
+        "filing_date": "2026-05-07",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000048/cof-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000039/cof-20260421.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 4926,
+      "value_bought": 0,
+      "value_sold": 905880,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/927628/000190589926000009/wk-form4_1778791181.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000172727726000010/wk-form4_1778791130.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000152662426000013/wk-form4_1778619809.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000159479626000002/wk-form4_1778619797.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000201586726000002/wk-form4_1778619774.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000154983826000002/wk-form4_1778619714.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000118166926000003/wk-form4_1778619633.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000184847626000003/wk-form4_1778619607.xml"
+      ],
+      "net_shares": -4926,
+      "net_value": -905880,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927628.json",
+      "point_in_time": "facts filed on or before 2026-05-15",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 16231000000,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 63509000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2081000000,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2937000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 3.34,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.91,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 622292783,
+        "as_of": "2026-04-30",
+        "filed": "2026-05-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 79256000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 50262000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 116474540194,
+      "pe_ttm": 47.87
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

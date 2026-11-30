@@ -1,0 +1,303 @@
+{
+  "ticker": "NKE",
+  "date": "2026-05-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-15",
+  "news_cutoff": "2026-05-15T20:00:00Z",
+  "generated_at": "2026-11-30T00:25:30Z",
+  "collected_at": "2026-11-30T00:25:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nike\" stock after:2026-05-11 before:2026-05-16",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 7,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOG5ycFR4dFlxNU9IR1FpREd5VWwwY3h6TWMyTFRPbHRhSXJIMlNfTUlna29NcElhWnA1ZndGWnpEUzB0SmthaHNPRVdrNDRmVl9zOXdidW5rRWRMOXBNUHlERGluYVNxdGxSaTZEdFBmTEt5S054X0VxNm9FMHZrRmpIRzFxUEM2WUYwcEU4TXk?oc=5",
+      "title": "Drake's NOCTA Preps New Nike Collection Before \"Iceman\" Drops",
+      "snippet": "House of Heat\u00b0, 2026-05-14T07:00:00+00:00",
+      "publisher": "House of Heat\u00b0",
+      "published": "2026-05-14T07:00:00+00:00",
+      "published_date": "2026-05-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXAxeXNGQ0hXOGFlcDNobUJQRWNoamFkQ0ZOWTZ6SEhnV1diay1VWHVHbVRoMWZTSWlqT0VlVzdKU3hmdzVCVVo2YmhQZ2VSMS1GTjZVZ2dGQ1ExdW9zbVpGME5IN0J1X2dCelBCczNScWdmaGZnc1V6Z0VKekpETHMyRW5STExs?oc=5",
+      "title": "China\u2019s \u2018Two Billion Feet\u2019 Are Suddenly Running From Nike",
+      "snippet": "WSJ, 2026-05-14T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-05-14T07:00:00+00:00",
+      "published_date": "2026-05-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZC1jVEc2YzhWbC1UakYzT2dDcEo1MVVoYnktREJiZmJOYkRSa01pRkFqOFA3RWFuLU1od3MtOUd4czRBOFI0YV9aRjdhNFJrRWplMFJQaTd0b0Q5QmVJdlZhLTNLTnZHQWZ4cm4wUFY2X3BuQkRBZi1oTWpXdTE0U05SRXpjZ0tGM0FnVXlIU1dremhZZmVr?oc=5",
+      "title": "Wells Fargo Lowers Nike (NKE) Rating as Global Turnaround Takes Longer Than Expected",
+      "snippet": "Yahoo Finance, 2026-05-13T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUZ0Q3RvSkViR21yWXd3NmhveWNVM1otUEpCczZWYW1ZY3N5U0E1YVF5ME50LVpvR0FERkR0UVVndjJMaDVBbkgzSjdzME1xS01WdlBRTVB5aFU4NmxaRnBjWVRHTlgyUlMtQ290VkxpZEtybmZPc2Q5NnVSY3RkbWZxVktqX3Uzd2lseVRBbHRuTk5GMnJn?oc=5",
+      "title": "Nike's Profit Margins Fell 34%. Here's What Investors Need to Know Before Buying the Dip.",
+      "snippet": "The Motley Fool, 2026-05-13T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQTVLV0cyWmpxRTFGYzVnYVRBbGVMZlFrSDRDRGJ6bFRadzgtaU9XZWpoY0VGUl9pRUxTUkp5TlBEOVRnMzJnYnVUb3FZWVhCMHoycjA2LUVJRjRVOHFnMjRYeHdONlFMWEctbF9JSFFTQ001eEhaQjZQYU40ZHVEaHRYWEE5WUtrUnNLRVNaT3I2MlJ2NVotajdKZHl2T0doTjRWWmtRZGZlMzQtUnhuS05hcw?oc=5",
+      "title": "Nike freefall hits 12-year low: 3 forces behind $20 YTD wipeout & weak guidance",
+      "snippet": "Seeking Alpha, 2026-05-13T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG4xcnZvYUx3WlAxWjhQUDNGaXRMRDN0enk4bnlsNjExRzVfcWFKQ19jYzNwVldXM1hrYk8xSGtrUk5haXRqNkdmXzF0X0NqT1RLb2wtY1lVUHZsVGpZMTA3ZzNzUzVkcDZHcmE1NmFUSW56MlhHUE9MbGszRlptV0pyd0VEc3o1b09xTjlSamNEMXNva3YzSGJR?oc=5",
+      "title": "Nike Shares Plummet to Low Not Seen Since 2015",
+      "snippet": "Inc.com, 2026-05-13T07:00:00+00:00",
+      "publisher": "Inc.com",
+      "published": "2026-05-13T07:00:00+00:00",
+      "published_date": "2026-05-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MeVUzY1JDTkI5OW9DdDBRSXJWVDhZRmpXY2VUWE1vb3NvMm1Id0VmMnBxbTBkV3lCSXFxMU9DLWc1NDlRMDZPMzNBVlZ4Wm1IeGgxNWVqc0JBM3MxM19nNS1XTXVvNUVmM29jNVE0SDc0cjZzbFNPX1EtM3BGUQ?oc=5",
+      "title": "Why Nike CEO said the company's turnaround needs more time",
+      "snippet": "Yahoo Finance, 2026-05-12T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LTk9DZWZmTmhmZlNrUndKVENuaFE0cTNLTm1OTXpTb2VNS1lMMDJrQkxDUFQxQUIza3FfUkU0NzRGX1M0QmhuZDhxcE84ZGVsVGxfWlBVUWxPTnZWNjlHTUY3OF8wY0pDTkRYamdn0gFzQVVfeXFMTm1SN3p0NE9RcGJ1dzBHWURkOG1XWXdHcVFaU2QxMzBzc3BabTZsaks5QjVuQWNhWjhVWkJPM3B6V2JfQmgxREtqbEEtQTVvNGxmZWxaY3RXMTdISUN0NlJ0SFAxZHFMUGk3d1BxYTNKdE83WQ?oc=5",
+      "title": "On Holding beats first-quarter expectations, sees double-digit growth in China as Nike lags",
+      "snippet": "CNBC, 2026-05-12T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjT0U1aTFrWFUtT3VFN3ZvQ2VIa1kzSUltelQ3ZXEwYkl1bUVlRjhUc0tDODQxY3ZhM1hFYjFVQ0U2VEpfbERicG9hSU0tekNHMG0wUkdhY3dOWllRemIzZC1Ndl9MMmZzbm1HdnVia2F2TkdpZG9nYV9YRkg?oc=5",
+      "title": "Everyone's Hating on Nike. But Everyone Still Wants to Be Nike.",
+      "snippet": "SportsVerse | Daniel-Yaw Miller, 2026-05-12T07:00:00+00:00",
+      "publisher": "SportsVerse | Daniel-Yaw Miller",
+      "published": "2026-05-12T07:00:00+00:00",
+      "published_date": "2026-05-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.285,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NKE/history",
+      "title": "NKE daily price history (Yahoo Finance)",
+      "snippet": "close 41.88 on 2026-05-15",
+      "published_date": "2026-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320187.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3021 Rubber & Plastics Footwear",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000037/nke-20260228.htm",
+      "title": "SEC 10-Q filed 2026-04-01",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "title": "SEC 10-K filed 2025-07-17",
+      "published_date": "2025-07-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000026/nke-20260331.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-31",
+      "published_date": "2026-03-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000055/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19490355,
+      "volume_vs_avg_20d": 1.34,
+      "return_20d_pct": -9.02,
+      "return_5d_pct": -5.12,
+      "dividend_last": {
+        "ex_date": "2026-03-02",
+        "amount": 0.41
+      },
+      "dividends_ttm": 1.62,
+      "dividend_yield_ttm_pct": 3.87
+    },
+    "company": {
+      "sic": "3021",
+      "industry": "Rubber & Plastics Footwear",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "OR",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320187.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-04-01",
+        "report_date": "2026-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000037/nke-20260228.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-03-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000026/nke-20260331.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-07-17",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320187/000032018726000055/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "point_in_time": "facts filed on or before 2026-05-15",
+      "revenue": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 11279000000,
+        "latest_quarter_filed": "2026-04-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 46523000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 520000000,
+        "latest_quarter_filed": "2026-04-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2250000000,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-28",
+        "latest_quarter": 0.35,
+        "latest_quarter_filed": "2026-04-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.53,
+        "ttm_end": "2026-02-28",
+        "ttm_basis": "FY 2025-05-31 + YTD 2026-02-28 - YTD 2025-02-28"
+      },
+      "shares_outstanding": {
+        "value": 855351589,
+        "as_of": "2015-07-17",
+        "filed": "2015-07-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1693000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-04-01",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 7030000000,
+        "as_of": "2026-02-28",
+        "filed": "2026-04-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 35822124547,
+      "pe_ttm": 27.37
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "tier": "sp500"
+    }
+  }
+}

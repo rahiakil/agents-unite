@@ -1,0 +1,223 @@
+{
+  "ticker": "GWW",
+  "date": "2026-05-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-15",
+  "news_cutoff": "2026-05-15T20:00:00Z",
+  "generated_at": "2026-11-30T00:25:30Z",
+  "collected_at": "2026-11-30T00:25:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"W. W. Grainger\" stock after:2026-05-11 before:2026-05-16",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GWW/history",
+      "title": "GWW daily price history (Yahoo Finance)",
+      "snippet": "close 1272.47 on 2026-05-15",
+      "published_date": "2026-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277135.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000277135.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5000 Wholesale-Durable Goods",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000053/gww-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-07",
+      "published_date": "2026-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000056/gww-20260507.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-05-08",
+      "published_date": "2026-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000185919726000004/wk-form4_1778771886.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000204337826000004/wk-form4_1778771855.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000168898326000002/wk-form4_1778771830.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000058/wk-form4_1778620487.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000057/wk-form4_1778620456.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 279640,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 9.42,
+      "return_5d_pct": 3.14,
+      "dividend_last": {
+        "ex_date": "2026-05-11",
+        "amount": 2.49
+      },
+      "dividends_ttm": 9.27,
+      "dividend_yield_ttm_pct": 0.73
+    },
+    "company": {
+      "sic": "5000",
+      "industry": "Wholesale-Durable Goods",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IL",
+      "source_url": "https://data.sec.gov/submissions/CIK0000277135.json"
+    },
+    "filings": {
+      "form4_30d": 17,
+      "form4_90d": 36,
+      "earnings_8k": {
+        "filing_date": "2026-05-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000056/gww-20260507.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-05-07",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000053/gww-20260331.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 15,
+      "shares_bought": 0,
+      "shares_sold": 2624,
+      "value_bought": 0,
+      "value_sold": 3232296,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/277135/000185919726000004/wk-form4_1778771886.xml",
+        "https://www.sec.gov/Archives/edgar/data/277135/000204337826000004/wk-form4_1778771855.xml",
+        "https://www.sec.gov/Archives/edgar/data/277135/000168898326000002/wk-form4_1778771830.xml",
+        "https://www.sec.gov/Archives/edgar/data/277135/000027713526000058/wk-form4_1778620487.xml",
+        "https://www.sec.gov/Archives/edgar/data/277135/000027713526000057/wk-form4_1778620456.xml"
+      ],
+      "net_shares": -2624,
+      "net_value": -3232296,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277135.json",
+      "point_in_time": "facts filed on or before 2026-05-15",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 4742000000,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 18378000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 581000000,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1889000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 11.67,
+        "latest_quarter_filed": "2026-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 37.26,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 47213119,
+        "as_of": "2026-04-30",
+        "filed": "2026-05-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 695000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2409000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 60077277534,
+      "pe_ttm": 34.15
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

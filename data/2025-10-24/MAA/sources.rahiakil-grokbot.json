@@ -1,0 +1,177 @@
+{
+  "ticker": "MAA",
+  "date": "2025-10-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-24",
+  "news_cutoff": "2025-10-24T20:00:00Z",
+  "generated_at": "2026-11-30T17:51:17Z",
+  "collected_at": "2026-11-30T17:51:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Mid-America Apartment Communities\" stock after:2025-10-20 before:2025-10-25",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/912595/000119312525248770/maa-20251021.htm",
+      "title": "SEC 8-K filed 2025-10-23",
+      "snippet": "items 1.01,2.03,9.01",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MAA/history",
+      "title": "MAA daily price history (Yahoo Finance)",
+      "snippet": "close 133.99 on 2025-10-24",
+      "published_date": "2025-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000912595.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000912595.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025100919/maa-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-31",
+      "published_date": "2025-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025016287/maa-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-07",
+      "published_date": "2025-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025100254/maa-20250730.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 827580,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -4.0,
+      "return_5d_pct": 0.97,
+      "dividend_last": {
+        "ex_date": "2025-10-15",
+        "amount": 1.515
+      },
+      "dividends_ttm": 6.06,
+      "dividend_yield_ttm_pct": 4.52
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000912595.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2025-07-31",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025100919/maa-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025100254/maa-20250730.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-07",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/912595/000095017025016287/maa-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000912595.json",
+      "point_in_time": "facts filed on or before 2025-10-24",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 549902000,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 2200155000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 107205000,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 567953000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0.92,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.86,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 117071138,
+        "as_of": "2025-07-28",
+        "filed": "2025-07-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 68116000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 15686361781,
+      "pe_ttm": 27.57
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Multi-Family Residential REITs",
+      "tier": "sp500"
+    }
+  }
+}

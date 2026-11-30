@@ -1,0 +1,336 @@
+{
+  "ticker": "AVGO",
+  "date": "2026-03-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-25",
+  "news_cutoff": "2026-03-25T20:00:00Z",
+  "generated_at": "2026-11-30T04:01:11Z",
+  "collected_at": "2026-11-30T04:01:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Broadcom\" stock after:2026-03-21 before:2026-03-26",
+  "news_stats": {
+    "raw": 32,
+    "no_date": 0,
+    "after_cutoff": 14,
+    "before_window": 1,
+    "irrelevant_or_spam": 5,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdi1WOFA2eTE2YjNwMERUMzlGM3gxS1JPYjdXbnowYWhkTU5BUU94OVpTU0drd01LSUo4ejlTcTJTQzdBY0hTTWJEUzFtbFNVSjFpY2s3bEQ3NjdDM194RjhVZ2xmdVJHRmxvOFhfdVVHV0xZc1RPNmhUck1qcEJLcFc5TmJYWThSa3RwSTVfVjJwYW8?oc=5",
+      "title": "TSMC Hitting Production Capacity Limits, Says Broadcom",
+      "snippet": "Investor's Business Daily, 2026-03-24T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-03-24T07:00:00+00:00",
+      "published_date": "2026-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTY4OV9Xc056a0lsdWpNMXVxUnM2QmdoN3NFRHNEd2xqNXN1TUhFVmc5QjdpanViU3N0RHZqQXVJa2cwbFo4bXFudExJNGJOeXdJWkFReVBmQmtPclBJMzRieGVWX0NvNzFIY1oyZTlZM0VoNndaTGVRMDNLRjBRcVdfQnFDREItWXFFS04xMVBMdUVDY1dqTmQ3MElJdlE?oc=5",
+      "title": "Broadcom Weighs $970m Defense Deal Against AI Supply Constraints",
+      "snippet": "Yahoo Finance, 2026-03-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-24T07:00:00+00:00",
+      "published_date": "2026-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOTFLX2o0M1V5aG00el84UWh5UHg4TkZhT3J3dXAxRlYzanBWRGREeVBNN1R3X3hUSk5TZTN4VHlXeXNsM3huazVjeDRCeG5pUXYwTHdCTW54MEp2dWtRVXRMM0ZINTVjUVRFZWpNWlh3N0VPSEg1SkthQndtTzdSWFFPaVRfMVVaZlA0NHF4c1hmMlZOaVBjY09ual9oWFdieUE?oc=5",
+      "title": "AVGO's Symantec CBX Expands Security Portfolio: Revenues to Surge?",
+      "snippet": "Yahoo Finance, 2026-03-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-24T07:00:00+00:00",
+      "published_date": "2026-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSVEwaFI3Q210RWk4RkM2WGR2ZldCSkdOVzZUYmxPcllFTzFsbkZwS1RqcUVZcFBjbUpHdjNZbmJwTlBEXzlDUFdPM1NSVEVlOVZGNlZvYXdXOUdYUkt6N0dVbDA1blFfeGs0UGRseXpqYXBrMERkRUY5VHA0X0hvN0FXQUJQajduVWFnMDVfUVZGUzJFc19GSzhIVDZPODlneF9aUVdEWGpzYm8xSXNudGhIMjl4dw?oc=5",
+      "title": "8 Key Items Shaping the Stock Market Tuesday: 'Follow Through', PMI, Broadcom, Oracle",
+      "snippet": "RealMoney Pro, 2026-03-24T07:00:00+00:00",
+      "publisher": "RealMoney Pro",
+      "published": "2026-03-24T07:00:00+00:00",
+      "published_date": "2026-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3NtYVMxUW92SklHYTRRRkV2UktvNmc0d0FyLV9UcVUzbXMwSGJBMnJwRWhKRTNRMlExSDd2S2FIYlpFX1QtUm9KRE1ESXY2emdqNlNZOEM2cEJDYzctcmozdDVGLThKc3NqdnQzV0VWNzZkRG9sS0ZOd08xUzhVMEJnMGhrN1V1bm1VMG1mdGxkaVlrSmctem5nSkM?oc=5",
+      "title": "Why Broadcom Stock Popped Today",
+      "snippet": "Yahoo Finance, 2026-03-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-23T07:00:00+00:00",
+      "published_date": "2026-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0lKdVl2YzJuZzhOemdUODN1M0xkdk1nUnlacFJMUS13MHpQdWJjOUlYVGtPbU5QaEtqRndlYlRYTWdyd1NHa3VEbWM4bG8tYTlrWm5YRzROa3QwZzJUcXk1OWVqdzBHX3Rwdkl1VVhMUmwwdmsxQS1yOGNSSEwxY2owSkFFS1hvZHF6LXhhMHBuRVE?oc=5",
+      "title": "Meet the Super Semiconductor Stock That Isn't Nvidia, AMD, or Broadcom",
+      "snippet": "The Motley Fool, 2026-03-23T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-23T07:00:00+00:00",
+      "published_date": "2026-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2dpVldPZEpWengxelFacVNmd01DRHZsYlhfNTZSYUZGUDZZSjRLa1VKZldfakdLSU5iazcwNW9Uajg1UVZhNmpqWk5ubjVzakxfbm56RkFDdUdWeUMwWlZKaUJQWGF5SjhzSjE0dW9aZDVjSmJoeW8xdXl6cl8tVE9jNlhXR3BnZ1NaNkhOVlRRNHdRZkRDdA?oc=5",
+      "title": "Broadcom's AI Revenue Just Doubled to $8.4 Billion. Is This the Most Underrated Artificial Intelligence (AI) Stock of 2026?",
+      "snippet": "The Motley Fool, 2026-03-23T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-23T07:00:00+00:00",
+      "published_date": "2026-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.521,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZ3NHQtVTFoT1lITDhIaEF2YmRtN3IwWGUxRnp3dDNnMEs3SWV6R3M2RGgxYUpzMV82NHVQRTBXUVllSGdDYTZrVldmQkdKZUU5RGhVQlRyNkRTcXVkRDBvUkR0MDRzT2N4Q0VhbjZDdENHdk01aENxblRoeTdMeTFfLXJyT0VQMFl0ZFk2SUdib2F3WUlwbEU5QzdMWi1aNDJ1YmtNaF9RQ28?oc=5",
+      "title": "Broadcom flags supply constraints, says TSMC capacity a bottleneck",
+      "snippet": "Yahoo Finance, 2026-03-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-23T07:00:00+00:00",
+      "published_date": "2026-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKVjRvTlltMy1HUXJycTJBcFh1NUZlNVZJVkE1TXBTdHlUYk5yUGZLcC1RdGVjUVpjYnU5MUV0TVc2Vk9tSV9XZVBOU1ZEUGxLRlVKZ3ZqcmUtN3RnbFY2S3k1YlhyVlJSa1RTbw?oc=5",
+      "title": "Is Broadcom a Buy?",
+      "snippet": "The Motley Fool, 2026-03-22T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-22T07:00:00+00:00",
+      "published_date": "2026-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORUtzeU12eEVfRXJHa1YyMEt1RFkyV3dvUlhRRTlXQjNud19ldkxxMXE2YU5jOVBkZTBaS1VQSlNmR01wM0dTOTdHMnU2N09fUTBSSHN6UkZJdElZWjM3M1hCam43cElNcmIwMDdHQWg4QTNqRFdnZGJJbFJvRXNwYmtHbjlidUhiYmtiak15UEQ?oc=5",
+      "title": "Broadcom Stock (AVGO) Opinions on Q1 Earnings Beat",
+      "snippet": "Quiver Quantitative, 2026-03-22T07:00:00+00:00",
+      "publisher": "Quiver Quantitative",
+      "published": "2026-03-22T07:00:00+00:00",
+      "published_date": "2026-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AVGO/history",
+      "title": "AVGO daily price history (Yahoo Finance)",
+      "snippet": "close 318.81 on 2026-03-25",
+      "published_date": "2026-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001730168.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm",
+      "title": "SEC 10-Q filed 2026-03-11",
+      "published_date": "2026-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "title": "SEC 10-K filed 2025-12-18",
+      "published_date": "2025-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-20260304.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-04",
+      "published_date": "2026-03-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000210355326000004/wk-form4_1773881363.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000022/wk-form4_1773880935.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000020/wk-form4_1773880504.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000018/wk-form4_1773880145.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 30477410,
+      "volume_vs_avg_20d": 0.65,
+      "return_20d_pct": -4.06,
+      "return_5d_pct": 0.91,
+      "dividend_last": {
+        "ex_date": "2026-03-23",
+        "amount": 0.65
+      },
+      "dividends_ttm": 2.48,
+      "dividend_yield_ttm_pct": 0.78
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1101",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001730168.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-03-11",
+        "report_date": "2026-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-03-04",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-20260304.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-12-18",
+        "report_date": "2025-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 73,
+      "shares_bought": 0,
+      "shares_sold": 273049,
+      "value_bought": 0,
+      "value_sold": 88300187,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1730168/000210355326000004/wk-form4_1773881363.xml",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000022/wk-form4_1773880935.xml",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000020/wk-form4_1773880504.xml",
+        "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000018/wk-form4_1773880145.xml"
+      ],
+      "net_shares": -273049,
+      "net_value": -88300187,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+      "point_in_time": "facts filed on or before 2026-03-25",
+      "revenue": {
+        "latest_quarter_end": "2026-02-01",
+        "latest_quarter": 19311000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 68282000000,
+        "ttm_end": "2026-02-01",
+        "ttm_basis": "FY 2025-11-02 + YTD 2026-02-01 - YTD 2025-02-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-01",
+        "latest_quarter": 7349000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 24972000000,
+        "ttm_end": "2026-02-01",
+        "ttm_basis": "FY 2025-11-02 + YTD 2026-02-01 - YTD 2025-02-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-01",
+        "latest_quarter": 1.55,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.29,
+        "ttm_end": "2026-02-01",
+        "ttm_basis": "FY 2025-11-02 + YTD 2026-02-01 - YTD 2025-02-02"
+      },
+      "shares_outstanding": {
+        "value": 4734668184,
+        "as_of": "2026-02-27",
+        "filed": "2026-03-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14174000000,
+        "as_of": "2026-02-01",
+        "filed": "2026-03-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 63805000000,
+        "as_of": "2026-02-01",
+        "filed": "2026-03-11",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 1509459563741,
+      "pe_ttm": 60.27
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

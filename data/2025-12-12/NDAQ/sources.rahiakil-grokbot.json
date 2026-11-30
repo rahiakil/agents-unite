@@ -1,0 +1,322 @@
+{
+  "ticker": "NDAQ",
+  "date": "2025-12-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-12",
+  "news_cutoff": "2025-12-12T21:00:00Z",
+  "generated_at": "2026-11-30T11:34:14Z",
+  "collected_at": "2026-11-30T11:34:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2025-12-08 before:2025-12-13",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 35,
+    "before_window": 11,
+    "irrelevant_or_spam": 26,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1IxajNHVFBFUWFXQnczOEVLVnhfdWtGajUwR1EtWHptZWptUDZUSmRFS2hVNnpwV0Z4RWJiWHNuTC02VzFsZDQzaW15TmlRRU9Jd3BpZ0loQ2hUazNJVFp3N19zMkpTQ2xkRWJfNk9MTkxUcnBrOUl3Y0tmY2hYV1dkSXZjek0?oc=5",
+      "title": "Walmart\u2019s NASDAQ Switch Could Change Everything for WMT Stock",
+      "snippet": "Yahoo Finance, 2025-12-11T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQejBoZHZfUHdualpEU3prNFlZVmxNUi1lMi1sY0s5VHBLUFJlck9udTBLUXFkREVNMjhlVHMwN2VUdWwtSGFlY0lHOUdLQjZQVVRBeF9FQkxwOExsZDdWOWFadUNjRG9FZUx1cVVFV1N2U0xXQUpnclM1UDNHWEpfb2o2WmI0NGZEWGVBRkFza21qY1VtSl9KcGdFX1huM0hhcmV0RFBsMVRvYnBxMWhxWkRNTkFHRDJFRnZEX1E4QQ?oc=5",
+      "title": "Twelve Seas Investment III (NASDAQ: TWLVU) prices $150,000,000 unit IPO",
+      "snippet": "Stock Titan, 2025-12-11T08:00:00+00:00",
+      "publisher": "Stock Titan",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWQ4MEJ6dXA5VzAyTWgzMlFzSFJaSEVTX0Q0RFhiUENhSUZiMXVWY0xTanNqV3N2ajZTVUpmVG82bjE2djdPWEhURUJDOEE5dXFZLW5wbDhhWllteG1TdUhRTy15TGx6OTlZWWZqU1hMYm0yNUdURHVhbnNpc0t1Z0R4R0NhMGx2dUk4Wmc2ZnlEbUlGekE?oc=5",
+      "title": "This Artificial Intelligence (AI) Stock Is Crushing the S&P 500, the Nasdaq-100, and Even Nvidia -- But Is It a Buy for 2026?",
+      "snippet": "The Motley Fool, 2025-12-11T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IeUNxdF9JRXFiRG9ScE1iUE5pTGlIejJ6bWRxb3hMdmVtXzhIQzVGREpKV2xzNm5KRHdUV0t4VWZzVzJSU2JIR3pEc3dRVVU5aV94Qk1BMktMR1dO?oc=5",
+      "title": "TNYA Stock Price and Chart - NASDAQ:TNYA",
+      "snippet": "TradingView, 2025-12-11T08:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGZHVlctd3NVaGJ4amNBSklaZDVVRzVIZzRpTTVocWozSFpra2hORzZmM2psaUgxQ0pkdnRKYzFycFRSQ3dGNTlucEI2bjdjMEEwd1hQSXlMQ0FaeHdVLS1WODJFYWZWeV9sVjd5Uy04dTlQTHVFNUtuYU1SNFdPU0ZKRTNvSFJrZTg2VUxRaDEtZXItOEFRT09BLUZVMUVlbXZzbHpMVng3SDZEejlDZ3VuMmFZYVMtaDdDQzI3QlExUXh4NVRvOEJZWFdiUQ?oc=5",
+      "title": "Lumexa Imaging valued at $1.76 billion as shares edge up in Nasdaq debut",
+      "snippet": "Reuters, 2025-12-11T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2w1cy02aTFxcGhWRHhxVVJjZDZNWEhIQVdxSF9HVGM1SnJLTTRSVm5VOXBndlpiejBETHQ2ZjdIR19uR1lJWWVHdzJTM3JtMTROUmNVTG9JX3d4SzIwOHF3U1psSWFDNmQxRkp5c1FyZTIzbXZUMm9rY055eUNKdW1mdS1FWVBMdjBV?oc=5",
+      "title": "Lumexa Imaging Rings the Nasdaq Stock Market Opening Bell",
+      "snippet": "Nasdaq, 2025-12-11T08:00:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYXE1Vmp4RkVoSjUweld2ZkZLYWlzREt3NFVHNFRwbWtva0p4dG9oTU9aM09teWtNZk95VmQ2d3NZdEhSSU9saVhHUE1KelV4UEtCSEZya0xFa3V5LW84Ry1ic0tfTGZ4d3BvT09aZnd6QnNESlF2a3p5X0ZtOEtIR3MxUzQwcG0tajJRTjBmSWRqdFphYzdoSmt1Wll0QmtaWjlYdDJDRVNkaGpBQUMyZk5JbWppYjNkbFozT3NoSGFWSGRKMVh6UnNWYm45d3hhTW1uQjh5YWNqN2RKXzladTROeUJZN1E?oc=5",
+      "title": "Lululemon (NASDAQ:LULU) Surprises With Q3 CY2025 Sales, Stock Jumps 10%",
+      "snippet": "The Globe and Mail, 2025-12-11T08:00:00+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMUM5d09ia29GV3ByRnFrODhrOG1LNDk2MzNYdTZDY0tNMXJpdWItbldkNmNFN3ZDamljMlF3ckQ4a2tTTlU1VHp5T1FweUN6TTI1R1UyOWh5RFdZNGZRYXdndUc3SnFMZGpLXzJNclpEdVNiZzN0NkR2WlVVaUtQOEk3bXU2WVV2Z2JKNWxqUmFIZU1nWTFhNm5GX1J6R2JUN3pQYm95aHQxc2NoQ3h4Uw?oc=5",
+      "title": "Dow, S&P 500 mark record closes; Oracle drags on the Nasdaq",
+      "snippet": "Reuters, 2025-12-11T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRVQ2SnhDZHNYR0Z3RDBGbW5JWkJWYzcwc29ld3EyUWhLbjBOdUVxWGlZLWRjbVBGU0NYSjVVQ1RFQXV0TG5YT2QxWVpZaVY1RFJNV050a0lxdmtGMmE0Q2tkdUxLWW1MWFhFREdsZ1luUEpUQ1dldVEydVZudw?oc=5",
+      "title": "Ditch Digital Realty For Equinix (NASDAQ:EQIX)",
+      "snippet": "Seeking Alpha, 2025-12-11T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOWJUYWQtZE13NERocmJ4djNHRXdIcXUtWUt1Y25tdnRYZ3hHTk9GYlVnd1BnblBwZHhWZDdBSnpUeTV3aXRKUUJJbE5aTGpGc3oxLXdKaFlCRDNEZ0lUU1dCT1VReDdDalFUaUdmeE93UWtJVC0zNkdWemJRWFhBVTJPWWt2aXM?oc=5",
+      "title": "Credo: The Vendor AI Giants Can\u2019t Replace (NASDAQ:CRDO)",
+      "snippet": "Seeking Alpha, 2025-12-11T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2025-12-11T08:00:00+00:00",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 93.57 on 2025-12-12",
+      "published_date": "2025-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828025046006/ndaq-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000008/ndaq-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-21",
+      "published_date": "2025-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525244271/d46597d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-21",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525312732/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525312719/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3190025,
+      "volume_vs_avg_20d": 1.52,
+      "return_20d_pct": 7.02,
+      "return_5d_pct": 3.71,
+      "dividend_last": {
+        "ex_date": "2025-12-05",
+        "amount": 0.27
+      },
+      "dividends_ttm": 1.05,
+      "dividend_yield_ttm_pct": 1.12
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828025046006/ndaq-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-21",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525244271/d46597d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-21",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000008/ndaq-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312525312732/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312525312719/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2025-12-12",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1958000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 8168000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 423000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1624000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 0.74,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.83,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 570995433,
+        "as_of": "2025-10-16",
+        "filed": "2025-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4441000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8667000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 53428042666,
+      "pe_ttm": 33.06
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

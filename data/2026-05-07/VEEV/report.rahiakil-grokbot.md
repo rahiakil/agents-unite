@@ -1,0 +1,80 @@
+---
+ticker: VEEV
+date: 2026-05-07
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.07
+lexicon_score: -0.07
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-05-07
+news_cutoff: 2026-05-07T20:00:00Z
+generated_at: 2026-11-30T01:04:23Z
+collected_at: 2026-11-30T01:04:23Z
+---
+
+# Sentiment
+
+Sentiment score: -0.07 (neutral, lexicon)
+
+Backfilled report generated 2026-11-30T01:04:23Z from sources published at or before the 2026-05-07 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.07 over 2 headline(s) from the 72 hours before the close; 0 read positive, 1 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Veeva Has Fallen 45% From Its High. Is VEEV Finally Cheap? (TIKR.com, 2026-05-05)
+- Veeva Systems Just Joined the S&P 500. 3 Reasons to Buy It and 1 Not To. (The Motley Fool, 2026-05-04)
+
+# Sources
+
+2 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-05-07 close (TIKR.com, The Motley Fool). Price data from Yahoo Finance daily bars dated on or before 2026-05-07. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-05-07 (US close) |
+| Close | 168.25 |
+| Prev close | 167.35 |
+| Change % | +0.54% |
+| Volume | 4,101,700 |
+| 52w range | 148.05 to 310.50 |
+| 52w position | 12.4% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Health Care / Health Care Technology |
+| SEC industry (SIC) | 7372 Services-Prepackaged Software |
+| Volume vs 20d avg | 0.92x |
+| 5d return | +7.87% |
+| 20d return | +7.11% |
+| Market cap (close x shares) | 27.48B |
+| P/E (TTM diluted EPS) | 30.32 |
+| Revenue TTM | 3.20B (to 2026-01-31) |
+| Revenue latest quarter | 835.95M (to 2026-01-31, filed 2026-03-20) |
+| Net income TTM | 908.91M (to 2026-01-31) |
+| Net income latest quarter | 244.20M (to 2026-01-31, filed 2026-05-04) |
+| Diluted EPS TTM | 5.55 |
+| Shares outstanding | 163.33M (as of 2026-03-17) |
+| Cash | 1.42B (as of 2026-01-31) |
+| Last 10-Q | filed 2025-11-21 (period 2025-10-31) |
+| Last 10-K | filed 2026-03-20 (period 2026-01-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-03-04 |
+| Form 4 filings | 7 in 30d, 21 in 90d |
+| Insider open-market trades (7d) | 0 buys, 1 sells, net -750 shares |
+
+# Notable Events
+
+- None identified

@@ -1,0 +1,285 @@
+{
+  "ticker": "CCL",
+  "date": "2025-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-22",
+  "news_cutoff": "2025-12-22T21:00:00Z",
+  "generated_at": "2026-11-30T10:52:45Z",
+  "collected_at": "2026-11-30T10:52:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Carnival\" stock after:2025-12-18 before:2025-12-23",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 4,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyOFpRVHp6UzF3d25zeDNvcHlVMzBZSTJiOWlUX0FhMFZMZDZacDRCYl9fM1p6Y0FHbHdBRi1UZkRESHBwYk54MmZiQWVFVVBOalJyaVVPa01zcEFNOFJIU2xwb25HVzM2WGljVTNMRi1DanVOT3JyZHFoaHAydw?oc=5",
+      "title": "Why Carnival Stock Jumped Today",
+      "snippet": "The Motley Fool, 2025-12-19T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZFBHVm41RGMtS1pScE4yVlI2RXdGRUsyNE81Ukg4akN1Y040eHZheEpFTFRoRmY4VVRuSjhxWXNjaElBTVpiQTA5OXVKZURMekUtamxQOUhwVVNORGR4ZTBLcHA?oc=5",
+      "title": "Oracle, Nike, Micron, DJT, Carnival, BioMarin, CoreWeave, Lamb Weston, and More Movers",
+      "snippet": "Barron's, 2025-12-19T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2pNVkM0SzlJeHVfUjZ0QjFBcUh5QVVJZHZQSjdiekxqTlBSbXRpWndhNV9JUVQyREozMlNhekJlMXJEZ2E5M3lwbUsyeUpzS3ZpeFNPdXh4U2c3QWh5dmJsSlU5a3huSlVLQ05jVUc5OENmQ2N1bEtWT1BGUkpLbjZfb2FFREV2V1FSbWUwelkwWll0QmExRUgwVlVkNEE5LVk3aGlUYk03TTZaNHhqaWU4cXYwLUVsSm5GajZsQlVzb2tLU2c?oc=5",
+      "title": "Key facts: Carnival Q4 income hits $454M; stock jumps 16.64%; debt cut",
+      "snippet": "TradingView, 2025-12-19T08:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTk56c2JoeElhM3pRdXZCb0dVYUNIWVdNR25oMkVycDR2Q2ZJSkMtZ2VVcF9ib3MxaTlrbmpSTl9OQndJNkZ6TU5OMldtaDZ6bjFfWG5IUjZBWHFaMXo5TXdUazV1SVotVFdveG42NEptSlFoWWd2b2xLZ3NPQ2hDb1ViWWNQY0VDOFVLenVtWlU1ZkRLTWg0QkRsWmhseFZvWlFJOFRQS0dPTVdHZlE?oc=5",
+      "title": "Cruise Stocks Are Rising After Carnival Turned In a 'Phenomenal' Year",
+      "snippet": "Investopedia, 2025-12-19T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUM2SjlNcFVueGF6VE5vUmZ3aHNCdHV4Uno5Y3FOMzNBMC1rTURTRkJMSDhKTGFTUFBETEN0R2h6U193VzQ1WUtrczhiZENaZHNjd1dEYjUyUXFlNTA3QnotZmd5bkxrWXVpRHk1NWNQVEZ0ZjdYODdGZFJlMzM0SzhieGdjQjl5LUZncmpsbXFXMzZDV3EtWEFodGpoWldHcnU5bTJyS3pBV2pBVGpXM0FwWVQ?oc=5",
+      "title": "Carnival\u2019s stock will pay a dividend again - and other earnings highlights",
+      "snippet": "MarketWatch, 2025-12-19T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFNZNkMxM2Z3ajR1eXJBWDNnd3BTVHBiNUJtS09abGFzajRxSFMwMEtjWTNScFJfaXh1WkhpSkdsQmkzLTBQNkw4LWRKMnFfekFLeVMtWmFNMnMwRUhITnZMWnNnZGtaWXdVY3RDVkxBTlVmR3NTaUJ2NER5YzFFc3JCVFIyMG9OR21uQS0zaEExb1pZalhZYzJNS2t5OGhqV1VxdDN4czc?oc=5",
+      "title": "Carnival outlines plan to exit London Stock Exchange - News",
+      "snippet": "Travel Weekly - Home, 2025-12-19T08:00:00+00:00",
+      "publisher": "Travel Weekly - Home",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHdMVUVGSU9MWW9kWkc1dVJoMWxxOHBJaUJvc1IzTWtFTjBHV0tuN1dBSFdHbUlTM00wOTQ4UWxVd1BGMVJDcmsyOElwTTMtczFSdng0R3JocWdzSWxibXlUNm10TktDRWg4LUtnd2RCR0RDR1hDNnd0dXpwX1pRWXJEYUJVdXFiT2k3ZmQzcE9sWUNtUlE?oc=5",
+      "title": "Carnival Surges On Earnings Beat, Outlook, Reinstated Dividend",
+      "snippet": "Investor's Business Daily, 2025-12-19T08:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.758,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWm1CbVpIb0E0T2pha3VrbWR0YkcwMnRCQTlyTUxUdUhJR1VfbGF0VFFzOUVSZ1lvRzlzM2FfbXJ5RjlSS0dKRUhnb0VqVXBWWUZWVUJ1bk0zaEtrZW1OaUtiVFZnXzhxSnhTX2xEZDBqOWJYSDc5YURucjYxeExwZXJSZTVia2ZJV3BpdlR4UWNrc0NmNG1aTkMtOVc0b28?oc=5",
+      "title": "Carnival Brings Back Dividend Payment to Shareholders After Earnings Beat",
+      "snippet": "Cruise Fever, 2025-12-19T08:00:00+00:00",
+      "publisher": "Cruise Fever",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3dXRVE3Vl9KMFhodkRGTHZ1RXo0dlNSM00xUGJnam94X2VkU0lvZnRTMjM4aVVabV9Pd056UXlpZXZ2ZFYtek5zR3dMUmNwem96azVXSUNBMldmYWZUakNVbnJOcTEtWmRmalA1RkVMUktBa0RVd3J5QVFmYXVzV1Fn?oc=5",
+      "title": "After a record-breaking year, Carnival Corp. reinstates dividend",
+      "snippet": "Travel Weekly, 2025-12-19T08:00:00+00:00",
+      "publisher": "Travel Weekly",
+      "published": "2025-12-19T08:00:00+00:00",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000162828025058106/ccl-20251219.htm",
+      "title": "SEC 8-K filed 2025-12-19",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CCL/history",
+      "title": "CCL daily price history (Yahoo Finance)",
+      "snippet": "close 32.2 on 2025-12-22",
+      "published_date": "2025-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000815097.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509725000084/ccl-20250831.htm",
+      "title": "SEC 10-Q filed 2025-09-29",
+      "published_date": "2025-09-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509725000007/ccl-20241130.htm",
+      "title": "SEC 10-K filed 2025-01-27",
+      "published_date": "2025-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000162828025058106/ccl-20251219.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-19",
+      "published_date": "2025-12-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 23895305,
+      "volume_vs_avg_20d": 1.25,
+      "return_20d_pct": 21.23,
+      "return_5d_pct": 12.59
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1130",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0000815097.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "earnings_8k": {
+        "filing_date": "2025-12-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000162828025058106/ccl-20251219.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-09-29",
+        "report_date": "2025-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509725000084/ccl-20250831.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-27",
+        "report_date": "2024-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509725000007/ccl-20241130.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "point_in_time": "facts filed on or before 2025-12-22",
+      "revenue": {
+        "latest_quarter_end": "2025-08-31",
+        "latest_quarter": 8153000000,
+        "latest_quarter_filed": "2025-09-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 26230000000,
+        "ttm_end": "2025-08-31",
+        "ttm_basis": "FY 2024-11-30 + YTD 2025-08-31 - YTD 2024-08-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-08-31",
+        "latest_quarter": 1852000000,
+        "latest_quarter_filed": "2025-09-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2641000000,
+        "ttm_end": "2025-08-31",
+        "ttm_basis": "FY 2024-11-30 + YTD 2025-08-31 - YTD 2024-08-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-08-31",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2025-09-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.01,
+        "ttm_end": "2025-08-31",
+        "ttm_basis": "FY 2024-11-30 + YTD 2025-08-31 - YTD 2024-08-31"
+      },
+      "shares_outstanding": {
+        "value": 1167541049,
+        "as_of": "2025-09-22",
+        "filed": "2025-09-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1792000000,
+        "as_of": "2025-08-31",
+        "filed": "2025-09-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 25064000000,
+        "as_of": "2025-08-31",
+        "filed": "2025-09-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 37594821778,
+      "pe_ttm": 16.02
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

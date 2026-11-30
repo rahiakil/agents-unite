@@ -1,0 +1,178 @@
+{
+  "ticker": "C",
+  "date": "2026-03-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-19",
+  "news_cutoff": "2026-03-19T20:00:00Z",
+  "generated_at": "2026-11-30T04:26:38Z",
+  "collected_at": "2026-11-30T04:26:38Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Citigroup\" stock after:2026-03-15 before:2026-03-20",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUxraVdUb1VxdHV0ZnVsakpub3lJMzBLdlhTc2x4OFhmSHJLajhyMm8xMnk3OGE3NmNCdjViaExvdmt1SmJoQUw0R2RKa1oyN3RUZjdvQWg2LVZ4Z29idW5rTUNnQUVuWktFN1FlNk1ZeVJmU1FqM0c1TlpseTNMMGEyTThaSjZPb3pvdnVHNTJOLWNhemV6LXQzSUxTdlRxbnk3ckpHeDV3YXdZUFhpUA?oc=5",
+      "title": "Bitcoin price news: BTC price target cut to $112,000 at Citigroup; ETH trimmed to $3,175",
+      "snippet": "CoinDesk, 2026-03-17T07:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2026-03-17T07:00:00+00:00",
+      "published_date": "2026-03-17",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/C/history",
+      "title": "C daily price history (Yahoo Finance)",
+      "snippet": "close 109.85 on 2026-03-19",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831001.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-20",
+      "published_date": "2026-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-14",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15337650,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": -4.93,
+      "return_5d_pct": 4.12,
+      "dividend_last": {
+        "ex_date": "2026-02-02",
+        "amount": 0.6
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 2.15
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831001.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 63,
+      "10-K": {
+        "filing_date": "2026-02-20",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-14",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114x8k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "point_in_time": "facts filed on or before 2026-03-19",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 36649000000,
+        "latest_quarter_filed": "2026-02-20",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 142864000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2149000000,
+        "latest_quarter_filed": "2026-02-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 13021000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 1.24,
+        "latest_quarter_filed": "2026-02-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 7.11,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1749319009,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 349579000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 315827000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-20",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 192162693139,
+      "pe_ttm": 15.45
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

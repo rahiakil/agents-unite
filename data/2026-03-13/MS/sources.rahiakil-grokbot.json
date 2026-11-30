@@ -1,0 +1,356 @@
+{
+  "ticker": "MS",
+  "date": "2026-03-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-13",
+  "news_cutoff": "2026-03-13T20:00:00Z",
+  "generated_at": "2026-11-30T04:49:38Z",
+  "collected_at": "2026-11-30T04:49:38Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2026-03-09 before:2026-03-14",
+  "news_stats": {
+    "raw": 38,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 5,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0RieWJjWnFRb2o3dnlaOGU2LUdhZ3phZFZsR2ZqaXBPaDFNTXRXTUIxV211Qjg1aU5iajJZNU9CMVJtejE3VHIzYlY3UlBOV0RtcXprM1ZPYWFES2J4aW5DNXNGajdJQlpDNFhJUEZucVJGTTlwZjFLVkFTMGhBN3lxLU5QVmtFTms4?oc=5",
+      "title": "Why Morgan Stanley Stock Sank by 4% Today",
+      "snippet": "The Motley Fool, 2026-03-12T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZjVkOG9tMUlLLUNieUtlLUd5Nnk2Mi1La2dBM3NKbF9Mck1rVlFFOXFGemFaQW5xMFQ3NEVCWU9Bc1J0amxFSVRISE02N2hmaVZfZE1hWVdRWXBrOHVIc2hocEJwd0tIV1h4Y2tieHlGQWVHWVpFZjktQ0g3SWJkVFZ4MzZZT2V0VXFXQk9QUkljTzZRZy1QQjQzTEZUa1BTN0VLOFRlbjBuVlp0RWdz?oc=5",
+      "title": "Too early to say buy stocks today, says Morgan Stanley's Chris Toomey",
+      "snippet": "CNBC, 2026-03-12T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DZV9EcEdtdEVYcmFMQ3g5cHd6OG9BR1Y2UUlCMkczdXJ5YmF0U09YM0hwZkZudW1ydU1Hb1pRUHNvQVZPSmZmQXBHalU5YXlSbGN6b1JJc1BNUlFGRXJtdFVOWkY?oc=5",
+      "title": "These Stocks Are Today\u2019s Movers: Morgan Stanley, Bumble, CF Industries, Rivian, UiPath, Firefly Aerospace, and More",
+      "snippet": "Barron's, 2026-03-12T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVVHUUZ0WEV3TEtpYTBwRXd5RWZYZzZ1d0lRRXctdnUxMnFwY2RSZ1JIMnV2RDdNZ0F4VFlyTERKSjhjbE0yNG1UR1NQQS03ZDhNV3ppZ1lPUjlxSi12OENKWFZ1MGNPS1R3VDFUeWFWa2NhU1JVaExVZk1IUU02dnpfYy1XbTNvTEdR?oc=5",
+      "title": "Should You Invest in Morgan Stanley Despite Its Premium Valuation?",
+      "snippet": "Yahoo Finance, 2026-03-12T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTTBZN2xVQ3lMY1Z3M3RFTThWRW1aRGNRRzVYQ0Q5SEhtM1dTN3liQVF5bjFFSEhvcGh2MWFMa0Nqb1hwTlJlM3M4WDBNNl85QzBJZXp0ajhkNFc5MmlFc0JfNnN3SVktQzB3YzFZemtVVHFSMGgwcHF0cnlScGtPV0pvSFhaS2FSd09oU1llZkl6enpiQ0RRMFNvb18zZFJBbUo1QzJMck5sTEd2SkVfbi1pNmVrYTY0ZWc?oc=5",
+      "title": "Private Credit Crunch: JPMorgan Limits Exposure, Morgan Stanley Fund Caps Redemptions",
+      "snippet": "The Daily Upside, 2026-03-12T07:00:00+00:00",
+      "publisher": "The Daily Upside",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmpMUV8wNDJIQ0c1QkpXcDQxbHpDblAxbk9GTzh5RE9NOWtfM1E4WGxwUjBTeXdWdnUzSlhQd0xYVzJRNDBqZE41bW1CZi1lTDQwQkk2ZlZ0VmJxRnVXalJoTDNKeGI1NlBPTEV4Sm9fRHhnMzBXbzJCUV9DVGQ3RngyWUVCdGVxbXJKSTk3SUVhOXBvcVEwVW5KamZ2T25xdVB0Zi1BM3ZuODh1QWZGS3ZpMNIBwAFBVV95cUxPRkFZNHVBQ29uaXBaMVkxNlBmNjR3TlVKWDdpQ2pHVXd3MEhNODlIa3daXzk0TTNhbE91QWNGTTFXOG5FTFZ3ZWU0MDVpSDExblFZZ2pXeUhMcDBrenJKUVRXWDBPX08zczVNSEUtb3MtR25Rcm13SVptY2w5b3FZRlhQalNyWVRnMnByT19XdnhnSHFRMWtPQVZBYnM1bVpCQ1pYWEpNenFndkVDYTA3d1BHLTY4bFR0Wm90ZUlneVo?oc=5",
+      "title": "NSE taps Kotak, Citi, Morgan Stanley, JP Morgan for much-anticipated IPO",
+      "snippet": "Fortune India, 2026-03-12T07:00:00+00:00",
+      "publisher": "Fortune India",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.368,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYm0wNlBDNHFsZWhHck9NaEJDcERBNk5UVTlqeDV1Nm1peEJkbzQyOVlrcV9MejFsRUszeGRlRE9XYkNsZjRpMzhmN2JVWldnTzNaT1hpeENHa1F5dXJDc2VBc3lnd1FTTm45TmpiRUtHVEpIVmdyWllQWlA4UG1IVTNaVzVTc0xKc3BuYmxNX0tndEFfSmVQSTlRWUVSamVJRGg0elM4akJXRUdlZUh4ZkRNV09XdTRpV1lzbkVxTmJLcjAwR0E?oc=5",
+      "title": "Morgan Stanley, JPMorgan turn cautious on private credit as redemptions surge",
+      "snippet": "InvestmentNews, 2026-03-12T07:00:00+00:00",
+      "publisher": "InvestmentNews",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHlSaEpqeVE4N1FwLWdfNFlpalVXVUxpVVRIanJxcWNYVnc3MkI1YUR3T1h6b0wyTEMwbldPMko1ZXdBbXlQY2ViT1Y4aWpYcWFIbU80QTNfdjJ6Mk9QR2xaOXpyMDRjdnpxY0w2ZndKWVJzdjRLWmRfM1UtdG93OTFybE5JN1pPei1jWEtqSFpQMEx1eTdR?oc=5",
+      "title": "Morgan Stanley Private-Credit Fund Caps Withdrawals. More Trouble for Blue Owl Stock, Ares.",
+      "snippet": "Barron's, 2026-03-12T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.458,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblVVeVYwR2ZNUVRXeC1GQW1adUZPclNsbjlRTkxHdE9UUEMyR1lUVGVsV3pBNzluSmoyaWdiWDRzam5ITFRaa2FnVEJKWlo0RTJYaTVKVnNkMnNhZXhGMkl0NGQyN051UzQwNThES0hhQzJsMm4yeFc0S241MldMMHZn?oc=5",
+      "title": "Morgan Stanley (MS) Stock Trades Down, Here Is Why",
+      "snippet": "Yahoo Finance, 2026-03-12T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXI0RlVDV3lrQWdkQ0NLNjlpMDE3ODBmNnJ0WW1YTlZ5eU9VXzU2cFMzY3k3TkFhd05rOXNJRGF0T3Q2ZnVmeHZpaVQxX052U2ZGR0FUVWRLeHc2aXVGcEJYdGh6Q1RuUHZQVjY2dDJCem40RU1yRV9EUlk5R1VzNmRfZmZqZFVDTXhfUm9YRDllX1VpbG5Ib3VmU3BKQmdIemJGcw?oc=5",
+      "title": "Here's how far the stock market could drop before the bull rally resumes, according to Morgan Stanley's CIO",
+      "snippet": "Business Insider, 2026-03-12T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-03-12T07:00:00+00:00",
+      "published_date": "2026-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 154.87 on 2026-03-13",
+      "published_date": "2026-03-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-15",
+      "published_date": "2026-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017723/wk-form4_1773433208.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017722/wk-form4_1773433178.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017720/wk-form4_1773433138.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017718/wk-form4_1773433111.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017716/wk-form4_1773433073.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017713/wk-form4_1773433039.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017710/wk-form4_1773433004.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7762615,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": -7.85,
+      "return_5d_pct": -3.37,
+      "dividend_last": {
+        "ex_date": "2026-01-30",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.925,
+      "dividend_yield_ttm_pct": 2.53
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 31,
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-15",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017723/wk-form4_1773433208.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017722/wk-form4_1773433178.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017720/wk-form4_1773433138.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017718/wk-form4_1773433111.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017716/wk-form4_1773433073.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017713/wk-form4_1773433039.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017710/wk-form4_1773433004.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2026-03-13",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 14954000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 59063000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4250000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 16249000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2.71,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10.32,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1587860206,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 111695000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 341681000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 245911910103,
+      "pe_ttm": 15.01
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

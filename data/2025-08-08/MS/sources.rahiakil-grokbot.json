@@ -1,0 +1,156 @@
+{
+  "ticker": "MS",
+  "date": "2025-08-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-08",
+  "news_cutoff": "2025-08-08T20:00:00Z",
+  "generated_at": "2026-11-30T23:32:37Z",
+  "collected_at": "2026-11-30T23:32:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2025-08-04 before:2025-08-09",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 5,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdk45V3ExQjR5MEtjT3JuVEVLSFE1ZGNQU2hYSXhmLWhBU0ptbFh0d1JJNC10WFJJVng0SVVmWFhLeFFCV21ISGVFWnU3WXVIaUN1R0pIUlRYQjhaXzZNMlJfX0xMTWNrU2dqSlhZWHBNUFV3TWdUMlI5allUaWJvUDhQdGRJS18yU05SckQyRG13TUZpdjUtQk5VcC1sMlJWOTBaZDRVVHRIZUp1Wk1LYms5YUpQRHpsdGFNOWFfLXdWckRBQl9v?oc=5",
+      "title": "Ex-Morgan Stanley bankers and Citadel engineers holding millions at Figma face an awkward six months",
+      "snippet": "eFinancialCareers, 2025-08-06T07:00:00+00:00",
+      "publisher": "eFinancialCareers",
+      "published": "2025-08-06T07:00:00+00:00",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 143.18 on 2025-08-08",
+      "published_date": "2025-08-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5415155,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 0.63,
+      "return_5d_pct": 2.94,
+      "dividend_last": {
+        "ex_date": "2025-07-31",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.775,
+      "dividend_yield_ttm_pct": 2.64
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2025-08-08",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 14905000000,
+        "latest_quarter_filed": "2025-08-04",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 56329000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 3392000000,
+        "latest_quarter_filed": "2025-08-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 14141000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 2.15,
+        "latest_quarter_filed": "2025-08-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.93,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1596335756,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 109130000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 320128000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 228563353544,
+      "pe_ttm": 16.03
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

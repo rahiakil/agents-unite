@@ -1,0 +1,297 @@
+{
+  "ticker": "APP",
+  "date": "2026-02-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-12",
+  "news_cutoff": "2026-02-12T21:00:00Z",
+  "generated_at": "2026-11-30T07:04:48Z",
+  "collected_at": "2026-11-30T07:04:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AppLovin\" stock after:2026-02-08 before:2026-02-13",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45Q1psWTZEZzY3NEhnQ1c1aGc3R1RMRGRDeE5YYnliOS1adVpxdFBxWDQ1bDlieXdPeGJETDB1S1Z3ZlM3Y0I2T1lfMm95eFQtVENkMEsyTllTbnZtdDVrRk83TU1jcGZsOW1EbWQ3RFpRc3lLSFllNExELVE3dw?oc=5",
+      "title": "Why AppLovin (APP) Stock Is Down Today",
+      "snippet": "Yahoo Finance, 2026-02-11T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vZXpmM0p4LVVCbjV4M0lnVDM5VTkyc2xMN3VySGN1UVBuay1kY29wRGcxYjhWVWpWYU5wczJ0cDBXTENib1Z5dDFVUktLc3RtWFo0UTFwNld6OWg3V2hUSjlUOE40cEZhTk82Mm0yMHc4YUZqSXFDNHlB?oc=5",
+      "title": "AppLovin craters on competitive threats from Meta, new AI tools, and a slower ramp of its new ad portal",
+      "snippet": "Sherwood News, 2026-02-11T08:00:00+00:00",
+      "publisher": "Sherwood News",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObC02dFp6UXZWSkV2cU9Fazh3TzlZWkdfZDVVNTRhcEItWnJVa2Z4cE9IRGVHZVRRWGNZWGgyR3o0T2JNOTB4OTVWSGFxWGdhTHF2UmpHcGlBR3lIekZVQlFHSmpNVnc5MnlmSkliRUVHcWZjV1RfeDY1enk5VzNmeHlySTF0OF9CcGc?oc=5",
+      "title": "AppLovin CEO Downplays Risks From AI",
+      "snippet": "WSJ, 2026-02-11T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3lqa09CeXc1aHpVMXpab3NLY243Y3FibjEzYXpqTlI5VllDSDZtbnd3Y3JlNlF5OUs0YlhvTzVaZG5UZTJOUUVOWFVsMXFOTktmdmpLWWRsZXRkQ0dZYXI2OTk2dTZ0cGcxOU9nRmFNRzZlaWJueFVyQzUwejhUU2pTY1gyNkx6RVQ4d29YQXJNWjBvVkpWeEF6T0p1N01aOUxYeXN0WEVLSzl5bEhmVkxtLVJJZm9vUnFvMDh5M3B3MVpuM2c?oc=5",
+      "title": "AppLovin Announces Fourth Quarter and Full Year 2025 Financial Results",
+      "snippet": "Business Wire, 2026-02-11T08:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYlNTQUZYUnVKZWM4NllkWGE1ekt2NkpMMk90WlRqTF9ZM05USDZ1VXY1TVBqS2tDWFFWenZLMllSckZ2UC1Bdk02WDh4UHdXNVY2RVNxaWkwN1hSWS1pUVVfanBRc2RVMy1yS3daZUVIQ0E3UXBDQkZRNExJc09tYkNOaVZHdVNGU1NMVlZldUdPWld5eElJc0h2ZTFVcFNxZkJROTktMkdnOGhnNFl0d1hCb1ZsbUw5ZkNjOGJFQkJtZw?oc=5",
+      "title": "APP Stock Slumps After-Hours Despite Strong Q4 Earnings - Why Does Retail See This As A Buying Opportunity?",
+      "snippet": "Stocktwits, 2026-02-11T08:00:00+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.363,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFVFZER6aFRsa3g3RjR5djlkMUJGcmRxYXluUGVJSFhRSmhLVjFPTGF6Z0NlSWg5S3o5bWs4U3VqS0J4SlZRQy1FdFZYU3RGVGlvdGRfQ3JLT3k2b1ZHbTlZSGI4RE1JQWhwSk5nbkVtcHZ2Z3gzMEE4Ykk3ajFVV2tmNmZwNncwUDdKNVZpZjRwWWNkWVE?oc=5",
+      "title": "Best Software Stocks to Buy That AI Can't Disrupt (NET, APP, MDB)",
+      "snippet": "Finviz, 2026-02-10T08:00:00+00:00",
+      "publisher": "Finviz",
+      "published": "2026-02-10T08:00:00+00:00",
+      "published_date": "2026-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZHl6cUhVZEhXQTJHTmZ0TXlUNkd6ZXg0ZDVVeVFpZHpuRzc3UFpaeXVOZ2dxUDVJRmJYMjBUck0tOFFLNkhHV3I5TkhEaFRyZVMtQmplRnpqdEE3OG53cXJHdDdteHMydUwybXhUVmR2dzJqdG9XZ0tqOHE0cWlkdjluZ2hHUFJqU3FkUg?oc=5",
+      "title": "AppLovin Stock Heads Into Earnings With a Setup That Points to Gains",
+      "snippet": "Barron's, 2026-02-10T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-02-10T08:00:00+00:00",
+      "published_date": "2026-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUpLem5GOFN3eEhYc2J4eXV2UGRfZXhYZHhQZE9kNFUySXl6SmRSWmNja084SnB3U0pXMEZpb0hWMGx2bG1SXzB4TGFhWG5sNmNYanNqdmhYX0wzbWRlVkFqbFdBWmdXN0kwUW9hWGNTaTNIVTZ0aE8zNGd4X21XR2ItU1ZqT29CVEpKSGVaLWduRTJjYVHSAZsBQVVfeXFMT2I3YU9EMUpTZmFVZml0WnM0cU5qMlMzLXJIa2d6TlRUV09NQXB2Uk9LSDhtdWdfdEo5N3RGZHJGUThWN041ZTJESU05aThPRUJyRXd1azhCQjU3MUJrM05NSFQ2UHZ6RmM2NDUwWGhKNXRZNEh5ejV5dkVOWDVCQkd6bWNhb0RHZVNTOFF3MmpQZllVYW9feTJYbTA?oc=5",
+      "title": "AppLovin's stock pops 14% after short seller CapitalWatch apologizes, retracts report on shareholder",
+      "snippet": "CNBC, 2026-02-09T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-02-09T08:00:00+00:00",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2R6clZZc0FwREQ2UzUzTmZsMDhYeGRDdURQQzJvcWNEZjRfbUJIeXVRdXVrQXcxU3RFdHdCMnAtaHJFcFctckxydVNaZTlOR2xRcUxVcFZSTXJWejFMUmViazlremFUdGxCR1l5M1ZIOUVpR3M1X1kzQ0tBYXZ0N0hHenh0dm96dXcyS2V0bnhWdU83cVotbFEzTQ?oc=5",
+      "title": "AppLovin Stock Surges After Publisher Retracts Money-Laundering Claims",
+      "snippet": "Barron's, 2026-02-09T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-02-09T08:00:00+00:00",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMElOYk5VeFFmQXM2MEZqMWQtb3FDSXpyS25pOEwxN2l0Nm1JSzBFS1l4VU54XzdQLS13blpLSjVyUkNZTUlpWHlYdktDd2dVQmoteEROcjRDQnVTNjBhNjBpX09EZXZEeDVldWU4cmxVUFBoZFBHM3RPUDhiOWItQ0dKZGZDbHIyZE1xQVpUSUxQRUZSQWlTVkV0RHVnNHJVVUhEYWpDRWdZaFN6c0Q1cg?oc=5",
+      "title": "A Big AppLovin Critic Walked Back Some Of Its Claims. The Stock Jumped.",
+      "snippet": "Investopedia, 2026-02-09T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2026-02-09T08:00:00+00:00",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000005/app-20260211.htm",
+      "title": "SEC 8-K filed 2026-02-11",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/APP/history",
+      "title": "APP daily price history (Yahoo Finance)",
+      "snippet": "close 366.91 on 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001751008.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000081/app-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-05",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000018/app-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000005/app-20260211.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7577915,
+      "volume_vs_avg_20d": 2.48,
+      "return_20d_pct": -40.61,
+      "return_5d_pct": -2.22
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001751008.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 17,
+      "earnings_8k": {
+        "filing_date": "2026-02-11",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000005/app-20260211.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-05",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000081/app-20250930.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000018/app-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json",
+      "point_in_time": "facts filed on or before 2026-02-12",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1405045000,
+        "latest_quarter_filed": "2025-11-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6307450000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 835495000,
+        "latest_quarter_filed": "2025-11-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2829738000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.47,
+        "latest_quarter_filed": "2025-11-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.35,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 338533000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-05",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1666899000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3511965000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 124211143030,
+      "pe_ttm": 43.94
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Advertising",
+      "tier": "sp500"
+    }
+  }
+}

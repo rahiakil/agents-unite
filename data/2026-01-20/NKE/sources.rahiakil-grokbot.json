@@ -1,0 +1,234 @@
+{
+  "ticker": "NKE",
+  "date": "2026-01-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-20",
+  "news_cutoff": "2026-01-20T21:00:00Z",
+  "generated_at": "2026-11-30T08:56:04Z",
+  "collected_at": "2026-11-30T08:56:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nike\" stock after:2026-01-16 before:2026-01-21",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fVldRX2VCNmpPSnpVNGRlZ1I0a1NQZ25zal91dG9feFAtN29JbWs0QlBpbDB3WkZmTHNxVkh1TkVNb0hBczlVZVZ6SVFMY0liZ3JHcWFB?oc=5",
+      "title": "Nike V5 RNR \"Dark Hazel/Cave Stone/College Grey\" II6292-200",
+      "snippet": "SNKRDUNK, 2026-01-20T01:10:22+00:00",
+      "publisher": "SNKRDUNK",
+      "published": "2026-01-20T01:10:22+00:00",
+      "published_date": "2026-01-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1ltNHJjd0RtVXl3TUxmclRVVF9HVEVBMVJYU0E5NC1qWkVrNHJmOF8ydnpLMDhUQjk4a29pUVNqZC03cVNPT2RXOEcwNUU5Zkhaei03Tldzc3lXekJsUkMtNUJtLU5seFRDSERPSUZmS240UnBMWmI2QW1VeGNXcmZLQVB1SjNNVzgtenJzclFHb2NQM0hUcWgxOEVmNHg4aHNidmoxbG91RkRFbThaSGhrU1Flc2dWVHpLMkQxSlE3RW8?oc=5",
+      "title": "Nike Stock Could Join an Exclusive Club. What to Know About the 'Dividend Aristocrats'",
+      "snippet": "Investopedia, 2026-01-19T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2026-01-19T08:00:00+00:00",
+      "published_date": "2026-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmRmYk5ZNkktQm50R3N4RjdzbFpmaDAyZWhJZ01oNWJXcWlPWTVDSzZ2R19tRFd2VTVjbEd0LWpHZS1iZWhvMUgwZ1pDNUtEQWlrMF9YR0JtVEs3V3NCSUVjVjlGUEQ5N0hOalhQbGtPYnNnY3hzNDljV3lET3NkTw?oc=5",
+      "title": "Can Nike Stock Reach $100 in 2026?",
+      "snippet": "The Motley Fool, 2026-01-19T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-19T08:00:00+00:00",
+      "published_date": "2026-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFJYMUxRUDdQUzBuZDZrUUtFME94a0lrQ2RRWUExWnl4Q1VfRUJtYkhkR0JISFhEZVZuYmVVQ3VjOXJPaUtlS0Z4bURRM1lfN0Y5M1R0dHkzZlhxbXdxZUU0N1FsVzRaMUlsZHZNQXVwMGgySGx0NW9JeW43TUlvSUpLcXRibU1JRk44VjZFX0w?oc=5",
+      "title": "Nike Stock Fell 2% This Week. Here\u2019s What Investors Need to Know",
+      "snippet": "TIKR.com, 2026-01-18T08:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-01-18T08:00:00+00:00",
+      "published_date": "2026-01-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkNmRHZuNkdxUHlta1VvVk5RMkxyY3o3TGhYbXMwYzhDcFN5VUpmdmc1eEFrM0tZUjlfWkFreTJUMjRXX2VfTkdRUVg0RWU1V3hHU3hHRy1vM1doYjV3VV9wc3B3Qm9SMThnRkZBVEhsZTIxZFdpaG1OOXF5ZFp3N0tRZUF3M2QwSkdrMHFXa0d3RmstQkpvSHR2OE12QnRFOFdxSUl2MTU1UVV0ZlEySXlaVldhbW81MVRvLUNlTjZaLWJQM21n?oc=5",
+      "title": "Nike finally gets involved in one of the fastest-growing global sports. Is it too late?",
+      "snippet": "MarketWatch, 2026-01-17T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-01-17T08:00:00+00:00",
+      "published_date": "2026-01-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NKE/history",
+      "title": "NKE daily price history (Yahoo Finance)",
+      "snippet": "close 63.63 on 2026-01-20",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320187.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3021 Rubber & Plastics Footwear",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000151/nke-20251130.htm",
+      "title": "SEC 10-Q filed 2025-12-30",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "title": "SEC 10-K filed 2025-07-17",
+      "published_date": "2025-07-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000138/nke-20251218.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-18",
+      "published_date": "2025-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 26423570,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": -3.05,
+      "return_5d_pct": -3.06,
+      "dividend_last": {
+        "ex_date": "2025-12-01",
+        "amount": 0.41
+      },
+      "dividends_ttm": 1.61,
+      "dividend_yield_ttm_pct": 2.53
+    },
+    "company": {
+      "sic": "3021",
+      "industry": "Rubber & Plastics Footwear",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "OR",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320187.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2025-12-30",
+        "report_date": "2025-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000151/nke-20251130.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000138/nke-20251218.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-07-17",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "point_in_time": "facts filed on or before 2026-01-20",
+      "revenue": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 12427000000,
+        "latest_quarter_filed": "2025-12-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 46513000000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 792000000,
+        "latest_quarter_filed": "2025-12-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2524000000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 0.54,
+        "latest_quarter_filed": "2025-12-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.72,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "shares_outstanding": {
+        "value": 855351589,
+        "as_of": "2015-07-17",
+        "filed": "2015-07-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1758000000,
+        "as_of": "2025-11-30",
+        "filed": "2025-12-30",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 7016000000,
+        "as_of": "2025-11-30",
+        "filed": "2025-12-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 54426021608,
+      "pe_ttm": 36.99
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "ticker": "CTSH",
+  "date": "2025-08-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-15",
+  "news_cutoff": "2025-08-15T20:00:00Z",
+  "generated_at": "2026-11-30T23:00:33Z",
+  "collected_at": "2026-11-30T23:00:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cognizant\" stock after:2025-08-11 before:2025-08-16",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLU9nOU03eXZ4TklfU1oxUHBNVV9PSFBCMjlGRVZlM2VFcTJRZGMwaENOMFloc2ROdnNoTkZIMXhmNHNTdlBtLTVYUUVnX0YyLUpITGpISnRIQ1F6UHNFMEEtNkduajZZM2hkdnFSWFZ3RnROX0pNRnc1WHU3Uk5EdFBGcG0wNlFGTVBJbWpPX2h3TEx2U1pEZ2ZwYnNDT09abTdVZUhyODNZbEpZSEY0M1EyZzU1M19EY2pXc0gzaUZxeExfTHd2MlRIWULSAdIBQVVfeXFMT0c0eFRhX3lkQVRsOG1KZmw1eWZHNU9zZ29SX3A4cE1rSW1VSzBqYzdJR2F6ck10R3c2TlBZWnJobU5RNnc2TFZwLXVVNC0wdnpzM29JSmM0ZkxFR0V5bDJiR3RJQkVKVGFzSmwxMkJWLXdnczlReTNZZFRJXzNJaUU5aVEtY3VJSEZvMHZRTFdTMkdVU1JkUzE2anNHa3hNcDJnUExKZkhUTEU1Rng3SzgwS0pKcUNXMHFBT3BoWDdfM3RMLVVYSGhKT1hrZVN3YTFn?oc=5",
+      "title": "Cognizant to increase salaries for majority of employees from November 1",
+      "snippet": "Business Standard, 2025-08-14T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2025-08-14T07:00:00+00:00",
+      "published_date": "2025-08-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ01lOWhfeF93VGNGRENMaFNZQTRiWWprRUFoN09UWFlwLVFjTHJDMnE1RkRMV01mb1FGWTU5b3RtUEVpUHU1T3dpZW1EcXJQcXNEeWZrb0d2ODV6MUota0VnTHc2dHBESXYyREZuSml1RDktaDRmc0pNZllPMzJHT1c1cmxaQ2s2ZzRiNVk1WmttbllGVmVGRDY5c3JkQXdHUnpDTnRHT1BiNDRrckdvSjFnNEFLZkxsR3dDMGxmMkpGZUt1NGJ0YkJ6cU16aDhMS292OA?oc=5",
+      "title": "Cognizant to hike wages of 80% employees in November after three-month delay, company says",
+      "snippet": "Reuters, 2025-08-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-08-14T07:00:00+00:00",
+      "published_date": "2025-08-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQjFhTXotaE1mU1BCTjd3NDByV3o3WDBpQWJRX3hYRW9LZkFoOEF3RWFmczRnQTJjVTJVYjVSZWVKUnZDVFgzdUNnMTl4ZlJBWkpLeTZESnZSU1JYQkpFd2I5RTM2aFBMaU5rWHRKS2dzMlBWUDE4Z041X1UtcEFEYTBIWnhfS1BXVjFXWERRZEFhT2o4SzY2VXdaVUMzLUZBU1dlalVXS0EycUthejBKMVZEUk5ZV1AzSGwtclZtSjB2bFJlV0xQVWlTNjhYY2ljZi1iVWhlVWU3bkFjXzd0YWlsZ0xsUzB1VXdCdldTakhwZjI4YWtKOGJqMXYtVjRlbVdoSlRYX3E0NVJo0gGSAkFVX3lxTE5uNGJxVURvYXV0UGE4SUV5NXNvMkk4b2VZSDAtcW1QMWNKTWhyX3VLQXRnTlM3VG9ZazJuclF5WmVuTUw2UnJYa0NXNFR6bzdSWXNzNGN6c1dpVUJYcEo1alVQMjA2YW02YzIyeVZ3NTZzTHB3WG9uQzAxMmFybkpMN1lUTDVLTVFNTkp5bjNTa25zQkp3emxzZEdUVlNPMDRROXFWeV84R0RHYmVVNFJSNF8yZ1FOWEVQZFhqcllVeVFVZ2s1Z0ZDeTExRUpZVm00ZFp2LU5ZQmZlT1l5UU5IeDM2dGRsWjNkUUotQjhGX1RuaWtJR0hvTjBwZmtQUTBwSE5pN3BHeUU0Z2dXLUFqLXc?oc=5",
+      "title": "Cognizant salary hike: IT-major's 80% employees to get increment from November 1 - Here's what we know",
+      "snippet": "Livemint, 2025-08-14T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-08-14T07:00:00+00:00",
+      "published_date": "2025-08-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUl9KZ3NHUWRFYWhwN3RBX3U5bkM5Q0xWa2NLU1ZtTzFrTE5YMkZFY2NqSWhRMFhua1M3aU40ZVdFbzlSTEhtU3JIZXA1UWpVaTdWWVp0Y3ZTa1RHUEh3SGF0UGJ4cE9OU0drZlZvUml2NFNIWU5nN29uWFB3TGJmdnJmNGkzMFJFaDBHWGNHYk9RbEZPb1ZoeGdpZ2VBNTFZbVd5aDFwemppaFNDT2dDb1lFR1hTZ1JIbmxZUTZzdC1wMmZ2OS03VE5LcUpuQ0Y2bVNmT09lc9IB3AFBVV95cUxPb1AyMHpIel9FUGtyRVlwNUZHdVdwM3pCZHlLZWQtZWxsU0h1VzFGNDNET2VUVkFBNHpkUUo3WVBSaW9xNmNpREYwVTNCN3JsaTVRQ2l3ZktXVDE3dzFzSl9VNndfZjRkNEFyN2w5cjNuWUNlVnNjdllzMjdQZFVIaUI2VnBMN2FlSTFiWXJva0FiNzdkLTYwMmUzYXlUZ1NTbl9pQjdQVVc5U241Z21lb0R2NDQtM3VMQ0MxdW9fZS1iVmhqZFNpQkFhRVYyekk3d1c2NTN3LVkwdm1p?oc=5",
+      "title": "Cognizant announces salary hikes amid uncertainty in IT industry",
+      "snippet": "The Economic Times, 2025-08-14T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-08-14T07:00:00+00:00",
+      "published_date": "2025-08-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3R2VGZDVWdFYXhJaGhVbm53N3VWMlVKdUQyYU9Nc0ptd1I5S2VpbXRCMmVWVEJ4dHhFdnN1MVZZeTB3Ui0tT2p3QmhGV3VMQW9XZXJ2dE1HUGw3WFYxemFkV3MtZlB5V1VmRHREVDdJRVdkQ2RLbEdXUkVpRU5FbnR3LWFGLW5aU2o0RFVHZ0xvNk5sTnB5Tjhob2VjY3hEYllkTDNveWJNbnJkNlVPb3U4bHVqZ3czRmdraEI3ZEJjdU14UTVpUnYtTGR4TWRqcXdhVVJ0VdIB3AFBVV95cUxQZFQ1UWpPS1hLZHRxdVdlNEJ2ekxkdGgtdE1DSW1qVlhybkpIZURESXgxVU5Dc3gxV3NVZTVMTWxJMTdKQXRCWTVxSWFlTHFhRkhmYUJqSGZNTFNqelR3RmtzdlBMT29SLThiSVlUUVBvRC11ZmtyNWhzZ0NYVVFWblBXMDIxRmJ0eExBS00yX01aalV0MUVsc0lxSlV1MW5udTRqUC1rSGRYcGFiSFBWRmdnclQ4U2hidmRwOWFrMGR2eXI0ckhkNHN1d255aXNFLUsxQTlHOGN1cUR0?oc=5",
+      "title": "Cognizant's India M&A team gets consultants to up inorganic growth",
+      "snippet": "The Economic Times, 2025-08-13T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-08-13T07:00:00+00:00",
+      "published_date": "2025-08-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CTSH/history",
+      "title": "CTSH daily price history (Yahoo Finance)",
+      "snippet": "close 70.0 on 2025-08-15",
+      "published_date": "2025-08-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001058290.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7371 Services-Computer Programming Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000267/ctsh-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-31",
+      "published_date": "2025-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000017/ctsh-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000266/ctsh-20250730.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4640310,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": -7.51,
+      "return_5d_pct": 0.6,
+      "dividend_last": {
+        "ex_date": "2025-05-19",
+        "amount": 0.31
+      },
+      "dividends_ttm": 1.22,
+      "dividend_yield_ttm_pct": 1.74
+    },
+    "company": {
+      "sic": "7371",
+      "industry": "Services-Computer Programming Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001058290.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 60,
+      "10-Q": {
+        "filing_date": "2025-07-31",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000267/ctsh-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-30",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000266/ctsh-20250730.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000017/ctsh-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+      "point_in_time": "facts filed on or before 2025-08-15",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 5245000000,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 20486000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 645000000,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2436000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1.31,
+        "latest_quarter_filed": "2025-07-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.93,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 488395937,
+        "as_of": "2025-07-25",
+        "filed": "2025-07-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1796000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 559000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 34187715590,
+      "pe_ttm": 14.2
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "tier": "sp500"
+    }
+  }
+}

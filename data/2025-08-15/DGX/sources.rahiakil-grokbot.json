@@ -1,0 +1,214 @@
+{
+  "ticker": "DGX",
+  "date": "2025-08-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-15",
+  "news_cutoff": "2025-08-15T20:00:00Z",
+  "generated_at": "2026-11-30T23:00:33Z",
+  "collected_at": "2026-11-30T23:00:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Quest Diagnostics\" stock after:2025-08-11 before:2025-08-16",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMS1ING5KSlFtRFo2ZmJfYW1JVzZyVkVTMFFTbzVRUzVMX0FOWlJyZTUxUGFCOGU4aDNiazNIRVdIeDY3ajZJR0FuZ1dlaHpBQ0RxejVLUzVYb1RzX1NOZGtIYm1QTF9IRXRhMUR5MGtxS3h2dGlKQ291a3gxNVBPckEzTQ?oc=5",
+      "title": "Here's Why Quest Diagnostics (DGX) is a Strong Growth Stock",
+      "snippet": "Yahoo Finance, 2025-08-14T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-08-14T07:00:00+00:00",
+      "published_date": "2025-08-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DGX/history",
+      "title": "DGX daily price history (Yahoo Finance)",
+      "snippet": "close 179.77 on 2025-08-15",
+      "published_date": "2025-08-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022079.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001022079.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 8071 Services-Medical Laboratories",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000175/dgx-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-23",
+      "published_date": "2025-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000044/dgx-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-20",
+      "published_date": "2025-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000172/dgx-20250722.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-22",
+      "published_date": "2025-07-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000195521725000005/wk-form4_1755293154.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000149736825000005/wk-form4_1754685636.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1287650,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 7.7,
+      "return_5d_pct": 1.59,
+      "dividend_last": {
+        "ex_date": "2025-07-07",
+        "amount": 0.8
+      },
+      "dividends_ttm": 3.1,
+      "dividend_yield_ttm_pct": 1.72
+    },
+    "company": {
+      "sic": "8071",
+      "industry": "Services-Medical Laboratories",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001022079.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2025-07-23",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000175/dgx-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000172/dgx-20250722.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-20",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207925000044/dgx-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 5535,
+      "value_bought": 0,
+      "value_sold": 968625,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1022079/000195521725000005/wk-form4_1755293154.xml",
+        "https://www.sec.gov/Archives/edgar/data/1022079/000149736825000005/wk-form4_1754685636.xml"
+      ],
+      "net_shares": -5535,
+      "net_value": -968625,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022079.json",
+      "point_in_time": "facts filed on or before 2025-08-15",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 2000000,
+        "latest_quarter_filed": "2025-07-23",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 23000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 296000000,
+        "latest_quarter_filed": "2025-07-23",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1004000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 2.51,
+        "latest_quarter_filed": "2025-07-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.47,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 111823441,
+        "as_of": "2025-07-15",
+        "filed": "2025-07-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 319000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5169000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-23",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 20102499989,
+      "pe_ttm": 21.22
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "tier": "sp500"
+    }
+  }
+}

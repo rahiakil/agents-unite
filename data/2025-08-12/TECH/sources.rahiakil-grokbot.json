@@ -1,0 +1,195 @@
+{
+  "ticker": "TECH",
+  "date": "2025-08-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-12",
+  "news_cutoff": "2025-08-12T20:00:00Z",
+  "generated_at": "2026-11-30T23:19:56Z",
+  "collected_at": "2026-11-30T23:19:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Bio-Techne\" stock after:2025-08-08 before:2025-08-13",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TECH/history",
+      "title": "TECH daily price history (Yahoo Finance)",
+      "snippet": "close 52.83 on 2025-08-12",
+      "published_date": "2025-08-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000842023.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000842023.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837025006990/tech-20250331x10q.htm",
+      "title": "SEC 10-Q filed 2025-05-08",
+      "published_date": "2025-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837024012430/tech-20240630x10k.htm",
+      "title": "SEC 10-K filed 2024-08-22",
+      "published_date": "2024-08-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837025010393/tech-20250806x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/842023/000143774925026007/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2473370,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": 2.74,
+      "return_5d_pct": -3.31,
+      "dividend_last": {
+        "ex_date": "2025-05-19",
+        "amount": 0.08
+      },
+      "dividends_ttm": 0.32,
+      "dividend_yield_ttm_pct": 0.61
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000842023.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 5,
+      "earnings_8k": {
+        "filing_date": "2025-08-06",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837025010393/tech-20250806x8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-05-08",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837025006990/tech-20250331x10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-08-22",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/842023/000155837024012430/tech-20240630x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/842023/000143774925026007/rdgdoc.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000842023.json",
+      "point_in_time": "facts filed on or before 2025-08-12",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 316181000,
+        "latest_quarter_filed": "2025-05-08",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1208770000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 22585000,
+        "latest_quarter_filed": "2025-05-08",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 131643000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 0.14,
+        "latest_quarter_filed": "2025-05-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.84,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 156767295,
+        "as_of": "2025-05-01",
+        "filed": "2025-05-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 140670000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-08",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 330000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-08",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 8282016195,
+      "pe_ttm": 62.89
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

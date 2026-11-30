@@ -1,0 +1,198 @@
+{
+  "ticker": "IR",
+  "date": "2026-03-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-10",
+  "news_cutoff": "2026-03-10T20:00:00Z",
+  "generated_at": "2026-11-30T05:07:35Z",
+  "collected_at": "2026-11-30T05:07:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ingersoll Rand\" stock after:2026-03-06 before:2026-03-11",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IR/history",
+      "title": "IR daily price history (Yahoo Finance)",
+      "snippet": "close 86.42 on 2026-03-10",
+      "published_date": "2026-03-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699150.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001699150.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3560 General Industrial Machinery & Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025047838/iri-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-17",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026007710/iri-20260212.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000114036126007926/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4188805,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": -12.17,
+      "return_5d_pct": -5.59,
+      "dividend_last": {
+        "ex_date": "2026-03-04",
+        "amount": 0.02
+      },
+      "dividends_ttm": 0.08,
+      "dividend_yield_ttm_pct": 0.09
+    },
+    "company": {
+      "sic": "3560",
+      "industry": "General Industrial Machinery & Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001699150.json"
+    },
+    "filings": {
+      "form4_30d": 47,
+      "form4_90d": 49,
+      "10-K": {
+        "filing_date": "2026-02-17",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-12",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026007710/iri-20260212.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828025047838/iri-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 118044,
+      "value_bought": 0,
+      "value_sold": 11109121,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1699150/000114036126007926/form4.xml"
+      ],
+      "net_shares": -118044,
+      "net_value": -11109121,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699150.json",
+      "point_in_time": "facts filed on or before 2026-03-10",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2091200000,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 7650900000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 268400000,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 588800000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.67,
+        "latest_quarter_filed": "2026-02-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1.46,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 391617994,
+        "as_of": "2026-02-13",
+        "filed": "2026-02-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1248800000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4783300000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-17",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 33843627041,
+      "pe_ttm": 59.19
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "ticker": "NDAQ",
+  "date": "2026-04-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-30",
+  "news_cutoff": "2026-04-30T20:00:00Z",
+  "generated_at": "2026-11-30T01:32:19Z",
+  "collected_at": "2026-11-30T01:32:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2026-04-26 before:2026-05-01",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 47,
+    "before_window": 4,
+    "irrelevant_or_spam": 14,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd3Z6cE80UEVvbkhRZmFYcmhwdmJsakQ2T1pyRWVnOVJKWnJMNDVMNEV6SzBjQVNobmtHeVpsTnVxOFZuRzFQQ1E4T0h4ZTNUMFZ2Si1GMGRQd3FrRUQ2cmhIY1NRVGFiR3B4RHBkZDU2MVYxUXJjcDJBcmE4TFZVQTZONVZCSGo3UFE?oc=5",
+      "title": "Z Squared, Inc. Rings the Nasdaq Stock Market Closing Bell",
+      "snippet": "Nasdaq, 2026-04-29T07:00:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd1doOWRYYmg5aUxGemxwSmQtZ1ZlTGUtQThHYmpDVlcxSHJKa0x1QkJlZHBWdl9wdWFZekpfYWg1eFhleGxGekZXM3loa2NBM283UU9feHhXdF84blNiUW9YOWliVG5hUkMtYXJuX1h2OGxucS1ad0Y3UVA4bDBQRXh6bHEtZkhXYUVMMlZDLXNUSTZWV2dHXzduNkEwaTg0?oc=5",
+      "title": "TTM Technologies (NASDAQ:TTMI) Beats Expectations in Strong Q1 CY2026, Stock Jumps 12.8%",
+      "snippet": "Yahoo Finance, 2026-04-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.807,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRGJqQUxMaWNLVzBJaUlUZ1N1SVBKSnlHb3lxc1E2d24tb01oNjg4YlpJUEJNQWdwUk55aUJ6NlFBbVdkMGhJNnJYQUhWZy1rOEFFa1A5dG5WSzVzSWYtelhTREZaQ0t2ckZNYlpjd0VUbW83UThrYnppWEJGQWN3TmEtNEJXVTNfaWF0b3U5aTJVTDA?oc=5",
+      "title": "SoFi stock sinks after in-line Q1 EPS, unchanged guidance (SOFI:NASDAQ)",
+      "snippet": "Seeking Alpha, 2026-04-29T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbklyNzk4QThtbXZ2Q0ViM2UxbmRWMktWeEdxRWhPYlRHXzhUa01wb0xyM1dZS2dzeVB4bjFCZWZ1Yi1rcGdPVE41T0dHbHY5eHFtSXZJSW1xeU9uQ1gtSWhLM0VFT0hwcDg3S1QzSWt0b2dDODBvMllRMFdjUDFqNm1KZGFFUnhJZUpMb1o3QndKQTRHT3FVUEdtdVBnUWNQb0wxZXpLS3RfYU0?oc=5",
+      "title": "Sangamo Therapeutics (SGMO) Nasdaq delisting shifts stock to OTCQB market",
+      "snippet": "Yahoo Finance, 2026-04-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmJXdWZWZnBBUzBLNE1iYktQVkZuVHVrMjBkSnAzT0ROaFNqbFhlZkdYYkNRcG9fRjVDOG9YV2w3TlAzMGpfS09kV0p6TnIwVlZLS0toSmFCbUZVeHdjUUFjcnpxWEhGUkptYVBmcXZjQ2ROSnI0aGNWNm9SSmlSWG5rcmZoaXNjVWtuUnJxYjlOb3hVN2Nudg?oc=5",
+      "title": "Prediction: The Nasdaq Will Hit New Highs by 2027. Here's the Best Artificial Intelligence (AI) Growth Stock to Own Until Then.",
+      "snippet": "The Motley Fool, 2026-04-29T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.872,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhMNUVYSFlwUDdEUk1sa05DNlNZRy1jbm9fT1Y5NFFZQTR0UTlmUk9GcWJxQmJrbk1XZldVSEFVazZOY3JRM21FQUMyajRwSU1nY0lOOV90c19neXhBMW82bEt0TTM2R0RkbGdrLWNvbkFfT2tlR1JaYnJaTUNoQkhWRXpialRVcDZQMW8xRGFrUWxHR2JFUkRvZDF0NmdMOU5KaEJGZ1FjU2RaN0FUX2tmSE1tNnJmVVZLdk91eDZSemxKc1BnVkFVX3U?oc=5",
+      "title": "Oxford Square Capital Corp. (NASDAQ:OXSQ) Plunges After Q1 2026 Revenue and EPS Miss",
+      "snippet": "ChartMill, 2026-04-29T07:00:00+00:00",
+      "publisher": "ChartMill",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.778,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ25HOURaUUlqSnFUZVJfZGJRQUUxSk84S18wYjF1R2d6ODBLSXdBUlh3Nmc3LTZ1WUVManJnQlZXeXEwU1FFdEdySWptWHIxeXJJNWJZbVAyeFlQNm95cHBQbGdFTlVaZUxKRlFCNzdfbXN3Tk1NTnRsRjkyREUwZllheFpIQW15S3Y4T19jLWt3bllYaHlwSlVNLWRIU1QwNi1YWk93dTBPWEVEcVpnY01EWkVOVlk?oc=5",
+      "title": "Nasdaq Composite Treads Carefully Ahead of Big Tech Bonanza, Fed Decision",
+      "snippet": "24/7 Wall St., 2026-04-29T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU1hMYUZFQ3l5UDduZnhiTExvUU5IZnM5ZEVud1NWeEhTeVhPV0MwaF81VmItUEpTclVTWWtXRm5CV29kM3BVNXpTaWthbzhtYU83N015Q1h3NFZuSTFSd1FaWXBVei12SGpCTnBiem9BOHNOOFpTbXJ6aVNfdi1rVVBkRzl5QkxBZHI4Q2hGY2lOSE12Y1pubGQxbVNHY1A5N2UzY3gtYVJ1MGYwZVB5M1BkRnZoUnhlNk9OUXVuaEhxZUxHcGo5a19OWQ?oc=5",
+      "title": "Nasdaq 100: AI Bubble Fears Overblown, Bullish Trend Intact Above 26,760 Key Intraday Support",
+      "snippet": "Seeking Alpha, 2026-04-29T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmg4TVFqU3hQbXdjT3NZVm1KaEhIYkkyQ3pWMnJxM25vSHFPQUxvS2VKeWNYSGtDcU1lRHkyclJQTVZWUUhkUENSLTB4MktGejVtbS14YkY3WGVUQ0x2LVVyT3Y5WW43WTNORDVWUDdKeGluQ05GTURPbDJncVdCOVJMR2JZQ1hJMkhKYnBmdGxidmVYc1h1Vi1hdFpHYzVYWHFKdFR5MEpWeU1teUw5MFlWNGQ?oc=5",
+      "title": "NXP Semiconductors Stock Climbs 4% After Key Trading Signal - NXP Semiconductors (NASDAQ:NXPI)",
+      "snippet": "Benzinga, 2026-04-29T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeng0VlVpWjMwa0ZmbTl1TXVPNEpGNHlpM1hHYTlYTzlFRTVneEY2OHF6REw1VUJWbkhsNS1OUnUtMHdFc2tjOWtLUUROMjFuTXE4QU9hZnFDSkFoOEJwU3ZYZTFXYmdJQUNLR0E1dnZtVGIyU2JPb0g3QVRyeU14TFl1T0swM3FwYXlQQmdoTFR2ajZSdmRDRTdfSEJjN09FQU5UZWhuR3pGb3NMQ2NaUzllZmdHLUVWQWFVZUxLaEtod3BxQ0VLNDdzaWJsZnZf?oc=5",
+      "title": "CoreWeave (NASDAQ: CRWV) vs Netflix (NASDAQ: NFLX) Stock: Two Very Different Kinds of Trouble",
+      "snippet": "Foreign Policy Journal, 2026-04-29T07:00:00+00:00",
+      "publisher": "Foreign Policy Journal",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 91.91 on 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026027105/ndaq-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-24",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526171829/d148002d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-23",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526197102/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526191425/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526186881/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3295125,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": 7.94,
+      "return_5d_pct": 5.6,
+      "dividend_last": {
+        "ex_date": "2026-03-16",
+        "amount": 0.27
+      },
+      "dividends_ttm": 1.08,
+      "dividend_yield_ttm_pct": 1.18
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 36,
+      "10-Q": {
+        "filing_date": "2026-04-24",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026027105/ndaq-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-23",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526171829/d148002d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 24551,
+      "value_bought": 0,
+      "value_sold": 2225993,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312526197102/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312526191425/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312526186881/ownership.xml"
+      ],
+      "net_shares": -24551,
+      "net_value": -2225993,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2026-04-30",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2137000000,
+        "latest_quarter_filed": "2026-04-24",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 8303000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 519000000,
+        "latest_quarter_filed": "2026-04-24",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1912000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.92,
+        "latest_quarter_filed": "2026-04-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.35,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 565540798,
+        "as_of": "2026-04-16",
+        "filed": "2026-04-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1136000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8526000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 51978854744,
+      "pe_ttm": 27.44
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "ticker": "WSM",
+  "date": "2026-01-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-22",
+  "news_cutoff": "2026-01-22T21:00:00Z",
+  "generated_at": "2026-11-30T08:42:10Z",
+  "collected_at": "2026-11-30T08:42:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Williams-Sonoma\" stock after:2026-01-18 before:2026-01-23",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WSM/history",
+      "title": "WSM daily price history (Yahoo Finance)",
+      "snippet": "close 210.0 on 2026-01-22",
+      "published_date": "2026-01-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719955.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000719955.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5700 Retail-Home Furniture, Furnishings & Equipment Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995525000049/wsm-20251102.htm",
+      "title": "SEC 10-Q filed 2025-11-25",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000162828025015037/wsm-20250202.htm",
+      "title": "SEC 10-K filed 2025-03-27",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995525000043/wsm-20251119.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-19",
+      "published_date": "2025-11-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000010/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000009/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1017190,
+      "volume_vs_avg_20d": 1.14,
+      "return_20d_pct": 9.9,
+      "return_5d_pct": 1.62,
+      "dividend_last": {
+        "ex_date": "2026-01-16",
+        "amount": 0.66
+      },
+      "dividends_ttm": 2.64,
+      "dividend_yield_ttm_pct": 1.26
+    },
+    "company": {
+      "sic": "5700",
+      "industry": "Retail-Home Furniture, Furnishings & Equipment Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000719955.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2025-11-25",
+        "report_date": "2025-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995525000049/wsm-20251102.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995525000043/wsm-20251119.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-27",
+        "report_date": "2025-02-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/719955/000162828025015037/wsm-20250202.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 35767,
+      "value_bought": 0,
+      "value_sold": 7415908,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/719955/000071995526000010/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/719955/000071995526000009/form4.xml"
+      ],
+      "net_shares": -35767,
+      "net_value": -7415908,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719955.json",
+      "point_in_time": "facts filed on or before 2026-01-22",
+      "revenue": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 1882814000,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7911905000,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 241592000,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1131135000,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 1.99,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.19,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "shares_outstanding": {
+        "value": 119380711,
+        "as_of": "2025-11-23",
+        "filed": "2025-11-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 884663000,
+        "as_of": "2025-11-02",
+        "filed": "2025-11-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2021-10-31",
+        "filed": "2021-12-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 25069949310,
+      "pe_ttm": 22.85
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homefurnishing Retail",
+      "tier": "sp500"
+    }
+  }
+}

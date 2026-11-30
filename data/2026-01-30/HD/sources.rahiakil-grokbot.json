@@ -1,0 +1,294 @@
+{
+  "ticker": "HD",
+  "date": "2026-01-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-30",
+  "news_cutoff": "2026-01-30T21:00:00Z",
+  "generated_at": "2026-11-30T08:04:15Z",
+  "collected_at": "2026-11-30T08:04:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Home Depot\" stock after:2026-01-26 before:2026-01-31",
+  "news_stats": {
+    "raw": 25,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOanE5ZjYwTlQ0enhXVmRoZmVkdHhZb0ZDWkNaemcwX0MyX1U2NkFuMlliVnpfc0ZxbzdfQkxJUFFKM1BQSEFIU3hmWVFncGxrVG5XWWpIZzJ2anp1SW1mdnpTeEVINmRHWkU0dTluYzVTSEJ4cWNJX09MZ3hXSGhyanJyM1N3VzRuZ1p3bg?oc=5",
+      "title": "Home Depot to axe hundreds of jobs under restructuring plan",
+      "snippet": "The Independent, 2026-01-29T08:00:00+00:00",
+      "publisher": "The Independent",
+      "published": "2026-01-29T08:00:00+00:00",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVN1lEVkxPWklHbnZOUzBoUC1aM3hVd2F3VXF3eU5idU9jNU1WVjVpaDVwVnJqZFBsaUFlaWZfV2R4MHdPTjlmSmlhSm5wOTE1MmpHMGwyVkdfeVFXZ3hXbmtiaHNFck5FNjZVNF92aV9IZDlnZjE3RWVMRHI3QQ?oc=5",
+      "title": "Home Depot Cuts Jobs, Orders Full Office Return as Shares Slide 10%",
+      "snippet": "Yahoo Finance, 2026-01-29T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-29T08:00:00+00:00",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTE03Zlh1dUNxdW03ZUJ5eDNxSUJkMk52ZWgtUlNDZS1KemQtSTlERzh5RDhya1o5Z0tTLWU5MnFBZ3JxdW94Mk45bk9rM0E2dUdYdFBqOTU2T0NsTXZhREVfQWt4NEJSa0JsWGNYUGRrcHRHZzhBa2pzQnl5aDlIc1VzcTlyNndvemh6WWVwWEdLMHVGY0h2S0NpRVlyVExXWUh4WDNDVjkxX2JWN05TRXdSZzVmZGFnRWVnSGFLRQ?oc=5",
+      "title": "Home Depot Cuts 800 Jobs, Orders Corporate Workers Back to Office Full Time",
+      "snippet": "WSJ, 2026-01-29T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-01-29T08:00:00+00:00",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GZWhzUGd4Y29aRkVIalZlWDl2NFlhVHd5TVVyZjRueUYySXdxYWRDd21rYVpSa2hqaGN0V0cya1JuTFUwWlR4alJQZG1JZ21rNGJDeGxndkRUTXRYVVhfRGw2MFJtOEhSa0V5dXRyOUFhODFrazhPb0pB?oc=5",
+      "title": "Home Depot Cuts 800 Jobs, Ends Remote Work",
+      "snippet": "Yahoo Finance, 2026-01-29T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-29T08:00:00+00:00",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXlsQXBxcHVEZGs4eDMyalZ0YVVZWG93TWY4UEY0SVlVdjNrblFIZTY2R2VrZnBTcHJJQnJLZ1ZvdGZNZVQ3UnhfT0dJYVBJdzNqMmM1ZmZydTNUNlozSmVmMG9HWkNiZ0xqS3M4TW5LZzFPOERnYm83aktHMHg4bWhrbEVwTC1NYjIwU2VOTFVRVWQ5TTd1WFJqWkQxVWtnLUpEX29GaUxxVHhTWFZOUVZyV3FGZw?oc=5",
+      "title": "Atlanta-based Home Depot to cut 800 jobs, end hybrid work",
+      "snippet": "The Atlanta Journal-Constitution, 2026-01-29T08:00:00+00:00",
+      "publisher": "The Atlanta Journal-Constitution",
+      "published": "2026-01-29T08:00:00+00:00",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSjVnSHJ0eU1acEd2blRxTzZnU21vWGNRRUZIZmx2dC02cEtHcGhxdDI2OGVNbFY2ektKV2tiTXdEc29rMVh5aFY1d1dTWWZzYks1SGJBbkpya29jWFNoemc0X2VNdmtPZGpLM05qWUI3NmowNGdyZ2NHVnpmcllranlLY1U2LVZ4R0NV?oc=5",
+      "title": "Massachusetts Home Depot closed due to \"significant snow\" on roof, customers scramble for supplies",
+      "snippet": "CBS News, 2026-01-28T08:00:00+00:00",
+      "publisher": "CBS News",
+      "published": "2026-01-28T08:00:00+00:00",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUDFYRWs5R0FyQUIzc3NZYURVRkNON0ZoQkpuRjlZNi1LLVZZbERYZnJUWHdPdTh4RThMX2lZWHNvY05FRlhvMjNNTFgzQVlPYnh1MlVoMFNNNHY4ODY2MTdySk9EZ2VBNGVVTXVaOTNFX2RDMV9ITDJlZUlrMTYzTzhsRGkzSnBNS19CYjNR?oc=5",
+      "title": "Home Depot\u2019s big Ryobi and Milwaukee tool deals end in 3 days",
+      "snippet": "How-To Geek, 2026-01-28T08:00:00+00:00",
+      "publisher": "How-To Geek",
+      "published": "2026-01-28T08:00:00+00:00",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3ktbWxTYnZqbXRUZUxzSkxDN2JqVmxLdFhMY2hhSVJYMmliMl9BLUt2VnhaSTRBaUliZmswdDBPVEg4eE9zdXhGRTZ6VUxsWEwyb1QzUUo2WE9vaU1SazdyVE5pa0hJRmZLc1RfWi15R1M1ZXp5WVRmVlhoenItbXphSUFJeldBdF9SenhMTEJhWHNRZ1RB?oc=5",
+      "title": "Home Depot to require employees work in office 5 days per week, cut 800 jobs: reports",
+      "snippet": "The Business Journals, 2026-01-28T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2026-01-28T08:00:00+00:00",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0EwdHRoVS1kUkZ1NlZrOHdQMjdlNml3cFBHQ2RhcnJmdy1MOE1MZ0xoTnRnOU13SVRQTWJUdkZKOEltUXVETVlBeTFNOTZ6TFk2SjFnU3QxLWRyUUptb201NG9jMVJkaUVtYUtGQ2JiaFEyRVdhUkhZaXlQcHFuMUxSQ2QwUkg3UHhyUjViTnJ5NzY4MC1FVnQyY25UZUdBLXRnOXppVTJkZTJ2UXJnbnBOQkdEMl8tS1Z4YWd1aGtFalU?oc=5",
+      "title": "Home Depot to cut 800 corporate jobs at its Atlanta store support center",
+      "snippet": "Reuters, 2026-01-28T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-01-28T08:00:00+00:00",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14ekl0WW5Zblp6RllwbmJTRW5Md2xscHplQUVVaWlLMFhuS3NiSzA3YWtzaHdjQ0Y1NjVPdXVDU1pkSFVvbEltUUsyTmRYVlI5aHA3OVRSeVB3aDZzTFhSWEIyRlZfLWt5MmhBQk1Oank4R0xkTXQ0TFlPSWnSAYIBQVVfeXFMT0hndzVEVW52eUZEUHk5ZlFTOFF0ZlhJOGtaTGtSOEVmS0k1TTBSZG1GU2dRQmUzVDJ0VzdqeHN5NXFfOWpmVWlYOE5tTXBLb2hfNkN1Z19pNl9nS3NSV2t0ZU9XZm4yUW1NSFpGcko1MGE3eTVrdW9JcGdMYUZCYU9MQQ?oc=5",
+      "title": "Home Depot lays off 800 workers, says corporate employees will return to office 5 days a week",
+      "snippet": "CNBC, 2026-01-28T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-28T08:00:00+00:00",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HD/history",
+      "title": "HD daily price history (Yahoo Finance)",
+      "snippet": "close 374.59 on 2026-01-30",
+      "published_date": "2026-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000354950.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5211 Retail-Lumber & Other Building Materials Dealers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828025053868/hd-20251102.htm",
+      "title": "SEC 10-Q filed 2025-11-25",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm",
+      "title": "SEC 10-K filed 2025-03-21",
+      "published_date": "2025-03-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000238/hd-20251118.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-18",
+      "published_date": "2025-11-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4429010,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": 8.86,
+      "return_5d_pct": -2.39,
+      "dividend_last": {
+        "ex_date": "2025-12-04",
+        "amount": 2.3
+      },
+      "dividends_ttm": 9.2,
+      "dividend_yield_ttm_pct": 2.46
+    },
+    "company": {
+      "sic": "5211",
+      "industry": "Retail-Lumber & Other Building Materials Dealers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000354950.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2025-11-25",
+        "report_date": "2025-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828025053868/hd-20251102.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000238/hd-20251118.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-21",
+        "report_date": "2025-02-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "point_in_time": "facts filed on or before 2026-01-30",
+      "revenue": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 41352000000,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 166189000000,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 3601000000,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 14582000000,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-02",
+        "latest_quarter": 3.63,
+        "latest_quarter_filed": "2025-11-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.71,
+        "ttm_end": "2025-11-02",
+        "ttm_basis": "FY 2025-02-02 + YTD 2025-11-02 - YTD 2024-10-27"
+      },
+      "shares_outstanding": {
+        "value": 995511485,
+        "as_of": "2025-11-18",
+        "filed": "2025-11-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1684000000,
+        "as_of": "2025-11-02",
+        "filed": "2025-11-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 46343000000,
+        "as_of": "2025-11-02",
+        "filed": "2025-11-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 372908647166,
+      "pe_ttm": 25.46
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "tier": "sp500"
+    }
+  }
+}

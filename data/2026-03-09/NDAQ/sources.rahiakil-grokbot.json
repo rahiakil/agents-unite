@@ -1,0 +1,318 @@
+{
+  "ticker": "NDAQ",
+  "date": "2026-03-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-09",
+  "news_cutoff": "2026-03-09T20:00:00Z",
+  "generated_at": "2026-11-30T05:18:04Z",
+  "collected_at": "2026-11-30T05:18:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2026-03-05 before:2026-03-10",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 48,
+    "before_window": 24,
+    "irrelevant_or_spam": 17,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQREZGNE01Q2lFUDkzQnhxQ0xENHMyUVNjazY4b08xaUlibXR0Nzdfck53aWVETl9icjlzWFE2ckxYazdwNkdrdV9SanUzdDA2NFJVdHQyMkp1N3dUVFNFcVd5eHhGNm03ZGEyNXJocjc5bzNVVmlJVlBhZ0pnOTFaSVVvR3hkWHBxbDdRczJMWWVFLUFhd0g0aEZ3YkN5b3NNZlRwb1c2dy1Dc2pSUEZWdWNaOXdZZGZ5TkdqbVdiQmQybnNGb0Zj?oc=5",
+      "title": "Large-format Grocery & General Merchandise Retailer Stocks Q4 Recap: Benchmarking Walmart (NASDAQ:WMT)",
+      "snippet": "Finviz, 2026-03-08T08:00:00+00:00",
+      "publisher": "Finviz",
+      "published": "2026-03-08T08:00:00+00:00",
+      "published_date": "2026-03-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjZiMTc3dzdIUG5ZV2Zyc1ZqeTM4NmM0M210bVU0UzdsVVlNT0F6SVNiOWpsbTBFN3RLXzhZWTRDaXJuNjdTQXFHcXNvb0cwM3R6TGg0ZTQ5aVJoZlQwTG1YbDZNc0t2R0xsVlYxTm55NVpzV2dQbFAtYy1Wak9nWEJCSjgtejFFVWtVVmdVa254dDRCcW9aWVVOaWZnNkZvbkpvc0p4U0tTTi1NbXI1Y21DLXFoQQ?oc=5",
+      "title": "TQQQ Holders Face a Risk That Has Nothing to Do With the Nasdaq Falling",
+      "snippet": "24/7 Wall St., 2026-03-07T08:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-03-07T08:00:00+00:00",
+      "published_date": "2026-03-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OLXJCd0hmak1SdnltNWdkQ3NLekpnTG9XTEp4Qm5weWNwckVxLUtLTUFEdEpPeVQ2clZZVjRkLUFoRVVfb1A5QXZsRy1DaGtoVk5YaUU3RmNNVkE0?oc=5",
+      "title": "SSII Stock Price and Chart - NASDAQ:SSII",
+      "snippet": "TradingView, 2026-03-07T08:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-03-07T08:00:00+00:00",
+      "published_date": "2026-03-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1pYUUZ0TmxQVlZJeVhkYTltaGJKVlVLS05PNDZNMnZuOGpsMVp6MHBmN1ZmM0ZOYnZ4WFNiaFM1bmZoYTh4NkFTZjdUV05EbldZZDdhb3k1bEdFbjVVcDhzR1RlSG1HQkE0dnI3eVIxYXlDTHZiekRKQ1M2dGNjZVh3OE1hbnE0?oc=5",
+      "title": "\u201cTech Bubble\u201d Warnings Cost Investors a 550% Nasdaq-100 Run",
+      "snippet": "I/O Fund, 2026-03-06T08:00:00+00:00",
+      "publisher": "I/O Fund",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeGJzVXFGMW9CSE9LTjhkYUFGdF9iMzFIdVdJcU9tMS1xeF9HRjh4UHB4dGJaNU9oOUthZC1ONnBEdkZCTlNtbFBXaXdVSWFqSTBiV0pLcjd1TDZmQlNjYWhhdmVTRlVtQkNxaW1GY2JlLWVMTFNpc1pQclNZQ3FqT3VpamkwWmFUbTFQRW8tdzZWWDhKdUE?oc=5",
+      "title": "Why the Nasdaq Is Holding Up Better Than the Dow and S&P 500 On Friday",
+      "snippet": "The Motley Fool, 2026-03-06T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQVpBdGhOS0FiMGFzeFJRLXZyTHdZbDlzM2JBWGcwamdITG95TC1pWWh0Y1FWUUo0YUtSZmExTTBMWmNiSmZSekZvQmpCV1RVTVhpUnJtRF9aYl8wUzg2OTRWMnM5dVZsUi11SDJSQlNtNDhSWnZQdkFXVGNjYWt0NGk1N1lvSnh5SlZqWUpRRTAweHBRcnBua2M3Nm5oUHFwTFNuRGYtT0NTQm9kN2UwNnJGS0hCN3ZMRi1fc3B1RkxldkdXZFMtZUxMcWExRWM2WXo2OGhOa0g2a2doQ0RlLTJzODNoUkhwQVdmYWc1NEtqY2FCOHBuRzc2OWdVQVNvOS1wclhVZU1HMTdyMmZIWW9JOXFyX1NEXzItNFBtdkFUbEpmd21SMlByeHY0QU1UckNsME5GbjZSV3dXRlHSAcMCQVVfeXFMUGlzeFBvbnlSdGx6QVFfOGI2YlVlQno5c0QtOUcweEc3RTdJWDY0NmlPSTJHUUFqc2ZXYW5nSkFuUEZCZk1zS2NFMi16ejB0ZGN5SERRU3A4WHAtNW5uM2ZmYWVmczQ3X0FfTmlETTBWcnA0UG80WEwzY2RWdHljcG1QTDl2b3dZbS12cUtBODlBRjN4T3lLeENpcGw0WXE3WXU5ZmgyZFFJTEQ5S2FMajR0UFFTeXExVE56WTNpVE1FV3hZQU9IanVWNXJkUEZzZzhtQWM1QmhleElianphQjBXVFY3d09CM3ZXd09hVkNYM3NJTFFfTHZNTnN5eXRkMlhOeVRralBfbWRIZmxSMzk3TmxRcmRGZzZ0c2t1TGJnMGRuTFZkWV9KSXFTeFBIR1E3YXBieVVDRDhLYXZiaW10TFU?oc=5",
+      "title": "US stocks today: Dow tumbles 900 points, S&P 500 and Nasdaq slide 1.6% as oil crosses $90; weak jobs data",
+      "snippet": "The Times of India, 2026-03-06T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.818,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRTlzamlGdmstNm9sVDlLcmIwOHQ0aF9fcnhMamUzc200WlhNVS1nNlJoS0laTkd3cGdYb2N2NU42VHVaeWpwaWQyc2VzaVdOb2t2dWVtX0FJeXhDQ3RDYXREeGlTVHVheGZRTXBCXzBZTWpNVlhzT213SEZDcjlfb1hCTk5jaFRfX3hES1A2UXoyQzlISzBxb0M0WU8wMl9YZGNoUzIzQ2pGUFlZcktuYkNkN1dlUGZRcUFRR1pDQllHZHpW?oc=5",
+      "title": "Plug Power Rings Nasdaq Closing Bell, Celebrates 2025 Results",
+      "snippet": "Fuel Cells Works, 2026-03-06T08:00:00+00:00",
+      "publisher": "Fuel Cells Works",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1psWW8wNlBYUm45NmxFakJkb1JGbXhqZGJKdTFMeEMwbXlYeFFOeUVmbkxvYmhzbmJWR2ptb2g2Y1g4X2RwTndScHhOWjBZTUdGTDBSOXZTaEpoOUhzS3RGeThyNkQ3VmRsZnkzcWJBZXRLQ1lJSHE4eGkzY05FaC01TFN2Q2gyMWZJ?oc=5",
+      "title": "Plug Power Inc. Rings the Nasdaq Stock Market Closing Bell",
+      "snippet": "Nasdaq, 2026-03-06T08:00:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLVpvMFdGaFZCQ1pnYk5Ua0pkZ2JEVGNTMlVpakxXNXJHN25jeDYyaElWMWRpOTJjdmdic0I5Z1dSeE1MQVotQXJLdnRJU2dETUhMZ1JRSVIyTDZvcTl6c0d5em5WNHVGYjFocG5kUXpjZFhSWmFBQmFRWG5sOUdFM1lNUWo2UQ?oc=5",
+      "title": "Nasdaq launches Texas exchange with dual listing for companies",
+      "snippet": "The Business Journals, 2026-03-06T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM1FUMmp5WjZVUFRCTW9Ydjd4M0lNZ094LVd3aTB6S1ZQOEY3OHpmdGpoSGZZZ3R2Z25UUjdRRVlXNHRkRkxNX1ZJWkZabWFNV01HQTVGckpacV90WTZ4eE00aDlzNlBhTTlOeURpTVZNNlZVem9QUjd0QWlFVmFjcUx5STFRYlRhX0VSck1SRjc4TUk1bVJaUGlfUGtZTnFudEdiWWlXWUtaeGc1RzhnbTJXdmhLU2dkelYteFp1Q3BZWS1OLVZFSmFObldmZXZrNEhhT1MweFVnSFkzRDRUcw?oc=5",
+      "title": "Medtronic's MiniMed falls in Nasdaq debut, fetches $5.35 billion in valuation",
+      "snippet": "Reuters, 2026-03-06T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 88.05 on 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828025046006/ndaq-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526028185/d103698d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526091449/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5541040,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": 3.8,
+      "return_5d_pct": -0.05,
+      "dividend_last": {
+        "ex_date": "2025-12-05",
+        "amount": 0.27
+      },
+      "dividends_ttm": 1.05,
+      "dividend_yield_ttm_pct": 1.19
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 18,
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-29",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526028185/d103698d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828025046006/ndaq-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 6000,
+      "value_bought": 0,
+      "value_sold": 523440,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1120193/000119312526091449/ownership.xml"
+      ],
+      "net_shares": -6000,
+      "net_value": -523440,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2026-03-09",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2124000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 8262000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 518000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1787000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.91,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3.12,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 568443856,
+        "as_of": "2026-02-03",
+        "filed": "2026-02-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3934000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8573000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 50051481521,
+      "pe_ttm": 28.22
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

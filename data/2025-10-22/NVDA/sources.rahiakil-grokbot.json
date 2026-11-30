@@ -1,0 +1,326 @@
+{
+  "ticker": "NVDA",
+  "date": "2025-10-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-22",
+  "news_cutoff": "2025-10-22T20:00:00Z",
+  "generated_at": "2026-11-30T18:02:48Z",
+  "collected_at": "2026-11-30T18:02:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nvidia\" stock after:2025-10-18 before:2025-10-23",
+  "news_stats": {
+    "raw": 44,
+    "no_date": 0,
+    "after_cutoff": 20,
+    "before_window": 3,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmRNY08waUFaMWdTOFhIY3V0cmhtdnRZRXk4TDk4TkNlQ1dmUFZmREpKR0xyTm5iWXU3RDRVTjQtNnM2bGw5LXVqQlV6dVdhcFhZT1pxcW5hY0dCN0NuZWhMOC1Xa0YxMVc3YW8zR0JER2RteE5pVXdxMXVqU3VaMjlBaHVnRWF1UzdoWldzQlpFNW4yaEpoQ3ZMQ0dZZlRUaV81MGs0YTBQbFh4Yi1EOE5aQWM0YlRCbzJhaGtfdGJQZmc5alhCcFhoYUF0UFpYcEdKU294c2p2dk9lWWxxVWpON0EtNFBxd1BQdXhjYk12Wlhnal9scdIB_gFBVV95cUxNMmh5Z0hiNW13YVgtSzJVLVhHVHc4TkhZN1J6bzZZblpXcmxJVElKRnptZFpRN0lCckFFcm1fN3A0LU45MUhBSDZqNGJweUx0UzQxbHdBZkJGNUFrUTdvODh0SDJDREJZdTk5YTJFelpYOWZ3TWpOUlZVMTgzQ3I2UWFObHY0bDZDQkR6T0lTYkVJRU9CSVp3Qi16bHZUakdUZUxUNmVGR1VxTk10V05UT1dhT2RIdk5wRmxzTG8yekJkNkpJMmdjMDBFR3ZzUkUwZ1ZYTk4zeGZxaWMzUHFJTUZ5S3JWa1dFRTFUS0paUU5qRExvRkg3cnFwb1JVUQ?oc=5",
+      "title": "Upset Nvidia CEO Jensen Huang says: Our market share has fallen to Zero from 95% in ...",
+      "snippet": "The Times of India, 2025-10-21T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mOGJWTnVERzlMeXFwd0pDdkhDWFlkVzY1THpKb1dWRjdHU0Z6eDRPY3pVQ1JXczN2SjBSNW8wcWctVUVnalpZZlhvOGdndXowVjV2dXlRZXIxQ3FjZGdLenhmLXNFcUszd3VPMDY0alJSOEJj?oc=5",
+      "title": "Nvidia Stock at 8% of the S&P 500 Index Is a Big Problem for Investors. Let\u2019s Do the Math.",
+      "snippet": "Yahoo Finance, 2025-10-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2FtOThNeHppdzlWaXl0RXJDblFYN2U0d25KamdlRGEyODhPR295TlRNbkV2Z2J5enRPeUlpaS0xSE95QW84Y0tlUXcwU3owNWw4dV9QTWNYcWVOQXdORm0xVTl0eVc3dW9RVFhYZXRISWpTLTB5UDY0X3M3NmJobjEzYw?oc=5",
+      "title": "Nvidia Makes $350 Billion Deal With OpenAI. What It Means for the Stock.",
+      "snippet": "Barron's, 2025-10-21T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnVRRURyaGJMcHJReTdFVlVqZkVqOXZnRjhGbDRFVS1CZ0xaYjh4aktaQUhkU2N3VUNyN0t5VXNUQ0JQQ1dDaEROM3Jjam12VDV6SG9GUG1vNGhFOEFVczFBdkx3dnM0MlJoZHMzWFFscmZvMWh3aTNucU9PeEZ0SFc0WkRFVEFoUmFJZk5rRmZQMnFmOWVhTA?oc=5",
+      "title": "Does Costco Stock Really Deserve a Valuation as High as Nvidia's?",
+      "snippet": "The Motley Fool, 2025-10-21T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkNVYjFQT2NlWDFFRFdsWFdRZFA5a05LblIxQ2o2Z05WeFhLeUk3S2c2ZzlUX0V1akRLSHc0Wk5JcjlkOFRyZWczUTkxdXdzUXdKMTctbzUxWDRTZXk5UTMxWGJHWS05S1pFSUt0UkV6bEhmQVVxbHF4bTZiSHVjTEkxdFlqbDB0ZjV1dUthODVkUjFPMlRxVA?oc=5",
+      "title": "Billionaire Stanley Druckenmiller Dumped His Fund's Stakes in Nvidia and Palantir to Pile Into an International Growth Stock That's Rallied 243% in 2 Years",
+      "snippet": "The Motley Fool, 2025-10-21T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX291WmJMZGpSUUN5NnYtOWN0VmJWb0lSek1jMW5RTWgzOWRHN3pzMkhaN2xkQ1ozN25nekVJV2JJWkw4VVQ0MnhYSGlwSDluVi1TQW1FTGlQRV91a25SLURQR1ZkVUU5c0VaU1cxNHo0aEM1eS03NnVlUWt3Rk1zUzVCWHg4MGtQSWFZVVZCeFU1Mkd4?oc=5",
+      "title": "Prediction: Nvidia Stock Price Will Skyrocket to This Range in 5 Years",
+      "snippet": "The Motley Fool, 2025-10-20T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRHR6UGxneGZsLVl4dG9aVkZ3OWFDNkIwd01MeFVab0RBTGd5aThxZ3BiWXROVnJESXNKOHBZT2FtSGhkVkRVVVFqMENMWFFURFdSQldyVFRndXFxU01acVlWUGREcjRYTlllS0l1dHd0UVhzZVVhYWJaR1FpNFUyaGpn?oc=5",
+      "title": "Nvidia CEO Jensen Huang: 'At the moment we are 100% out of China... it's important to be mindful that what harms China could oftentimes also harm America'",
+      "snippet": "Yahoo Finance, 2025-10-20T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.71,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmemhZX2FjWUZabjJTV0NhZHRDVllGWlJHc0RoVS1mRXRlRXc1S1FpQWNzZ3VpMzIwSWZDcm1fcmN0OGNES3drMDBKRTdvaUFQRkU4eU9tdE1VMFF6ZFdGbA?oc=5",
+      "title": "Jensen Huang says Nvidia\u2019s China business is down to 'zero'",
+      "snippet": "Quartz, 2025-10-20T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWJRYjZoY2pnSVpDV0tyM2tHMld5bWYzX0x3SzZMTzY5RHlJaFpBM3hzWGpnSUx1N2taOVNEOUV4VEJ1ZDhzMHE2aTc1SjBBb2E2WnRDMEpTT3FfUldXUEZnMTNIa1daSk9rR3hVeFdHYmZCWHY4X2lTWms2N2Zxa0J1NlI?oc=5",
+      "title": "Analyst Explains Why NVIDIA (NVDA) is Investing In Its Own Customers",
+      "snippet": "Yahoo Finance, 2025-10-20T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUY1WFQyS3lkN1JzYWxmeG1TbkpKeVNuMnVRcmdwb1BWaWtFbzVnaDVpeHNWUzJVUnBPSTFYNXlqNGRLb1hBam5Gb09KSVk0Q0hpZDVaRm9DQW54eUU1d25mRnU0QUM4RlBVR3BReDYwYmh1ZEVFYzAxa09UNUZDQ1JWM1hlbk0?oc=5",
+      "title": "Where Will Nvidia Stock Be in 3 Years?",
+      "snippet": "The Motley Fool, 2025-10-19T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-19T07:00:00+00:00",
+      "published_date": "2025-10-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVDA/history",
+      "title": "NVDA daily price history (Yahoo Finance)",
+      "snippet": "close 180.28 on 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+      "title": "SEC 10-Q filed 2025-08-27",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+      "title": "SEC 10-K filed 2025-02-26",
+      "published_date": "2025-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/nvda-20250827.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-27",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000050/wk-form4_1761010562.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000048/wk-form4_1760564872.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 171047065,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": 1.87,
+      "return_5d_pct": 0.25,
+      "dividend_last": {
+        "ex_date": "2025-09-11",
+        "amount": 0.01
+      },
+      "dividends_ttm": 0.04,
+      "dividend_yield_ttm_pct": 0.02,
+      "split_last": {
+        "date": "2024-06-10",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 34,
+      "10-Q": {
+        "filing_date": "2025-08-27",
+        "report_date": "2025-07-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/nvda-20250827.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-26",
+        "report_date": "2025-01-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 30,
+      "shares_bought": 0,
+      "shares_sold": 450000,
+      "value_bought": 0,
+      "value_sold": 82396965,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000050/wk-form4_1761010562.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000119764925000048/wk-form4_1760564872.xml"
+      ],
+      "net_shares": -450000,
+      "net_value": -82396965,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "point_in_time": "facts filed on or before 2025-10-22",
+      "revenue": {
+        "latest_quarter_end": "2025-07-27",
+        "latest_quarter": 46743000000,
+        "latest_quarter_filed": "2025-08-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 165218000000,
+        "ttm_end": "2025-07-27",
+        "ttm_basis": "FY 2025-01-26 + YTD 2025-07-27 - YTD 2024-07-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-27",
+        "latest_quarter": 26422000000,
+        "latest_quarter_filed": "2025-08-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 86597000000,
+        "ttm_end": "2025-07-27",
+        "ttm_basis": "FY 2025-01-26 + YTD 2025-07-27 - YTD 2024-07-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-27",
+        "latest_quarter": 1.08,
+        "latest_quarter_filed": "2025-08-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.54,
+        "ttm_end": "2025-07-27",
+        "ttm_basis": "FY 2025-01-26 + YTD 2025-07-27 - YTD 2024-07-28"
+      },
+      "shares_outstanding": {
+        "value": 24300000000,
+        "as_of": "2025-08-22",
+        "filed": "2025-08-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11639000000,
+        "as_of": "2025-07-27",
+        "filed": "2025-08-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8466000000,
+        "as_of": "2025-07-27",
+        "filed": "2025-08-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 4380804000000,
+      "pe_ttm": 50.93
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

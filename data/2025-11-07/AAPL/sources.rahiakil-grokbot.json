@@ -1,0 +1,297 @@
+{
+  "ticker": "AAPL",
+  "date": "2025-11-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-07",
+  "news_cutoff": "2025-11-07T21:00:00Z",
+  "generated_at": "2026-11-30T16:50:32Z",
+  "collected_at": "2026-11-30T16:50:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2025-11-03 before:2025-11-08",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 5,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGl2OHYzMjJabnJFX3Bsd0tiemUyRzcta2JKc0tYeUxwU2g4OTV3cE5CRzZEREY5NEU5RWVBdG93SXhRS2FqcWZpemJyeHZoNS1GLU01U1QwX0ljRlp3TENwWVNncTRpeE90WU5vd01NSkc0NDhDSzlrXzktV1phREJjRUd4VUU?oc=5",
+      "title": "Here are Thursday's biggest analyst calls: Nvidia, Apple, Caterpillar, Qualcomm, Robinhood, Snap & more",
+      "snippet": "CNBC, 2025-11-06T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXU1lBaUUwM205T0VrbDZ6Z0UyemotTWkzNXU1T05ZSlVidUltN3owWlVlaWJ6NXZ0YWsxTGJIQ1kzNk9VNHRvU2s0cmNycFRIM3FrMVRtS0EyX0hDNW1XY1V6Q29saWQtX0ROWUFiTU8yWTByblZoT0FWWQ?oc=5",
+      "title": "Apple's $1 Billion AI Shock Deal: Siri Gets Supercharged by Google's Gemini",
+      "snippet": "Yahoo Finance, 2025-11-06T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNUpfV1djUmhGNHM0ZDF0Q0FKVWJnTllUOFJ5VU5pUVBOTjZTZGgwZVFXVjRqaFZ0cXRNOWFDVVVEVjVraTdDMDJvVjI1V0pKSnk5bm5SOXpNZEN6UDJvMWI2WFRGUkVhaFEtYmxpR2Q0YkJ2T1BwOGZOZlViZ3B1S0N5NC1ZRTBpU3ZhRnV2Mk1mYmlFUE1jZVRVNkVYUUdGQl8yMC1zbzltSzVKWHdBZk0zaEFtbkZneS1xYjAweEQ?oc=5",
+      "title": "Apple could make $133 billion a year on humanoid robots by 2040: Morgan Stanley",
+      "snippet": "Yahoo Finance, 2025-11-06T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BRjQ3Xy1MRVZPUWFQZTdPdDc3b295U3BlSzZFUXRxXzB1WDJnY0pmZDhJdmhvWlEyejdjbXljTk4xdTRETVIzam0zN0ZzV19nbjZudzQwRm9ZY0cwWlJ3UWlabm5aSUVROUNmQUlSR1ZKdnllSjNJTjRBVQ?oc=5",
+      "title": "Apple Shares Liquid Glass Design Gallery",
+      "snippet": "MacRumors, 2025-11-06T08:00:00+00:00",
+      "publisher": "MacRumors",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUxzN2pkRkFSVEs3RDd2VzJzajA2aWp1RV9ZeU9YQXByUmNoZFFzWW9VZmxmR0tla084OWxxMWxtQlRWTm1XSnU1ODFQY0VmblQtdFdOTVZwUjRvN0VYWElPamc3ZmxfVVM4dml6VHpBbHpIYjZqWFdxZWRON1dJcTdJbnF5eVA2ZXJuOU5ObTcxMVZobFYxdzE5UkxmOXFrN254V2p1d3JjMGJVeGZNZ0ZDYklKUk5PYU0xNDcwTjFKV29MMF9vTnI4bEg5cjc2bGJ2bQ?oc=5",
+      "title": "Former Apple Employee Sues Company for Discrimination and Retaliation Over Mental Health Disclosure",
+      "snippet": "Law Commentary, 2025-11-05T08:00:00+00:00",
+      "publisher": "Law Commentary",
+      "published": "2025-11-05T08:00:00+00:00",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWdpb1JNUHY2UkRyZXdXWmhqU3kwVmVkRXByay1IMHNReTR3WVlmN2NoempoZmM5TVVCeTREQWJ4TGZaaXRlSUNQeDVhY2hkT2NPZ0FnWTFNZE02QXlTTlp4d2w4Vl93MU94b201MDZoR1ZnelpPY2Q3OWZ4OXR2Z1NEMVlmcGdhWWdnS2lzMEJiM3dNUjRRWmNkS0UtUkpqRTIzOFJEQU00MVE?oc=5",
+      "title": "Apple to use Google's AI model to run new Siri, Bloomberg News reports",
+      "snippet": "Reuters, 2025-11-05T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-05T08:00:00+00:00",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUNMVkJqYmtRV1dUWlJGVjN0LWJCODdFTkxjSFA1T2lka01Kazl5QjNOS3Y5WS11aXY3TW1LZjBtNm1lYnE3d29ZT1JxbGFVVDFYTjhDMlhSUU1IUXk2d2tpbUpRc2k4cFhzWGhFZHFZYkFSaDVxQzVydFhqTzA5azBwNkZldHdhMWxvSjdpZjNFMXMxX0x3VERMcFNDQzUyZGU1OUx3eExvcWl5Sl9VaEo0aDVhOG1tU09yZU9zSHo0M2ViUEZLc3dB?oc=5",
+      "title": "Apple Nears $1 Billion-a Year Deal to Use Google AI for Siri",
+      "snippet": "Bloomberg.com, 2025-11-05T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-11-05T08:00:00+00:00",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGhFUnpBZnY0OVdxNkhjWUFXNWVhci1ybXdyTmdYeDV0bDNrQVAzdVVxX2ZmNUl4TGVoX1RzRHlKVDQzUXZjQUpHTjM0cm5aQWFNd1VMeWRSTjY1bU94WnVJRkdFX1IyVmt4a3VaUnhfTkg3WnlRX2dpYm5IT3FsNHM1ZjlpWHRTWUtLQTdB?oc=5",
+      "title": "iOS 27: How Apple's Intelligence Just Got Smarter",
+      "snippet": "Gizchina.com, 2025-11-04T08:00:00+00:00",
+      "publisher": "Gizchina.com",
+      "published": "2025-11-04T08:00:00+00:00",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.727,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaURQb0NjTENyYW5tN0otWTZRUlY0cDY3ZlVCVVkxeWVoYlZXdERnM0pZVUpsN2JXZVRGZklTOWt5NjM4ekNaYkxPUy1fdDNHZVVqV0tPenl0c0I1TlV5aEtBUExLeXhwbzRIeWV6QlFGVEtSaWZGSXoxT25NUFFnQ3VoQmhMYnJ6UHBPWFNqTFNvQzVrNUE?oc=5",
+      "title": "Warren Buffett Has Been Selling Apple and Bank of America Stock and Piling Into This High-Yield Investment Instead",
+      "snippet": "The Motley Fool, 2025-11-04T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-04T08:00:00+00:00",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMF9GUjBRSE1reWlUYVpUQjhwWGpoMTBBQ3hWd3J5TE4yQmpDakptRmMzN281N0hSX0gtR210X3h6Vm1nbG1LYXloVTdjYzVKLTBSeGtyWHlUcGpVWU5wV1pUdGROSDZFUFptTXFYbXJYcjR0ZVE?oc=5",
+      "title": "Amazon vs. Apple: Which Mag 7 Is the Better Buy?",
+      "snippet": "Yahoo Finance, 2025-11-04T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-04T08:00:00+00:00",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 268.47 on 2025-11-07",
+      "published_date": "2025-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000073/aapl-20250628.htm",
+      "title": "SEC 10-Q filed 2025-08-01",
+      "published_date": "2025-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "title": "SEC 10-K filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000077/aapl-20251030.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 49978010,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": 9.46,
+      "return_5d_pct": -0.7,
+      "dividend_last": {
+        "ex_date": "2025-08-11",
+        "amount": 0.26
+      },
+      "dividends_ttm": 1.02,
+      "dividend_yield_ttm_pct": 0.38
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 14,
+      "10-K": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000077/aapl-20251030.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-08-01",
+        "report_date": "2025-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000073/aapl-20250628.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2025-11-07",
+      "revenue": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 102466000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 416161000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 27466000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 112010000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 1.85,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 7.49,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "shares_outstanding": {
+        "value": 14776353000,
+        "as_of": "2025-10-17",
+        "filed": "2025-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 35934000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 78328000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3967007489910,
+      "pe_ttm": 35.84
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

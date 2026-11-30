@@ -1,0 +1,285 @@
+{
+  "ticker": "CMI",
+  "date": "2025-11-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-07",
+  "news_cutoff": "2025-11-07T21:00:00Z",
+  "generated_at": "2026-11-30T16:50:32Z",
+  "collected_at": "2026-11-30T16:50:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cummins\" stock after:2025-11-03 before:2025-11-08",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1FZSGtYNDVtUk1fVk50MkNmQno1Si00bTFrU2dmdEdTcXZlV3dFZXkyWWJDWlNobDVQYmo3RXhJMF9raEhfc0ZiZjl0ODlUd3NtYXlvend3ZXZsbGFiaVNzSzRueEpiQnlfNXRIeHZTSVcwemtBWlRRa1hjc3dZNmxqWDREekRSMTlkRFM4WFdGX2ZhNEhLSnpUSVFWSHUyV0xjazNTVmVZVk1QNTFHcmdXNmZ2YU5xSElZNlpBX29qNGpxWHFwVWY0cTlzX0hueUE?oc=5",
+      "title": "Cummins to Reassess Electrolyser Business Amid Mounting Losses and Policy Uncertainty",
+      "snippet": "Fuel Cells Works, 2025-11-06T08:00:00+00:00",
+      "publisher": "Fuel Cells Works",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVhxdlJnczlESE1DbThtb182SVhHTVpJZlZNNjlXTGdoemlQRHdjN2hBN2ppZmxaTURJb0g2dFYtNUJQOGU0cWFyZnQ0NUxwZjk2VjZUeE0xNXVxa3dCUUtSSGNYY1d5Wk55UmN6cVJFcEhzN1hZdVBYSXQ4SXgwS3p2MzJTalNsZkpEaS1zYVJ4QmdvX0ZsbWloZlJ0M1pDUGplVDRkLTk5SURLYmc?oc=5",
+      "title": "Cummins beats estimates on power systems strength; electrolyzer unit drags",
+      "snippet": "Reuters, 2025-11-06T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1JUVWNwUHdjN0t6anYtbkJlTVFyLThoN1ktc0hzY2Zac1RCME9fTHRITGw1WWFJdHNrcEFzU0pkSXFndEJwbzh4SkFXbG1LUTh1NUZaWjdqX2J1dVVCSmg1bGkxUlp2TXAtNWJKRG90dXMwNUd3dmxmbG11amFpQ3FWbVJQdXBfQjBmam85SHpNM3lJQjRic3F4Z2pEY0Zu?oc=5",
+      "title": "Cummins Reports Strong Third Quarter Operating Results, Records Non-Cash Charges Related to its Electrolyzer Business",
+      "snippet": "Cummins, 2025-11-06T08:00:00+00:00",
+      "publisher": "Cummins",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcEYzOGZMNFV2U2VZbm5DdHdPVk80U1RueVVGVGliVG44UnYxUmRJNS01X3JXVGlsdEdXNDhxLUtxblZEWm1pTmdPMnJRTFdqck9FMUNzUWZmdWc0Y3c3YkNDZFBGZUxINXBwTmg0aWdiYVp6ZDQ3U3NoUU1wRExjWUlIM0x1aGhiNlExSU1ZTlFfYmdlZTJJeTFLalZEYkJyR1Bzallra0EtQ292S2owRThLeDU4OUQxYmp2QTNmXzVsQXB4MkR6V1V3bHJreFl2MlRkadIB2gFBVV95cUxNZXFBQzhVZVlMSERjYjhFYnhtODJBam9XMTFoTWJ1MU5LVllGNWdIZXRsdThXem1KeEVGUmhpY0pwUzRCZWJQRWVyWEQ1cEJlemRHaEx1X0ExQnliWmZSTW1JeEx6V1BXempTR1o4Uzdmd3Q2Z21LY09WM1U3MEk1eHFvdVIwN3NERHJJSlFIQ2RkdVFHcm9CSldJMTlRZF9FYnhsdnVMZzdub1hIZGVlWk9BdnpGbDdITlR6UXJadU53dnZEaDJBR2FpazFZSWxGUWFjVENkRHZRUQ?oc=5",
+      "title": "Cummins India Q2 Results | All parameters beat estimates, net profit jumps 41%",
+      "snippet": "CNBC TV18, 2025-11-06T08:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.827,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa09WN20yLVUwWkowd2RrWkdtNW1tZ1h1clprMjlkbWxSbURGektVVkxFLTlaNEc3YU5zTUlaVXdlM0U0aUl1d01Wd1ZkZUFfSGQ3UTNXbVgtU1c5YTdkM1RIQ010QWpBckFrLTBEU2s0M3VpTUNwZXU2R2tvWmJEVHVYbXU2Y2VZYTc0dDM0ZkFEU0dBMDF5eGhtcUFFaGJsQ1BFNlFISFJ6VE9rWEhuemRyUENzTVBVN1VjM180VQ?oc=5",
+      "title": "Cummins Inc (NYSE:CMI) Q3 Earnings Beat Estimates Amidst Strategic Charges",
+      "snippet": "ChartMill, 2025-11-06T08:00:00+00:00",
+      "publisher": "ChartMill",
+      "published": "2025-11-06T08:00:00+00:00",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFZKX2dvZW5rcU02ZGxSX3NkeHEzR0JiN0ZFcG1IMm00LUs0QkpLN0c0M2NCRkxnNlFOMGxRbUpZTkVDSjJOdFV5bE1VcFRENXlWdmN0aEU3bzV4RkRhVjZJTkUtdlMtLVZSZ2w3NEJkNkEtdF9GTkxlSk8zN1g1ZXR5eFRqWGd6RE1faWNRZUlTdkVzYTdVLU5tdHVpVmRxMWVRekZjUTRuOWl4dW9yQzc2cGlmemRTZWZfNGkyZFU?oc=5",
+      "title": "Slammed 64's Cummins Swapped '48 Diamond T Car Hauler Steals the Show at SEMA",
+      "snippet": "autoevolution, 2025-11-05T08:00:00+00:00",
+      "publisher": "autoevolution",
+      "published": "2025-11-05T08:00:00+00:00",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000036/cmi-20251106.htm",
+      "title": "SEC 8-K filed 2025-11-06",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000039/cmi-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-06",
+      "snippet": "10-Q",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CMI/history",
+      "title": "CMI daily price history (Yahoo Finance)",
+      "snippet": "close 473.34 on 2025-11-07",
+      "published_date": "2025-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000026172.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3510 Engines & Turbines",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000039/cmi-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-06",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000007/cmi-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-11",
+      "published_date": "2025-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000036/cmi-20251106.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-06",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000122520825008826/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 945405,
+      "volume_vs_avg_20d": 1.45,
+      "return_20d_pct": 14.59,
+      "return_5d_pct": 8.15,
+      "dividend_last": {
+        "ex_date": "2025-08-22",
+        "amount": 2.0
+      },
+      "dividends_ttm": 7.46,
+      "dividend_yield_ttm_pct": 1.58
+    },
+    "company": {
+      "sic": "3510",
+      "industry": "Engines & Turbines",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000026172.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2025-11-06",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000039/cmi-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000036/cmi-20251106.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-11",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617225000007/cmi-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 200,
+      "value_bought": 0,
+      "value_sold": 89819,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/26172/000122520825008826/doc4.xml"
+      ],
+      "net_shares": -200,
+      "net_value": -89819,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+      "point_in_time": "facts filed on or before 2025-11-07",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 8317000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 33581000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 536000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2668000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 3.88,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 19.41,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 138036253,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2566000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6824000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 65338079995,
+      "pe_ttm": 24.39
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "ticker": "WMT",
+  "date": "2025-11-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-26",
+  "news_cutoff": "2025-11-26T21:00:00Z",
+  "generated_at": "2026-11-30T12:44:43Z",
+  "collected_at": "2026-11-30T12:44:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2025-11-22 before:2025-11-27",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0YzSUF0X2dwbEdKZGdCNHM5V0NJczg2OWdBeEpUeFQ5UWR1bWF3dWVJUzJjZHByQ20wVFAxcWp3WTdXNmw0ZU0wWUFlMUQ4WHFVMWFDejU3RFBVeEttNjdUYnVhRDZPbGdfWC1kbkpVYkFWOXA3M1JMaDAwQlFtNm14V09KT05iN3N2cmdOU21VTlU?oc=5",
+      "title": "Why Walmart's AI Robotics Maker Is Soaring Over 30%",
+      "snippet": "Investor's Business Daily, 2025-11-25T08:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2025-11-25T08:00:00+00:00",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTFwY3pvOEYwelpRYXFJUDh6WGppaGtGZGtGRnA4UHFsQVByWm1qMi1SMy0tdkZjRmlRWHhZU3hob0xEZ2hpRnNTRzFrbkpUOFJibjE0VlJZT3AwZ0cxTXRrV3BRTTdvMjJBRHBEMEVFUkdIN05MdFRYNXhYei1RaTJncnc1VkpabTJiUlM5cw?oc=5",
+      "title": "Walmart\u2019s secret to retail domination? Becoming America\u2019s grocery store",
+      "snippet": "Fast Company, 2025-11-25T08:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2025-11-25T08:00:00+00:00",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcElZUkNWVUdMWG42ZDc4REpnaXNHM0NibEVHdmJWWm00UG9iVXpmNWQxZVhfRDgyR2Uta1FIcjVMOVVoSlk3ZHhDZk1jWGZIdFYzQXJtbjRaUmxQNDJENnVyY2FmdThMc0x4THNIMl9RNkhMbEd6ZDlqZF91bUJHQ0pXdjJmY3JzT1JORXhwOWltQmFVVFd3?oc=5",
+      "title": "Walmart: Focus on Black Friday in the Dow Jones",
+      "snippet": "Disruption Banking, 2025-11-25T08:00:00+00:00",
+      "publisher": "Disruption Banking",
+      "published": "2025-11-25T08:00:00+00:00",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0RTeW56RUw3MjVsSlZBdk82djRNVm43MC1RUHhsRlZuc0x2cG5kNzV1d29rM09VVW5yOGRPTE1CUzU3eVB6SXpkZUZ0dzlOczFMUFZlVjJMZEE4WDhsN1VTcnR4T25DUWFmRTNldllnRjBhcmJDeTZqbXFrSk1JV3h6VE5CMXBjWjh3d09hQ0h2YWlGSGx5ZldpWVNrT2tOYXBLSA?oc=5",
+      "title": "Walmart, Sam\u2019s Club appealing to more higher-income consumers",
+      "snippet": "meat+poultry, 2025-11-25T08:00:00+00:00",
+      "publisher": "meat+poultry",
+      "published": "2025-11-25T08:00:00+00:00",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkxwQllxSGlyc3RhN1VKSDNUVlU3QncwMHpjX2xwdjZDOGxTSC01eUM1RkE0RHJXeGtwcGtHWUtlU1VFaUJZdWhkaFltdER0OEtrNDhfVlh1c3I2RS1BVU1QUFRaM2ZBeWliSWEyaUluQU9IRDk3VVdxOXpvOWVRZFNsbi14NTkweW10S09wQld3MFBNSS11WjZTc1ZLaUlZZ2JMRU1McnlOMjTSAb8BQVVfeXFMT2pVYTlyMEtUWEdULThjUnVBbnBlMXdGZXFfdzl1YlZTZ1dDNFhGVlJOSi1ZNHBLOVk5LUtYblNiQTdyOW5GVWhRck1pc25TYnpZNGpXb1pXQ0MtSG9abXdLLVcxczN2SkRtV2drS01sSkRuc2x0MWJ3LUZJdGxEWkM1clBZQnZodmVHZENOR1ZBU1B4YjE1bUgwRjVzMWhlUlRZY3JtMHBDVW5zMFpfZ3k3cm9mdVlZNjRJRXdkZUU?oc=5",
+      "title": "Is the Nintendo Switch 2 on sale at Walmart for Black Friday?",
+      "snippet": "NJ.com, 2025-11-25T08:00:00+00:00",
+      "publisher": "NJ.com",
+      "published": "2025-11-25T08:00:00+00:00",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPclN2Y2tNVjZHX2ZjMnFrc0IzMVd4dndNbUY4NWgtRGVZd1I3R1hEblhDdE8yb1Z5VnV5TnA2d0M5NXltbmFaU3lnWFhTcG56MDBxeHd4YUJ3eTZLM2dFZEhpTFdhb1cyQVNfR3lXbWJmZ0xLUHJBREMwc3ctNThJTEM5MA?oc=5",
+      "title": "Why Walmart Keeps Trouncing Target",
+      "snippet": "The Motley Fool, 2025-11-24T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-24T08:00:00+00:00",
+      "published_date": "2025-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3F2WFUyR0ljMExUVlBfalFJMndqblpzdmtnbV93VThWOEFFdFVmcFJhVmRqYTExRkFnTFJpS0VaaEk1RUZ0XzA5bHE2SkVpRHhDaUhNLUZ6WkM1azlrRHRxTGtMd0t5blY5d05RZ2NYNzU1SmZRLXRidEFBQmdHRzRZbkVtNk5mQkhGcmZIVTMwYV9LS2l0SEJnTXBSUGc0b0Y4cWNjY3NidkJ3aUd6WTBrNEI?oc=5",
+      "title": "Where to buy Nintendo Switch 2: Walmart restocks for holiday season",
+      "snippet": "Cleveland.com, 2025-11-24T08:00:00+00:00",
+      "publisher": "Cleveland.com",
+      "published": "2025-11-24T08:00:00+00:00",
+      "published_date": "2025-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWZHd0U4RFZzdmV3VlA1XzhmUVpLclNtRDVKTmVkUnlvd3NPbGxoZk9zRkszWEZuS3ljbFVxb3JGV1M5YkpNU0xSb1VOUnlKYzhRZ1l6dnBnbDlNemRBLUtpSzRnMlRJcWYyQXhGOVBRYnZ3R3Y5MlBaN0pRV1dBTGh2ZVp5dw?oc=5",
+      "title": "Walmart opens first branded store in South Africa at Roodepoort",
+      "snippet": "Yahoo Finance, 2025-11-24T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-24T08:00:00+00:00",
+      "published_date": "2025-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFctM04yWHNnZ3VVeVZPbGV5X21ubURMVVBQVm55WWZSSzJ2LWFmT002TDZBNXRuVWhuZGRfNDFZenFPN04zLVVVc0RLX0N2OTdTTVFQZTRPeTExX2F1REN4eU1La2s5aDB0TUdXcXF4VlJmaHJ3MDBjZl9UbHo3ajdTZDNLVzRZMmc?oc=5",
+      "title": "Walmart Is Selling Kraft Mac and Cheese for the Cheapest We've Ever Seen It",
+      "snippet": "Allrecipes, 2025-11-24T08:00:00+00:00",
+      "publisher": "Allrecipes",
+      "published": "2025-11-24T08:00:00+00:00",
+      "published_date": "2025-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRnJjTGQ2MVk3UFVvQlRrM3VQaXg1US1vb0x6am40SGNYQ0F6Z2xrZW95V1dIRE1FSTlYd2NDNVUyWkhIRzRyUkhBakMzYTRsZDRnNkNpNXdiYnJXMFdIUXBjOVFKd1RxSGpXSU9sa0ROLWF4UTFvWm9RMlBOZzI5Q1ZjZTkyYmREa1dDZ0VLRTJYdlNPTDBQaWxlelQ1aVYtWkh5S0hjeGw1MkxzbTFmcXJMeTVlb3pCRVpwWWhMVnl4Y0VjWDdtZ3VSaUpmc2xHTFQxVThVRk0xa09qc0h5eTVPWkZSdVE?oc=5",
+      "title": "The impossible-to-find Nintendo Switch 2 just appeared at Walmart with these amazing bundle options",
+      "snippet": "PennLive.com, 2025-11-24T08:00:00+00:00",
+      "publisher": "PennLive.com",
+      "published": "2025-11-24T08:00:00+00:00",
+      "published_date": "2025-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.586,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 109.1 on 2025-11-26",
+      "published_date": "2025-11-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm",
+      "title": "SEC 10-Q filed 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-14",
+      "published_date": "2025-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-20",
+      "published_date": "2025-11-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000150243825000013/wk-form4_1764193511.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000181/wk-form4_1764106924.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/wk-form4_1764025685.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000179457325000014/wk-form4_1763764098.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000150243825000011/wk-form4_1763683640.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000157929925000014/wk-form4_1763592823.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20503730,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 6.48,
+      "return_5d_pct": 8.44,
+      "dividend_last": {
+        "ex_date": "2025-08-15",
+        "amount": 0.235
+      },
+      "dividends_ttm": 0.913,
+      "dividend_yield_ttm_pct": 0.84,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 39,
+      "earnings_8k": {
+        "filing_date": "2025-11-20",
+        "items": "2.02,3.01,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-08-29",
+        "report_date": "2025-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-14",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 11,
+      "shares_bought": 0,
+      "shares_sold": 4171499,
+      "value_bought": 0,
+      "value_sold": 441966949,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000150243825000013/wk-form4_1764193511.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416925000181/wk-form4_1764106924.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/wk-form4_1764025685.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000179457325000014/wk-form4_1763764098.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000150243825000011/wk-form4_1763683640.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000157929925000014/wk-form4_1763592823.xml"
+      ],
+      "net_shares": -4171499,
+      "net_value": -441966949,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2025-11-26",
+      "revenue": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 177402000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 693153000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 7151000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 21929000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 0.88,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.67,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "shares_outstanding": {
+        "value": 7972851122,
+        "as_of": "2025-08-27",
+        "filed": "2025-08-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9877000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35640000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 869838057410,
+      "pe_ttm": 40.86
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

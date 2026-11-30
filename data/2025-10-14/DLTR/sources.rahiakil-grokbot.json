@@ -1,0 +1,214 @@
+{
+  "ticker": "DLTR",
+  "date": "2025-10-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-14",
+  "news_cutoff": "2025-10-14T20:00:00Z",
+  "generated_at": "2026-11-30T18:41:03Z",
+  "collected_at": "2026-11-30T18:41:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar Tree\" stock after:2025-10-10 before:2025-10-15",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQU9wS2NWSFJJRkJ1SVBDMzFZU3RSZ0pSSW1qM3BseFpIZXJlRnY1LWlYUzJLck5aNmhac0FBRWtKa29SaVVLaEpEYWx2bW43cUYtY3piamw2LU1DRGZXVzRMRWo2TUNOQnJBcHpVMHkxd0gzZDF4SmpGVGtCOWZ5Z19XbFJycG8?oc=5",
+      "title": "3 Ingredients You Should Always Buy At Dollar Tree, And 5 You Should Avoid",
+      "snippet": "Chowhound, 2025-10-13T07:00:00+00:00",
+      "publisher": "Chowhound",
+      "published": "2025-10-13T07:00:00+00:00",
+      "published_date": "2025-10-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kUEVWR2g5Zzd2TkxSc2JSM0pRRHJJMjdGdTZQc1VjWHItb2F3OEVCLTdleDREcjNHd2pWX0R5MmE5QTRvMHdaSTVnRXJhRTJBX3h6Q1lKSHhzdzZ1Z3g1QUZnTzNpU29wNUtkM05xTkhqbVhMX2txRGdfQQ?oc=5",
+      "title": "PSA: You Can Get Starbucks Drinks for $1.25 at Dollar Tree",
+      "snippet": "Allrecipes, 2025-10-12T07:00:00+00:00",
+      "publisher": "Allrecipes",
+      "published": "2025-10-12T07:00:00+00:00",
+      "published_date": "2025-10-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DLTR/history",
+      "title": "DLTR daily price history (Yahoo Finance)",
+      "snippet": "close 95.58 on 2025-10-14",
+      "published_date": "2025-10-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000935703.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000061/dltr-20250802.htm",
+      "title": "SEC 10-Q filed 2025-09-03",
+      "published_date": "2025-09-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/dltr-20250201.htm",
+      "title": "SEC 10-K filed 2025-03-26",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000060/dltr-20250903.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-09-03",
+      "published_date": "2025-09-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000080/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5078130,
+      "volume_vs_avg_20d": 1.39,
+      "return_20d_pct": 0.1,
+      "return_5d_pct": 12.39
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000935703.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2025-09-03",
+        "report_date": "2025-08-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000061/dltr-20250802.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-09-03",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000060/dltr-20250903.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-26",
+        "report_date": "2025-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/dltr-20250201.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/935703/000093570325000080/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "point_in_time": "facts filed on or before 2025-10-14",
+      "revenue": {
+        "latest_quarter_end": "2025-08-02",
+        "latest_quarter": 4570400000,
+        "latest_quarter_filed": "2025-09-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 18551100000,
+        "ttm_end": "2025-08-02",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-08-02 - YTD 2024-08-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-08-02",
+        "latest_quarter": 188400000,
+        "latest_quarter_filed": "2025-09-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -2930800000,
+        "ttm_end": "2025-08-02",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-08-02 - YTD 2024-08-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-08-02",
+        "latest_quarter": 0.91,
+        "latest_quarter_filed": "2025-09-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -13.52,
+        "ttm_end": "2025-08-02",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-08-02 - YTD 2024-08-03"
+      },
+      "shares_outstanding": {
+        "value": 203967842,
+        "as_of": "2025-08-29",
+        "filed": "2025-09-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 757300000,
+        "as_of": "2025-08-02",
+        "filed": "2025-09-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2429700000,
+        "as_of": "2025-08-02",
+        "filed": "2025-09-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 19495246338,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

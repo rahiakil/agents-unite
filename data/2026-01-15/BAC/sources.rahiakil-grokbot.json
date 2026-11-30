@@ -1,0 +1,294 @@
+{
+  "ticker": "BAC",
+  "date": "2026-01-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-15",
+  "news_cutoff": "2026-01-15T21:00:00Z",
+  "generated_at": "2026-11-30T09:07:47Z",
+  "collected_at": "2026-11-30T09:07:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Bank of America\" stock after:2026-01-11 before:2026-01-16",
+  "news_stats": {
+    "raw": 26,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 10,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNblVCTHZRa1N1SDZ4WDJESklZYlhtMUp2elVUNHY4ZFJMVF9tdjhhdG1oajBTekpPalJ6OEMxckRwTEZIamhZQV96RVlLV251UXpuLTVBOTZkdWxBSHdjc1dkM0ZTY0twQjdRLU8xN1N0M3lQMEd2andUT3NqOHhIWU52MEsxb1JGaEJvdUs1Yi1ldi1xenloYlRUQnFuOWlwTHdJR2UtOEI3Xy1LMnQ4UjY5V3E2RW1pMGZaSNIBwgFBVV95cUxOUndYV3hfOGdRVlhKVzNIcXM2NF9GRHZmTU96aldHN0JiQ252bnFWT2hNZktySTFYTlBhNHdvZTlTZ2xiZVM0SkF0bHlaOGExWndBbHZ5NXR5cDVtZzBtd3RsdjhLNEhxNW1yYjE3ZGF5OENEU3dZbXNFbVEwVUVCTWRqenVFZ2p2VUJEMmdzX0VRREdwazFLOWVXbEZyaFB1ODJyQ3RXSnlFNFFDdlZ2ZW1nbTN1MGdJbVJMQm50QldUQQ?oc=5",
+      "title": "Jim Cramer reviews earnings from JPMorgan, Wells Fargo, Bank of America and Citigroup",
+      "snippet": "CNBC, 2026-01-14T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajFkTktRZlN6a01Vdm1LV0IxS0VBSTdFVndySVJOTmRwZkN3Qmt1UmJmZ3NGME0xSWp2ejV2TVAzTjB0LVhjc3dGN1hjaWtaVkgyNlBvNnhnQldjWUdWR0ZfUmhvbDloTDhCWWdaVndiMUJONzd3MWQ2cTBDOEJSX0QxVTJGQ1pPZWMwejN0OE9PeXBVV2sxeWlSd0hTbHVLR2NNcUNhOFRLWHpDaTZ6dg?oc=5",
+      "title": "BofA profit beats estimates as interest income hits record, trading surges",
+      "snippet": "Reuters, 2026-01-14T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.927,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXd0dk14Sk1DbG5DWFgtczBQbGMzVm9EcGxaSWRmZ2QyLV9TTkh2R1NZN0hqQ2RmMF93VTgxMENCVnY1c1E1NVFIUl9PYWJBZGs0OHZxMnM3dndUWWhiQVBLR005WHJmY2FvNEl6NE5td25iLXpVZ0JrUEZvdkhtSVlYdGlDOUxFS285emJpbHBubTJEaEFJcEJqRGNXbHJFbEhYcU9US2NKMWJYNExYQ1NkYWtLVmkzYXVkMng4OVZhN3g0UDlUUGtB?oc=5",
+      "title": "Bank of America, Wells Fargo, Citi stocks slide as earnings add to rough start to 2026",
+      "snippet": "Yahoo Finance, 2026-01-14T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KSFFjNUtvRV9CM0l4QWlhLUhIMW8wRlg5TEVVOWlmaERHaUF1a2xOaGJYby1hem9aTk1uTEwwN1E5Z1d3M0hhQ1dpOHR1RzI3VWMxLVhQdEdMai1uSkh2TkxrYXAwa3EyVlU2MlB2emI4YkRuWkoxd1dOdGo0d9IBgwFBVV95cUxNckZ4aWxaaC02V1FIelBKa2FkVDBUUnlPckx3MFhvODd5bFAtc05EVWRXSTU3UTNza3M3djdscWJrYlhlVG4yaXBkQVJXaFN5S1dSSFkyVENCY2JSNGlSeEhWUzFQS09ZeWR4a1Y4SFQzajNaU2Y4eVRqZ3ZrY0tyeV95WQ?oc=5",
+      "title": "Bank of America tops estimates on better-than-expected net interest income, equities trading",
+      "snippet": "CNBC, 2026-01-14T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVlpQVldlajh6YXdQbldrR1hjRXJTT1dmQzVlSDgxVDFLWGJEUTJIRS1Od0ZzSUZpMXpCSzVrcjE2MGllUDUzS2Qzai1hVUROd0xZaXRmaExHZFhTZ3VZMHlTYk5aOTREakxFRlVfZG5hNDRLZk9Yb2hRMl9iTEJaQ0N3WlVTekt6WC0xc1VUZkF0Slg3TDZVZlVjN1hmM1BaaE96SHdleEI3cWxGQXlrRzVFbG04UjNIVEk5cA?oc=5",
+      "title": "Bank of America Reports Fourth Quarter 2025 Financial Results",
+      "snippet": "PR Newswire, 2026-01-14T08:00:00+00:00",
+      "publisher": "PR Newswire",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWtVcENmZ0lKUHl3UXR5YWJFc1pkRURGVnpfYlZSM0lqUm5UVzRpdHZMMjdmY0ZCMzJRazlZbGNUTTVvWmFhQkV3dlJ0c194b0J5UWZheThQV2htRHE3SXlMbVlScUE4ejh5QTUzUVNtQlZ6TUZhZk1wNUM2SjFFVlpldmtRNjUzQkw4SlkxS1NUc25WVFFiS09sOGw3dlVHYy1DUUlCRWZhQQ?oc=5",
+      "title": "Bank of America Earnings: Looking Through Market Malaise, We See Opportunity",
+      "snippet": "Morningstar, 2026-01-14T08:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SOW9kVXh6RjdGeG5OMVJWOWxDdy1Ma09CTGNnVE5MeTB1SzFDLThDMHZwa0l4UFlpelA0RkVmVmlfUVJCOWxYX01peG9MREYxVm5US0dXdzBuVmpheE1qUXl0ZXZ3eHM5eHJtOURxaFRVcW9pd2hHckdB?oc=5",
+      "title": "Bank of America Corp (BAC) Q4 2025 Earnings Call Highlights: Strong Financial Performance with ...",
+      "snippet": "Yahoo Finance, 2026-01-14T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTW4zY00yMkpGN01MSDRPVUxZMTVUX1RCZFJjWnhuODZsNDJiZkhjd19RSGVBdWJwOXFQcTFYcUZCYkRvUEUyR1c5azNQVm9wd1Rsak5JbGdWOVZCaUl3UGJZaFM2Q0hrRjBXWlJsSTQ0M0JwNGZkWGRJem4yQlVOSE9tRmJuVFo1M256YnhPYWNjWVpIRFJQMHBTZXJjbTVBdExvRTN3OEpOODVTcU9DVzhGOA?oc=5",
+      "title": "Bank of America CEO Moynihan Predicts Economic Growth Despite 'Risks' in 2026",
+      "snippet": "Investopedia, 2026-01-14T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2026-01-14T08:00:00+00:00",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.529,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEhlVmNJd3BvWFBqY2pqVnlPUlpFSEMwNDA4ZHpNTmtJMHBwUlRXSmtFZUJpRXcwcHNrdU4yckp5bmt3UEZHbDBUQmRuX01YZ1I2RmFGb0NNVU8tQmdYRkdYWEJXUlRwemhyellkZkROSF81QVZ2OFVycGFhendGQUZjTm5hUWZnNFhUcDln0gGWAUFVX3lxTFBGWWRrNHZkWkkwU1FpZS1tbUNPTFBmaHk3WE11TGlmWVFIOVRlZVJpdzhGaHRMMHAydWZib2JwM2ttV3R0eTJ4akJDRG4zdm1tZ2xvMllZUTk3T2dOUFlmMF9wY3puTHp3YV94OWpkUlVIZVVuSmtobXdBd2YweG5OOVREZlJoRk1DVXdOSWJWMWVpU1hZdw?oc=5",
+      "title": "Roku\u2019s Future is Very Bright, According to Bank of America",
+      "snippet": "| Cord Cutters News, 2026-01-13T08:00:00+00:00",
+      "publisher": "| Cord Cutters News",
+      "published": "2026-01-13T08:00:00+00:00",
+      "published_date": "2026-01-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.493,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnRXNmNNdEI0NGVfRjRnOE9QbUFlWldoY2tKUlhOcTduc09XMWJKVG85TWZvMlQzdUV3dWNaLU93M0REdEJqTWtaWGhyQU9tR2hoQ0cxV0dzNXE4UHBUS1VqWHdFcllTdF92WlpDVmNhRUx6MDJYSnFSVWM3VGpwdEItc2NROVA5eWkzSndoUU9sWWdU?oc=5",
+      "title": "BofA shares its top 3 stock picks in the red-hot metals sector",
+      "snippet": "Business Insider, 2026-01-13T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-01-13T08:00:00+00:00",
+      "published_date": "2026-01-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000020/bac-20260114.htm",
+      "title": "SEC 8-K filed 2026-01-14",
+      "snippet": "items 2.02,7.01,9.01",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BAC/history",
+      "title": "BAC daily price history (Yahoo Finance)",
+      "snippet": "close 52.59 on 2026-01-15",
+      "published_date": "2026-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000020/bac-20260114.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-14",
+      "published_date": "2026-01-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 37348570,
+      "volume_vs_avg_20d": 1.37,
+      "return_20d_pct": -4.05,
+      "return_5d_pct": -6.39,
+      "dividend_last": {
+        "ex_date": "2025-12-05",
+        "amount": 0.28
+      },
+      "dividends_ttm": 1.08,
+      "dividend_yield_ttm_pct": 2.05
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000070858.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 12,
+      "earnings_8k": {
+        "filing_date": "2026-01-14",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000020/bac-20260114.htm"
+      },
+      "form4_note": "recent filings list is truncated; counts are lower bounds"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json",
+      "point_in_time": "facts filed on or before 2026-01-15",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 35366000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 140282000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 8040000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 28254000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1.08,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.72,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 7302495550,
+        "as_of": "2025-10-30",
+        "filed": "2025-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 246507000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 311484000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 384038240974,
+      "pe_ttm": 14.14
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

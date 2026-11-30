@@ -1,0 +1,189 @@
+{
+  "ticker": "APH",
+  "date": "2026-03-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-09",
+  "news_cutoff": "2026-03-09T20:00:00Z",
+  "generated_at": "2026-11-30T05:18:04Z",
+  "collected_at": "2026-11-30T05:18:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amphenol\" stock after:2026-03-05 before:2026-03-10",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOFViQjE1ZHMya21hbzZqVnBEaW1aUzB3U2xOT0UzYW9VZ2h6N293MW94OUluZFl6eHBrWU1aUGZXdXg5bE1MZFhNcEQ0NEUzZlQxalNOVS1hcmI3eFlnR3I3eVRzejlqU2c1RHdzd3hiUFNtODdaM2ZVbVVld3FfNk5vcXczOXZqTHhjQlNKeDBKRGlhdGtPNDNvc2lrYnN2WHBmbzktdmxzT3dBc1NSM1R1Znh3emlYZUlVTnY0ZzQ?oc=5",
+      "title": "Between Amphenol and Corning, Which Stock Looks Set to Break Out?",
+      "snippet": "Trefis, 2026-03-06T08:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/APH/history",
+      "title": "APH daily price history (Yahoo Finance)",
+      "snippet": "close 68.03 on 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000820313.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3678 Electronic Connectors",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102142/aph-20250930x10q.htm",
+      "title": "SEC 10-Q filed 2025-10-24",
+      "published_date": "2025-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231x10k.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926007259/aph-20260128x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-28",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18894480,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": -0.12,
+      "return_5d_pct": 0.67,
+      "dividend_last": {
+        "ex_date": "2025-12-16",
+        "amount": 0.125
+      },
+      "dividends_ttm": 0.3725,
+      "dividend_yield_ttm_pct": 0.55
+    },
+    "company": {
+      "sic": "3678",
+      "industry": "Electronic Connectors",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000820313.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 9,
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926007259/aph-20260128x8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-24",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465925102142/aph-20250930x10q.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json",
+      "point_in_time": "facts filed on or before 2026-03-09",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 6439000000,
+        "latest_quarter_filed": "2026-02-11",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 23094700000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 1205200000,
+        "latest_quarter_filed": "2026-02-11",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 4305300000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.98,
+        "latest_quarter_filed": "2026-02-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3.51,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1229214930,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11130600000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14564800000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-11",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 83623491688,
+      "pe_ttm": 19.38
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Components",
+      "tier": "sp500"
+    }
+  }
+}

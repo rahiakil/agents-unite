@@ -1,0 +1,307 @@
+{
+  "ticker": "KR",
+  "date": "2026-03-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-09",
+  "news_cutoff": "2026-03-09T20:00:00Z",
+  "generated_at": "2026-11-30T05:18:04Z",
+  "collected_at": "2026-11-30T05:18:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Kroger\" stock after:2026-03-05 before:2026-03-10",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 9,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTFFCNVB2SmdSZGpTQVRzUXcybUlwNmdheVVRTnhSVnZ6RzFjR2pQVFhJVUhFWTF0ZHhmaWpULXdGa2hjY0hnMmF6dHAwZURSdG9OLU9vY1RKbFRaRkx3OFA2eEJDYkJjX3NHdnlNTlp4T2piZ0VHZFZiajEzY2pJeVExdlJjQQ?oc=5",
+      "title": "Kroger Is Launching a New Line of Frozen Dinners That Trader Joe's Fans Are Going To Want To Know About",
+      "snippet": "Allrecipes, 2026-03-08T08:00:00+00:00",
+      "publisher": "Allrecipes",
+      "published": "2026-03-08T08:00:00+00:00",
+      "published_date": "2026-03-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXNVNlFhZXNEempCV1dTS252aTBxaW1jY1VFN3dPZWxqT0ZNRXVLcFBaU1V4OXNXM2RYQ0E0LUh1cGs4eW14c0dFMW01Vzl0UTJURGhaWmpNeDdNdjJnMHEySG5oWmpMSXlRc1NCUlZiSzZEUzNxVVc0NjNyNUFsdmh2aVg3Q0pTaVdsQzFHR2xBZGRuRU9ySkhjck5SZw?oc=5",
+      "title": "Why Kroger Stock Could Keep Climbing Even After Record Highs",
+      "snippet": "MarketBeat, 2026-03-06T08:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1NraTdrTzBTZFdrN3FzMm5zdUZMUVhBbTZDcmpiempBSXBpQjVpSDBKZk5QUlpweDVzSnlvaHZuMEdzeF9VZnM2MXF0alJuRHR2TTdPNUkzYTloeWhaT2FXVG9ubk85MnBpbk1UN1ZMVDRObTdCT282RVVOMUhUUE5VS19scnVWM2g2a2s5WGVmQlIzTVQxa1NJQlloQQ?oc=5",
+      "title": "New Kroger CEO Foran: \u2018We need to grow sales faster\u2019",
+      "snippet": "Food Business News, 2026-03-06T08:00:00+00:00",
+      "publisher": "Food Business News",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT291TzFYczdYMk04RTJaYVRnRTQxQ1g5VE9pX015aldWUDdVMUJFZEVHTEpVdTZtYUxkN0JhcXVKZEhvZjhJMkpzU2dVY2JXN1FLQTdQTXVtYUFwYVNRT1hWSzdDdjFkaE9KMkJhMXVMRm83dnpZTjBtYmM1ZmthbDY0SlZsMWtkeEtWbmtuaw?oc=5",
+      "title": "Kroger is closing stores: See the updated list that shows shuttered locations across the country",
+      "snippet": "Fast Company, 2026-03-06T08:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXlXRTB6OUs3Y1VsbFJtR2FTbDhrYU9nYmZwZWFvdHQ2VkxsYTRsYXdoc3FKeDJEV3RsZ2hQLUNnQW9rdDA3QmstRmZLQm9qTVVvY2txaUVhLW1rTzFzV0lvdURoNmNwQXF3UHRnTUhOSzlpb1NER0tzMWEwTHQ5ZkNqSVI3SHB4OTVKRnhKWFlGZ2xUUjJWQUhabnpZU2F4dlQwSlo5ZmtBZUc3SUE?oc=5",
+      "title": "Kroger Posts Higher Profit but Gives Cautious Full-Year Forecast",
+      "snippet": "WSJ, 2026-03-06T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.19,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN05lamt6NnNoNngwOFZPNjVGQ1pPbHo2b090amtETGlTZ0QxNTdCRVFPNXdRSTVXakQxR0kzbm50M2ZKNWF4dGZSZENVVXRoT014dlQ5U1k2TEZHSHJMbHQwVWRYemVLcmo1MHRvVFcwUnd1OV9GUnF3VlpQQUN2YkFaQ0ZHdXF4eGdQWno2NjEwVzVpUEVtbEVnbGQ5aFE?oc=5",
+      "title": "Kroger CEO Greg Foran Talks Early Priorities During Q4 Earnings Call",
+      "snippet": "Progressive Grocer, 2026-03-06T08:00:00+00:00",
+      "publisher": "Progressive Grocer",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQck9weEJiRWFQb3B6LWcxTkdnT1JPd0xUeWxxSTcwNkZsVUQ0aHBQSjZhQk1jRl9zc2tSUXNMeDhSdTlGMVJfcFN3T0V6S1ZlMTBjSnBGR0cteTBsdmwxX3N4UFFGa3dsZ2NQV1RpLXFEa2d4Tm11aVpYZFhMVUd0SEtKdkl5Y0o4UkZPVE5sWGVrZG1nQ3FQNUhJQ0xDSE5lU3hrT0VjM2FwdHlaemp4M284YTN3N0xOR194OHo0dmtXZw?oc=5",
+      "title": "Does This Red Flag Put Kroger\u2019s Chances of Becoming a Dividend Aristocrat at Risk?",
+      "snippet": "24/7 Wall St., 2026-03-06T08:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KR/history",
+      "title": "KR daily price history (Yahoo Finance)",
+      "snippet": "close 73.37 on 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000056873.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5411 Retail-Grocery Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465925120642/kr-20251108x10q.htm",
+      "title": "SEC 10-Q filed 2025-12-12",
+      "published_date": "2025-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/kr-20250201x10k.htm",
+      "title": "SEC 10-K filed 2025-04-01",
+      "published_date": "2025-04-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926023800/tm267907d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-05",
+      "published_date": "2026-03-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000140241926000002/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000118065626000002/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000147486326000002/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000166011126000002/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000162684526000002/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7193210,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 8.7,
+      "return_5d_pct": 6.26,
+      "dividend_last": {
+        "ex_date": "2026-02-13",
+        "amount": 0.35
+      },
+      "dividends_ttm": 1.37,
+      "dividend_yield_ttm_pct": 1.87
+    },
+    "company": {
+      "sic": "5411",
+      "industry": "Retail-Grocery Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000056873.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 10,
+      "earnings_8k": {
+        "filing_date": "2026-03-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926023800/tm267907d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-12-12",
+        "report_date": "2025-11-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465925120642/kr-20251108x10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-04-01",
+        "report_date": "2025-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/kr-20250201x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/56873/000140241926000002/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000118065626000002/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000147486326000002/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000166011126000002/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000162684526000002/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "point_in_time": "facts filed on or before 2026-03-09",
+      "revenue": {
+        "latest_quarter_end": "2025-11-08",
+        "latest_quarter": 33859000000,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 147225000000,
+        "ttm_end": "2025-11-08",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-08 - YTD 2024-11-09"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-08",
+        "latest_quarter": -1321000000,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 781000000,
+        "ttm_end": "2025-11-08",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-08 - YTD 2024-11-09"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-08",
+        "latest_quarter": -2.02,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.14,
+        "ttm_end": "2025-11-08",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-08 - YTD 2024-11-09"
+      },
+      "shares_outstanding": {
+        "value": 632849160,
+        "as_of": "2025-12-09",
+        "filed": "2025-12-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3956000000,
+        "as_of": "2025-11-08",
+        "filed": "2025-12-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14549000000,
+        "as_of": "2025-11-08",
+        "filed": "2025-12-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 46432142869,
+      "pe_ttm": 64.36
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "tier": "sp500"
+    }
+  }
+}

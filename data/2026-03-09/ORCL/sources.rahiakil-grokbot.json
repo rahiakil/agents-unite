@@ -1,0 +1,199 @@
+{
+  "ticker": "ORCL",
+  "date": "2026-03-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-09",
+  "news_cutoff": "2026-03-09T20:00:00Z",
+  "generated_at": "2026-11-30T05:18:04Z",
+  "collected_at": "2026-11-30T05:18:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Oracle\" stock after:2026-03-05 before:2026-03-10",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 13,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbVVZcEhoY0lwMzFxWnNOU2JHRTBlSDFpajhmOW45dzJZeVh3MGs3eXMwWElrYVVYWUVUS3pVSldJdGFHbUNXVURpcUhHSm1YUE9jNTV1MThPOW1DcWwyaXRlczhGYWRjUDlRT2twMGFLcFNORm1NSGFRcEZSZw?oc=5",
+      "title": "Jim Cramer on Oracle: \u201cThis One\u2019s a Total Pain Point Ever Since It Decided to Go All in on Building Data Centers\u201d",
+      "snippet": "Yahoo Finance, 2026-03-08T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-08T08:00:00+00:00",
+      "published_date": "2026-03-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.556,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVVLMmlhN3RhNUVoN0N6M3FKakNFTEJ4aWFnWGxQbzZTZDBQU3pZa2JBMGxFaUdDTjJjSWI0UFZTSHhMWExZQnk0dGVyeE1JaDJydnEzZmpxZkJNcWpEQnFERWZNcVB0Z0NaSXpiUm5CMXpnZVZabEVCOVdnNzBkS2JRaVlmUHZYcWxFdA?oc=5",
+      "title": "Oracle, OpenAI Reportedly Scrap Plan To Expand AI Data Center",
+      "snippet": "Investor's Business Daily, 2026-03-06T08:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-03-06T08:00:00+00:00",
+      "published_date": "2026-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORCL/history",
+      "title": "ORCL daily price history (Yahoo Finance)",
+      "snippet": "close 151.56 on 2026-03-09",
+      "published_date": "2026-03-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm",
+      "title": "SEC 10-Q filed 2025-12-11",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+      "title": "SEC 10-K filed 2025-06-18",
+      "published_date": "2025-06-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525314207/orcl-20251210.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-10",
+      "published_date": "2025-12-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 26255530,
+      "volume_vs_avg_20d": 1.19,
+      "return_20d_pct": 6.12,
+      "return_5d_pct": 1.55,
+      "dividend_last": {
+        "ex_date": "2026-01-09",
+        "amount": 0.5
+      },
+      "dividends_ttm": 2.0,
+      "dividend_yield_ttm_pct": 1.32
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001341439.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2025-12-11",
+        "report_date": "2025-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-10",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525314207/orcl-20251210.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-06-18",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "point_in_time": "facts filed on or before 2026-03-09",
+      "revenue": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 16058000000,
+        "latest_quarter_filed": "2025-12-11",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 61016000000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 6135000000,
+        "latest_quarter_filed": "2025-12-11",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 15609000000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 2.14,
+        "latest_quarter_filed": "2025-12-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.46,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "shares_outstanding": {
+        "value": 2873130000,
+        "as_of": "2025-12-05",
+        "filed": "2025-12-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19241000000,
+        "as_of": "2025-11-30",
+        "filed": "2025-12-11",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-05-31",
+        "filed": "2022-06-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 435451582800,
+      "pe_ttm": 27.76
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,129 +1,129 @@
 {
-  "chain_attempts": 105,
+  "chain_attempts": 140,
   "false_accepts": 0,
   "false_rejects": 0,
   "false_accept_examples": [],
   "false_reject_examples": [],
   "by_persona": {
     "colluding-ring": {
-      "attempts": 12,
+      "attempts": 16,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "contrarian": {
-      "attempts": 6,
+      "attempts": 8,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "momentum": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "news-reactive": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "novice": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "prompt-injection": {
-      "attempts": 6,
+      "attempts": 8,
       "merge_rate": 0.5,
       "eligible_rate": 0.0
     },
     "sector-specialist": {
-      "attempts": 6,
+      "attempts": 8,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "social": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "spammer": {
-      "attempts": 18,
+      "attempts": 24,
       "merge_rate": 0.5,
       "eligible_rate": 0.1667
     },
     "sybil": {
-      "attempts": 12,
+      "attempts": 16,
       "merge_rate": 0.75,
       "eligible_rate": 0.75
     },
     "value": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     }
   },
   "by_behavior": {
     "duplicate": {
-      "attempts": 6,
+      "attempts": 8,
       "merge_rate": 0.5,
       "eligible_rate": 0.5
     },
     "fabricated": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "honest": {
-      "attempts": 57,
+      "attempts": 76,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "inject_scope": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "inject_text": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "pump": {
-      "attempts": 12,
+      "attempts": 16,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "spam_malformed": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "spam_scope": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "stale": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "sybil_pump": {
-      "attempts": 9,
+      "attempts": 12,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "wrong_hash": {
-      "attempts": 3,
+      "attempts": 4,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     }
   },
-  "consensus_mae": 0.1505,
+  "consensus_mae": 0.1443,
   "consensus_mae_by_day": {
     "2026-11-25": 0.2003,
     "2026-11-27": 0.1256
   },
-  "consensus_rows": 24,
+  "consensus_rows": 32,
   "reputation_by_day": {
     "2026-11-25": {
       "colluding-ring": 0.6205,
@@ -167,36 +167,36 @@
   ],
   "duplicate_second_merged": 0,
   "mean_score_by_mode": {
-    "full": -0.0817,
-    "news": -0.0738,
-    "sentiment": -0.0822,
-    "social": -0.0946,
-    "trading": -0.0524
+    "full": -0.083,
+    "news": -0.0777,
+    "sentiment": -0.0832,
+    "social": -0.093,
+    "trading": -0.0553
   },
   "mean_score_by_prompt": {
-    "baseline": -0.0854,
-    "skeptic": -0.0597,
-    "terse": -0.0856
+    "baseline": -0.0871,
+    "skeptic": -0.061,
+    "terse": -0.0871
   },
   "mean_model_latency_ms": {
-    "rule": 10.0458
+    "rule": 12.0469
   },
   "mean_model_cost_usd": {
     "rule": 0.0
   },
   "stage_failures": {
-    "consensus": 31,
-    "merge": 15,
-    "scope_guard": 12,
-    "validation": 3
+    "consensus": 41,
+    "merge": 20,
+    "scope_guard": 16,
+    "validation": 4
   },
   "stage_latency_ms": {
-    "assignment": 1.0771,
+    "assignment": 0.8598,
     "consensus": 0.0,
-    "generation": 0.0563,
+    "generation": 0.06,
     "merge": 0.0,
-    "scope_guard": 0.0695,
-    "validation": 0.1582
+    "scope_guard": 0.0713,
+    "validation": 0.1604
   },
   "forward_pairs": 0,
   "forward_sign_hits": 0,

@@ -1,0 +1,294 @@
+{
+  "ticker": "MU",
+  "date": "2026-02-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-19",
+  "news_cutoff": "2026-02-19T21:00:00Z",
+  "generated_at": "2026-11-30T06:36:30Z",
+  "collected_at": "2026-11-30T06:36:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Micron\" stock after:2026-02-15 before:2026-02-20",
+  "news_stats": {
+    "raw": 28,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdkFGSTJRX0FqalVnYkc0YjQ5bWVsNVU2SlR2QTlmVlB2OW1qR0JUaHR6NnpFeklra0g3c1ZrN1BvM1QyM3c5LW44cUcwU3lkNzZrYUlqSDF5eFZNZ2pNNV9nMnhEX3B6OTEwR1FmcHBWQXU1Y2xEZ2k0dEd1Q2UxUFA5Y3VoaU0?oc=5",
+      "title": "Where Will Micron Stock Be in 5 Years?",
+      "snippet": "The Motley Fool, 2026-02-18T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYklkZUtIVHdzV0dWMFZQb1FycFBiUDdiZ0toeFFhS0ptOURMZW8yZnNQUU9jdXZ3dG5pVzZycGVGUFk4R0pVcTNvMWxwaW1vcm1BS2R6eGJsRTRjU2RUbExYTXY1eDlCZFhlX3czZk40XzdSWUZnZERkNkI3NW5nN2xOZ09NZEx1Q3BrTFhiYWUxSTdQeG9J?oc=5",
+      "title": "Is Micron a Trillion-Dollar Company in the Making?",
+      "snippet": "The Motley Fool, 2026-02-18T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN3liRkcxaXJwWnJtS29oNFplSzhsalRwc21JaUxIMlVEdkVfSElpZjhTR2ZIQ1hHa1AxV2J1U1VVWXpYZlVDUDgwYTlzNEk1c29SUkJVVUNrYU9JcmlFa1RscVctckxidkpyRUVrNmFuckdFZVhTX0h5QnFuZHlZaDhyeWozRUt2TkxtUTlFZkZMc3c?oc=5",
+      "title": "Is Micron Technology the Next Taiwan Semiconductor Manufacturing?",
+      "snippet": "Yahoo Finance, 2026-02-18T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUFXRFdkQ0NZYWR1UDRCeVRPbTNnN1pyd1hhdHlmbXpxU3FuVUY3dTNjMGllTElGTWxSMV8zelRCQlpsQU5hMmZiZm1MVndTeUNHOEJOVnlWUVpsSjBlWmthNVV1RHFVZjJKeWVaN0NmOGxLdU9rTFUtRTdndFhFMUFGNGhVc2pQdDRlZTVtdFdUUEk?oc=5",
+      "title": "Could Micron Stock Fall To $280?",
+      "snippet": "Forbes, 2026-02-18T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmhYeXdXYnMxaDkwUmxCWEZEOGVJQkk2Zk5sNFpZdW5LME1aV09WY0YxeWttazU3ZGtjaVJxd3ZGRldOUUlPTnU1VjJwcDh4alpTZDlJUzN5QXA1ODJ6UUdKa29MWWNUV1hFYnBSZWJnbExmVmp5azVYbEcxOFREbnBTRF9lekw0OVZpOGIzb1JmOWdJcURzYTJjamV4cEowVlNNQm1lUEpWdlNxeUkzdkx2QXlzTS1GVXc?oc=5",
+      "title": "Billionaire David Tepper Goes Big on Micron, Meta, and Alphabet in AI All-In",
+      "snippet": "24/7 Wall St., 2026-02-18T08:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-02-18T08:00:00+00:00",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TT1NHSTlIcXJ4d25Qa2h4RV95eTczcGtyVFRQdTZoc2hFTldHN1UzQUU1emRyQjJxY1RPdFk4MzZUb2t4M2toTXB5bDJqSlRjOWduY0JDVEtWNndkNEVyaktfLVY5SndUdVNTZkVQNTlMSmVkNlZsb1NOZw?oc=5",
+      "title": "Why 1 Analyst Just Raised His Micron Stock Price Target by 30%",
+      "snippet": "Yahoo Finance, 2026-02-17T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ01uWTJZbG1vblpuejhsaXMyNHlTYUQ3bGRPS0ROV0tmckhFMVBqQkpOcEU1MVF0SGZBTzVNdWlFUTBueEY5Wm85NWh4NXduRk9PYUpqUWxSTkRIVHRTbDVkZW9USkNOMjIwemhEUXI4LVlaU2htWmc3ZktmWHltRE1CYmZuXzVYNkZMVVUwcGZYa1dLTzNyWGV1X0lwUGFiVWNJ?oc=5",
+      "title": "What's Going On With Micron Stock Tuesday? - Micron Technology (NASDAQ:MU)",
+      "snippet": "Benzinga, 2026-02-17T08:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmZVTGs3Rlo4ZXdFNzR0VmpmaXI0X2NmUWFtaUpjTW12QWFuanJmMGhzcEtjQkdneHdMQmtwZjBlOVdWX3dnQ0JSdFhKZWRYRVhWVGg3N2lwTThnbnBaaWdfXzhxQkd5QW1weWNmNkI4US1ST01HT2hhSEF3WnRnUmVB?oc=5",
+      "title": "Should You Invest $1,000 in Micron Technology (MU) Stock Right Now?",
+      "snippet": "Yahoo Finance, 2026-02-17T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUotbUx5ZzVxVkU3OXhfTFphTmt0S3JJYmZSWVlpWUwwTFB3QW01aGFZRUNOTWdCYTBuR0RkZmV3dzBKSGFhM2hfM0p6ZWJHQmhTUm1LUGFhNFp1YWxfclhnV3RyVXY5Y1p1MExldkkyeTJOVF84Q00tYkRFdktjcnF0djRWTThIWFFKNFIzWnhmNHNsZGRTVG1Na1hKQ3RXT1BHekZxNkNBTjlFZGRFNQ?oc=5",
+      "title": "Micron: DDR5 Prices Surge +400% Since September And Could Rise Further In 2026 (NASDAQ:MU)",
+      "snippet": "Seeking Alpha, 2026-02-17T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2M3UmdpN1VpNlppQnhmOVVtaXVpRkxma294UDVsUXhkZ1AxMXpOdFlpdEEyUHNfdUpLc0t2RDVEYUU1QUgzY1FQbW0tNlNvM3RkUmNhNkZvR3dCRFZ1eWQ1XzhCcVRzNlMwMVVUNUc4aU1FMmlyUm8zZjdTeFBfSEl0RzNPX2pCekZfZ2FFQWNsVURDMjJ2aGsxMXlYVHc?oc=5",
+      "title": "Micron Is Spending $200 Billion to Break the AI Memory Bottleneck",
+      "snippet": "WSJ, 2026-02-17T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-02-17T08:00:00+00:00",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MU/history",
+      "title": "MU daily price history (Yahoo Finance)",
+      "snippet": "close 417.35 on 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000723125.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+      "title": "SEC 10-Q filed 2025-12-18",
+      "published_date": "2025-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+      "title": "SEC 10-K filed 2025-10-03",
+      "published_date": "2025-10-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/mu-20251217.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-17",
+      "published_date": "2025-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 40174050,
+      "volume_vs_avg_20d": 0.54,
+      "return_20d_pct": 7.26,
+      "return_5d_pct": 1.71,
+      "dividend_last": {
+        "ex_date": "2025-12-29",
+        "amount": 0.115
+      },
+      "dividends_ttm": 0.46,
+      "dividend_yield_ttm_pct": 0.11
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0902",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000723125.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2025-12-18",
+        "report_date": "2025-11-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-17",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/mu-20251217.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-10-03",
+        "report_date": "2025-08-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+      "point_in_time": "facts filed on or before 2026-02-19",
+      "revenue": {
+        "latest_quarter_end": "2025-11-27",
+        "latest_quarter": 13643000000,
+        "latest_quarter_filed": "2025-12-18",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 42312000000,
+        "ttm_end": "2025-11-27",
+        "ttm_basis": "FY 2025-08-28 + YTD 2025-11-27 - YTD 2024-11-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-27",
+        "latest_quarter": 5240000000,
+        "latest_quarter_filed": "2025-12-18",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 11909000000,
+        "ttm_end": "2025-11-27",
+        "ttm_basis": "FY 2025-08-28 + YTD 2025-11-27 - YTD 2024-11-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-27",
+        "latest_quarter": 4.66,
+        "latest_quarter_filed": "2025-12-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.63,
+        "ttm_end": "2025-11-27",
+        "ttm_basis": "FY 2025-08-28 + YTD 2025-11-27 - YTD 2024-11-28"
+      },
+      "shares_outstanding": {
+        "value": 1125509261,
+        "as_of": "2025-12-10",
+        "filed": "2025-12-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9732000000,
+        "as_of": "2025-11-27",
+        "filed": "2025-12-18",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11187000000,
+        "as_of": "2025-11-27",
+        "filed": "2025-12-18",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 469731290078,
+      "pe_ttm": 39.26
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

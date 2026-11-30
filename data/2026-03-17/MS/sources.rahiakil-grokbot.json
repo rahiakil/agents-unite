@@ -1,0 +1,236 @@
+{
+  "ticker": "MS",
+  "date": "2026-03-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-17",
+  "news_cutoff": "2026-03-17T20:00:00Z",
+  "generated_at": "2026-11-30T04:37:43Z",
+  "collected_at": "2026-11-30T04:37:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Morgan Stanley\" stock after:2026-03-13 before:2026-03-18",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 157.83 on 2026-03-17",
+      "published_date": "2026-03-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-15",
+      "published_date": "2026-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017723/wk-form4_1773433208.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017722/wk-form4_1773433178.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017720/wk-form4_1773433138.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017718/wk-form4_1773433111.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017716/wk-form4_1773433073.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017713/wk-form4_1773433039.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026017710/wk-form4_1773433004.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7157660,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -7.99,
+      "return_5d_pct": -1.82,
+      "dividend_last": {
+        "ex_date": "2026-01-30",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.925,
+      "dividend_yield_ttm_pct": 2.49
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 31,
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-15",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017723/wk-form4_1773433208.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017722/wk-form4_1773433178.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017720/wk-form4_1773433138.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017718/wk-form4_1773433111.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017716/wk-form4_1773433073.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017713/wk-form4_1773433039.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026017710/wk-form4_1773433004.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2026-03-17",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 14954000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 59063000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4250000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 16249000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2.71,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10.32,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1587860206,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 111695000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 341681000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 250611976313,
+      "pe_ttm": 15.29
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "ticker": "NKE",
+  "date": "2025-08-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-29",
+  "news_cutoff": "2025-08-29T20:00:00Z",
+  "generated_at": "2026-11-30T21:56:12Z",
+  "collected_at": "2026-11-30T21:56:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nike\" stock after:2025-08-25 before:2025-08-30",
+  "news_stats": {
+    "raw": 26,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01dmhwbHVLTzZDX2tEV2VLOHAweDhvcE4yQVFuaTdhSVhSZGRVcElpZU1IZy1teXh1SVRmU1FOUnlYd2pmOUFMal9lZVo2QkxCenUtNWNEc3A1ZFhyU2J3OXIxRWFqdDc5dUZzdUJWSDZzUnM4Snpnd0hB?oc=5",
+      "title": "Nike-Apple and 2 Other Brand Collabs That Sent Stocks Soaring - Are They Still Good Investments?",
+      "snippet": "Yahoo Finance, 2025-08-28T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcFRmQVNlVmpOZHd0QS0yWldJVWI4S1JtUTlCdUozMElzSDBkTUJGbk95bGlENXBHNEw2MFJOR2dDUXljRWhKemZ6ZDJ3U3N5Qm41dlJzT3ZwdU1tVDVUVXdTYnpNdzhJX081Njl6dlNiMlBWeEo3SnRrOEpxZVhEdXFLRllBLWhheW5Xb0lOWdIBlAFBVV95cUxQcG5TYWphZWxTWlQ5UWwyVmZmU0VZQmRqekJkWGVramx6TFFwZ2xUVEttTXhRRnREcWdQaVVuUzlmTnk2UDJ0MHBtVW01MkNEUTRoZlpUY19qMzQxVk9qblM2SmxBUGN1TXNuVFZIOU9JX0UyNjMxRktEeVpRT05rVUVPRXdxNkxjWkZUWXJrS1N5V2N5?oc=5",
+      "title": "Nike to lay off about 1% of corporate staff in its latest effort to refocus the business",
+      "snippet": "CNBC, 2025-08-28T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTFVLUtDZVFZY2V1enI1NVEzSjIwX2l5eHRLUVJGLWdwenZSSGw0cWNHWExESkFMVjY4ZlotbjZiajFoNEs1bFJDdlNqVTYwWjVZeHlkNE1TUlBQSEhPdHJqVG5HdnQ0Wk8zakNPeVlMTHVlejBvTTJwYTZkdGlFdjdyVTN4RFVSQlFqcE5ZVEhXQnJQeFJSLTg4WDZuNWh4LTlFVU03VF9lWUtxYkE1WC1XMFc?oc=5",
+      "title": "Nike to Lay Off Less Than 1% of Corporate Staff in Restructuring",
+      "snippet": "Bloomberg.com, 2025-08-28T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTFCVmk1TFYzZ19qU1VCTUoydGRDcmU0Q2hVLUxoQTBVbjVWNGJ0M3VydVBfUFZFMVliM2NoNW0xLWVvNW5pRTI5MEdYZ2NnUlRBVlB5MkZuQ0tWc3d3eFdseTZFQ3RVMUNvVTljN3NLbncycHZrd25FVUw0N25jV005MlVZcEVjMjFJNzhhczJyQXh6UThod3FxZzItT25WYzdYTG5wdVloTjNCYnVlaF80cGs4Zk9GZFVB0gHPAUFVX3lxTE5odm9NRFpyQkRZQVV0bDJvTTU5UkdhNjJyN2xEWnYzV21YV3NzOXFLZm9obE5HZmtWMW0wYm00aFBuVDBoWG1ZUVJwQ2lkTzRXYzJaTzVYdTl0cVgxV2RnRENzSmRqb3M4eVJ4WkRKejdVcUYwUTVhVjFfNFNWbVFOV0QtV0JNYWFDWWJBbXd2R3VEQ2JSV0p2eEdHczJHbUUtSDhLRUtsRnJDTnR4VDIwOXREVm9ySFFzTGtBLUpOWEtVWkNiQkh5TTNSemFsQQ?oc=5",
+      "title": "Nike puts finishing touches on a corporate overhaul, more layoffs ahead",
+      "snippet": "OregonLive.com, 2025-08-28T07:00:00+00:00",
+      "publisher": "OregonLive.com",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.42,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTMtLVo3QkZEQnpYWDNocHJfNjRXSGFEd0otd0FxdTAwZ0FHdzhkR3BSZFgwaXFTUXFMbFVjelVPV2ZXb1d3LUs3dzZ2OVAzajE1VHAtSmdSMjRJMmMyLWM2UGZyS3VaQ2w4cFhYM09iXzNpQUlqOXhEaGZwLWgyQ29qb0V6THI5dk5vUjhkWHRZcVlSNmFVU1oyVndqLXR4OGxLOFJpRThYdw?oc=5",
+      "title": "Nike Announces New Round of Layoffs Affecting Corporate Team",
+      "snippet": "WWD, 2025-08-28T07:00:00+00:00",
+      "publisher": "WWD",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeE4zSFhRaHlaSjRBWldVajJ1WmZVTG8yb29WSWtkdTVZM2ZGYmFIWlJaVGNWMEhrZEhwaHg4ZGZiSTRNRlR3MVh0ZnNIOVVHTlgyRkw5TTh2SUdYOUlxai1TRXkzY3oxWHhIZmE0dUlVNmVCQXUzRHM5WmplS20tejdZQnlOanJhdmNNbkpHRVBzQQ?oc=5",
+      "title": "NIKE Basketball Introduces Caitlin Clark As Its Newest Signature Athlete",
+      "snippet": "Yahoo Sports, 2025-08-28T07:00:00+00:00",
+      "publisher": "Yahoo Sports",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDZLVFVOR0F2bFUtUXpzMXNaMERfVDR4cGZPWTBObldGVUZZMm0tcmlpMkhFbVZVcWhXb25NblpuYkZtZEJYeDNCRFE0R0tOOHRjeEZzd3VSXzNPRUVtanJYbkdESVB6WWdZVVBzOVlVeDVZdjNGM2Q2TDFEMWNSLUVKRDB0UFJqckVsQURuTHVSSk96QUFLVk5ObTlxQmRrQU1iaHVlMEFGR1Zmd0FrWlQtSmpwdm1aSDE5VGhaT0HSAdQBQVVfeXFMTmtMVDJ1ay1XU055MW40QlNlb012VUJFcTFadlR5bnBpR0ZfNTNndm9US3F5UEU4WjlJS2xFMnh3TUJfX1ItSGNvTHhzV1RVTmt0ZWw4djFZdnQ0c2VRQWs3dk5aVFduX0h5anJSNy1JNUNMY0JxUGFnZ3RhczNvSURVREVydlBvazZzcktBZ1Fwc1M5VzlNNTdveGItQW9IckEwNkdlb0dvQmo1RFlMSnAxVkFia3dYM0VNRnhRc3R6QWZFTlJJaXk2dUVEZ0haOWZEdU4?oc=5",
+      "title": "Nike has the Air Max 270 sneaker on a rare sale with a whopping up to $63 off",
+      "snippet": "NJ.com, 2025-08-27T07:00:00+00:00",
+      "publisher": "NJ.com",
+      "published": "2025-08-27T07:00:00+00:00",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOGw3RVJ2am9QZGJKNGRCNHFUNUEwbkoyRVozMU1mYmxwWXpnNWlVTHE5bEZFYWdPQnEyMlFmRnhfVk9YRHZtQ3ZMY0pMUTAtX0ozUE41YWFEZTJvcWhhekJKNUlDVFJYSS1qNDJYcmVpcF94MnZuMU12aW5HQTRzZ0FTbmg4dU8ybDhzWUZHbXpSdV8ybFRFRW1iNGRpNG80QUN3a0FpaWNYcThxd19TMkFzWWJVMnQxVC02NXZGU0QwOGd4YXBn?oc=5",
+      "title": "Chinese producer for Nike, Uniqlo warns on tariffs despite higher profit",
+      "snippet": "Nikkei Asia, 2025-08-27T07:00:00+00:00",
+      "publisher": "Nikkei Asia",
+      "published": "2025-08-27T07:00:00+00:00",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2tHM2JNQVRieHlnQUNZbE53cURrcDNkYUFUZjBPTWlqdEF1ODktU2g4MFh6MVBEdHNFZzhqMlBlaHljNHVPWnJ5Q3lTTXo4M1NSTUN3RHNxeWFjamZOMEJ2T1Z4Q2QxSFNocHBud1RUekZYdjg3emlzU05SOTRfb1B3UTN0Z2NVY2FWTml5cGVpaWRrXzg2Rlp5dk5MZWlSRTdXT0EtZXhJREU?oc=5",
+      "title": "Alabama quietly extended Nike deal, details remain a mystery",
+      "snippet": "AL.com, 2025-08-27T07:00:00+00:00",
+      "publisher": "AL.com",
+      "published": "2025-08-27T07:00:00+00:00",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9heFd4YXVuYjZPelp3Q2twOXVWUTZYdDExa2p0RGVCMDFrSkh0OEQyZkstb1B2S2UxWVo1V0d4WWktU3ZKYzBiN1VLZXl3UHNERXQtcDFJb1h5V2lub1dMa1FJWF9ielRBVEZyRGtzNWtwY3pjS0dBQ2VseHRwSDA?oc=5",
+      "title": "8 of Our Favourite Nike Dunks, From a Basketball Classic to a Ice Cream Collab",
+      "snippet": "Esquire, 2025-08-27T07:00:00+00:00",
+      "publisher": "Esquire",
+      "published": "2025-08-27T07:00:00+00:00",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NKE/history",
+      "title": "NKE daily price history (Yahoo Finance)",
+      "snippet": "close 77.37 on 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320187.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3021 Rubber & Plastics Footwear",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000016/nke-20250228.htm",
+      "title": "SEC 10-Q filed 2025-04-03",
+      "published_date": "2025-04-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "title": "SEC 10-K filed 2025-07-17",
+      "published_date": "2025-07-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000034/nke-20250626.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-06-26",
+      "published_date": "2025-06-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8739565,
+      "volume_vs_avg_20d": 1.63,
+      "return_20d_pct": 3.69,
+      "return_5d_pct": -1.29,
+      "dividend_last": {
+        "ex_date": "2025-06-02",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.57,
+      "dividend_yield_ttm_pct": 2.03
+    },
+    "company": {
+      "sic": "3021",
+      "industry": "Rubber & Plastics Footwear",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "OR",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320187.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 10,
+      "10-K": {
+        "filing_date": "2025-07-17",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-06-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000034/nke-20250626.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-04-03",
+        "report_date": "2025-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000016/nke-20250228.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+      "point_in_time": "facts filed on or before 2025-08-29",
+      "revenue": {
+        "latest_quarter_end": "2025-05-31",
+        "latest_quarter": 11097000000,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-05-31 minus 9M to 2025-02-28",
+        "ttm": 46309000000,
+        "ttm_end": "2025-05-31",
+        "ttm_basis": "FY ended 2025-05-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-05-31",
+        "latest_quarter": 211000000,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-05-31 minus 9M to 2025-02-28",
+        "ttm": 3219000000,
+        "ttm_end": "2025-05-31",
+        "ttm_basis": "FY ended 2025-05-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-05-31",
+        "latest_quarter": 0.15,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-05-31 minus 9M to 2025-02-28",
+        "ttm": 2.17,
+        "ttm_end": "2025-05-31",
+        "ttm_basis": "FY ended 2025-05-31"
+      },
+      "shares_outstanding": {
+        "value": 855351589,
+        "as_of": "2015-07-17",
+        "filed": "2015-07-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7464000000,
+        "as_of": "2025-05-31",
+        "filed": "2025-07-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7961000000,
+        "as_of": "2025-05-31",
+        "filed": "2025-07-17",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 66178552441,
+      "pe_ttm": 35.65
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "tier": "sp500"
+    }
+  }
+}

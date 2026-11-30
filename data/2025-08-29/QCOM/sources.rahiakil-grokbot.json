@@ -1,0 +1,207 @@
+{
+  "ticker": "QCOM",
+  "date": "2025-08-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-29",
+  "news_cutoff": "2025-08-29T20:00:00Z",
+  "generated_at": "2026-11-30T21:56:12Z",
+  "collected_at": "2026-11-30T21:56:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Qualcomm\" stock after:2025-08-25 before:2025-08-30",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYVhpa2hSWXFMNExobHBnNzRHbVF5bzV3OVRVZzEwellsZ1FVdVhvLV9XQ3g3MGh6cmdtODJQUjRXWlRMa3Q0cUdFNEkwRFRiUW9FY0Z2ZnVYbVlPTFY5TUViQ1N4YzhVZnc?oc=5",
+      "title": "Qualcomm Rides Smart Glasses Wave",
+      "snippet": "EE Times, 2025-08-28T07:00:00+00:00",
+      "publisher": "EE Times",
+      "published": "2025-08-28T07:00:00+00:00",
+      "published_date": "2025-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/QCOM/history",
+      "title": "QCOM daily price history (Yahoo Finance)",
+      "snippet": "close 160.73 on 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000804328.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3663 Radio & Tv Broadcasting & Communications Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000045/qcom-20250629.htm",
+      "title": "SEC 10-Q filed 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm",
+      "title": "SEC 10-K filed 2024-11-06",
+      "published_date": "2024-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000044/qcom-20250730.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000188831625000056/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7148735,
+      "volume_vs_avg_20d": 1.39,
+      "return_20d_pct": 8.46,
+      "return_5d_pct": 1.72,
+      "dividend_last": {
+        "ex_date": "2025-06-05",
+        "amount": 0.89
+      },
+      "dividends_ttm": 3.44,
+      "dividend_yield_ttm_pct": 2.14
+    },
+    "company": {
+      "sic": "3663",
+      "industry": "Radio & Tv Broadcasting & Communications Equipment",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0927",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000804328.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2025-07-30",
+        "report_date": "2025-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000045/qcom-20250629.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000044/qcom-20250730.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-11-06",
+        "report_date": "2024-09-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/qcom-20240929.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 236,
+      "value_bought": 0,
+      "value_sold": 37373,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/804328/000188831625000056/edgardoc.xml"
+      ],
+      "net_shares": -236,
+      "net_value": -37373,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
+      "point_in_time": "facts filed on or before 2025-08-29",
+      "revenue": {
+        "latest_quarter_end": "2025-06-29",
+        "latest_quarter": 10365000000,
+        "latest_quarter_filed": "2025-07-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 43257000000,
+        "ttm_end": "2025-06-29",
+        "ttm_basis": "FY 2024-09-29 + YTD 2025-06-29 - YTD 2024-06-23"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-29",
+        "latest_quarter": 2666000000,
+        "latest_quarter_filed": "2025-07-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 11578000000,
+        "ttm_end": "2025-06-29",
+        "ttm_basis": "FY 2024-09-29 + YTD 2025-06-29 - YTD 2024-06-23"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-29",
+        "latest_quarter": 2.44,
+        "latest_quarter_filed": "2025-07-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.47,
+        "ttm_end": "2025-06-29",
+        "ttm_basis": "FY 2024-09-29 + YTD 2025-06-29 - YTD 2024-06-23"
+      },
+      "shares_outstanding": {
+        "value": 1079000000,
+        "as_of": "2025-07-28",
+        "filed": "2025-07-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7771000000,
+        "as_of": "2025-06-29",
+        "filed": "2025-07-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14788000000,
+        "as_of": "2025-06-29",
+        "filed": "2025-07-30",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 173427670000,
+      "pe_ttm": 15.35
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

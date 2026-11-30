@@ -1,0 +1,273 @@
+{
+  "ticker": "WMT",
+  "date": "2025-12-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-01",
+  "news_cutoff": "2025-12-01T21:00:00Z",
+  "generated_at": "2026-11-30T12:32:45Z",
+  "collected_at": "2026-11-30T12:32:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2025-11-27 before:2025-12-02",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDd6YkVuSTlmYVdWckVqZkYwWnVndEJ3eEtVSTFnRUhDWkNrUXFuRktiQ21ZRWlKQzhycW9nS3M0YUREczVzM0JEdHlQcnBkYTdhVEs0X1EzNE1kY2xNXzFNVjNycmRBSDRiMHY3RmM0azZQS1dGUGV5bnpUajZpcjVIdDNnLU84UmJUbHhndzZDb28wSDM1RQ?oc=5",
+      "title": "Why Walmart Could Be a Top Value Pick Heading Into 2026",
+      "snippet": "The Motley Fool, 2025-11-30T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-30T08:00:00+00:00",
+      "published_date": "2025-11-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFR6UVl2RWJqU2c2YmlmdHUzR052bk1jNHpFdl9HUWhqS08xRnljZEZha0ZrQVo0UHl1a1U2SEJ6dHNxSGgyQkh0OThFNXNHYm9RNDRoeTllUGpqbXlRcVhGc3hqd1lRdksyR3BxZDFFa0ROME4tczBZdFdDZmhvZHlQSnR2Z2x6V1hQeg?oc=5",
+      "title": "Has Walmart Stock Been Good for Investors?",
+      "snippet": "The Motley Fool, 2025-11-30T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-30T08:00:00+00:00",
+      "published_date": "2025-11-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXF0ZlJTV3VFRzQtVjdCNnZRTTFRUHlqVmJMZVkzZG5PWGhqUm9VaU5mRWt4ZGtwMUc5b3pPUldNSHRmdWRSZ2kycU04X2R6ZDMtNHY4cTdmOFdVUzFBRnFUQURSWnhNWnVPTXJTaFVNX2t3MjY3YXZkUHI3ZHVGWmJmbm9HQQ?oc=5",
+      "title": "Walmart stock has an 'edge' on Amazon, Target is 'left in the dust'",
+      "snippet": "Yahoo Finance, 2025-11-28T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-28T08:00:00+00:00",
+      "published_date": "2025-11-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejZ5ZFJob1VBUjRpTzhqRkxfZGZ1ZDRKSVVIUXFEdTR1UnBwS2dGTVJSTk5xM2dZYW5IVHAwbThaa1Y2a2hmWXNmZUltd2VBc0pKdEJFclFMRjVjbHViWkVla2lZa3JuNHppSDdzOFRNQTFiYVZaMnpLTjZjbUM2MXpyeE9iN09tY080b1N5dll2Yl9ZOXVRQ0RITEhIQkRqVWVqX1NpVmJCZEd2dklLMjNfWWp5Uk9SWmdIOThuaUl3QnR2U2tqSE1mSS1BZ00?oc=5",
+      "title": "Black Friday 2025: Are banks, stock markets open or closed? And when do store sales start at Walmart and Target?",
+      "snippet": "Fast Company, 2025-11-28T08:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2025-11-28T08:00:00+00:00",
+      "published_date": "2025-11-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSlZUSHFueW42dm0ya3pDQ0lBRGdESWRFOTdWV1BIVXlPbEMwZ3BPOC15N3o2UDhWdFoxZTIxeWNuWlY1b3RxR2plMFdjM1hNZVltS3d6V2cyb2o5Z2Z3ZWZWMklIQ0ExQ2xoc1BRRm00Y3J6a1dVcmktbVZKVzVYTmJac2JHSXA4Ym9jTUtzVE8wMlE3SnFFdWxOTQ?oc=5",
+      "title": "After Earnings, Is Walmart Stock a Buy, a Sell, or Fairly Valued?",
+      "snippet": "Morningstar, 2025-11-28T08:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2025-11-28T08:00:00+00:00",
+      "published_date": "2025-11-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 111.53 on 2025-12-01",
+      "published_date": "2025-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm",
+      "title": "SEC 10-Q filed 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-14",
+      "published_date": "2025-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-20",
+      "published_date": "2025-11-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000150243825000013/wk-form4_1764193511.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000181/wk-form4_1764106924.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/wk-form4_1764025685.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20582645,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": 10.23,
+      "return_5d_pct": 5.9,
+      "dividend_last": {
+        "ex_date": "2025-08-15",
+        "amount": 0.235
+      },
+      "dividends_ttm": 0.913,
+      "dividend_yield_ttm_pct": 0.82,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 38,
+      "earnings_8k": {
+        "filing_date": "2025-11-20",
+        "items": "2.02,3.01,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-08-29",
+        "report_date": "2025-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-14",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 9,
+      "shares_bought": 0,
+      "shares_sold": 4165869,
+      "value_bought": 0,
+      "value_sold": 441393223,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000150243825000013/wk-form4_1764193511.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416925000181/wk-form4_1764106924.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000169673725000011/wk-form4_1764025685.xml"
+      ],
+      "net_shares": -4165869,
+      "net_value": -441393223,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2025-12-01",
+      "revenue": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 177402000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 693153000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 7151000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 21929000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 0.88,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.67,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "shares_outstanding": {
+        "value": 7972851122,
+        "as_of": "2025-08-27",
+        "filed": "2025-08-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9877000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35640000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 889212085637,
+      "pe_ttm": 41.77
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

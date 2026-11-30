@@ -1,0 +1,231 @@
+{
+  "ticker": "TRV",
+  "date": "2025-11-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-20",
+  "news_cutoff": "2025-11-20T21:00:00Z",
+  "generated_at": "2026-11-30T15:50:01Z",
+  "collected_at": "2026-11-30T15:50:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Travelers\" stock after:2025-11-16 before:2025-11-21",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpR1Z3MjlUT2hXbWFVQmlRaldHTHFNTW4zZG83WThNRlM1QnNHMFBMTlktMzZVYXdZQ2dCbWRlSjlWaTFTTnBCeUMzcndTWXdDcnlrOVNaZllHMjFPU00tWFo3MzVxRl9HWHctNkEwQWhrcU14S1RV0gF8QVVfeXFMTV9jZzRNQlM1MzFzaC1IcE13WVBmLXl2cUZUVGVyU0JPSkhrajh5MjhhaVlMcFRVUkdMRVdGZS1kNHhRNXI0bmlDWnkxQlFPVm54SmZJNldiSGNSQWUyVE5lbmVsN1g1S2daOENKYWdqRGdTaVNQWWJsT2FKcw?oc=5",
+      "title": "JetBlue to add Milan, Barcelona flights next year in push for high-spending travelers",
+      "snippet": "CNBC, 2025-11-19T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-19T08:00:00+00:00",
+      "published_date": "2025-11-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGg3d25oVkpHVHFVNHNaYkl5M1Jqd2xDWEZtLXg0SEc0bno5M1JpeHZDMVpFajdHbDNRSEl0MjhqcFFDUDE0aFFsdTVmLXFWZkVFZEN5b1pmVzl0WnJPcEFYTXNtNzZqSU83bnVwdkVaUC0yX3hZMmlVZ3I2YmJJX1pReVBMLVBxazNVX0R2VHZVSS1ic0QyOGxOdWVabUU2emxYY2lOYmxmN1NjMmxvOUVzU1A3Q3pJcTBuYU9uZTVRR21xeEtvdnlUN2psS1lhd0V5ZWhmeWpzQ09TMUtFWm8xdlhIZWlXbXhLXzV6eVlPM2vSAfgBQVVfeXFMUGJlQlAwRU1Jb2lLRHFsVzZWcllfbmFJZDh2Z3A0QkRjRjdpQ01TWTlmTnowZElGRTJoR2dmMDJvUU5IdTQwcjFGekNfdWtCVkwzdG83Rjlvb3l4YmZuMVcxbHVGS0xxLWUtODRnRGtMcXhYV2R2RnpKSGpBZE43VElkaDFUVXkyX3J3TTBjR1d1U2V5ajIwWjFmTDZXaW1GeUVFZllEdElwMjdkWjMzZkpTVHg1a0ZSWDFhV0hGWmdGWHIyS1BRaEFSbW9tWGZyTFI5MXRha3FMOG9VOGtTNnhNdU4ybmp1eHpOMUZsMWI1Vm9Lek5rSUg?oc=5",
+      "title": "Google report says 68% of Indian travelers watch YouTube videos for inspiration",
+      "snippet": "The Times of India, 2025-11-19T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-11-19T08:00:00+00:00",
+      "published_date": "2025-11-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOU54cHdTNG5QVTJZSkJvb2c2VmRfTTV3QnlTcW1JQWxwN1RJZ1JtQ2NTVVA3OGEwZnhFZWRRUnhUVzRTUkljVVhwRHhqOGZmU2Nld1lOMEVlaV9QUHpSejhsMU1lLTNLNzJERC1xODd0dWRENzVCNXVzMEdZSngyUHZqb0lDS2VJb0pSQWJOS3pBOXI2NGdHbURhTkhhUFI1QW1ZMTUyVEl4cWN3c0tjbHVXM1ZHSlZueWZfOTFpWTh6bjBPNjQzQjJEc0hRS2RoT0tXbS1aaDBRMi1CTlRUTTB4NWlDUlE3SVUwU2hEb9IB9AFBVV95cUxOdzNfY2NSTXRVX21oVTFNUEo4X1NMN2lIQ2FIWTJZWk9lcy1nd09wdVJ4LVp5VFR4VEM4aDc0TmVIZ3pQeU5JbDQ3VGVWYUY1Snhka2VYUkE4SkZUODZGb2hJR0hmV0VMMjdQYUhXcUlMUEVGUlVtaXpKMFdhZ2JlUlN4N3dMSkpvcWZsa0xMRFZFME93SVVPOGNUMVpPWnZUdjc1MVVHRUxsSTM0SHpqQ3p2VVNFdzEzOVJPNllrWjhvX3RWVmN0NE84SGhqUmtBR2lMd0YxdjVtMjNRb1VpdkkwSFF1QTJKalExSmV5bHNvZzN5?oc=5",
+      "title": "Why Millions of Indian Travelers Trust Thai Pass for Seamless Affordable Thailand Trips",
+      "snippet": "Business Standard, 2025-11-18T08:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2025-11-18T08:00:00+00:00",
+      "published_date": "2025-11-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TRV/history",
+      "title": "TRV daily price history (Yahoo Finance)",
+      "snippet": "close 287.85 on 2025-11-20",
+      "published_date": "2025-11-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000086312.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000069/trv-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-16",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000012/trv-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-13",
+      "published_date": "2025-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000068/trv-20251016.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-16",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000077/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1350315,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": 6.97,
+      "return_5d_pct": 0.15,
+      "dividend_last": {
+        "ex_date": "2025-09-10",
+        "amount": 1.1
+      },
+      "dividends_ttm": 4.3,
+      "dividend_yield_ttm_pct": 1.49
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000086312.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2025-10-16",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000069/trv-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000068/trv-20251016.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-13",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631225000012/trv-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 3803,
+      "value_bought": 0,
+      "value_sold": 1097067,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/86312/000008631225000077/form4.xml"
+      ],
+      "net_shares": -3803,
+      "net_value": -1097067,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "point_in_time": "facts filed on or before 2025-11-20",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 12470000000,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:Revenues",
+        "ttm": 48404000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1875000000,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5831000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 8.37,
+        "latest_quarter_filed": "2025-10-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 25.77,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 223063417,
+        "as_of": "2025-10-10",
+        "filed": "2025-10-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 729000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-16",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 5861000000,
+        "as_of": "2014-12-31",
+        "filed": "2015-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 64208804583,
+      "pe_ttm": 11.17
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

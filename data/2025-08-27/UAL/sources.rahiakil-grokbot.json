@@ -1,0 +1,192 @@
+{
+  "ticker": "UAL",
+  "date": "2025-08-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-27",
+  "news_cutoff": "2025-08-27T20:00:00Z",
+  "generated_at": "2026-11-30T22:10:13Z",
+  "collected_at": "2026-11-30T22:10:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"United Airlines\" stock after:2025-08-23 before:2025-08-28",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 1,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HQnJ1MzM5c1N5dU5aVk1JWEpEamtJQ01sdWtPMWpxY0N0Y2xSNElOSWhxSUZGdmdtampCQW1hek9kQ3BCWjZmNXVDWGFUM1F6UVJvNTRWdmwyVDJnUko4U1VUMjdvZkhSekVUYlgtZlZnZ05I?oc=5",
+      "title": "United Airlines\u2019 Epic Greenland Flight (Newark To Nuuk) Returns In 2026",
+      "snippet": "One Mile at a Time, 2025-08-26T07:00:00+00:00",
+      "publisher": "One Mile at a Time",
+      "published": "2025-08-26T07:00:00+00:00",
+      "published_date": "2025-08-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGEwVDJGQzNNVEo3VWpvUkd3eTFUZ0ZzSk81MXRHQ0QxRVltSnRLenROYVI1Z1JVYnVOSE1SNVNIQTUxejJEUjlmVk04SUtoT3g5WmR6YnJ3WnlaaExOdzNVVi1DTnpaMnBEWlJieFROTHQ3bDhibzRVcVZ5RDdEd3JVTmE1Qk8w?oc=5",
+      "title": "United Airlines Boeing 787 Forced Back To Newark After Smoke Reported In Cabin",
+      "snippet": "Simple Flying, 2025-08-25T07:00:00+00:00",
+      "publisher": "Simple Flying",
+      "published": "2025-08-25T07:00:00+00:00",
+      "published_date": "2025-08-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UAL/history",
+      "title": "UAL daily price history (Yahoo Finance)",
+      "snippet": "close 104.21 on 2025-08-27",
+      "published_date": "2025-08-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100517.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000147/ual-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-17",
+      "published_date": "2025-07-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000143/ual-20250716.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-16",
+      "published_date": "2025-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4982220,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 15.48,
+      "return_5d_pct": 4.38
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100517.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2025-07-17",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000147/ual-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-16",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000143/ual-20250716.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "point_in_time": "facts filed on or before 2025-08-27",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 15236000000,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 57986000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 973000000,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3311000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 3,
+        "latest_quarter_filed": "2025-07-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.1,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 323732094,
+        "as_of": "2025-07-10",
+        "filed": "2025-07-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9531000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20885000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-17",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 33736121516,
+      "pe_ttm": 10.32
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "ticker": "ETN",
+  "date": "2025-11-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-05",
+  "news_cutoff": "2025-11-05T21:00:00Z",
+  "generated_at": "2026-11-30T17:02:17Z",
+  "collected_at": "2026-11-30T17:02:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Eaton\" stock after:2025-11-01 before:2025-11-06",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbnlwQjg2bFRUYmtXaFkwN05qcEtjaDRvaU1CSjJjdzZGTVFTQUVWcGxBZmpBX3lyNlp2aEFOSGdBZGpRbm5fWHl2aXNRTTNKS2wtazE5Z2V0Z2V2RDVwcHN5V2dhVW01TzBBZ2dkNEZwcUJPdTA0QWlMRkxMeHlEdkZDcndycUFRVnBIc2FrdG16NU8tWDBReVM5bGgtcHdQMTJpNHNkVlVkTDJjOFNveXVHUFg4bzNDRy1GUzR0c2FRRHZSeWdoaTVR?oc=5",
+      "title": "Eaton stock cuts its post-earnings losses as investors reconsider their knee-jerk selling",
+      "snippet": "CNBC, 2025-11-04T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-04T08:00:00+00:00",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.572,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkhrOFZsZ3h4QnhlSmxFajc2UE5qZGdwbWNUbk9sakdsRE1lUndCNGl3UWFWTGloenptb2xWZjFfSVpja2JPSkJQbnhIbnJDd2l4OW9TMk1mMFNsSWVNX29uWGlNVUg2WllPXzF6bUQxdUVkR3I0dE5vRE1lNm9DemxVREVuZW8?oc=5",
+      "title": "Tim Hortons Opens First Standalone TimShop at CF Toronto Eaton Centre",
+      "snippet": "6ix Retail, 2025-11-03T08:00:00+00:00",
+      "publisher": "6ix Retail",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMlRNNURlZDFBSTFzNG5LblE1SEtYVmpkanNudURwZE5pQUhSQkRZbnpHeUxkZ21hcDhkZkZ1SUFUVTZnWFhsSTFPVEpPZnJoQkExTm94enBPeGlTLUhSTmcxOVhjMGs2a1lhY1BfZEw5dkFkc2NMbTdTbnZyUnV1SGpja1lrQ2FYcnJJV0gzUE80VEFvRjEyR0ZUazV4Zlk0aGFGbGpoeUlvN1lPWUNEcmNaWdIBuAFBVV95cUxPSGJwM1lKWnZNS2hqalkzYlJIVmRDeFV5MXlzR3d6clR4ZTlfb2NwR3p6cEU0eTRXSDdrcml2cHFaQklWSlUxM0Zfa25xMFhsM3p4RmF6LUlZVXByT2xLRXkzemQtQmpacnNIUHQyZElqU3VpZTIydjBWbHFWZEVaZ2RSY3NmVFRxdkVIWVMwdG5sM1FBVm5xdUUzUmNOdkhjWTduS0gxbXd2SzNYSG9uTlJCR1M3eEhE?oc=5",
+      "title": "Tim Hortons Opens First Pop-Up Merch Store at CF Toronto Eaton Centre for the Holidays",
+      "snippet": "To Do Canada, 2025-11-03T08:00:00+00:00",
+      "publisher": "To Do Canada",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdGtJZDVLdmIzRjI2X2JPaDExbk13VXFDRnphNFI5OVprZGVMNDRyb2RxRll4djQwbU1WNm80dG9QM3M0bG1kbkVjRE5XUEVXcEpWV0lETXY1N3dkYURVLWRPMU5zN3hYRkpkVjJtbzNVNV80S1JUTEFJOWpySUt2RUdwZ1JCTG1fNGYteHlRbmpDVVZUdndieUdJb3R5NXo5SEwtN0tMLUZFSlZSZ0hPbGJsVjZUVEdIQW5wZmNtOE93S0NIbXN1YVM1UEtOa203VFpzZC1ROGZyWF90Mm5lTWdMXzhtcWFuZTJwU25wSHU2bUhqT2RzR1pjRQ?oc=5",
+      "title": "The iconic 114-foot Christmas tree will soon be back at the Toronto Eaton Centre with daily light shows",
+      "snippet": "Toronto.com, 2025-11-03T08:00:00+00:00",
+      "publisher": "Toronto.com",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2RoMFo3QmhlX1RzUk9Zenh3TjhOR1VXQlhoaEJoZVRrZTNESFBaQlRQSmNaN0hvUVVHeGVDVmdBU2t5SnduMEN3V29nczFwZ0J0djBqeVU5bnlRYkVPR1Zpa1JJUDM4UTgtYWU2M01acXVONG92cjFMdGQ0SHpzNl9QcHM?oc=5",
+      "title": "Eaton beefs up data center segment with $9.5 billion Boyd Thermal deal",
+      "snippet": "Reuters, 2025-11-03T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPTERrVFM1TXRKTHU4Yjc4TlVlU3B4WXA0enhkWWJQSFY5b1lrRWkyYXZPOF9sVU41TVZWLXBGc3laV3lkOEp2ZlVfYXdELTFraXZ4MTd2aWNSTkNqWnVwY1BocDliZnRLMm1JUGdtSjhmeEQ5SlZtMUQ0azJkT09rdEtLamt5Q1RLVjdHNThoU1RpS2hFcUlZVGJGeVBTU3VOMW0tZTg1bU1YbVhYUG8wVDRSWUtfRjhnNGtWbXV5a1pIdU5jWjlFR1k1MlRLTXFKQXIwREJ6RlZEV19ZaUZ1N1JjYnF0Wk03VWZhblFjX1RiTDN1MlptRE1Edl9vV2pvV1JEOC1pSnUtOGNxRVlGNXpHcHhlTm9Lb19VaTV0VQ?oc=5",
+      "title": "Eaton Signs Agreement to Acquire Boyd Thermal, Expanding Solutions for Data Center Customers to Include Critical Liquid Cooling Technology",
+      "snippet": "Business Wire, 2025-11-03T08:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnhBZXNmbUlodkpGY2ZmM193NnZ6UThoTFhxRWZ6bk1MbzFhY2htS1M3WkpBS0NZRlllMHY5dlhKRnhWWGNVUl85SFAzR2pOWElodzY0dEhrNVotdF9mZTlkNUVmUTFmVGRWQkVONzB4SWk5RUpPR2Z4dm91MElLc1M0NmpLZ3dUdHBjNTMwbUs0QjlVUV9xTEUyUGktWWh0Wmp6RWVJWkkwT0o3QnRDN3pjRkk?oc=5",
+      "title": "Eaton Offers $9.5B To Buy Data Center Cooling-Focused Boyd Thermal",
+      "snippet": "CRN, 2025-11-03T08:00:00+00:00",
+      "publisher": "CRN",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tUzFDbjZrZjJsMU80dDhNbEJmNUFPOFc2Yk1DbGJIUjNwa2xiQk9yb2daTmNEOEE3UzI4SndoSTJOWVRQV2hfWDZnbUNOQk1KbS00ZmJHZWR2UHU2cVkzdVlNTmE5akNKQmZqSm5qaXVwMTRKdHA2b3dR?oc=5",
+      "title": "Cramer's Mad Dash: Eaton Corp",
+      "snippet": "CNBC, 2025-11-03T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2dmQm1nRHFfSU1kSG14RWg0WERUMFVWeWpMUWlUS09BTnJMSjJDc19KblBFM0JXaFNHd2x2NWI1TFRxS2RxQVhsVjVsamo2MUtCaXpzNDFvNUczOE56X2l4QkFEQUhib1hMNjlUV2JHcmN3eHhQS0N2VGduU19JQmdOdml5Y29DX2p0cG1zaWJnd0JVVzloZS1nc2FKZHYtNEk1ZmpodlFvWlZLTTVQd3pFWQ?oc=5",
+      "title": "Conspiracy Theory Expert Experiences Eaton Fire Disinformation Firsthand",
+      "snippet": "KQED, 2025-11-03T08:00:00+00:00",
+      "publisher": "KQED",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0ZBVVE3anBYbXNac2lWU1ZhUnhyR3JyRk80LUF2anpoc2F2Ym81bkJtWkdUb09yaHBCbDhLSG1kRUIzaGxyVFhDVmNaSFNWbklYc1M4OVA0ZGFPZ2U2VEhiNXc3N3dWam14ZWJMTTgwQTBoYmdqbW5TV283dDJYb3ZiWVRndnQyTFE?oc=5",
+      "title": "Boyd Announces Sale of its Thermal Business to Eaton for $9.5 Billion",
+      "snippet": "Yahoo Finance, 2025-11-03T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-11-03T08:00:00+00:00",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000033/etn-20251104.htm",
+      "title": "SEC 8-K filed 2025-11-04",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000036/etn-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-04",
+      "snippet": "10-Q",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ETN/history",
+      "title": "ETN daily price history (Yahoo Finance)",
+      "snippet": "close 385.44 on 2025-11-05",
+      "published_date": "2025-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001551182.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3590 Misc Industrial & Commercial Machinery & Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000036/etn-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000006/etn-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000033/etn-20251104.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-04",
+      "published_date": "2025-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925107050/tm2530333-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925106527/tm2530098-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2378855,
+      "volume_vs_avg_20d": 1.29,
+      "return_20d_pct": 2.32,
+      "return_5d_pct": -0.6,
+      "dividend_last": {
+        "ex_date": "2025-11-05",
+        "amount": 1.04
+      },
+      "dividends_ttm": 4.16,
+      "dividend_yield_ttm_pct": 1.08
+    },
+    "company": {
+      "sic": "3590",
+      "industry": "Misc Industrial & Commercial Machinery & Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001551182.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2025-11-04",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000036/etn-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000033/etn-20251104.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000006/etn-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 1,
+      "sells": 0,
+      "shares_bought": 100,
+      "shares_sold": 0,
+      "value_bought": 38434,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1551182/000110465925107050/tm2530333-1_4seq1.xml",
+        "https://www.sec.gov/Archives/edgar/data/1551182/000110465925106527/tm2530098-1_4seq1.xml"
+      ],
+      "net_shares": 100,
+      "net_value": 38434,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+      "point_in_time": "facts filed on or before 2025-11-05",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 6988000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 26633000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1010000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3929000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.6,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.03,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 388400000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 328000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8756000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 149704896000,
+      "pe_ttm": 38.43
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

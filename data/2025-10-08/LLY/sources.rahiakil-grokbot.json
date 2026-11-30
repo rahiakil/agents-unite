@@ -1,0 +1,357 @@
+{
+  "ticker": "LLY",
+  "date": "2025-10-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-08",
+  "news_cutoff": "2025-10-08T20:00:00Z",
+  "generated_at": "2026-11-30T19:05:22Z",
+  "collected_at": "2026-11-30T19:05:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Eli Lilly\" stock after:2025-10-04 before:2025-10-09",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZUZ3RVd1Mk9SOXJad1ZROTNzVExkOG1mT1Zwc1hZSGl4QWVyd21DSmY2MVh0SUJDWURqRHJycFJBbjBnaUxkd0pKYXNtU0ptNThYeWQzLXh1QkxyRXNQVTBjMV9wTXVUYXBmc0Q3eE1kQWZGTllvTDhfTQ?oc=5",
+      "title": "Where Will LLY Be in 5 Years?",
+      "snippet": "The Motley Fool, 2025-10-07T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-07T07:00:00+00:00",
+      "published_date": "2025-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDJ3STdVTUkwSlI4MHJaZV96cURnSUwzWWNzaWRuZ0MyNXplNm9CTjVtMmdSUzEwY0dEUzh2WXdjMnpfblk0NVdISnlwNC1ScTg4Y2RfYm44R250dmpuWXMyRWNRd053c0RaUTRTY2dnb285WjVQZWNUMy04YUR3d0FIenhLcDZ2WW5GSzRuQmZyNjhac21lRGQ3aTN3bFp2TmF2X2xtdWN2cE95aWlvdjh4VXBaaF9FdmRkR0JWS3Q2VmdIdFk3RmMzZk9iQlBueDVUZ9IB2gFBVV95cUxPa2x0aWUwY1JRcEhnOE0yd2xZTy1NWjJ5SzN5TFFiM09QYTZESWRVNjZIb0s3YjE2cjN6bXAyNFQ3UmxuTFQ3QnJpRVFjSmJFaG9wZVpEaG9jT2xPSkFWZ0dYZXRLZmF0bV9CdDUtOTg0dHdJTlg0M2V2c0RHcjhvNEZhbDZfMFdfNkZoNXRyOG4xSDVodTF6bFIzSk5TWWRwVUQyUXZGUnlDYVl4eWw1RF9jU3lLSGJBZkwtNHRkTGtUMGUxdFRaUlg0MzF1TGFsWm1rNExpR1Yzdw?oc=5",
+      "title": "Eli Lilly's Mounjaro logs \u20b980 crore in September, India's No. 2 drug",
+      "snippet": "Business Standard, 2025-10-07T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2025-10-07T07:00:00+00:00",
+      "published_date": "2025-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdkw0MzJicHBTWHFyeXpMZEw4ZDVGbVp0eGxSY3htM3NpRnBKWmhWeVdhNDNoZ2QtdDIxVzA3UkJBWXZmMlZWZlEwZURGVllRLWNWdEJqWWlTOGdSSWpoeTZ6MGd3cFRiZjFkUGNSNm1ab3ZmNDZsVWVKMkYzVS1iMlNBaE9LSDRUR3hYZTMyR3RYVWV3bG8yQk9CRzQtWkVfQ3B1cDlCVTBXTGRBdUt2THFpWF85Ti1Kd2lpMFh4U1VINmp3N0dISVFvTU9mU1ZTWEFkQ2lSTjZNc21jREpCeHV0Sk5kWXlpekNXLVJQQTRZUFVWU3d6d3M0QWpoMWktQjE2YnNrY1BmOHM3ekRHbVN0ODFyOV9fa1F4VXV30gGjAkFVX3lxTFA2bXYxUkpFMzF2VGZNRHZ3NXBrLXNVSEFMbjNLRmNWN014M2ZRWnMzZ3hsUXoxZmREbVp1NkRuV09HNDNPZ1NzQk8wYUxsbVpSQzQwR2JqZ2ozdEJUSXBRWWZzbHF0WHNpdnFqdjZNN1Q3Q0o2aDg3cDZKS09xX1JHRVRsXzNLZE1OOVA2UjlpWTI2MmdMaDJMZWlhcnhvZTBWZ0c2YmJ1Q3VudmNhTDlTTTRDN3JMb19lOENvS3RiMmh1Y0tTSUJrMC1TUjdDUnVyNWRSWkFTU3VFWkhkaFpKc0daM0hybmJSdDNCQlpZVmkxYm9BZVBkZmJ1OGw5NVNiX2RvdUxqU1dqTHZNbWwtOHVrMUUwV2dacnVobXNqZzZUWQ?oc=5",
+      "title": "Eli Lilly to invest $1 billion in India, expand manufacturing and introduce oral weight-loss drug",
+      "snippet": "The Economic Times, 2025-10-07T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-10-07T07:00:00+00:00",
+      "published_date": "2025-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEFJTmFZVEVPdnBXMk9WTFVvTE43TDJuazhoejVSRmk2YU5IYy1tR0NuLXgwWGM3RmZEYXd4NHppRk4zdm1sdFYydzdnY0VGSlpMMDNNY2tHa1djRjFlYi1aWjlFOWpObW9xaERDT2dFUzZHOHdESndYRlVSaWZya1hiWDBSLVdhVTlNc0ROS20tSVZDNHhtaXlNaW84YkV0cTB4THQ5VTdQdzRPbnJ6dUlKU3FtZjVmMW0zeGZzZkNadFhEWHM2N3JVSWFiUmlHN1k1Szhrclg?oc=5",
+      "title": "Eli Lilly taps former US FDA official Peter Marks to head infectious disease",
+      "snippet": "Reuters, 2025-10-07T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-10-07T07:00:00+00:00",
+      "published_date": "2025-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2lKT3NHeWtXcXZ0RHV6TWFydXczQ2ltdHZiT3FoYXh4MzNtUm94cW5oQWRzVXpjOVB2cDZQWlB2RjJSWWFjZ01pZUdUNFR1d05UWWV0RVVBSTQ4NFFyUmtaS01DQThvWGY5cXgxUHNGUnlrb0FjZ1hGdUxyRlpxRzlBenlNYXZEbjJhdlNxdnluOEhjM002UC1tdDAxejFKd1dNZFdYZll2UnE1dC1QYWhRRDdNUnZCS2lucDEtb2VQSXRrT3pJaGQ0VnVmd1nSAdQBQVVfeXFMTVA0ckl1X2xwT3FsN2syN0R6eXF2cy1yYm16ZV9zTHJtWEpMTDNpWEJBMW5yZWlHaHc5aVdRSVlsRXBZVGNJZ25VRjhLa3pwQzFNUWF5Vkg4bmNHWnNqMmhTOUxZRWZhZWdpUnRFOEVMb2RpdU9vU3oxaDhLZllrNnNlUjdMNjNPVXZtcURJOWNlMWlLTTFZd1FULXBRMmtRNXVFX1RJbVQtUDdrT1YyS21jT0l4UXdpT1FEZ3pZQjROLW9tbXhuWFZoSmNxdzFWd1hCTkw?oc=5",
+      "title": "US pharma giant Eli Lilly to invest over $1 billion in India - Here\u2019s what it means",
+      "snippet": "Livemint, 2025-10-06T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTVR1QndWMUZqUks1eHJfRFJSYUljZmo2cGdrd2taN29nbzNNYXozbV9VSDlJQ2lGcGRvUEJYb3hyLTVhemUxeldZUzgyODRyNE90MGJ3ZkduNGFaNzBWbmxiWHFuOU9iUmxLR2I5N3pMS0YwZ1hnS0VXZVhNdkVuMGpTZzlILWdzdE9mOGN6MTdsNWpLSTdDSGtsOE04QjZwUzFQQmFiSjhVcEc2clBPU1IzMm5MUnhHNXlndDFJT1J2ZjdLT3lwOW1RSWZEUG5VS0hvWUlxaGlVQ2NUdGF1djJhajByY3RQMFFlYXp4b9IB9AFBVV95cUxOVGl2b2o3UWVZUmtldEdxbzN3V0txQmlrd3U4OVQyQWZSX3N0eF9xSUZSdjV2NW1UNGtfdzh6THFpMEdIaUVsZTBmNVlwdzNVdWxSQjAwZkpkd19ISTdEN1FqQ1VMdTAwZzFjQ3QwYXpMRXlJanNPNjdWc0xvbDJSdVdLTng2LXIyQjc0eWYxcXVEcGNNcjAzdldnbkZYSnAxZ1pQYXN3SXRYNUJXdmt0UkxTaHhvSDBmM0Y1amNmSEloeFpyaWpOZ2ZkOEw1cUNfVG9aQ1FobzRZbDd0VmZDYVpwbXpiYlZFSUJFZEVpMUhmN1pX?oc=5",
+      "title": "Mounjaro maker Eli Lilly charts billion-dollar India plan amid 100% US tariff on pharma | Business News",
+      "snippet": "Hindustan Times, 2025-10-06T07:00:00+00:00",
+      "publisher": "Hindustan Times",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbnpsb2xCb0IweENFSThBckJzdEVqbWlzMEhlVDFHamJkNkcxOTVSWVRsWkM4LWs3YmRhOE5Id25SdTkzTWRiYTNKMF8yLWxFRlBlNEVTRFBnSU9KY3RCSm5rNW9ZMUxxWWI2aVNxWk5PbDlScEJnamxSNVo3MFkzYWlld2MtWDFIQVY3U19fVFZsVWY5VElvRDBCVE5lLTNnMDhsbm40eUFHMmh6Y0lGSWJmQmtXVk0tMGRtOU83aWhQYThaMGFKYVBaRGNmN03SAdQBQVVfeXFMTzlxLU4zbXlHa0QtMHZqTUpaTVN6WXpaRUc3ZEZSdjlHYTg2MDh5MEEyY09nM2dZX0pzNjg3V3UxWTdQaUxXZnpYWVJIYmV3c3lSeEJJZm5mRmZfQi10WWpsSjU2dDZfYVB1eXBFbWZ6c2Y3aVMteWJSdURPX2RKTVB6N1hQUU53ejdCSXlUVjdrSFJ4dnZteTFSZzAwaXlFNzRXcjZhQ0l6VnBoaWRLUDhid0hab3c4WUNmbXQyRzNGN0VsMWs4b3RGLTdVYURkVXlqNzY?oc=5",
+      "title": "Eli Lilly to pump $1 billion into India to boost contract manufacturing",
+      "snippet": "Business Standard, 2025-10-06T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSkdMSm84M2RYSWNQS0xEakdSSHRyS3NydVZHbWthWE9sU2FOXzA1TF81TUhaeTl2N2ttMHUxbi1FYnZIaEVpQTdjVEQwajc5cHNibk1MSl9xNEpjNHEzUEd2RzZfSmg5V21sbEt4UEh5NG1veGk3dHBwdEl3RUlLd0hfZ3J3MWJrbGVWSWFOSUlzNnpoaV80cTF0Tml3RmlRYmZqMW1KM2ZBOXFRYlpHYzhJSG1paGZpNzZ2d0VDNVNOQlNqMnlHNnRzOVgzZnFadU0zZ1BR?oc=5",
+      "title": "Eli Lilly to invest over $1 billion in India to expand manufacturing capacity",
+      "snippet": "Reuters, 2025-10-06T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPQjhRbVFqU2FYU29RdnY3Xzl5Wk96WC1VeWVkd3VZQVB1akFvRG03MXF6ZkdleTZjZUdiODVIbmM5TGxkYnNDYlNOYVpNZFBQM3l6VExEQ01lM3IzZjJvbURXZ2I0elFWZS1uNXEyREdsUWNsTUFtZnpUaHNpT0tiYnFSeUl4TEY2WmRxWXRZOHRMeE9samZtdm5VdFYzSFJyNzFEZHJSWUxoLWl4TDJHdlpHMUhpdzVMNWQ4aFh4anY0ZWtHbldiSlUxV2NIQWdDS1d0M0FEemxzcGdNMGxrSTFILXBzaEtKNTl4SC1lZDZaWUNuMk1FeEFESHlObXFudVJGUU92VHVvem5yTmMydzd0UGdQT3oxbHVOQzdDeDZUdnM2bmZ1NC1JamctQ2FBYjNseXI4THVFaDFCam9j0gHEAkFVX3lxTE1YSDVIYV95R2paMEw0VjRwYVI2RnhNQ0RKZVRELVNiRnByeUpsNlU4V256c0VkUWs1ZndjOFZUb0tVN0M3bU5LX2JIeFZDUmc5ZlVCUDJJU2xzVVM1QUF4aG9oc09YTDd1Y2FwUWtGeWI1RTNKUzFlaUloNkdKMjZ3aEhMWEthSy1vdlZLUkZSSWh1SzFPaWFRbHIyakV6Umh1T3BKcHlhdHhCd1E3Q0RZdHZibk1XOVJSZ3N0RmZCVUVROEpQS0JhU3BKTjlYS2UxYTZabjhyUExWVkJYSVVtTUdMcXJnUkd2XzBVc0FBTFRFU1FNNlZ6SjJ2RkNxdlVVYzc1UDcyN3BJTFFIQmpGLURHRnhVZ3BxMjJyRmJuVEZJT2xMMVpKUHlaSEw4Qng4MC1CWXNaTnQ4NE9RTGxPOHdTeg?oc=5",
+      "title": "Eli Lilly to inject $1 billion in new contract manufacturing facilities in India; to set up new manufactu",
+      "snippet": "The Times of India, 2025-10-06T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTW9DbFVDME1zWWpqQlVUVjZnc3hCOWNDX3ZwM1ByLWNPQ2U3bTNnQk0yNXpMUE4wNVdmbG1YQ2J6aUpveDlBTnJuNEQycFhYUTJvQWpzV2UwTUs0VkFKZ3pFazBrdmc1RGktLWcwZV91c1B2U0RKUnQ5a1I3aGloajM4UjJlNGNVYmFQMm1heTUzcTNsTm1RVlN3X0g?oc=5",
+      "title": "Eli Lilly Stock Soars on Trump Tariff Hopes and Pfizer Deal",
+      "snippet": "MarketBeat, 2025-10-06T07:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2025-10-06T07:00:00+00:00",
+      "published_date": "2025-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LLY/history",
+      "title": "LLY daily price history (Yahoo Finance)",
+      "snippet": "close 845.72 on 2025-10-08",
+      "published_date": "2025-10-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000059478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000204/lly-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-07",
+      "published_date": "2025-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-19",
+      "published_date": "2025-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000202/lly-20250807.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-07",
+      "published_date": "2025-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000029/form4-10082025_041001.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000027/form4-10072025_041001.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000025/form4-10062025_041001.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000021/form4-10032025_041001.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000019/form4-10022025_081019.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000018/form4-10022025_081016.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000031601125000011/form4-10012025_041001.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3975860,
+      "volume_vs_avg_20d": 0.55,
+      "return_20d_pct": 12.07,
+      "return_5d_pct": 2.46,
+      "dividend_last": {
+        "ex_date": "2025-08-15",
+        "amount": 1.5
+      },
+      "dividends_ttm": 5.8,
+      "dividend_yield_ttm_pct": 0.69
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000059478.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2025-08-07",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000204/lly-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000202/lly-20250807.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-19",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 102,
+      "shares_bought": 0,
+      "shares_sold": 957687,
+      "value_bought": 0,
+      "value_sold": 784934559,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000029/form4-10082025_041001.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000027/form4-10072025_041001.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000025/form4-10062025_041001.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000021/form4-10032025_041001.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000019/form4-10022025_081019.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000018/form4-10022025_081016.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000031601125000011/form4-10012025_041001.xml"
+      ],
+      "net_shares": -957687,
+      "net_value": -784934559,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "point_in_time": "facts filed on or before 2025-10-08",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 15557700000,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 53258100000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 5660500000,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 13799900000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 6.3,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.35,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 946456759,
+        "as_of": "2025-08-04",
+        "filed": "2025-08-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3375900000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-07",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 34180100000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 800437410221,
+      "pe_ttm": 55.1
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "ticker": "CI",
+  "date": "2026-05-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-01",
+  "news_cutoff": "2026-05-01T20:00:00Z",
+  "generated_at": "2026-11-30T01:26:47Z",
+  "collected_at": "2026-11-30T01:26:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cigna\" stock after:2026-04-27 before:2026-05-02",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3JaazlXWUFWWWRVSEVzSTlmczFQLUtNTTJ4S3c0Nm9QR1pLVUowcXJ4QWZyd2tweVREOFVLLXI4M2NXMUFWYnNZY3YxZHpFZDlkNGVHd25wYzdCOFU2d0VLTHd6RlQ0TDdTY050U2RTbTBZUElsUFp2VWs1R2tlSnVIaXRRdkR4REpWQ040SVR0RVBwbEZsbW9MSGNkSlBZYmVPRDZmVlIzSjgzeTVuVE5RTF9IMkF6MEZPaGtRdkw1SUE1Nm02eF9xT3hmZw?oc=5",
+      "title": "The Cigna Group Reports Strong First Quarter 2026 Results, Raises 2026 Outlook",
+      "snippet": "PR Newswire, 2026-04-30T07:00:00+00:00",
+      "publisher": "PR Newswire",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODFhaTlHNUt1Y0d2VW9lVk1tSkZSZ3pxVXBpRlZQTHNMa3p3UDlKTGtpb0syX0ZYdDFGT2V6SHMxMTUtTUV3dzR1SkszUFhNcmlBMHVwQVhqUEVNWjZDSEk4N0ROYms1dEROMEdsb2lrUVNmemZGNUkybE4xaE9aVmY4MVprU3pzak8teGR1RWlnWU1UN2VTdkszeFJEMW5kTTNlR0g5YXVZamVlemNiaV9aVlRTVm8?oc=5",
+      "title": "New Cigna CEO: Insurer to exit ACA, focus on \u2018relentless\u2019 push for affordability",
+      "snippet": "InsuranceNewsNet, 2026-04-30T07:00:00+00:00",
+      "publisher": "InsuranceNewsNet",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRkRCdEFBTDE5aVM1eFN1QlZJVkR4Y01rQnUtT1ZaZ3k5bUhteGladENHSU9XWEpWTXpBNWxHRGxtcjdCZnVOQjdHVHZqXzR6NWRfNEpzV192VGVGUmJIbUdXUzQwNkk4NUtadzRyZ0d5Si1PTzcwY1dHVEdQRDJ6cWEwbUN5dFk?oc=5",
+      "title": "Cigna to exit ACA market, pursue strategic alternatives for eviCore unit",
+      "snippet": "Fierce Healthcare, 2026-04-30T07:00:00+00:00",
+      "publisher": "Fierce Healthcare",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGFlME1nQmxtMGtyZzFOYWFzaXcyZ09SSE43MFdJM3F1THQzZW5jM3pNX1ZWQ3NNVWFPTUs0czh5aXZBMjhjaE90bEtOemZjWjdpLUdHdHFQRUV6c21YWUswT0VIY3BHOUVYYmhGZ1FZc1lVMmQ1R0hDUFpESXpYZjBtSXg3M0tlQjI0OGgxZTZ6Q2dhWHFJWjJXajhqdw?oc=5",
+      "title": "Cigna to Exit Affordable Care Act Market, Adding to Tumult",
+      "snippet": "WSJ, 2026-04-30T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEhmc1RLT3dJci1NS1paY29VWnIzMWFlVlVrNG1KSTMwVDJscldiX2FUTkRfQkRWOFRxalQyWmFTMjhWR3VOR2sxOS0wSXprTkJwZlJ1aUF2VXZSR0JRbkpvUlBmR216Y1RaVFB2QzBZSEVTa3l1azhwaE0xdnVITHBFN28wVVlNc3dEZ2VaMXVmYXJoUDk3OV9PdUN5bVZyaVhhWmdoYmFRT3ZUNmMzdlRMa3p5dGx1ejVyNm5B?oc=5",
+      "title": "Cigna To Exit Obamacare In 2027, Affecting Coverage For 369,000",
+      "snippet": "Forbes, 2026-04-30T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdG5kRndTWjJzdDFVdFg2Y2ZxUFcycmR2QlJySDJxQS1sLThPRXZmYUpwNEZEMUhRa252dFVZSER0NUlTTzdSaUZFWURwcnNOV0pvc2hwa2lmaXBhTzJkYVhjZmQ4TDJybk5UeGsxQnRPR003NEk0ck9Ja05LTHNGVGpkcTd5NW9MWTRjNWZTdw?oc=5",
+      "title": "Cigna Revenue Rises on Evernorth Growth",
+      "snippet": "WSJ, 2026-04-30T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0NneElmcTMwRWRGQ2FqbGcycUtwNWhQdFpWcno4ME42T3c1NHdYY0w3Sm5UbXV0R2s1enhtdG5nNDl2YzJucHlVMnVmMjQ1T2dzUk1sNVpjVjk2MU5rRnctMXJMand3bkROODVGcDhBQ0tzdVQ3YU95SWZnci1vZkZySF9XOEN1SEpfdV9WQUUxUkphMFI3aGY0aFpMams?oc=5",
+      "title": "Cigna (CI) Q1 Earnings and Revenues Beat Estimates",
+      "snippet": "Yahoo Finance, 2026-04-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdnAyQ2UzRkdDY051ZlRBQjBnSGpXWG81dXRyNXNTX2UtMUdlcmNIMW5pd0MwcW1LRGNPM0dQQThJeVNuN0xmcFNhUk9DYVQxZVZmX2FWQWpreXBhZEdDeEJDZDBzNVRJOW5BMHhuNVhOX0FQNlhFZDd3c25jVThqWW5qaGUzNS1icUpDMS1pVW0?oc=5",
+      "title": "Cigna Earnings: What To Look For From CI",
+      "snippet": "Yahoo Finance, 2026-04-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126017971/ef20071317_8k.htm",
+      "title": "SEC 8-K filed 2026-04-30",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000043/ci-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "snippet": "10-Q",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CI/history",
+      "title": "CI daily price history (Yahoo Finance)",
+      "snippet": "close 282.9 on 2026-05-01",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001739940.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001739940.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6324 Hospital & Medical Service Plans",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000043/ci-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126017971/ef20071317_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000037/wk-form4_1777064356.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000036/wk-form4_1777064329.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000035/wk-form4_1777064282.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000034/wk-form4_1777064252.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000033/wk-form4_1777064036.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000032/wk-form4_1777063983.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000031/wk-form4_1777063857.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000030/wk-form4_1777063790.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1460545,
+      "volume_vs_avg_20d": 1.04,
+      "return_20d_pct": 4.77,
+      "return_5d_pct": 2.63,
+      "dividend_last": {
+        "ex_date": "2026-03-05",
+        "amount": 1.56
+      },
+      "dividends_ttm": 6.09,
+      "dividend_yield_ttm_pct": 2.15
+    },
+    "company": {
+      "sic": "6324",
+      "industry": "Hospital & Medical Service Plans",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001739940.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2026-04-30",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000043/ci-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126017971/ef20071317_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-26",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000037/wk-form4_1777064356.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000036/wk-form4_1777064329.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000035/wk-form4_1777064282.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000034/wk-form4_1777064252.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000033/wk-form4_1777064036.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000032/wk-form4_1777063983.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000031/wk-form4_1777063857.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000030/wk-form4_1777063790.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001739940.json",
+      "point_in_time": "facts filed on or before 2026-05-01",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 68494000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 277892000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1861000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 6740000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 6.3,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 23.75,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 264532404,
+        "as_of": "2026-04-24",
+        "filed": "2026-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7080000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 29371000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 74836217092,
+      "pe_ttm": 11.91
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "tier": "sp500"
+    }
+  }
+}

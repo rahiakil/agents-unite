@@ -1,0 +1,288 @@
+{
+  "ticker": "EBAY",
+  "date": "2026-05-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-01",
+  "news_cutoff": "2026-05-01T20:00:00Z",
+  "generated_at": "2026-11-30T01:26:47Z",
+  "collected_at": "2026-11-30T01:26:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"eBay\" stock after:2026-04-27 before:2026-05-02",
+  "news_stats": {
+    "raw": 27,
+    "no_date": 0,
+    "after_cutoff": 16,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYnhBS01FNHZVdDhTMENfTDNNX0U4NFFTOUI5NzAzUUdRTHR1dnlpckExbVRSTWVUNjJhdjcxaE9hcmY3eXRjOTB6OFE5M25VWEs2UjZJWGNBcDhvNUh0M0FxbVJVajJyU0NzZllVWTZ5SmM5dmNiWjdqSDlCMkZUeWtSbGxFSS11bWJuMHRraG4wcFdBSXRNWUJHdk9LWWc?oc=5",
+      "title": "eBay Q1 Earnings & Revenues Surpass Estimates, Both Increase Y/Y",
+      "snippet": "Yahoo Finance, 2026-04-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NXzA3TTdRZXdPenlvb25wY3RHcVNzY3QxdmdQbVFsa3Nmc0o1OVVNSmdhcVprNWRKX0RFLWgtX1oxMm9qM1lCWTJTTGF1SF8wcjd2VnV3NFdXLXNPR3VqNUl5aEJvNVd4Smt2UVVZZFo0ZUFuSXc?oc=5",
+      "title": "EBay Beats Estimates on Quarterly Profit, Sales, Merchandise Volume. Stock Falls.",
+      "snippet": "Barron's, 2026-04-30T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVVaNHNKbTN4ZEE4cGUwdF9OUFdRamlUSUY1OUtSNks5MFBMd3pEaXJQUUpOUmI2a3lEbzJwX0Y0TGpaUWNoWVhQdU9NY3RtamU4Q2hTVjQteUQ0UTVUN1V3Z2NZcGpzdUhNVzRSZFNJc1dpMldsSXRJWldvbm1ndXVnMkdBcE9VSHF4YXFfVlJ4TDdyc3M1aU9IM3dLQQ?oc=5",
+      "title": "eBay Q1 Earnings Call Highlights",
+      "snippet": "Yahoo Finance, 2026-04-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2lZOUJLRVJxQUtXY0NROTRiU0dHSHI3MGQ0SVlURGxDMndBNzBXcDludG5ZTmlZLXVpSkNYQWlfc3dfbGdFSDg3eVJ0WVdYV1JSMmR5Ukpielp2TDJuN1Z4Y2dwdTk5ZjlRN0YzLUp1ZUdzUUszbzd6dG1HZ0tfd1Q4LXZVQnhlOEFsNmswRUUzdkxuS2Z5eHc3MVZEekph?oc=5",
+      "title": "eBay Inc. Reports First Quarter 2026 Results",
+      "snippet": "PR Newswire, 2026-04-29T07:00:00+00:00",
+      "publisher": "PR Newswire",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFR4Q01HYXFzZnc4NXh2ZG5OMVcyTlVPdEFtMkpJdENuTWloM0lNTFBlWHNMQ2lBVXpBWnV0T0ZvMkhacXhzMXpNdXlKT1ZZLTlyVHNVcmE5Tm13NG9xMHRLaDBfakNoMmNuSWxvei1rRGw2dzhoUFI4UFdBdmFVQ1VfdEJPakszZGdYWk1vLXluYk1lQXlVeUJndUNFNFktVnVuUC13Q21KY3FRRnRkWmJvVnBiNEhxM05ENElxNA?oc=5",
+      "title": "EBay First-Quarter Sales Rise, Helped by Strength in Collectibles",
+      "snippet": "WSJ, 2026-04-29T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUpaZlF4RHVxWEtZVk9DajhLc1NiWUhQWFFySDdjVGllY2g4Vm16ekM3aElVM0ZtT005NUlIY2JiRFBNMzIyeGhxR0o5S0hjYWpxTHYwZEExM1BzdkN5WHRsRWZDbWxBTEw1UVFSVWVNV2RuSDZReGk3dGFUUmJpNmpacFR0ZmM1SnQ3REJETWl3NFhBZDdSOW5XN2pTWE9hS0NGWHdqSWo?oc=5",
+      "title": "eBay Outage Tests Marketplace Resilience And Investor Confidence",
+      "snippet": "Yahoo Finance, 2026-04-28T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcndfcmVPNzc5VzZNWmxnNkpRRGdRMmN1SWYyMTdXdlduNklaU3I1WXFvODRiUEdDY0oycDhDRDVES0FMOUw3eWE2bzUwSTNTMktxZUZKQjVSS1JxNGxqTjNUZmZxRGpOWWl1WTNXbjRQblBtYV92UXNyN3BHZVlUX2MwTU9vMHRWRzZNeGVka0s5REZaSjVIVEMzUnFTczNXNjR0NTBFWlBtRVJjc3E2YnBhQm9TV2pHM2Z0U3MtWXJsTE5ZcDdz?oc=5",
+      "title": "UBS Raises eBay Price Target to $110: Is the Online Marketplace Veteran a Quiet Winner?",
+      "snippet": "24/7 Wall St., 2026-04-28T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ29Sb29PMkJlRHNfNTVIdkRoTEY0VXppTkpDdlN1MF9aT3p5UF9fOF9McE9pbW94WkQ0WlBrSGJnM2ZwX2xKanJFUmw0SUZoMUctN0k5enlYLXlhUmIyRkdfRFNocFFaNmcyTnVYaUJ5czFUUjlIUFhYRnUwZzMwWEliaWtGR2lUbHpTRXlfTU1Hd1loZEE?oc=5",
+      "title": "Gear Up for eBay (EBAY) Q1 Earnings: Wall Street Estimates for Key Metrics",
+      "snippet": "Yahoo Finance, 2026-04-28T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/ebay-20260429.htm",
+      "title": "SEC 8-K filed 2026-04-29",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000093/ebay-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-29",
+      "snippet": "10-Q",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EBAY/history",
+      "title": "EBAY daily price history (Yahoo Finance)",
+      "snippet": "close 104.07 on 2026-05-01",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065088.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000093/ebay-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/ebay-20260429.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5219825,
+      "volume_vs_avg_20d": 2.39,
+      "return_20d_pct": 10.55,
+      "return_5d_pct": 6.26,
+      "dividend_last": {
+        "ex_date": "2026-03-06",
+        "amount": 0.31
+      },
+      "dividends_ttm": 1.18,
+      "dividend_yield_ttm_pct": 1.13
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065088.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 33,
+      "10-Q": {
+        "filing_date": "2026-04-29",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000093/ebay-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000092/ebay-20260429.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+      "point_in_time": "facts filed on or before 2026-05-01",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 3089000000,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 11604000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 512000000,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2044000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 1.14,
+        "latest_quarter_filed": "2026-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.5,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 444000000,
+        "as_of": "2026-04-24",
+        "filed": "2026-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4234000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5994000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 46207080000,
+      "pe_ttm": 23.13
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

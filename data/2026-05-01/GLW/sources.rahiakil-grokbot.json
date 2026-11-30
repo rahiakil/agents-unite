@@ -1,0 +1,340 @@
+{
+  "ticker": "GLW",
+  "date": "2026-05-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-01",
+  "news_cutoff": "2026-05-01T20:00:00Z",
+  "generated_at": "2026-11-30T01:26:47Z",
+  "collected_at": "2026-11-30T01:26:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Corning\" stock after:2026-04-27 before:2026-05-02",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkppcDFkeUR5d05faERMRmxvMlBXZmVVbmdxYjhXd05kXzZBSEhvWjY1aFBnZS0wUnFoQnBOb0p2MVNrZDFHQ3hEN3hDTUVDeVBDbHpMOHdaT3gtNWU3Zy1ReHZJSjhEZFZTYTloWnVTNFJpeUVDaFE1TEhDQnoydU92bFVCMEVLbWx3b3Rkb0FUZlBFWG1FLQ?oc=5",
+      "title": "Jim Cramer Says \u201cCorning Flew Too Close and Had Its Icarus Moment\u201d",
+      "snippet": "Yahoo Finance, 2026-04-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGx4Q3lMZEw1anJ1V2VvaU5ocUdIRGJ5ak1BYmNKSGwtMjQ3c2xLdFZLemxrMmdaYUlBUmFZaFNDQjZYdWFyWnBCVWl3TTltUnZZS1dGajVfbmN4enhMemg5ems1aUdDNDk4UjhyRlhaMzlRZGtVSi1IanZuTUs1bzVjMV95cnF6OUJUcXVmclpOSHpWWF9EY0VjbUFxZWw3T00yckh3?oc=5",
+      "title": "Is Corning Stock A Buy At 50 Times Earnings?",
+      "snippet": "Trefis, 2026-04-30T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0Zpa1pNNFRad0pxbFByVnRLc1dmS0k2RkhDS1llYUxHdERCc1drUWdJVUdfdXJUU3M0d1Z5X0w4dzJ3Wi11VFBwRUszVm11ZXIyMUE5NHc3dEVFWlNhTXkwdmluWkhCY0dXcjJ6LUJ0Mm41dlVPLUNBSjR2cFdMckV6NkpGRHdKcW5nZjBvZzhtbkN5anZUaHBRdnVsdw?oc=5",
+      "title": "Corning stock falls as its story gets more complicated",
+      "snippet": "TheStreet, 2026-04-30T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMTJja05lamJRSGtxLVJ4RDV3QVpYbU9FcHRfLXRFaG5iSk9kaFBQdnM3c0VoY0VGRV8xV0hBa3pIMkViV2FiMG81Q1FBV2FUaTV0SXZWNTV1WEZPTjlxTTFjSjNCQXlFWUJ1MmN1SHVMczVKTmprN0RfVzI0MHJtMmJDS0E0TGlzTEVzVG92YjZaU1ZDM0ptbWdSNk1NYW5sWUVsXzhnaVIzOEJuYVZXZGdFc0E3VkR3azlUZm9VMC0?oc=5",
+      "title": "Jim Cramer calls this Mag 7 stock a battleground; urges new investors to buy Corning",
+      "snippet": "CNBC, 2026-04-29T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1JTUFVoMzBhY3NBc0huQ0lKMGhrRW1QbHMxdTkzc0FMaDZIdTNJRlpfM2RiRExwbjVrRVpJMlVLYjlxaEV1MnBFYWpJSHBVbGhSSzhGU0NrM3IzckJzUlVhbHFENnUyaUkyZDU3MENEWHFtakV1VnVhRlZrNHVRNmZ2Q1JrS3VHekxSN1FPY0t1a251RlJYb3JRZktOWUlIYnZr?oc=5",
+      "title": "Corning Extends Springboard Plan As Gen AI And Solar Shape Growth",
+      "snippet": "Yahoo Finance, 2026-04-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2QyV25rbklLaHNfSUliTDVIc0ZEeVdKNmh3YXo4WHl3bVV2WXMtWDExdTNLWEtoNHBtcGU5M25FSmNqVHN2NGcwZkwtTzlmcTN3dXRGX0E5eXowLVlWTU1Jak9sUE1YRlZ0ZldZTFpfQ3ljczlQTkZvdUduUHJFUGszMjc1UDZtX21VQ1VCSk5qRlQwUUI0?oc=5",
+      "title": "Corning Beats Q1 Estimates but Drops 9% on Guidance Miss",
+      "snippet": "MarketBeat, 2026-04-29T07:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-04-29T07:00:00+00:00",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.739,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIUURLT25zQWtRbTFXMGVjd1drSm93alRkc2k4Y1dQWFhKSHpqR19fWDU5bmd4VnlzWl9BOVJJWGlxenRVWnpldzlQMkF4X2RYc0FubDg2dTJGQmpfc0owdHNDZGQ?oc=5",
+      "title": "These Stocks Are Today\u2019s Movers: Oracle, AMD, Intel, Corning, Centene, Erasca, Rambus, Coca-Cola, UPS, and More",
+      "snippet": "Barron's, 2026-04-28T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2thMTlBeEJHaUpYTkpTRkVaMUV3RGU0c2FpdWpPbl9tUXZLeVo3UmVkaWYwTmdJZV9wSERGcUk1eEhtZEJTQ2JGWnZPV3VKMjVkQ1AxRlJVbDRMU254TjlfelBSUWdpeF9XMllzSmdXTzhrdEhOWGZuU3c5aGNqSUVDWUp0S3JqaVFscVlwaGV4Y1BCeUxqS2V1TE81UEZqM3pHUW9SSEVLWFFPb0FqVGJQNG5LUFNVaTVJR053?oc=5",
+      "title": "Red-hot Corning shares slide on earnings. Why that's a gift to investors",
+      "snippet": "CNBC, 2026-04-28T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2V3TnpSZFluX3BhSEZxaFJWX01XRGpQSUdTS3NMOEtpejhCTzNUci13QjR3MVUzVEVOQzJ0Z29SQ0M3dF84VUthYTVJUHBvUkcxbUVDSV9uSGFpLWp1M3YxMFd4d2pNZ0tRQ0o0S0tRTEJaXzNvbmE5dFNkaWNkWTBIaTdiM3JiZjdtdS1VZWZ0akxnRUNuZFJJQlE0MVZ2RnBpUXdwSVhCN0loOEo5TTRhb0VDSlE?oc=5",
+      "title": "Corning faces weakness in non\u2011optical segments as data-center business booms",
+      "snippet": "Reuters, 2026-04-28T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGpLcmNnbmxCRXdkQU1JYjNKWGR1LUJiZDIteGFoN0JTOWJDXzJzYzYweUsycWJsWEJ6b0MzNEZoVEZBZkJ0V0Z6MU9Jck9FTjVQd2hTZ2Niem5ZQnhwZk1waHJyeGhwVVM1MThVajdJbUQxNGZWbmgtWHlkY3RPLUVOdTRMR0k?oc=5",
+      "title": "Corning Profit, Core Revenue Rises",
+      "snippet": "WSJ, 2026-04-28T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2026-04-28T07:00:00+00:00",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000205/glw-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-01",
+      "snippet": "10-Q",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000198/glw-20260428.htm",
+      "title": "SEC 8-K filed 2026-04-28",
+      "snippet": "items 2.02,7.01",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GLW/history",
+      "title": "GLW daily price history (Yahoo Finance)",
+      "snippet": "close 158.26 on 2026-05-01",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024741.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000024741.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3357 Drawing & Insulating of  Nonferrous Wire",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000205/glw-20260331.htm",
+      "title": "SEC 10-Q filed 2026-05-01",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000198/glw-20260428.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-28",
+      "published_date": "2026-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000203/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000200/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10713475,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": 6.99,
+      "return_5d_pct": -10.02,
+      "dividend_last": {
+        "ex_date": "2026-02-27",
+        "amount": 0.28
+      },
+      "dividends_ttm": 1.12,
+      "dividend_yield_ttm_pct": 0.71
+    },
+    "company": {
+      "sic": "3357",
+      "industry": "Drawing & Insulating of  Nonferrous Wire",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000024741.json"
+    },
+    "filings": {
+      "form4_30d": 30,
+      "form4_90d": 74,
+      "10-Q": {
+        "filing_date": "2026-05-01",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000205/glw-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-28",
+        "items": "2.02,7.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000198/glw-20260428.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/24741/000002474126000203/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/24741/000002474126000200/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000024741.json",
+      "point_in_time": "facts filed on or before 2026-05-01",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 4144000000,
+        "latest_quarter_filed": "2026-05-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 16321000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 408000000,
+        "latest_quarter_filed": "2026-05-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1965000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.43,
+        "latest_quarter_filed": "2026-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.12,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 860637825,
+        "as_of": "2026-04-24",
+        "filed": "2026-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1779000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7718000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-05-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 136204542184,
+      "pe_ttm": 74.65
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Components",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "ticker": "DTE",
+  "date": "2026-01-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-07",
+  "news_cutoff": "2026-01-07T21:00:00Z",
+  "generated_at": "2026-11-30T09:48:41Z",
+  "collected_at": "2026-11-30T09:48:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"DTE Energy\" stock after:2026-01-03 before:2026-01-08",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DTE/history",
+      "title": "DTE daily price history (Yahoo Finance)",
+      "snippet": "close 128.26 on 2026-01-07",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936340.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000936340.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000223/dte-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000065/dte-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-13",
+      "published_date": "2025-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000229/dte-20251031.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000004/wk-form4_1767638208.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000002/wk-form4_1767638110.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1618475,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": -1.34,
+      "return_5d_pct": -1.17,
+      "dividend_last": {
+        "ex_date": "2025-12-15",
+        "amount": 1.165
+      },
+      "dividends_ttm": 4.435,
+      "dividend_yield_ttm_pct": 3.46
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MI",
+      "source_url": "https://data.sec.gov/submissions/CIK0000936340.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 3,
+      "earnings_8k": {
+        "filing_date": "2025-10-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000229/dte-20251031.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-30",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000223/dte-20250930.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-13",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634025000065/dte-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/936340/000093634026000004/wk-form4_1767638208.xml",
+        "https://www.sec.gov/Archives/edgar/data/936340/000093634026000002/wk-form4_1767638110.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936340.json",
+      "point_in_time": "facts filed on or before 2026-01-07",
+      "revenue": {
+        "latest_quarter_end": "2018-03-31",
+        "latest_quarter": 3753000000,
+        "latest_quarter_filed": "2018-04-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 13124000000,
+        "ttm_end": "2018-03-31",
+        "ttm_basis": "FY 2017-12-31 + YTD 2018-03-31 - YTD 2017-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 418000000,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1382000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.02,
+        "latest_quarter_filed": "2025-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.67,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 207683012,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 79000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 24496000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-30",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 26637423119,
+      "pe_ttm": 19.23
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

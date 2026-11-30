@@ -1,0 +1,201 @@
+{
+  "ticker": "AAPL",
+  "date": "2026-01-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-07",
+  "news_cutoff": "2026-01-07T21:00:00Z",
+  "generated_at": "2026-11-30T09:48:41Z",
+  "collected_at": "2026-11-30T09:48:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2026-01-03 before:2026-01-08",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3dVN3dCb1pucnMtS0V0Q1h1WFpkSHMtemNhN0tZRFYyQ0pfV3V1QVNlMFo1dm5MUkE5SjRHWTJsTHZER0dlV2lIWGg3YWpaTGF0QTk4b1BJaUFzcExad25KYUZsMzFhQzJNcXhkU1Foa09PcGl0bldEMk10a25TVjZLQjAxQQ?oc=5",
+      "title": "Apple Stock Starts 2026 With a Downgrade. Why Investors Shouldn\u2019t Make Too Much of It",
+      "snippet": "Yahoo Finance, 2026-01-06T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-06T08:00:00+00:00",
+      "published_date": "2026-01-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0cDRDTE95TXBoelNtQi15Q19yTmxDM1BBdnlQUmJzRERUc2QzeVJzcEtiYUE1c0J6eVRfdkRSSmNuRF9qU0xaM2g0UXNzVU42WTNzcXpLZjJHMmdpYmxBOGVhWWpxcmdGbXpVcF9YbDZ4T04xZ3hxRHBiRQ?oc=5",
+      "title": "Why 1 Top Analyst Expects Apple Stock to Stagnate in 2026",
+      "snippet": "Yahoo Finance, 2026-01-05T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-05T08:00:00+00:00",
+      "published_date": "2026-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 260.33 on 2026-01-07",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000073/aapl-20250628.htm",
+      "title": "SEC 10-Q filed 2025-08-01",
+      "published_date": "2025-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "title": "SEC 10-K filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000077/aapl-20251030.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 41265770,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": -6.32,
+      "return_5d_pct": -4.67,
+      "dividend_last": {
+        "ex_date": "2025-11-10",
+        "amount": 0.26
+      },
+      "dividends_ttm": 1.03,
+      "dividend_yield_ttm_pct": 0.4
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 4,
+      "10-K": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000077/aapl-20251030.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-08-01",
+        "report_date": "2025-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000073/aapl-20250628.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2026-01-07",
+      "revenue": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 102466000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 416161000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 27466000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 112010000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 1.85,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-09-27 minus 9M to 2025-06-28",
+        "ttm": 7.49,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY ended 2025-09-27"
+      },
+      "shares_outstanding": {
+        "value": 14776353000,
+        "as_of": "2025-10-17",
+        "filed": "2025-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 35934000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 78328000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3846727976490,
+      "pe_ttm": 34.76
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

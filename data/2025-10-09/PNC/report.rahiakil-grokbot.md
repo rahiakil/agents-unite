@@ -1,0 +1,83 @@
+---
+ticker: PNC
+date: 2025-10-09
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.10
+lexicon_score: 0.10
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2025-10-09
+news_cutoff: 2025-10-09T20:00:00Z
+generated_at: 2026-11-30T18:58:35Z
+collected_at: 2026-11-30T18:58:35Z
+---
+
+# Sentiment
+
+Sentiment score: 0.10 (neutral, lexicon)
+
+Backfilled report generated 2026-11-30T18:58:35Z from sources published at or before the 2025-10-09 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.10 over 2 headline(s) from the 72 hours before the close; 1 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- PNC Financial Services acquires FirstBank for $4B (Equipment Finance News, 2025-10-07)
+- PNC Investments to Rebrand as PNC Wealth Management (PR Newswire, 2025-10-06)
+
+# Sources
+
+2 headline(s) from Google News RSS search, date-bounded and filtered to the 2025-10-09 close (Equipment Finance News, PR Newswire). Price data from Yahoo Finance daily bars dated on or before 2025-10-09. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2025-10-09 (US close) |
+| Close | 190.67 |
+| Prev close | 190.16 |
+| Change % | +0.27% |
+| Volume | 1,899,500 |
+| 52w range | 145.12 to 216.26 |
+| 52w position | 64.0% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Diversified Banks |
+| SEC industry (SIC) | 6021 National Commercial Banks |
+| Volume vs 20d avg | 1.31x |
+| 5d return | -3.78% |
+| 20d return | -5.96% |
+| Market cap (close x shares) | 75.09B |
+| P/E (TTM diluted EPS) | 13.02 |
+| Revenue TTM | 25.72B (to 2025-06-30) |
+| Revenue latest quarter | 6.27B (to 2025-06-30, filed 2025-08-01) |
+| Net income TTM | 5.83B (to 2025-06-30) |
+| Net income latest quarter | 1.53B (to 2025-06-30, filed 2025-08-01) |
+| Diluted EPS TTM | 14.64 |
+| Shares outstanding | 393.81M (as of 2025-07-15) |
+| Cash | 29.40B (as of 2025-06-30) |
+| Long-term debt | 60.42B (as of 2025-06-30) |
+| Dividends TTM | 6.5000 (3.41% yield) |
+| Last dividend | 1.7 ex 2025-07-15 |
+| Last 10-Q | filed 2025-08-01 (period 2025-06-30) |
+| Last 10-K | filed 2025-02-21 (period 2024-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2025-07-16 |
+| Form 4 filings | 11 in 30d, 13 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- M&A / deal: PNC Financial Services acquires FirstBank for $4B

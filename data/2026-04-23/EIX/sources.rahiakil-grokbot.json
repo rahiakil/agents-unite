@@ -1,0 +1,186 @@
+{
+  "ticker": "EIX",
+  "date": "2026-04-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-23",
+  "news_cutoff": "2026-04-23T20:00:00Z",
+  "generated_at": "2026-11-30T02:01:22Z",
+  "collected_at": "2026-11-30T02:01:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Edison International\" stock after:2026-04-19 before:2026-04-24",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000028/eix-20260420x8k.htm",
+      "title": "SEC 8-K filed 2026-04-23",
+      "snippet": "items 5.02,5.03,7.01,9.01",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EIX/history",
+      "title": "EIX daily price history (Yahoo Finance)",
+      "snippet": "close 70.34 on 2026-04-23",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000827052.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705225000100/eix-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-28",
+      "published_date": "2025-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000010/eix-20260218.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2763960,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -1.19,
+      "return_5d_pct": -1.76,
+      "dividend_last": {
+        "ex_date": "2026-04-07",
+        "amount": 0.878
+      },
+      "dividends_ttm": 3.412,
+      "dividend_yield_ttm_pct": 4.85
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000827052.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 24,
+      "10-K": {
+        "filing_date": "2026-02-18",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-18",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000010/eix-20260218.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-28",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705225000100/eix-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "point_in_time": "facts filed on or before 2026-04-23",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 5213000000,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 19317000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 1847000000,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 4457000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4.8,
+        "latest_quarter_filed": "2026-02-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 11.58,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 384790927,
+        "as_of": "2026-02-11",
+        "filed": "2026-02-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 720000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-18",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36070000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-18",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 27066193805,
+      "pe_ttm": 6.07
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

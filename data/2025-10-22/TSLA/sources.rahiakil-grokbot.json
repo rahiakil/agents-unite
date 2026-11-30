@@ -1,0 +1,285 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-10-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-22",
+  "news_cutoff": "2025-10-22T20:00:00Z",
+  "generated_at": "2026-11-30T18:02:48Z",
+  "collected_at": "2026-11-30T18:02:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-10-18 before:2025-10-23",
+  "news_stats": {
+    "raw": 59,
+    "no_date": 0,
+    "after_cutoff": 48,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWnY5SGlFNnE5QkdsdXhKTDA0Z04tRjZzM3NtN3k2TkY5SEx5QWE2ZkhhVk9kYW0wTmJ6ZVJmakhUODFJNlpVQmsyN09fZGJvSnVyLW1Db0hZaXRBRjV5T1E5aU1NUzREd0xCcnJjbFVxVnBiRmlWM29KWjUyVHg5emlqUQ?oc=5",
+      "title": "Tesla (TSLA) Q3 earnings preview: what to expect from its record quarter",
+      "snippet": "Electrek, 2025-10-21T07:00:00+00:00",
+      "publisher": "Electrek",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT295TDNJOHp5N2dKNVBLUEhpODR2SkRiejBqUGZMSEs5cWE0LV9wNGtTdFdBOGUxSnluaW5XVlkzNmc2VmJ1bWtiX05KSTRfN1pKbHNaQUpkUE12TGl3WkxDSnowNU5iR0IwV3RRdHA0N2JLaG9oUklGYXNzMkh4OGFQV3d4bG5rSU5nZ2FPdThZdF93MU40X0lHMWVMdVB3Z1NKVVV3VUxBZ9IBrwFBVV95cUxQWmZRcGJoUGVhbC13bUFQT3hZR3hPM18wZzRGdlVrSmlPdkxNVGhnWklnZU4zNHZ4Tl9WYUZGZ3FfcmgwTmhPWnN2QVFFX090TlV1QTR1S2daZFN2dXEzNEprdVNtSGtWdV82WkJWRVI1dG1EbGFkU3UxZktOX0E2Nm9rSTFXZVdjMnpOeUFfQ2czTmhzbzZJeXRac0drajFjTzVWNFhmbzMxeXRjMzJF?oc=5",
+      "title": "Take Back Tesla campaign urges shareholders to reject Musk $1 trillion pay plan",
+      "snippet": "CNBC, 2025-10-21T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWM2dDBFTUsxNnU4c1hwa2tReXFOdmJJWGtXUnpZMnVEZklseUJiNTFCbWNQeWlIUVhDc0NJTEdvZzR6ZnFVTmFFOWJhMDI0OHhIdlR3ZldKUW50aTRDSTBMMktZWWY0THVVbUs5NDQxd3hCekd3dV9SeWhlTzdQWFUtQ3LSAYoBQVVfeXFMTUV2YkRTcklCd216eWJ5YnRUQ1ZHazRwN0VnLUd2VjZySUJyYjB0QzBvR043a0JOVjVRM1p1WEl4dWdpcUtXLTdsaHQySXNpMDdldFRKSXN5SjlSWjh2VmFNelFXUmJKdFZFY0JHTEJxMExDeV84Tl93YjhLcFNzOXVoS1YydDFNdnRR?oc=5",
+      "title": "Elon Musk Threatens To Leave Tesla Over $1 Trillion Payday",
+      "snippet": "Reality Tea, 2025-10-21T07:00:00+00:00",
+      "publisher": "Reality Tea",
+      "published": "2025-10-21T07:00:00+00:00",
+      "published_date": "2025-10-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeWwtODhMbkdWblg3S25MVjVZNE1pSFdUcTExaHh5bDZOTDhHT1ViWmp6eHRfU3dvU2t2dUdWc1E0VU0tenJKV3dkWTRMcXljbkxXUXltVjZzMXFJYlVoSGRfQjJRX2xtT2xpR1VyVm90N1JsZjRmNG9PWlRhVi1jSm54OHRfN0RwVk9TQVlRa1QwVU52N0QwYWVYS1pibm15THQxUzZnUEZuY0xkMHVlSzZMeVRXUUgxRnM4?oc=5",
+      "title": "Tesla Q3 Earnings Preview: A record quarter expected but risks to the outlook persist",
+      "snippet": "Capital.com, 2025-10-20T07:00:00+00:00",
+      "publisher": "Capital.com",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.262,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHhLVU40c0FpaFlzbDFqT0NreDJpRXBCbkxvSC11SlB4LTZ5MTQtb2w3ejVpYjdfeHFhS3ZBWVEySkQ0RWVrM2huVGRnZFhnTUNtM2loczFtSmtnYV85R0Y4bVBTeWdDUkl5djg1R3c0Uy16WEZSZWdCcEowc01adXlpeEw1R0pQdVFvT2FnM183TUxoNE9LbHg4eUt4U1YwS0FLanBYX25ZSlBvV1JUbEVCZmo?oc=5",
+      "title": "Here's How Much Traders Expect Tesla Stock To Move After Earnings This Week",
+      "snippet": "Investopedia, 2025-10-20T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM21mSWliYjJYZzBJSFJkWWF6czNpLWhra3hvVU96VzlVUmhXc1EyMlJqTkZCMDBPN0w3dDN2NlJlSS1xSk9wUFJ4TjBsUzJ2NlhDM0wyRlFUWVFnRkRabkVBR0dqVjZvTVdRUGpqaVZrcXlLNndNWUlDU2ZmNHNleGlvRExGM0RrQ04yVlpQU0RfN0k1R0RmTXBoRUQ?oc=5",
+      "title": "Elon Musk threatens to leave Tesla (TSLA) if he doesn\u2019t get his ridiculous pay",
+      "snippet": "Electrek, 2025-10-20T07:00:00+00:00",
+      "publisher": "Electrek",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.691,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82MWJ4TzltSWVKc21uZThpS3plWDlCUk9fMlhSUWllZHJkWFlPcGdyaWVRcWVadERQR0NVZ1A0NXFteU00aTg5a2lnUFB1ZGlQUUtn?oc=5",
+      "title": "Breaking Through $10 Billion Market Value: Company Tied to Tesla Spans Auto and Robotics Industries",
+      "snippet": "eu.36kr.com, 2025-10-20T07:00:00+00:00",
+      "publisher": "eu.36kr.com",
+      "published": "2025-10-20T07:00:00+00:00",
+      "published_date": "2025-10-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGdlUG1xLUUxWldvYi1JQjh4WXpjN3JYeU5kTnBreEUyU0FzenlHLUg3MUs1UDdURDEwT3ZocTJreWU1cE05RW9ncXRkMWRPUmNtb1BqLTJydF9ocXhMbm1UMlQzY3pXZkdZQjNYcW5EOVIwRjNNcGxjYTByYktrWnZPc1c5WVdCTEllcVplaXpUd2h6eWtMT0dRbV9JRHRQcExyV3REclRlT3doV3ItS2UxcWt1QTFtYUxFcmhR?oc=5",
+      "title": "What to Expect in Markets This Week: CPI Inflation Data; Tesla, Netflix, Intel Earnings",
+      "snippet": "Investopedia, 2025-10-19T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-10-19T07:00:00+00:00",
+      "published_date": "2025-10-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFRVUEF5QWpYSV9SYkpYTlVtbWppeThubmpEcV9UVVh6Y29iVDVyV2lOekFfUXRCbF9fZXB1Y2xYUElFSk1fNnVnTzRhSGp5Qk1Rckx1SHgyc203X0xOOE1BUTRaXzM2MFc4YmJfRmtlVk9GU0IxVkZmX1pWd2pWbEYtNERrdlp4RXpzem1WSDB2Zw?oc=5",
+      "title": "Tesla Cybertruck owner has shocking experience while trying to sell practically brand new vehicle - here's what happened",
+      "snippet": "Yahoo Finance, 2025-10-19T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-19T07:00:00+00:00",
+      "published_date": "2025-10-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm",
+      "title": "SEC 8-K filed 2025-10-22",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 438.97 on 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-24",
+      "published_date": "2025-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-30",
+      "published_date": "2025-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 88118560,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": -0.86,
+      "return_5d_pct": 0.88
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "earnings_8k": {
+        "filing_date": "2025-10-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-07-24",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-30",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-10-22",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 22496000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 92720000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1172000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5879000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0.36,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.83,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3225448889,
+        "as_of": "2025-07-17",
+        "filed": "2025-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 15587000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 4994000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1415875298804,
+      "pe_ttm": 239.87
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

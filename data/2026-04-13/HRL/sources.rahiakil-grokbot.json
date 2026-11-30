@@ -1,0 +1,179 @@
+{
+  "ticker": "HRL",
+  "date": "2026-04-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-13",
+  "news_cutoff": "2026-04-13T20:00:00Z",
+  "generated_at": "2026-11-30T02:48:07Z",
+  "collected_at": "2026-11-30T02:48:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Hormel Foods\" stock after:2026-04-09 before:2026-04-14",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTW5ZRTJnSnBkS0NMUG5Lc2p6RUdZOVI1aGpJNTc1ZmpaTENGTnFfcGZndjZHYjZVM1Z6SXg1a2xRMDRnb0ZGNzBMWkZ5ZTZ6U3BzS0MwQktBTFg4X3dyZm93ZE5fb1R6a2NSdXN5cV9CcXk0QzVyZzdrSFRyNTJxLVRrd3Y3N2lCTE9ZXy1jSk9xTVNkUFZ2dHg2Uno?oc=5",
+      "title": "Is Hormel Foods (HRL) Offering Value After Prolonged Share Price Weakness",
+      "snippet": "Yahoo Finance, 2026-04-10T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-10T07:00:00+00:00",
+      "published_date": "2026-04-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HRL/history",
+      "title": "HRL daily price history (Yahoo Finance)",
+      "snippet": "close 20.48 on 2026-04-13",
+      "published_date": "2026-04-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000048465.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2011 Meat Packing Plants",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000020/hrl-20260125.htm",
+      "title": "SEC 10-Q filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846525000059/hrl-20251026.htm",
+      "title": "SEC 10-K filed 2025-12-05",
+      "published_date": "2025-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000018/hrl-20260226.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4665755,
+      "volume_vs_avg_20d": 1.23,
+      "return_20d_pct": -9.54,
+      "return_5d_pct": -6.31,
+      "dividend_last": {
+        "ex_date": "2026-04-13",
+        "amount": 0.293
+      },
+      "dividends_ttm": 1.456,
+      "dividend_yield_ttm_pct": 7.11
+    },
+    "company": {
+      "sic": "2011",
+      "industry": "Meat Packing Plants",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1025",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000048465.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2026-02-26",
+        "report_date": "2026-01-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000020/hrl-20260125.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000018/hrl-20260226.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-12-05",
+        "report_date": "2025-10-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846525000059/hrl-20251026.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "point_in_time": "facts filed on or before 2026-04-13",
+      "revenue": {
+        "latest_quarter_end": "2026-01-25",
+        "latest_quarter": 3027317000,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 12144664000,
+        "ttm_end": "2026-01-25",
+        "ttm_basis": "FY 2025-10-26 + YTD 2026-01-25 - YTD 2025-01-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-01-25",
+        "latest_quarter": 181769000,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 489003000,
+        "ttm_end": "2026-01-25",
+        "ttm_basis": "FY 2025-10-26 + YTD 2026-01-25 - YTD 2025-01-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-01-25",
+        "latest_quarter": 0.33,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.89,
+        "ttm_end": "2026-01-25",
+        "ttm_basis": "FY 2025-10-26 + YTD 2026-01-25 - YTD 2025-01-26"
+      },
+      "cash": {
+        "value": 867906000,
+        "as_of": "2026-01-25",
+        "filed": "2026-02-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2851007000,
+        "as_of": "2026-01-25",
+        "filed": "2026-02-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "pe_ttm": 23.01
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

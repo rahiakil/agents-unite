@@ -1,0 +1,326 @@
+{
+  "ticker": "WMT",
+  "date": "2025-10-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-17",
+  "news_cutoff": "2025-10-17T20:00:00Z",
+  "generated_at": "2026-11-30T18:21:31Z",
+  "collected_at": "2026-11-30T18:21:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2025-10-13 before:2025-10-18",
+  "news_stats": {
+    "raw": 31,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 5,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHF0QjRJaFhvN2dxSzBHT3FBakFvVkFfcFVobTdTTjRrVGNncU1jTDJ5QTlIRF90Q1FGVkxxMG1kZjFKeW9RenhhNzM5ZnFjbEJWV0dtSkZxY3JyRlFsODlJbW9jWGdWUzMtMk1CejExSlFqalNNblBGcGRxMnJiVmpuOWxQMTZhOWdpVkoxYjEzZjRTOXQ4UQ?oc=5",
+      "title": "Walmart rolls out new \u2018sensor\u2019 change with plans to hit all 4,600 locations",
+      "snippet": "The Sun, 2025-10-16T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGREOFl5Tl9mWGVqaTM1em1CMC0xUC1aaTRCQ3VpRjYwR1F2VzQ5cE5ZZ1VaTHFUR3BqM1g2dDVwdmk3cXdlbXhJZTRzQUVMcUhvUGRwd3VkY04zcVR4VUdvcmZIdVRJYlFPdDkxUmtnSVpwcHIzeDJIeHBLUXBDcmZDTnozb0J3aWZPaw?oc=5",
+      "title": "Walmart invests in smarter supply chain technology",
+      "snippet": "Talk Business & Politics, 2025-10-16T07:00:00+00:00",
+      "publisher": "Talk Business & Politics",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblp6TEo1SmZ5QWM4dGVDT2pwSEtkM281R3ZYYW80RlRvUzJiRzA5MmdNZTE0eW9LekhsU0JMNDZjNWhvU1I3c3N2OGFVMDhQZS1Ta0sxVDEyR2FDa3JCMTlFSl9TXzN3TE9xXzUwSWd1N1lPbFpKMGhyQ095ZU4yMzN6cFpZQmJSWVB4VGNZblFaUzRx?oc=5",
+      "title": "Walmart Stock Hit Record Highs on OpenAI Deal. What Message Does That Send About the Business of AI?",
+      "snippet": "Investopedia, 2025-10-16T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmp2ZEplMnlxa1kyb3dvdUpyenc0bm9fbkx3RU9XUExCcGEwTk9haXdUeC16U04tMDBldzJ4WDBoUW5XRmVGZVRxZDM5cG1qRmlmQk03QTA0eTdSNEZNZ1cyOExoZFg2c1NaMWNMajRiam0tcDJwbWI0Q1J6N3ZjczAweXdZc0kyQnFzbUpB?oc=5",
+      "title": "She decides what\u2019s on Walmart shelves. Now she\u2019s going upscale",
+      "snippet": "Fast Company, 2025-10-16T07:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGdXVEpnM2NEOExGMVhmbUZYMWR3bDFVSUVwRXlPZnN0WjdEclVra2ctQ012bnRUUjh0SGY2ZVFkcHQ1bnBVNnF6Z1VNUVBUYlhfVm1CR3p3NjdBV3p2N0VnZVRGUkJJWW1fTVU1VmNnNUpidXNWclRZaXZvLTRGcnc4MmRZN3IyZUF3RVl6U0hYWHZkcVJmekxpN1J3RU11YXNQMERn?oc=5",
+      "title": "I shopped for my family's groceries at both Walmart and Target. Some prices were similar, but the experiences weren't.",
+      "snippet": "Business Insider, 2025-10-16T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1R6cERvdjVHbDczMl9OMnp3OUZTT0Q4UThJSFhTVGlvc05VWnFaTkVibGpYb3NPZ09vT3hMUHY1WlZEUG9CRzRCbHZZT0NGVktJZ1FSNERCQ0h1cVJvU2ZKUXRWcVJVd196NlpTR21mUFNNRzZsank1WjVPVkhveGV2WkNSd1VUdG8yVTkyUHA0anVXU0s5NDBJWWtBVDltOGtKb2VQQQ?oc=5",
+      "title": "Why Walmart will track its merchandise with millions of sensors starting this year",
+      "snippet": "Fast Company, 2025-10-15T07:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGtUVHAwU0VZajFGNEY2WUkwZ3hMSEluTUtBYVpPdV9uRFdXaFdQdHU5cDZEcDZDNHR3YmZ3UWZtbzRTTDJ3M2VNR1lKTldZTElxUmhxYmFXZzBhdm5MVnB2dE9xVTdrN0FtZDRMOGFIME8ybmVxbURLTFVJbWZTd0ozT0cwYmU5Q2ZYMFE3SV9tUDdWRGFfRzBFaDFCS08tcFE?oc=5",
+      "title": "Walmart stock price extends record-setting rally on OpenAI shopping deal",
+      "snippet": "Business Insider, 2025-10-15T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDBFM0l6djN5OS0xNEQ4U0llT190SUNmNE9IQjFuZk9ZQUE2aTBNVHpqY3o1aW5mUWhJalQ0VzB6SDVSaVpuS28tWHBzT1RMeW1SblRza2w4WnlRZzMtX3pNMExXVERTUEViaXplNWhORV9DbENhc0M3UmpITXN4YjFhUGE3S2NXWF9uZE5hX0E4aGNzaWU4ZkFheFcyUdIBowFBVV95cUxNZWFxSHIyanBVTzZ6TmRsM0s0TE9EUWxkcFJqS2pvT1ZMcnNqZUwwZXJhNjdPMzB4cXZDZGpjUjZzbVRGNkxRQmpxQ0JrTzdOMFNPZzc3bXJTZWlvanpWR01abV8zRlZXbVZoZjJ6S1BLNjRXQUlZbkJVM3ZycENHNDNnaWNXSG5EQTlCaTNqLURoYko0YnRUOFZWcEZPVlVvMmtr?oc=5",
+      "title": "Walmart deploys millions of new sensors in retail's first large-scale deployment of IoT tech",
+      "snippet": "CNBC, 2025-10-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvREtPQmpFR0hHdFRZNGxZamFnVGtuOUFrVG9fMWhDb0drS1BnRTlSTV9WYUcydVo4Z1ZfTUg4YmczeV80NHU2QzliN2t6NmU2Z01UM1FUVDMwVDY2WVItM3N1dldNbEJGYUE?oc=5",
+      "title": "Walmart and OpenAI are partnering to redraw the retail map",
+      "snippet": "Quartz, 2025-10-15T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3dVYlhveGNuMmJUTTdMbEdPMnliQlRmTW1MQVNGTXVBc0tSQXE4Tmlab3YwNjAycHZmNG5rcnRNZWxqNktBcmI0VXV6eTBqQVFwYUE5aVU2U29YaUlLYTVFQTlTZ2JDOTA0dmZaanBaRmVvQ25zMlFhU19jVnNKcC1IRHpmbGpWNk40X2Rpb2wxWE84T1JqXzRPWFVDRlNOUHNBVG5qRFNtay14elJpdkE1aGRVek5QOFZPclRsZ0FLTHVIZWh6eEp6T2tjemFMVHRxZU1VVQ?oc=5",
+      "title": "Walmart US CEO says shoppers still spending at a healthy rate, Bloomberg News reports",
+      "snippet": "Reuters, 2025-10-15T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 107.73 on 2025-10-17",
+      "published_date": "2025-10-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm",
+      "title": "SEC 10-Q filed 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-14",
+      "published_date": "2025-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-21",
+      "published_date": "2025-08-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673725000009/wk-form4_1760732504.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000157929925000012/wk-form4_1760732396.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 16518175,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": 5.28,
+      "return_5d_pct": 5.78,
+      "dividend_last": {
+        "ex_date": "2025-08-15",
+        "amount": 0.235
+      },
+      "dividends_ttm": 0.913,
+      "dividend_yield_ttm_pct": 0.85,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 21,
+      "form4_90d": 40,
+      "10-Q": {
+        "filing_date": "2025-08-29",
+        "report_date": "2025-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-14",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 14675,
+      "value_bought": 0,
+      "value_sold": 1581155,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000169673725000009/wk-form4_1760732504.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000157929925000012/wk-form4_1760732396.xml"
+      ],
+      "net_shares": -14675,
+      "net_value": -1581155,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2025-10-17",
+      "revenue": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 177402000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 693153000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 7151000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 21929000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 0.88,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.67,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "shares_outstanding": {
+        "value": 7972851122,
+        "as_of": "2025-08-27",
+        "filed": "2025-08-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9877000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35640000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 858915251373,
+      "pe_ttm": 40.35
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

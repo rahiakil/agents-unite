@@ -1,0 +1,352 @@
+{
+  "ticker": "CRM",
+  "date": "2025-10-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-17",
+  "news_cutoff": "2025-10-17T20:00:00Z",
+  "generated_at": "2026-11-30T18:21:31Z",
+  "collected_at": "2026-11-30T18:21:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Salesforce\" stock after:2025-10-13 before:2025-10-18",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjFkR1ZaclNzSHoxS29EbzNWZGxlLUhGWlFJZE8tZU5KaU5aakZGQkxnQ2tJWGh4dFFRN2l0eXFSbWZ0ODV1czhwYklCZ3FNRmR4UlhRdXN2cGZfN2QzaGdSQ1RYTC01LU44UUotY3IxQkV5c3JDd0xQYjN3RjRuR2Q5VzFEanZ3X3c?oc=5",
+      "title": "Salesforce forecasts stronger-than-expected revenue of over $60 billion in 2030",
+      "snippet": "Yahoo Finance, 2025-10-16T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVy1zLVozMXJlZTkxdzhsSzRjXzd2b3NyaVcxX2J5bmJkZi1qcTVDb1hSTy1MWldoWVhVUHhudlBsbGxhZWJsTkJOVVpENjJGY3FmODJkMHg5M29rcmpDc3ZDOGFabG4xZENEaWhrVEpvZmR3X0FJSFRndnZBeGlnYTRDQzg0TFE?oc=5",
+      "title": "Salesforce Targets $60 Billion By 2030, Shares Pop",
+      "snippet": "Yahoo Finance, 2025-10-16T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRmOUMtbGU1a2RfN2xWQjVtekswRHgzZnphSlZLVzFmWWRHV3d6XzZ2Tll3QUV3dzRLNy03OVFYck5veldhUXpFbFZldlZ1anRXTzdZT0RsbGFHZDBtdmc4VnAycEoydGlaa2ZkdlJ0TE44SHRrV2VuVWJNUXIzTU16U2R1N2ItYklOOTVkVnZwa0stNlVFNHJBblBzemNqMzhlb2V5TmxTaTRI?oc=5",
+      "title": "Salesforce Projects Return to Double-Digit Revenue Growth",
+      "snippet": "Bloomberg.com, 2025-10-16T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzFselpFUVczUzhRY2ZfQVl5cUZDdTR1SkpHbEo5bE96bVBFUnZDbG1BYWpmdVJNTmFUQWpYQ0tnUVRWT3l1cFZJUVZaYlJHSWtvalA4LWR1VjItQ2hiU2xSOXpkZjRGSmp0VklsVS1wOW5qZEhtMlpYMUtsXzZRLV9Ed1FlNDdocWlaZlRsX1hsaFZsaTg2NEtOT2R6UHpQN0w1dA?oc=5",
+      "title": "Salesforce CEO targets giant rival with new product",
+      "snippet": "TheStreet, 2025-10-16T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORXY0UzR4c2t4YUQ5V0hxVzdKQzdmdG1PT1VLY2tRWW9HRHZ4aGp6eERKQWxYeTJ1b3RHeXlfWXZSTFpvZDA4aV9VeWptM05QdW9kSFJ6dk9uaU1HaXkwTkFHSXQtOGd3SFU1dXVabGIwRUk4VDdjZUNUenprZjZOMWVjMkY4a2x5RDBGX1pSNkZWcUFGX1hmTjNNTEpQMDh4MnhsMFRpWExSYnFUT3hHSUxMbHlaTVZRblNwOXRBd1pZb3gwUW40ajlZeHpOd0lvMFJrRVlYTUlRdFNrY1JnS2ROdHVVR3piWDJfS3FrRjctRGwxTXphU3VtNlY1N0xybDMtT21jX2pPZzdzd0NkMnNhaV93QnBNRlRLeGVR0gGjAkFVX3lxTFA4a3M1WWo5d1RjZnVTTXIteTh5bi1qM0tRUzhlQTN0aVRIRVZZQk1GVWl3c3p4M0x1LTlTM3l6YUtNdjVHdUNnS1UyeF85QnVIR1o4MFBiUExSQXFDbmE4N3h2YlJRdmZCZGVnM0Q5cEw2Um8wb1I3SFNJRHZ0QWdoY2pSeUJXN0hYcW9SR0N5dUtWbVAtclFXVXNLZEhMNXJnM1k0M1QtaDJpQzJOYUtwOTd4Tlc1QVh1ZHI5cnU1MnFsY1lPUVpJOUt2WlhEUEpmb2JncTdPdl9IM08xTVF0S19ZTnAxSEV4UmxKUHBMUnpzd1hsdEJtemRVRERKWTU3bm5KLVB4OWdiTXlYcEdJVHh1UGo1c0NqS1djRGtVWlEzZw?oc=5",
+      "title": "Salesforce CEO Marc Benioff admits, customers still to understand AI as stock continues to be more than 3",
+      "snippet": "The Times of India, 2025-10-16T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-10-16T07:00:00+00:00",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGtsRV81ZXotMHNiWlhqd21Rc094OF9ZYkQ4dUE0aHRoZlB3Z3Z5ZGpJcFh6dVJiNVFjaFl4NW14OWxhSzRabWtqOGFCZXh4Wk5oMl9IVHpFVC10MGgzVFRtQmVHSlBZWTRSYW1oMUVBWVpHaExOcDFCSmRldTd4X1MxR0ZCMlhiMWg0OUFUUDJNaUxkVTBKdU9Ia2hDNFczcEp6VnRR0gGrAUFVX3lxTE1VVmJ3OXItaE1fSHIzZ1F3ZGRNYjBCTzZCVTFHQ2VUcFVvZXdSQTNYN01DUmcwQjdGdEduWE4xODdaOTZXV2NqSk9kY2p3T0JyR00xUFF4TnRHcUFuUXVaYTExZTFHbVYxM19JYkhJbVFSQ1BQTnU4Y3UzbXFDNlRRYWpaZVBicDJqeTRxdTNkbFhMVF9DeXRRX3Q1NlV5VG5MZWVOMV80V05Tbw?oc=5",
+      "title": "Salesforce stock jumps after company offers rosy forecast for 2030",
+      "snippet": "CNBC, 2025-10-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjNWYzVkZFRCZGhmQmN1NnJ1cFJBOVV4YlBvOTE4UTMxdmhNWnVxaGFWUjBSd1V2N3dpZ0huX2pHb0czMGlmNmMzakhYLWw2OC05MENBeF9NU09xWGpUbm0zWENLZy0yS2FaZmg1eDZvcHFyeV9QMWhQcDlhSzAwZjFnTmVuaHFJZDl2eU1XMVo3TWJtRWo5T0VoQzdQek01b3pFTQ?oc=5",
+      "title": "Salesforce CEO Says AI Saves the Company $100M a Year",
+      "snippet": "Entrepreneur, 2025-10-15T07:00:00+00:00",
+      "publisher": "Entrepreneur",
+      "published": "2025-10-15T07:00:00+00:00",
+      "published_date": "2025-10-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLUs3b1h4WFE2OGptUzJJdmcyeGZ0eUtVSldhUTN5aUZXQWEtTkFwVldRdnlBN1EyeUlRbm1vNXhhT3c5VzZYV0ZqRThFUVBvZTZ3dEpXUjVSYWZYczlxWmlSUkhIb3ZULUhENUx1Y0ltUzd6SHRUOVo1eXNtZl9uamFObm5OeUZhcmloVW1idlZRUdIBlwFBVV95cUxQMHpjUE15RFZNN0lvQ1hTR2hTTlZwbFRSakZrSE5YakdGLXpmbG81bWllTzhmOWl1Y0M4RTlYZl90b05ValE3UDBSQ1BqX0c5QThEU3ZGX0laR0NoV1Flam5HazlNYWdKQjQ0bjdVMVJzcUt0WTZXZ1EtbWpOYUpnYkYxQlFaWGxhWDk3aERnam1SME9qaWRN?oc=5",
+      "title": "Salesforce's Agentforce software is coming to OpenAI's ChatGPT",
+      "snippet": "CNBC, 2025-10-14T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-14T07:00:00+00:00",
+      "published_date": "2025-10-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZcUxIeVNQRU9HZ1FvclBTYi1MVzBYSFFrRVBlamtDc1ZZS0l2MWdWYTF6cEhKUUgyb1YtQXV0OGRiQzZUTW5QWHcxRHREZi16NUNJQXh6QTZSMTFnUXhGSXNKZFV0RUhQLWhSb3VxUdIBdEFVX3lxTE01ZHpoLXBXNFp0bHY3amNLNlRZVGRZbEROZ3piNzdaOEk5b0NhZmJIZzc0Vll4VTdGeGhOUDhlX3l0Yks0ZEd4aUdsbmpySzlaN0NMX2VMcV9YaTR0TFM2LU9iMmhYTHRLclZFUk96ckQwNDdn?oc=5",
+      "title": "Salesforce CEO says its AI program Agentforce is \"part and parcel\" of the company",
+      "snippet": "CNBC, 2025-10-14T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-10-14T07:00:00+00:00",
+      "published_date": "2025-10-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUF9pa0FHRWFTRlRuRl95clNyUTVsU0VXZEZIZi02ZFF0YXhUN05oVFU4cmhGR2E5bHZ2QVFTTF9PT1lZVklUU0phREpYOVRfWHIxOF9FeVdkVmlLRkVLVno2RWN1eHJHcDJfTzBRSXN2ai1Rd2ZUR0VWSDhZYVVFSTlvZUFIaUZkdXRfTUZidnc5WTJFbFBBcVR5bkd4NjlFV08xRlV0NDBHV0E?oc=5",
+      "title": "Salesforce CEO Marc Benioff: Agentic AI is the next 'revolution'",
+      "snippet": "Yahoo Finance, 2025-10-14T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-10-14T07:00:00+00:00",
+      "published_date": "2025-10-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000168/crm-20251015.htm",
+      "title": "SEC 8-K filed 2025-10-16",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2025-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRM/history",
+      "title": "CRM daily price history (Yahoo Finance)",
+      "snippet": "close 243.08 on 2025-10-17",
+      "published_date": "2025-10-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001108524.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000088/crm-20250731.htm",
+      "title": "SEC 10-Q filed 2025-09-04",
+      "published_date": "2025-09-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000006/crm-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-05",
+      "published_date": "2025-03-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000083/crm-20250903.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-09-03",
+      "published_date": "2025-09-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000172/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000170/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000165/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000162/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000160/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9328090,
+      "volume_vs_avg_20d": 1.16,
+      "return_20d_pct": -1.62,
+      "return_5d_pct": 0.58,
+      "dividend_last": {
+        "ex_date": "2025-09-17",
+        "amount": 0.416
+      },
+      "dividends_ttm": 1.648,
+      "dividend_yield_ttm_pct": 0.68
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001108524.json"
+    },
+    "filings": {
+      "form4_30d": 27,
+      "form4_90d": 87,
+      "10-Q": {
+        "filing_date": "2025-09-04",
+        "report_date": "2025-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000088/crm-20250731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-09-03",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000083/crm-20250903.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-05",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000006/crm-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 45,
+      "shares_bought": 0,
+      "shares_sold": 13500,
+      "value_bought": 0,
+      "value_sold": 3292667,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000172/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000170/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000165/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000162/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000160/form4.xml"
+      ],
+      "net_shares": -13500,
+      "net_value": -3292667,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+      "point_in_time": "facts filed on or before 2025-10-17",
+      "revenue": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 10236000000,
+        "latest_quarter_filed": "2025-09-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 39502000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 1887000000,
+        "latest_quarter_filed": "2025-09-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 6663000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 1.97,
+        "latest_quarter_filed": "2025-09-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.96,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "shares_outstanding": {
+        "value": 952000000,
+        "as_of": "2025-08-28",
+        "filed": "2025-09-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10365000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-09-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8436000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-09-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 231412160000,
+      "pe_ttm": 34.93
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

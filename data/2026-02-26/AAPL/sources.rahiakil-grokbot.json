@@ -1,0 +1,366 @@
+{
+  "ticker": "AAPL",
+  "date": "2026-02-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-26",
+  "news_cutoff": "2026-02-26T21:00:00Z",
+  "generated_at": "2026-11-30T06:00:27Z",
+  "collected_at": "2026-11-30T06:00:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2026-02-22 before:2026-02-27",
+  "news_stats": {
+    "raw": 48,
+    "no_date": 0,
+    "after_cutoff": 18,
+    "before_window": 4,
+    "irrelevant_or_spam": 3,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSHZnRjl0MER6eTdreWFHWTdaSXBWcGN4c3l6My1ZeGxmSEYzWDZhUWI1WTVUaGdyUGJDNjdJSkZ4SVoxQ0NvX205SmN2WGxOSGI3a21xRjBlQ3ljaGxnc1Q0TXlta3YtVGlaM3NOZTB6aHBNQ1M5bkpyVmdWX1dkTDNRSmxmbjMySXNyYXRfdzBkSWFmUW9rMUNrRQ?oc=5",
+      "title": "Apple Inc.: A Stock Driven by Innovation, Ecosystem, and Services Growth",
+      "snippet": "Vocal, 2026-02-25T20:55:26+00:00",
+      "publisher": "Vocal",
+      "published": "2026-02-25T20:55:26+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmNULS1DSmMyVTJSTDFrRkthdXZ6aDhMQVVZMG9zcGl3Z1JGaGs3NDA5OUw5Z3NZSklCTG5UV3hNNVdjMUVwN1QtT2g5WWcya2VKRE5KVHF2d045UGt1MHNSRlhGcXZFWlFIUWQzazZxeWh5aU43S2lRcXpMWHZ5bUpMakZUVDMzd1diYzhOM3JZNUhYcEFNbw?oc=5",
+      "title": "Palantir Billionaire Peter Thiel Dumped Nvidia, Tesla, Microsoft, and Apple. What Stocks Does He Own for 2026?",
+      "snippet": "The Motley Fool, 2026-02-25T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGwzc0RNOG01ckJQVlFzOGxmZlBmcE1qTUNJZnExbzlpU3hCQ1QtYnhobUhsV1NlNEVFT3AtXzdFT2dPR1VaaVhnenZaY201VGVma21OaEUxQm1VSVVZM3JiUWtkSmF1YTQwa1o3VzYzX2M2azdGNDVuVWVFU3VBYVNKYS1aWlFYb29MX3pjXzNSSHVfTlZvREMzQUNZUQ?oc=5",
+      "title": "Michael Saylor defends bitcoin's plunge by comparing it to Apple's 'valley of despair,' which preceded a huge rebound",
+      "snippet": "Business Insider, 2026-02-25T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2dNd2NOVmRvajhiOFQ1UHVoZFFyY0ZjbERHQnhvT1NzRF9UckMzeWQ0Y1hxTGxCU3oyRWZjY2ZlZFdaeGVqbVljNVdoN0FwUl84dS11YmJrbFY1b1hiZ2ttY3djWWVjd2dZZFRHX1JSQ3VlSlhELTN1VWl2U2l4WktjaXRmTVZrOFFnemdZcDdVUkllSEowTXRXR3h5OGF4bEFmRzg1ak5sLVUwTTdnaW9qTlpqNG1mZ2lkaXpaSEV6TVB1SlNxYU53aHJYei1fVFJtMF9tODJWQWdmTUk00gHkAUFVX3lxTFA5ZXJqYlBmeXZ6T1dYc0FKTTU1TWlrUFpFRjl3UG5PeE1ZeXZjT19lSEJQWWo5VHA2VzYtVmFuNWxlbXZScnhteHliVUQ0ZFpBeTAtRmkzbGtSczgzZU5UVDI2NDVGYThydWt0WDViOEs1NHRQdF9VbncxRS1ZVE9ESkxDeUZSaEJ1cUpBS05LYk50VmhGX3JIQzc0WkQtU1pCUWlIa2NhdUV6cDZyR3FYZDhla0pKWGJNemZ4bmRYWnpVRDd4cVZ6dldlbVlpWTVOa0xJTnI1SUNFd0VVS1lXSTlxcA?oc=5",
+      "title": "Indian investors can now directly invest in US-listed stocks like Apple, Microsoft via NSE IX",
+      "snippet": "Moneycontrol.com, 2026-02-25T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGRBb3FVbjZHTTA4OGtqT2czWlM3c29ybXk2MlQ0U2RSbXpMWjJ0R0hHMkdSYWhRRTBtX2p2SXpwa1ZtZEFLZUc3ZndodmZCMXdFdkFFYndDNURCZVJuckRycXp4MHgtZjg4WVFZcjFnM0o0SGdFVGk4M1oxM3doVE1pb2w1RHBNMzFYYVJBeXVXS2FjYjk5ZEdxRTRoQUZYY0taUDlXOVkzaVNsMHF2RXdCTmxJVDQzUnZrRGR4anVJZDBFamRscC1UeHUxd9IB0wFBVV95cUxNZTcxX0pWV1pIUm56ZmRkWTFxSmhUbklfWXdMMnRvV0h2em1udmczc2duaENDY3h4UGpDRVFoWEx5N0d0SU9vN3lmMjJCTGhxdHlKemRpME42LUdWZGFaXzBkeW5LZ2Y2X1BjRFNjWmljVFhBaGROTXY0UXR5TnhwbGxkNkJJNlRRQTZlaUJVNHpTVjJZd1NocEliTVF3WkFkREwyOWdRcWxuZFdPbDA3Z2sxSFRZMDZnYkVIbEd5R1NHZ2hwSHNIRldBRkc3R1Z1QmRn?oc=5",
+      "title": "Apple to open second Mumbai retail store in Borivali on Thursday",
+      "snippet": "Business Standard, 2026-02-25T08:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDB4Zjd5Z2Q3a0FmOUZWX1FpYTU3TjluQUZvamVkamFlU3RjWDg0V0l3NWRlUDZPMm5iUUVqLUtadnBHUlBJUUI1TlprR09LOVY5WmVuNW1WaG9RZm11U3k1ODlIQWFCTVBOaS1sZlRpcXNPc09UblVFeEVzd3FsMmVsQVRLbjFuMjVIRzFCNThMTlF1aGt1b3VVeDRaT3kxUXlaVVZuOUg0NERnb05nanJ4cmo1bHZfVlZhZXYyY1FWcS1XZHNJ?oc=5",
+      "title": "Apple shareholders reject call for report on China manufacturing risks",
+      "snippet": "Reuters, 2026-02-25T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.586,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVF4Qzg5VjlGdlg0ZFR5WmJ6Nlk1Rll6R3FCUDdjNkxWb2NUZnpJTTEzNE9KWjZ6X1pQR0tOVy1iNURNdXdodXJMQ2Rzd3NLcWRlanQtWGU5c3RyUXdrYm9Ya1B1Q0VyT0tzaUxZTk9CNUVjbG1IZUZkUFZuVWctUnJsTGtpNWhLMzd0UHQxR1pUeVFTNzBONzhnNmQyeUdFTHpJdlNWdm40aUdwM1h6VXFqVlI2cjVWbE82N2VBQQ?oc=5",
+      "title": "Apple Stock Hits $266.18 Close Amid Q1 Record Earnings and Spring Hardware Buzz",
+      "snippet": "International Business Times Australia, 2026-02-25T08:00:00+00:00",
+      "publisher": "International Business Times Australia",
+      "published": "2026-02-25T08:00:00+00:00",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0UxRWg2a3RnNzVOWlo0Y19mOE9aQ05wenhRajhMOVNSeENFbHRzekNhUzdmbFI5RE53bXZOaXhpM2NkcjVMMi1jWTJwYmNTbWxHczFtZVJ4cUliQVJlNnlUdEVuUll0VFFRVVYxdHRfaDk5bjhzX2FrQXh6X1d2b1dRdTFmVVow?oc=5",
+      "title": "What Apple (AAPL)'s Houston AI Manufacturing Push Means For Shareholders",
+      "snippet": "Yahoo Finance, 2026-02-24T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1A0TGNDRmFPTEdDS3hsWFprb2pFMV9YMklGcC04TlpBazYyZGJXcHFxd2FucFJvUU0zUUFaMF9SaVE0R3J2c1RoSEM1UHIxdFlQR2xreE16OWdMYVNiRl94S3lKYWdnODlPUGdXbTNXV1o0UlBMOFBPc0t6YkQ0VEZvQlNDaHhwX0lhbGFZcHVUSUVRRDhhMGJLWlc4NFM0STF5UzdKRkJxc2tyRUQwcU1NMWh1ajRX?oc=5",
+      "title": "Unsurprisingly, Apple's board gets what it wants in 2026 shareholder meeting",
+      "snippet": "AppleInsider, 2026-02-24T08:00:00+00:00",
+      "publisher": "AppleInsider",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdFpxUHR0aUd6amc2WTQtM204U3FWZ3ByNzV2NGRCVTdZR3pMNWdBamxGcW4wQVQxUFZuNW8tcTl5QnZ5aVpyTlc0bG4xc2l4ZmZtS3V5azR2RXdJbW53RUtyYklTXy1FMjFRYnFJczhMTGk4UE1NWHg4Zlo5dVM2UGpHMkVMaUJndnlZRzBBTmdGaFdQV2NrdjFTNzk1S00tVVlSbWZhYkJYYnhHQ1pzWVFaU3JuZnZ5VUk1dkNXZk9DaU5VQUY0SUNwQ3RpV1dOQUV2Q2VXTFQwSlNIaElQRXUydWs?oc=5",
+      "title": "The ghost of the iPhone: Why Michael Saylor thinks bitcoin is mirroring Apple\u2019s legendary \u2018valley of despair\u2019",
+      "snippet": "CoinDesk, 2026-02-24T08:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126006577/ef20060722_8k.htm",
+      "title": "SEC 8-K filed 2026-02-24",
+      "snippet": "items 5.07,9.01",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 272.95 on 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm",
+      "title": "SEC 10-Q filed 2026-01-30",
+      "published_date": "2026-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "title": "SEC 10-K filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/aapl-20260129.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000105923526000004/wk-form4_1772148856.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000121651926000004/wk-form4_1772148826.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000117986426000004/wk-form4_1772148791.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000121412826000004/wk-form4_1772148758.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000105140126000004/wk-form4_1772148721.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000145314926000005/wk-form4_1772148681.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000169088226000004/wk-form4_1772148630.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 54259690,
+      "volume_vs_avg_20d": 0.6,
+      "return_20d_pct": 6.44,
+      "return_5d_pct": 4.75,
+      "dividend_last": {
+        "ex_date": "2026-02-09",
+        "amount": 0.26
+      },
+      "dividends_ttm": 1.04,
+      "dividend_yield_ttm_pct": 0.38
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2026-01-30",
+        "report_date": "2025-12-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/aapl-20260129.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000105923526000004/wk-form4_1772148856.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000121651926000004/wk-form4_1772148826.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000117986426000004/wk-form4_1772148791.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000121412826000004/wk-form4_1772148758.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000105140126000004/wk-form4_1772148721.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000145314926000005/wk-form4_1772148681.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000169088226000004/wk-form4_1772148630.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2026-02-26",
+      "revenue": {
+        "latest_quarter_end": "2025-12-27",
+        "latest_quarter": 143756000000,
+        "latest_quarter_filed": "2026-01-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 435617000000,
+        "ttm_end": "2025-12-27",
+        "ttm_basis": "FY 2025-09-27 + YTD 2025-12-27 - YTD 2024-12-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-27",
+        "latest_quarter": 42097000000,
+        "latest_quarter_filed": "2026-01-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 117777000000,
+        "ttm_end": "2025-12-27",
+        "ttm_basis": "FY 2025-09-27 + YTD 2025-12-27 - YTD 2024-12-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-27",
+        "latest_quarter": 2.85,
+        "latest_quarter_filed": "2026-01-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.93,
+        "ttm_end": "2025-12-27",
+        "ttm_basis": "FY 2025-09-27 + YTD 2025-12-27 - YTD 2024-12-28"
+      },
+      "shares_outstanding": {
+        "value": 14681140000,
+        "as_of": "2026-01-16",
+        "filed": "2026-01-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 45317000000,
+        "as_of": "2025-12-27",
+        "filed": "2026-01-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 76685000000,
+        "as_of": "2025-12-27",
+        "filed": "2026-01-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 4007217163000,
+      "pe_ttm": 34.42
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

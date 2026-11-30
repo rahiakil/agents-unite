@@ -1,0 +1,177 @@
+{
+  "ticker": "HWM",
+  "date": "2026-03-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-16",
+  "news_cutoff": "2026-03-16T20:00:00Z",
+  "generated_at": "2026-11-30T04:44:01Z",
+  "collected_at": "2026-11-30T04:44:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Howmet Aerospace\" stock after:2026-03-12 before:2026-03-17",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HWM/history",
+      "title": "HWM daily price history (Yahoo Finance)",
+      "snippet": "close 240.73 on 2026-03-16",
+      "published_date": "2026-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004281.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004281.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3350 Rolling Drawing & Extruding of  Nonferrous Metals",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4281/000162828025047584/hwm-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926013832/tm266060d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2489925,
+      "volume_vs_avg_20d": 1.2,
+      "return_20d_pct": -3.79,
+      "return_5d_pct": -5.28,
+      "dividend_last": {
+        "ex_date": "2026-02-06",
+        "amount": 0.12
+      },
+      "dividends_ttm": 0.46,
+      "dividend_yield_ttm_pct": 0.19
+    },
+    "company": {
+      "sic": "3350",
+      "industry": "Rolling Drawing & Extruding of  Nonferrous Metals",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004281.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 13,
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-12",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4281/000110465926013832/tm266060d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-30",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/4281/000162828025047584/hwm-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004281.json",
+      "point_in_time": "facts filed on or before 2026-03-16",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2168000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 8252000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 372000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1506000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.92,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3.73,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 400940063,
+        "as_of": "2026-02-09",
+        "filed": "2026-02-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 743000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2859000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 96518301366,
+      "pe_ttm": 64.54
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

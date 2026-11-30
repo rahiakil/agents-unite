@@ -1,0 +1,356 @@
+{
+  "ticker": "WMT",
+  "date": "2025-10-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-02",
+  "news_cutoff": "2025-10-02T20:00:00Z",
+  "generated_at": "2026-11-30T19:33:36Z",
+  "collected_at": "2026-11-30T19:33:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2025-09-28 before:2025-10-03",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXlyQVdMaXBBZXJnRTBOb0JWc1BGampaOWg1VnE1T2dDU2xwTk9TRzZxUG15YjR0anQ0UkRJWXdOSHJFaTloVXF5MWJxeU5LR0FhRGpIN1VYVGY2X2hnOXVYQXlYT1BvR0E4Si1NcGduaWNkUE10b1pzLVdxNGJCSW9QWHh1Ukw2N2R6NGlBWU1WNlgzRDBPekRKMm90eF9SZ0hxZi1OTnpUZ3lLQ2tfS0pZeV9Pd9IBuwFBVV95cUxOOVZRNE9CbDJnb2NhNVFHRnhDQURKT2RzaXlvbGp2cldOQWszUVI4aDZkZkw3S3pwZGl3Tm0yYkx0bm9zcGZMa3B2M3JzQmtmWFdSaExuTC1fcmhKOFZtbFQzTS1hcFdSV0tXZVRqbmQ2LV8xeExOUkk3SjB6cHAzN29oTmRIQ0E3OENaRkVyZjZLbUVlZm5iOW94WjhRdDZPaEl0cVFNMzFLeElzcDA3LWtfRUZPM2tTVUh3?oc=5",
+      "title": "Walmart to phase out synthetic dyes in its US private label food brands",
+      "snippet": "Al Jazeera, 2025-10-01T07:00:00+00:00",
+      "publisher": "Al Jazeera",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGJFZWpuWHFabGZlNkJYZ3hBbHVjdlhJbWVnLUY0ancyYS1lbnhmLW5FWXBWZVNuc1BsVzdESkd5cjczSUp2OEZhdlZISHB4bUpHN0VGSUs0LWlRNm5VeUhjWkY3OGdxODZMVEhCVkdNQnowcHRTc3VGblIzQU14T1hwSldxMHp3M0lUd3dwY3RkbjI4NXNKVGdld01hb2QwTEdBbW9JdExOQlg4X0xOVEkzNA?oc=5",
+      "title": "Walmart to Remove Artificial Dyes as RFK Jr. Pressures Companies",
+      "snippet": "Bloomberg.com, 2025-10-01T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObTBUVzhHdC00eVJfRDkxVGZPTWlDMi1tZHVBQmFGbDFkeVZ1ckNtQVVqQzZiSV9kcGN3MldUYThFUURfcmx0aEs1MXpUNDVwVHRJcW1veDdhZk1JSVdIYjJBRWY2Z192Rm9vSHc4Q0RhVzJHdWxNM2dzSWxCWFhwUDc2bUJTTi1HMzlNb3k1SUs5TzdOd3Bna2R0UlM5SXBDZGxUMWdxUTdzek9UUkctY3d5ZVM?oc=5",
+      "title": "Walmart to Cut Synthetic Dyes, Food Additives From Store Brands by Early 2027",
+      "snippet": "Investopedia, 2025-10-01T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFh1bmQ5Qy1ncXVmYkI5X2FIeTZkOHRNcmlKQUJENlFwSFZVLXNQOEJHWWd4YS1mUXBUYUlMZVdjOVgzNldlRC1yVlhHOUdwcHhXdkZKQTlNOFpfVks0OVZ3V1lReDlmbjhUeEtZclV3czVIZi1OWTNoZ0RVdHNHTm5CQ1VmeWUwb0Z4M0pFejRVcV9BSGdSM1ZoY1kwS3RPTnlLU1pLd9IBrAFBVV95cUxQN2ZXYlRZSVltX0JCS3F5dURkNVFrWGZGcVptUFhqcldwRks5R0JKLVMwR3R5b24yRUh2alc1NTA0Tk9YTWFrMkZwamI1T3lqaWRwUy1kcFNFdU5EVlFIRG9WNF90eHdwTjlJVldrYXN5NnlvVWJTSENvMXcxeWhhTHk3UlJLWlFjdlltYk9oOU1zczdyUlFkbUJERGlhSGw2bllNVHpxak95M2Vw?oc=5",
+      "title": "Walmart eliminating synthetic dyes from its private-label food brands",
+      "snippet": "Fox Business, 2025-10-01T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0l4VHZmRGQ4aW14RFN0Z3U4c243bEhzSUpuUkVCM3dJbno4U2hGVUZiZ3ozZG0zYUs1eEM0ME5QQ0hQU3B5TWxMbTlCZVhXVy1lR29maHN2Rms3OTZBWFJHQ3BOTGJqR0F2dWFWTWNKanlNOS12a3JEQWluajFMUGZrYw?oc=5",
+      "title": "Amazon really wants to win Walmart and Aldi shoppers - and it's offering a $5 line of groceries to persuade them",
+      "snippet": "Business Insider, 2025-10-01T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.697,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm1xWTkydl9MTXZMX0RENWowX1ZkLXZFMlJOcUJiQ18xY0Fka1FoaC12TjVUMkRuZzRpZkJXQVpRLUZRalJFUHhfSnlHMUcxSXRIZWZpSld2ODd0ckhCY2prSE4ySml6aklJcnpfYkVUVXlPQlFOZ3h5NXRVWHFWM3JBdTl5RU1JY3hSQUo2bmg3Sk0?oc=5",
+      "title": "Walmart\u2019s Viral Christmas Tree Is Back in Stock but Sure to Sell Out Quickly",
+      "snippet": "Yahoo, 2025-09-30T07:00:00+00:00",
+      "publisher": "Yahoo",
+      "published": "2025-09-30T07:00:00+00:00",
+      "published_date": "2025-09-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.45,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGptUGtDdExvc1RHc1RlOUlWY0ZMTEZxbWZ2Tm94Qm9LREdJdlNZbmhJTVRGVkxUUG54ZjFXaFA3czI1VHUtUVNkNUVQMWtxVnF3V01IekJLZnZVYkNWeTdlYXZKUld5ZjVNeVE5RGE2alI4ZEQ4R3lCM2ZUZk52X29kWU5oSDBpRC1HV2J0N0lVdHpLME1hZ05BMW5kM2p5OWM1T2kxa19MX3l6OXZwMGZmWVUzV2M5RjVOVtIBwgFBVV95cUxNc3NlVmxlX0trUm16NGNWUW1zbnYwMlV2bHNzckVPN1lfWnJZeWF1djNTbkREZVY0TFpfVXdfNE9Uc19RU1RsNXUxSTNyNTYtOEZXblhNTTE1OTI4N2gtaWZmSlZHUmM1dFJkbFhYWko2MWNFUWRjcFdtV29SblVtM0YxNnlMLTJON01FLUUycHBjYUJ4a01ENVhhOGtIRmNOOGF6Q2txSWFONm9seWo1SWFycUs3NnNRVjNjb0l4VjRPdw?oc=5",
+      "title": "Walmart CEO Doug McMillon says AI will change 'literally every job' in the world as retail evolves",
+      "snippet": "Fox Business, 2025-09-30T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2025-09-30T07:00:00+00:00",
+      "published_date": "2025-09-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnVTLXlVQ2tycHhRMGFFRm1qYVpybkd6U1R5TUlBQnlZVTZKV0k1SllOWTFPMXVGSTJoWlE4Y0dUQ3l6THE4cncyc294Zk1mQWxlemtvMGotMTdNRF9jUVo0ZmgyTnAzd0pMR0ZwdFBFT1NzdmstYS1JbkFRYk1BOVFORWtEaFk?oc=5",
+      "title": "Walmart Plans To Grow Revenue Without Hiring More People, Pointing To AI As The Future Of Its Workforce",
+      "snippet": "Yahoo Finance, 2025-09-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-09-29T07:00:00+00:00",
+      "published_date": "2025-09-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRnlScWVuUjRXbHl5VklHbk5ya3BRbmZzY0JuTTIybWJMRnU1aWgwdVJXWUhxOTM5eFRQR0NUWkNHeDFQZllGLXhrejAxTzdNQ0lNMHBkMVRQNHVUWl9XVnVUSkJXc1QzSEV0MjROLVZvc0FNOWMyOXk5N05DM3ppU3RqdmRLTmdmNzR1QjBkenMwUjJKUkhYbFBMM0piaUptTWFzVl9iMmpjM05oYk1kWDhHdmh0Z0NjVTFtNktfY25PZVB1MlkxYWp1VU81T0xLTk0tdzh3?oc=5",
+      "title": "Listeria Found in Walmart, Trader Joe's Meals May Be Linked to Deadly Outbreak",
+      "snippet": "Food Manufacturing, 2025-09-29T07:00:00+00:00",
+      "publisher": "Food Manufacturing",
+      "published": "2025-09-29T07:00:00+00:00",
+      "published_date": "2025-09-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 101.7 on 2025-10-02",
+      "published_date": "2025-10-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm",
+      "title": "SEC 10-Q filed 2025-08-29",
+      "published_date": "2025-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-14",
+      "published_date": "2025-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-21",
+      "published_date": "2025-08-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000154743325000007/wk-form4_1759439158.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000164/wk-form4_1759439093.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000162/wk-form4_1759439003.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000118342825000006/wk-form4_1759438827.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000162858825000007/wk-form4_1759438630.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000203383425000007/wk-form4_1759438570.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000155060825000007/wk-form4_1759438498.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000170735125000004/wk-form4_1759438399.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15439300,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 0.76,
+      "return_5d_pct": -1.31,
+      "dividend_last": {
+        "ex_date": "2025-08-15",
+        "amount": 0.235
+      },
+      "dividends_ttm": 0.913,
+      "dividend_yield_ttm_pct": 0.9,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 24,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2025-08-29",
+        "report_date": "2025-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000137/wmt-20250731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-14",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 2200,
+      "value_bought": 0,
+      "value_sold": 222933,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000154743325000007/wk-form4_1759439158.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416925000164/wk-form4_1759439093.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416925000162/wk-form4_1759439003.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000118342825000006/wk-form4_1759438827.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000162858825000007/wk-form4_1759438630.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000203383425000007/wk-form4_1759438570.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000155060825000007/wk-form4_1759438498.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000170735125000004/wk-form4_1759438399.xml"
+      ],
+      "net_shares": -2200,
+      "net_value": -222933,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2025-10-02",
+      "revenue": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 177402000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 693153000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 7151000000,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 21929000000,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-07-31",
+        "latest_quarter": 0.88,
+        "latest_quarter_filed": "2025-08-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.67,
+        "ttm_end": "2025-07-31",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-07-31 - YTD 2024-07-31"
+      },
+      "shares_outstanding": {
+        "value": 7972851122,
+        "as_of": "2025-08-27",
+        "filed": "2025-08-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9877000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35640000000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 810838959107,
+      "pe_ttm": 38.09
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "ticker": "BRK.B",
+  "date": "2025-10-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-02",
+  "news_cutoff": "2025-10-02T20:00:00Z",
+  "generated_at": "2026-11-30T19:33:36Z",
+  "collected_at": "2026-11-30T19:33:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2025-09-28 before:2025-10-03",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 15,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFN3ZUhoc1MxSVBUaDVid3Y0dUYxc3VfVjZJcF9oczhMdWItUEx5MXJIMFlJWEFlaXo4ZWpYNmotOW5zd3AyY2xzWW02ZnJ6OHNOSW9mSFc4Z2ZhLXJ1RnZhVXNDS2RoM2E2Z0ZqeDlnd3NmeS1yeDFDZTBXa2E2Z0pqQTBBZ0R3NGdFUXpyQ1NiZw?oc=5",
+      "title": "Exclusive | Berkshire Hathaway Near $10 Billion Deal for Occidental\u2019s Petrochemical Unit",
+      "snippet": "WSJ, 2025-10-01T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGN0MGp4b25Bc3ozeUtCeEVEeTVxOHBZUVgySWxiMkVYc05CRy1Jbnk5dUhGZG8wSVN4UFlDZk51d0tCWFp1bTg0NEQ3ekgzWUl1UkFhamRfclYzd2N1aDZvSkgtR00wSDliVWNQSDV5UW5kVmVld081Z2hIZFFlUEpyY25WNy1VZzZFandqXzdoWWotRHRV?oc=5",
+      "title": "Billionaire Warren Buffett Sold 41% of Berkshire's Stake in Bank of America and Has Piled Into a Cheap Legal Monopoly in 3 of the Last 4 Quarters",
+      "snippet": "The Motley Fool, 2025-10-01T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQzZ5bkRVZTFwR2s5aFU4MEZKWlJsUWdwRlA1ZGNobUFrTVJ4bEw0UGFzZ3c5RVBlcnU2dEFXUXlISzVJY09ESG0zWWlPUWl2Q3R5ZVRBaWxMeWN0WV9CdjdDN2c5ay05X3Bwc3pZRlpWbjMyc1FUMUlhNUZic0hlY01uZUlQaTc0bXdEWHpLdi0yQnFzbExKRS1oTGt5X19vVHpqblF2dU51bjVJcTdRYWEtczdyRlJ5OTZSYURGeXNnNXc?oc=5",
+      "title": "Berkshire Hathaway: Occidental Deal Likely to be Funded by Redemption of Preferred Stock Holdings",
+      "snippet": "Morningstar, 2025-10-01T07:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2025-10-01T07:00:00+00:00",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXRQQXo4T01LVUJvWjk1bXg4ZHhRX2xIcTh0dDhKYnJmMHl5VlZ0S0lhekxNSW1JVWFBdDI0ekZwYUsxVVBnX3hzc0FTUEdBR1hGNVdUOURiOTVTdjFheG1XZ180bTE1Wm1qNjNfWXVXenJONDhoNFN0dWRXTHo3U1FVYnVBRzhQbFF1eEFKU3dOOTRBUjN1MmZhRkphSE81OEFkOVNsX2J2aHdpUU1Lc2czb3l5b2NrNzlaatIBwgFBVV95cUxNS3VwZVdGaHVGZmQ2NVNqUW9MSmxHZDBEcWlncmFwNnlXRC16N2dKd210dl96YUpOTDlaOWpnTE5EQ25fTnNWU1RxcEZ0c09uYmRVcGppSHBhZWcxX0ZoUV9ETV9NTUJMSE5fTUdkTUpoeVlQdU9fWElTMy1HQ3VGNmgtdDYyYm1Ea1pId0ZFdndLMjRDUHNadWxaOXpHR0FjVkt4N1JybG9BbmJEbmstc1dwdVBFcnVQWTc1VWFLY3pMZw?oc=5",
+      "title": "Warren Buffett is reportedly eyeing Berkshire Hathaway's biggest deal in three years",
+      "snippet": "CNBC, 2025-09-30T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-09-30T07:00:00+00:00",
+      "published_date": "2025-09-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa0F4OWtvcFRnOFdNWmY0Zk5SQU9CVVNTZXZ5N2Q2eDRYVEFseERic1NBOFdYSklxX2hvX0Z3SnJZREplRy1MUmFoR1NQMl83LUdSLXpkak5QeVo0LXRqSjZNd21rZmo0TDh4RXlxQ2FSRl9JNEVLMzlqb3NOX1k5QzctZEVua21oUzJkUS1GZVdFMVZiZkZUd01YN2hOZGc5cV9vVWZodTV5TUltM3pvZWdXYWIyZExaUFFqdlRYZ3g0eWJfbmJwSGRBdXJhYk9UMy1ldDVfbE9fYjRnbHpQUlJqVUJsMTBW?oc=5",
+      "title": "Berkshire Hathaway faces lawsuit after pulling property insurance coverage",
+      "snippet": "Insurance Business, 2025-09-29T07:00:00+00:00",
+      "publisher": "Insurance Business",
+      "published": "2025-09-29T07:00:00+00:00",
+      "published_date": "2025-09-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 495.92 on 2025-10-02",
+      "published_date": "2025-10-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025101578/brka-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-04",
+      "published_date": "2025-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-24",
+      "published_date": "2025-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525172579/d940849d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-04",
+      "published_date": "2025-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000008/primary_doc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000007/primary_doc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4203020,
+      "volume_vs_avg_20d": 0.82,
+      "return_20d_pct": -2.17,
+      "return_5d_pct": 0.19
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 7,
+      "earnings_8k": {
+        "filing_date": "2025-08-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525172579/d940849d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-08-04",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025101578/brka-20250630.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-24",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 15000,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000008/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000007/primary_doc.xml"
+      ],
+      "net_shares": -15000,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2025-10-02",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 92515000000,
+        "latest_quarter_filed": "2025-08-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 370151000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 12457000000,
+        "latest_quarter_filed": "2025-08-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 63360000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 101228000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

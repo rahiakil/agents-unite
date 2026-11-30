@@ -1,0 +1,365 @@
+{
+  "ticker": "NFLX",
+  "date": "2026-04-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-02",
+  "news_cutoff": "2026-04-02T20:00:00Z",
+  "generated_at": "2026-11-30T03:27:08Z",
+  "collected_at": "2026-11-30T03:27:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2026-03-29 before:2026-04-03",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 4,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnY3TUJQRFZBdzc2S21XQ3c4b2tyVVZwSnJ1TnQ4OGtSOUhfMTNsZ3BrTy1pSnJlT2NLQkx4VEZJQ0VWalFSTjV1YWNvTzBzV2pjNGNIdTUwWktRYkp4NHRLczFQSC14aEk5bTN2UlVEUjBnZTVrQWRDNjlHNGNoNUFDOTJrVWFmVHpBV2lBMjVHeFJnUDh1OUloYnA?oc=5",
+      "title": "What to Expect From Netflix\u2019s Q1 2026 Earnings Report",
+      "snippet": "Yahoo Finance, 2026-04-01T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNclRyM2t5dlVNMy1JLUlscUJCT1dRT1h4a1EwbmhHcm54V0ZFYmNHT1pzeG11bmRJcC0temxyZFd5TVo3bFh5UE9hcVV3QTd0Ync5dnpJYnB5VUhuM3ZyYjlMOHpkOGt0bFBOQVJmUzZVb1dzREsxTlA5NWtFajRGc3VBUDVpT1U1c3djMnBBNktlTXo2UEFYSA?oc=5",
+      "title": "The Real Reason Netflix Just Raised Prices. It's Not What You Might Think.",
+      "snippet": "The Motley Fool, 2026-04-01T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb3A0MG9CdWNBa3NMQUNyUTVuSmNGQTUtcmhMQzAtbjc3MnVHeGJLNUtGRVhzLXhHcjQ4ZkdhTW5oZ0tPRG4xUU1LQmNUenllNGdrZU50SXpRekN4TlU1aUJXQVBxSURuaWJoV09HS05CWEE4SV84QTlWSkRtdkdNU2VNV2lYSEljdFdudmZCLWg5alBtcGlUNC00X1JkTmN0OU5BNDJMODBNeXNJbXRtbGZuajEtMFczX3JxUTE5NHc0Zw?oc=5",
+      "title": "ServiceNow, Apple And Netflix: CNBC\u2019s \u2018Final Trades\u2019 - ServiceNow (NYSE:NOW)",
+      "snippet": "Benzinga, 2026-04-01T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1JUU0liYXhhVXhreUcteEotdWNsR0VEUjNBYUxJa1ZxbklhQUVxVXBDdWNQWFB4MTZOaUxqR1RYa29CTkxLQWQxSWJuZzduSTlub2dPMWxQSGN1WWpTb0luZ1hOUXRHUTNnelQ0eTM5UFhiOENIeGlWV3o1RXMtX1BVMURfRXRxMFJ5WEdZWFlvZC1reXpOQUFObTh2LVRDTWRBcU9XWQ?oc=5",
+      "title": "Report: Netflix Tops Spain\u2019s SVOD Market Share for Second Consecutive Month",
+      "snippet": "Media Play News, 2026-04-01T07:00:00+00:00",
+      "publisher": "Media Play News",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3d5RUl5QzEya1NfTlhsR29XQkdKZkwzWlhPZWJVT2lWTlp6bE8zRXREdTRiM3gwN1BtTXhqSW05Ml9ocDVBYlBjRFY0aTQ1T1FOZy1JV0JLUEJxWnF1RHRkclJ3aHVzckRjRkZQRU4takZZUlg2c2x2czB5bmFCNmdybWRodG5qbUpuZjAzTDUxZXFhOUJ6bURn?oc=5",
+      "title": "Netflix: Going All In Ahead Of Earnings (Rating Upgrade) (NASDAQ:NFLX)",
+      "snippet": "Seeking Alpha, 2026-04-01T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1ZjendibHBIUFg2RjFqNkxFVkZ3cS1HcGhmcEpHTF9aNGJmZXAtWGdEQTM5NVZqaFR6Z01pREtyZVY3TVZIMlJmT1RQX3g1OGp3NkF1cllTTTAtZnRHdVJTYkw5TjUwenZXM2pyWDhfQTlMWmpfS2c1bkNjY3E4MlJXS3JITU1yaG0wd3lMSGVYNk1idU5QTnJ4TGN4b1FXakE?oc=5",
+      "title": "Netflix vs Spotify: Which Streaming Stock Will Outperform?",
+      "snippet": "24/7 Wall St., 2026-04-01T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVFEUkk0TlZobzhtcS1BQ1pMTzlFREo0ME9mZTQ2aFlxaEx4aUFRd28tUW52UnpvUTRveGRMdDV2WjVKSHpqemwxMzVuRi1MbFlDVERTTXhMMldNY2dJdlRKRmtNM3RLOVpsNkFDVDFNbjJibGg3SlNJdkhNMmZuZWVhUFRqd2p4RjdtWktObGh2aEhpS3RLWA?oc=5",
+      "title": "Down 30%, 3 Red Flags That Suggest Netflix's Best Days Are Behind It",
+      "snippet": "The Motley Fool, 2026-04-01T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-01T07:00:00+00:00",
+      "published_date": "2026-04-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGxYUjY0T19lOTRVNGhSUXd4bk1wUzBwVGhCQlR0VkZSY0N0QlEweWE1WTVkd29oS0JCZ2dUWXAxMXotZ1k0T2oycWpSUGZwUnZ3YU1YTnh1Z2ZXMG8wWlpzd0p6U0NkR0U2M2VzQm9SbjlsT3hhV3FDVTJreVNXdVBIVWJkNzVwb0VXaDZaM1NTbml0d2hNLXVGOA?oc=5",
+      "title": "Netflix Labeled 'Top Pick' Among Media Stocks. Here's Why.",
+      "snippet": "Investor's Business Daily, 2026-03-31T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-03-31T07:00:00+00:00",
+      "published_date": "2026-03-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1g3clRVQ3Y1M1RZLXg0WkRObHoyTjNNOWRCTF9iNzVPbzlwZi1Od1ZBZDRFdk40SGR4NHZrdnJCX2NYMnNOT2Y5a3B6UnRRU0RnSFR6SVBhVzluZ2hETU9xcDhmektsN0M3Sm05R1d4UThLMHlhQlFMdE1KZjVRSFFocWFLeTNCVVZnNExWbFFqRDdfSG84RFpuV21NMlV3R3c?oc=5",
+      "title": "Netflix\u2019s Revenue Engine Is Heating Up - Time to Buy NFLX Stock?",
+      "snippet": "Yahoo Finance, 2026-03-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-03-30T07:00:00+00:00",
+      "published_date": "2026-03-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaERQU3pMRFRZbk5ST3ZTNEFQLWtSOWpWRW9EN3RBWW9xUzF4azYyb2dmdG1CSmZ4THp3a3hGX3Vhb3pZUUM0Y2t6V2U2VlhPU21pSFFudmJVYkN4dHhDSUNBYjdPU1IyVUxWWDRvWm5MX3VKNTctZ2U4S1Z2ekZLVjFDUjkwV3VV?oc=5",
+      "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Netflix, Carnival, Expedia, CrowdStrike, Meta, Seagate & more",
+      "snippet": "CNBC, 2026-03-30T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-03-30T07:00:00+00:00",
+      "published_date": "2026-03-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 98.66 on 2026-04-02",
+      "published_date": "2026-04-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000406/nflx-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-23",
+      "published_date": "2026-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000033/nflx-20260120.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-20",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000136/wk-form4_1775167371.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000135/wk-form4_1775167364.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000134/wk-form4_1775167354.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000133/wk-form4_1775167345.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000132/wk-form4_1775167337.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000131/wk-form4_1775167309.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000130/wk-form4_1775167302.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000129/wk-form4_1775167293.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 39367525,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -0.51,
+      "return_5d_pct": 5.72,
+      "split_last": {
+        "date": "2025-11-17",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 25,
+      "form4_90d": 72,
+      "10-K": {
+        "filing_date": "2026-01-23",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000033/nflx-20260120.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-22",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000406/nflx-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 420550,
+      "value_bought": 0,
+      "value_sold": 40156465,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000136/wk-form4_1775167371.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000135/wk-form4_1775167364.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000134/wk-form4_1775167354.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000133/wk-form4_1775167345.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000132/wk-form4_1775167337.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000131/wk-form4_1775167309.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000130/wk-form4_1775167302.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000129/wk-form4_1775167293.xml"
+      ],
+      "net_shares": -420550,
+      "net_value": -40156465,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2026-04-02",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 12050762000,
+        "latest_quarter_filed": "2026-01-23",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 45183036000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2418521000,
+        "latest_quarter_filed": "2026-01-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10981201000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": -17.54,
+        "latest_quarter_filed": "2026-01-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 2.58,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 4222162150,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-23",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9039194000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 13463971000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 416558517719,
+      "pe_ttm": 38.24
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

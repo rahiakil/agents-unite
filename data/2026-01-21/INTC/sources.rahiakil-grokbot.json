@@ -1,0 +1,288 @@
+{
+  "ticker": "INTC",
+  "date": "2026-01-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-21",
+  "news_cutoff": "2026-01-21T21:00:00Z",
+  "generated_at": "2026-11-30T08:49:39Z",
+  "collected_at": "2026-11-30T08:49:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intel\" stock after:2026-01-17 before:2026-01-22",
+  "news_stats": {
+    "raw": 36,
+    "no_date": 0,
+    "after_cutoff": 23,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lcUhhdnFhVmlCTXVOQ0dJV0U0YTF4U2NFU251aDdyOHk5OVRIeGFqdnpzMWdBRkdCbnllaGhvVVZMNUVFU3I2aE5UWWJmd3VaVVN4UUkwWFdtMHJaQUwyLWgxV2hFNnRKR1U4V0tlb3FlcGQ3WEJOQ2VB?oc=5",
+      "title": "Why Intel Stock Climbed Today",
+      "snippet": "The Motley Fool, 2026-01-20T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OMDRuVDdhYlRZS1VTcjAwSnd1anZrZ1VXSGtaTC1weWdqRmV1OEJiQlJCNzB4ckhYZlFLTE5zRmZnSFJub2huNmVmTW1LdXZxa05MdE8xNVlSMEpsNW5JWHdzd1A?oc=5",
+      "title": "These Stocks Are Today\u2019s Movers: Nvidia, Netflix, Intel, Sandisk, 3M, Coinbase, Newmont, RAPT, Fastenal, and More",
+      "snippet": "Barron's, 2026-01-20T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSEpzTWc3SmNldWxjczVrbnVMTTdmR0VFaDM1ZE1EQm1IOWhxaHZXZk5yR0tKNHlOZTlFZlh2aXZwOXRWaUlLZXV0T3VtYktxYnV1YkdMN2UxaUd5Rkp4NkFwMDl3ZnRnNG9nSHZ6YXVwY2cyVVhnQml0LUNnRGFzdDZKT0g0ejR1a2Q1OXJB?oc=5",
+      "title": "The Clue Hiding in Intel's Ohio Construction Site That Investors Shouldn't Ignore",
+      "snippet": "The Motley Fool, 2026-01-20T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.023,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0VFeGR2MW9EY1dfbXBXLUFiclMxME9OUkxXSlh3bEJVYlZnTlhzM2Zkd1EtQUdpQll4NHVvOU5icm9VaFpwNkIwWVg1ckxDMjNXMG1SSlM5LWtNX3BkYzVubncyVkFhSDAtR21EUUE5Ql9oZTBEdUtjLVEtS3A1azhHY0NVeG1lN0NxUVBWRFVvc2dCMnRUcHdR?oc=5",
+      "title": "Stocks making the biggest moves midday: NetApp, Nvidia, Expand Energy, Intel and more",
+      "snippet": "CNBC, 2026-01-20T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSFdpRjhTdG5ZR0t5aGZSWkN6ZjFla2swUFpJU29RWXRSR2VydG10ak9WSEJ3c0JUNXlsRHFybkVySXpuTnJuSGhMTEVkWEM2bDBoY0tFenBSMnZwN3l6a3YtMHBSTGktbFZrYml1UHZxalBfX29LblhpOGtDTW1BQlZkS1V6Yy1TWXktQWt4X1B5bE1tUUNMR1h5Ump1dUdfS2ZrT0tVbC02QjVCT3B6aG9HMnk1a2pZa3p0dlRyNVlvZWhZcnc5SnFIdC10dk9GUERuaHlsSzNPdldFdVNqZDNyZ05kcXJsYkVfUk9aRm50cGxsdGd4ZnlhU1bSAYICQVVfeXFMTzNBZnZIZDdibTBkYjBrZ0VrMjdRV2VxVlg5bUM4VGFFa2I4YVhzakQtVEhmYWZyXzkyV3ZKQ1NkUDE3eFJJY3EtLUJVOXdheGU3X1BsRktuaU1xb1ZqaEdUSkpBMDM3TDQyRVItbFUyOWhlVFlaZEppaHN3bWMzYWFDTFdodmltX3JoTHZQQjJicGZQV3dWUUp6cmh6c2hlZjVPUDFjSmRONzRWYjljYmdHeXRneHQ3MUxVbXhXWl9QQnh6Q21qejRCYkdsZGlMdjhEWkFxZFA3S3FKZXZBaGRra3lJY29vN05VaXFEb2FreEdDbkNRZ2REZFgwZGMwZ3J3?oc=5",
+      "title": "Intel stock today surges over 5% as analysts boost INTC stock price targets ahead of earnings",
+      "snippet": "The Economic Times, 2026-01-20T08:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzRWdGttRlRKY09YZUxaOXFDVnRDc05fWlZ0dE42NzhMeUFCeTZUc2w1UnFlMWhCVFZrTDZTZWFoeVVtM2FfMVVzYVVIeDFyOTRRbzJHUVRFUHM5UDFZVTlQQTVpS2VoWnUtby1oMElsMS1CVEowV3hFM2JJaXNFVlRB?oc=5",
+      "title": "Intel Stock Gets an Upgrade. The Chip Maker Could Claw Back Market Share.",
+      "snippet": "Barron's, 2026-01-20T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVpzdEpMMTNyNFN5YXR0REUwaUdQN1JZdHl0RGxFZldDam9wTkF3N0RtQUZVaHozSl9tZG1tZFBnY3JuRWc2cWY3Y0hUR3NwbHZSY0JWdkVyNVIyLXlpeVBNcU9BaWE2UVVvdkpGSUs0dlFRdGFiRDVOb1d0TVFuV0pJRkk2VmxxdGQyalVwOA?oc=5",
+      "title": "Analysts revise Intel stock price target ahead of earnings report",
+      "snippet": "Finbold, 2026-01-20T08:00:00+00:00",
+      "publisher": "Finbold",
+      "published": "2026-01-20T08:00:00+00:00",
+      "published_date": "2026-01-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWxoRlg5Uk5tQkdtMzZzeE84WlZCQ3N1OU1oN3M2d3Bpbm1HTWtjTEdFeFBLMUxaZDdmak95V29DcnJrN28yalEwd2dvODVHVnFTQXBiVDZ0LUQ1ejE1TmpCa2NXMUt6eWdta0dRNmJNMzJLSzg1RDI4SjRteUR6dDBrQno5NDB5eFNjT3NyYUxUbERjSDd1MQ?oc=5",
+      "title": "Is Taiwan Semiconductor a Better Buy Than Intel for 2026?",
+      "snippet": "The Motley Fool, 2026-01-19T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-19T08:00:00+00:00",
+      "published_date": "2026-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1czUzFPak1tRkhxR1lTRFcxWmxkUkZnaVRic2NYa2pVdGlmWnhkQjBETmhvWHUwNmRucU1ZbzFrekdLV0V1Q0p5R0F5RWdQRVpqek9aYnNmcVRHblp6bVRfV0tHV1pUWUowSmtLQkJsRkdWUjY1MU1lVk11YS1wU1BwUUpYWEhDR2p2aUR2S2xTNC1TUDF1TWlCcXRLWjFTM3p1eFJjLU5yRF9TdUFidmJ0WVBiOU5zODdqVkJmTzg5c1VYR2VuY3gtQVdJLVhVODNSMHl2Qng?oc=5",
+      "title": "What to Expect in Markets This Week: Trump Davos Speech, MLK Holiday, PCE Inflation, Netflix, Intel Earnings",
+      "snippet": "Investopedia, 2026-01-18T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2026-01-18T08:00:00+00:00",
+      "published_date": "2026-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2dxQU9wN2xMekM1RzV5MTFRc0RsMXctVVNlSHJhNGRneGlEQ2NJUzRKQk9BMDRBN0dFUmZfSHhHUU9jQUdnODJaS0xZNFpka1dKV0JCUGFWMk1jZWppeEVDQXpnMmVGdk1pckNrc19ET1FESzQwMWdSbmduX2NZa3JPZWpieXo0?oc=5",
+      "title": "3 Reasons to Buy Intel Stock Right Now",
+      "snippet": "The Motley Fool, 2026-01-18T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-18T08:00:00+00:00",
+      "published_date": "2026-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTC/history",
+      "title": "INTC daily price history (Yahoo Finance)",
+      "snippet": "close 54.25 on 2026-01-21",
+      "published_date": "2026-01-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000179/intc-20250927.htm",
+      "title": "SEC 10-Q filed 2025-11-06",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+      "title": "SEC 10-K filed 2025-01-31",
+      "published_date": "2025-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/intc-20251023.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 99834840,
+      "volume_vs_avg_20d": 2.21,
+      "return_20d_pct": 47.34,
+      "return_5d_pct": 14.72
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000050863.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2025-11-06",
+        "report_date": "2025-09-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000179/intc-20250927.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/intc-20251023.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-31",
+        "report_date": "2024-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "point_in_time": "facts filed on or before 2026-01-21",
+      "revenue": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 13653000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 53439000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 4270000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 206000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 0.9,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.06,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "shares_outstanding": {
+        "value": 4770000000,
+        "as_of": "2025-10-17",
+        "filed": "2025-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11141000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 44057000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 258772500000,
+      "pe_ttm": 904.17
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

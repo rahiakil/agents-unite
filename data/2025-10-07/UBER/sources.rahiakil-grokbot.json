@@ -1,0 +1,180 @@
+{
+  "ticker": "UBER",
+  "date": "2025-10-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-07",
+  "news_cutoff": "2025-10-07T20:00:00Z",
+  "generated_at": "2026-11-30T19:11:43Z",
+  "collected_at": "2026-11-30T19:11:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Uber\" stock after:2025-10-03 before:2025-10-08",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmh4bVdlZGdXVjZkdDhjd0pCYjZhTjktNWR3WTVjd1RfMmJyVTluNHozZk9NbHVCRE5fd0xraUlwWTFwUXMya1dPdUlQYlJFMDdqU3Z2cEhZQ1RMbUh5M25YQnFnakpPU2tQZUNPLWl2ZTFDS2gxazE2Z3l1Qkx3dW5nWnk3YXVPOXhzMURmRGlaVnR2NVl3b0tTSlVkZ21sbnhzczF1RFpnU1NvXzFQcXVoUFBWLWRLTVFMWdIBwgFBVV95cUxPd0lGalhmREZGSnFPS2lXdjlRdXBLV0hrZklCbWpfa1k1cE9IM3RDMlNsMllPZWowNWZ6NlFCU1ZTNjVnZHNSSTRYd01WWm00R0NSWHpNdXFCYkE3dWZ4bDNDRFVKV1g3V3JvUXdKVzh2U0RQZF81MmtiM2NhY2lTczA3ejZ3Rm9mYzhCYVUwc00zWkh2ejRJS2hNS1BLMnZxQ01BUkVlaXM2UDVWTi05YXRCSFFYRl9kTXNyWWpfelBtZw?oc=5",
+      "title": "Governor Gavin Newsom signs bill giving 800,000 Uber and Lyft drivers in California the right to unionize",
+      "snippet": "ABC7 Bay Area, 2025-10-04T07:00:00+00:00",
+      "publisher": "ABC7 Bay Area",
+      "published": "2025-10-04T07:00:00+00:00",
+      "published_date": "2025-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UBER/history",
+      "title": "UBER daily price history (Yahoo Finance)",
+      "snippet": "close 97.8 on 2025-10-07",
+      "published_date": "2025-10-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000023/uber-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/uber-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-14",
+      "published_date": "2025-02-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000020/uber-20250728.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18880060,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": 2.46,
+      "return_5d_pct": -0.17
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001543151.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2025-08-06",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000023/uber-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-06",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000020/uber-20250728.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-14",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/uber-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "point_in_time": "facts filed on or before 2025-10-07",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 12651000000,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 47331000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1355000000,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12626000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0.65,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.04,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 2085418676,
+        "as_of": "2025-08-04",
+        "filed": "2025-08-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9667000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9578000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 203953946513,
+      "pe_ttm": 16.19
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

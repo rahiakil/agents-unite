@@ -1,0 +1,210 @@
+{
+  "ticker": "CPAY",
+  "date": "2025-10-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-10-01",
+  "news_cutoff": "2025-10-01T20:00:00Z",
+  "generated_at": "2026-11-30T19:39:43Z",
+  "collected_at": "2026-11-30T19:39:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Corpay\" stock after:2025-09-27 before:2025-10-02",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1NTV3czV0hRVW5KeG1lZWRJclgxX3Y5QW5JcDlVb3lQY1BpeEZfVm1DdEhsX2JaTlFQT1ZKWXZ4RGx4c2p0eGYyclVfVXRXNmtQOEJ4c1JlX3hHb2ptaWxaemx2bnhWdmRIRGdHYUJqWFc2cktmbnU4Y01uODZLSG10UUZEOE1FSWNaZHY0RVV0TjZi?oc=5",
+      "title": "Down 24% From All-Time Highs, Is Corpay Stock a Good Buy Right Now?",
+      "snippet": "TIKR.com, 2025-09-30T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2025-09-30T07:00:00+00:00",
+      "published_date": "2025-09-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545425000021/flt-20250929.htm",
+      "title": "SEC 8-K filed 2025-09-29",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2025-09-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CPAY/history",
+      "title": "CPAY daily price history (Yahoo Finance)",
+      "snippet": "close 286.41 on 2025-10-01",
+      "published_date": "2025-10-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001175454.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-10-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001175454.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545425000018/cpay-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-07",
+      "published_date": "2025-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175454/000162828025008746/flt-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545425000013/flt-20250806.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175454/000119312525227087/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 461050,
+      "volume_vs_avg_20d": 1.34,
+      "return_20d_pct": -10.32,
+      "return_5d_pct": -3.31
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001175454.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2025-08-07",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545425000018/cpay-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1175454/000117545425000013/flt-20250806.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1175454/000162828025008746/flt-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1175454/000119312525227087/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001175454.json",
+      "point_in_time": "facts filed on or before 2025-10-01",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1102030000,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4171325000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 284078000,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1050219000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 4.03,
+        "latest_quarter_filed": "2025-08-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.97,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 70614383,
+        "as_of": "2025-08-04",
+        "filed": "2025-08-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5531358000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8117700000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-07",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 20224665435,
+      "pe_ttm": 19.13
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

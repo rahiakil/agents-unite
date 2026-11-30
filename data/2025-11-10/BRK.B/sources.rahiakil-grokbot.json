@@ -1,0 +1,277 @@
+{
+  "ticker": "BRK.B",
+  "date": "2025-11-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-11-10",
+  "news_cutoff": "2025-11-10T21:00:00Z",
+  "generated_at": "2026-11-30T16:42:08Z",
+  "collected_at": "2026-11-30T16:42:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2025-11-06 before:2025-11-11",
+  "news_stats": {
+    "raw": 85,
+    "no_date": 0,
+    "after_cutoff": 63,
+    "before_window": 8,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSnA0eHpYSDgtR1FTd2FnRU1tN1FTb3lLeTNia1ljN2t2amdhYUVDTzZJR2RxS2NPdjBKN1h4X3VOMVVCdzJxTG5GcldPcWpXal9RTllFclFsUGhXdF9pRHI4WjlhVEhzeHhWQXloaFBNWHllZEphejFtMDdVcVh4WnNZdGJ0VUdGa0dNWEpTUjNuam1wcVF2UQ?oc=5",
+      "title": "Will Berkshire Hathaway Succeed After Warren Buffett Leaves?",
+      "snippet": "The Motley Fool, 2025-11-09T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-09T08:00:00+00:00",
+      "published_date": "2025-11-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQTZqRTBzU2lnME1WUk8xT3FSbnpCU0F2bzFxNWpENEhILXhMTHBET2RPa0VKV2FOU3ZySFJCWUlHcHNwc19vT3J2MEt5aU4yWUNKM3RDbmhkeTFxWmRQclJ6d1E4eVBHX1NYcEx4Vm1JaDk4M3BCWGdtMURBVnI5VVplMXRTQmtKSkRCRVd0Mk00T1RLcXFBdnEzNmc0S0pvTWlKS3hGb25jazExQ1RlVnZPWG12ejg1WEE4VzZPMTRJSUdQU2JTdFhpNHJSZkxzUl9CYndaRUQ?oc=5",
+      "title": "Warren Buffett to release farewell letter Monday as Berkshire Hathaway shows its stability for investors",
+      "snippet": "CNBC, 2025-11-09T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-09T08:00:00+00:00",
+      "published_date": "2025-11-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTlPcEltWWhkQVdYN2VBV054R1Ixek1pZGJickwzNHFFZm9QSGJmWkpiWUQtZnhPS1REN3ZWLW1LcGRtTmFKSWN1d19aWXBlMmVFR1pHZHdkd3B4OVB3TEp5OXA0TFRKcERFTUpZQkEtTHU3V3BqZGtDTFF3eUVlRWllUEFZS2ZpRGhZQ2d6Y2UtRHNWaWMyOQ?oc=5",
+      "title": "Berkshire Hathaway Just Reported a 34% Rise in Operating Income. Here Are 3 Key Insights from the Financial Giant's Latest Quarterly Report.",
+      "snippet": "The Motley Fool, 2025-11-09T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-09T08:00:00+00:00",
+      "published_date": "2025-11-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT3R1VFh5Njk0UEdKTXRud3NNdUtYMzM4VG5mdW5Bb01RWDZtWXNSa3ZPb21rM1ZZT1R4VWV1Z3c0bk1LQjllUU9PSk9YNDNOQ3lpRDlmUFpSclg5TkdiOFZOaF9wRFdSdFl3cUZZLVVidFJySVBmc0xkQWlXZmRUQVhPOC16SHRacWRoMnc0MkoxeExsZ1NEd2pQbHBKNUI2V1luNFlUbTUzWE1BOXhDeWQtem02dEZhLS1xd19waHZfcEFmakhIWUFEZjgwT1MwYlBUWEtVOE9TRUhaX05ST3pramljY1NzeHZUTTlkWDnSAfYBQVVfeXFMT2U1MXpfSi02WWtENk1XT25zajR3UEFXQ0tGZjVvZDlJdExzR3pqVzVKRkd3eWVRbXFOSzZ3ZnFlaFJPT3R5czU3cVU0dHd2SzdxN1dRQmhQa3gzM3o0M19vUTJLMnFidk9DTVZVYVZsU2VSWGpCMHpRbnZhLVM5YnFtYVJTOTlvUmFJaEJ0c3BvVGFaeTREck1seTlZUzZHMEhWUmFlLWJjNTdjbkF1NUp1RGM0ekxoc2EzeEI5eTdqd0I2QnhVVkhFRWlMdU84WmZpX1ZwSzg2T0htUUsxWWNfU2NROXUwU3lzZGtZTHV0eW5qekFR?oc=5",
+      "title": "\u2018It\u2019s not me\u2019: Berkshire Hathaway CEO Warren Buffett issues \u2018AI Deepfake\u2019 advisory",
+      "snippet": "The Times of India, 2025-11-08T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-11-08T08:00:00+00:00",
+      "published_date": "2025-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUY5Ui1WZ2ZnRWZPZ3BpSEhhZzJwRFl0NnN1T3JhbGhyUTBCcDY0S1dQVmNZenlSSmNXZ2I5Q1JGcHJuRDF3LUVmM2I2enkxUkJHRjkwYlJ0b1Qwdkh0UENzOVBZMG13V2FhU1R6b0VLOUYtNmF2cU1EU2FWUlZRWFZwYlZBZUU2WVVKbUNnZmZLRUtnOE90dktuV0U4bEF4VkZDZUlJbzE0Y3UzSjY1QVNVM1lWWklINlhlVklXaU5ZUklwbng2aVIyS1drZ9IB0wFBVV95cUxQclFtR2lCUWV1aG92d0xvd2s5WlhuQjBFb09QXzI2emwweGs0Ry1KUW1fTXB5RzVqbXdESzZ6ekY3bERhWjhidWhOTUtoZ1BpQlRRMDRhMkpmY3ljZlRhemZ1bVRHbkRvNXVoRGxPc0NLeUtpMXp6bjFVUEV6X2RCcXhmRWZpemdyc21HanVadTBwM2FBcWVsVGxnQmNMZUc5WGN3SW4ydGtoU0JBX1QteFZwSG5FRkZCNjIxYW1XSmxwUEVwWDFyN2dKLU8xQ2tIUklj?oc=5",
+      "title": "Warren Buffett's cash fortress Berkshire closes gap with S&P 500 as AI worries depress Wall Street",
+      "snippet": "CNBC, 2025-11-08T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-11-08T08:00:00+00:00",
+      "published_date": "2025-11-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.718,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVENsYXZJbmZnTVNNQkd5UE1TQ2NIdThoQVpLMnJ6eHUtSVkyY0dEUVVfQ3lTekFDOVBPcDVBT1FwUjVCSmdfRmExN3RUZVpJTUkxanphQVNEbDFqU2pYNGtjbTlnMGhKZ0dOZmlmakVyN0wzaXVoNzhJLVNveGxJVzlQZGpXSXI3Z3V4bWZnY1BaTnZNeHdhbA?oc=5",
+      "title": "Prediction: Eli Lilly Will Be Worth More Than Berkshire Hathaway by 2030",
+      "snippet": "The Motley Fool, 2025-11-08T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-11-08T08:00:00+00:00",
+      "published_date": "2025-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORmFGRFZyRDBnQ1VCMjNQS2RDODdUbGRmcEZzOEswc21qbThaaFAxWXB4bHpZTzVGWndndTl4VXhxbldKeEhjU3I1RmR2Q04xUS1DcjYwNjZlcXc0ZFVScnVJUDR5RG5JdUVycG9MYm1YMC1zQUV0YUNzckdQalNUMmlTZlQxMEJIZmdKdUo1eHMzcTZMRVo1NngyMWF3OTc1bmNBa05leGYtZll0cWlnSnZDWDNhN19oRFpwRmsyN1ZIVm1DNU9RaHAya2dUOS14bS1ZTDR4bGFXUdIB3wFBVV95cUxPeG1GVDdLRnFvcUh4TTkydFliQV9FQXVnNE90TFFOS1BSWGhHNDQ0Q2tQaHhyUjZFNV9MN2pZbDVSZXZmWmNVam12Sk1yMzVLZ2VaUTVlblVPWVViV3E3QWFhaEpFWjE1VzRyS3pUZUkwSEwwSE9rVHBMVkowOXAtclZUa1I3Q1VienJhSXdHQllZYWJENFF3aFdOLXZlSHJMNnM0RVlKbVZtaEdWVUtzbmw0MC1vZ1NFOXRFNkUwWDNsdldHcktqeEEyLWhya3dYQWU0Z2FROFpVTEUwMVYw?oc=5",
+      "title": "Billionaire Warren Buffett Pours $61,762,000,000 Into Single US Asset As Berkshire Hathaway\u2019s Cash Holdings Surge",
+      "snippet": "The Daily Hodl, 2025-11-08T08:00:00+00:00",
+      "publisher": "The Daily Hodl",
+      "published": "2025-11-08T08:00:00+00:00",
+      "published_date": "2025-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmVRbjdBcGRaZzZXc0NaOFNFdi1JVF9GTGhILUFXVEw4ekhOX1RNUlZBWHJxN2xYd0dhMFoyYXJNOXZ3cWVjN1hTTDJJUmtMZ3AxTmdVZ01oYXNMNmYyYzJkZVBMd1FDd19YZUlabFM1N2FqVkVXaXR0NDNoRERqMmwxbUNFc245c2RLcVFQNlRsYVE2TlhkVl9KSEU2UThPRVpPQXp2ejRwYnBXVC1z?oc=5",
+      "title": "Berkshire warns of AI deepfakes impersonating Warren Buffett",
+      "snippet": "Reuters, 2025-11-07T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-11-07T08:00:00+00:00",
+      "published_date": "2025-11-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 496.98 on 2025-11-10",
+      "published_date": "2025-11-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-11-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525261548/brka-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-03",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-24",
+      "published_date": "2025-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525262260/d22917d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-03",
+      "published_date": "2025-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525267252/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4798150,
+      "volume_vs_avg_20d": 1.06,
+      "return_20d_pct": 1.03,
+      "return_5d_pct": 4.48
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 5,
+      "earnings_8k": {
+        "filing_date": "2025-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525262260/d22917d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-03",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525261548/brka-20250930.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-24",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/brka-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312525267252/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2025-11-10",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 94972000000,
+        "latest_quarter_filed": "2025-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 372128000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 30864000000,
+        "latest_quarter_filed": "2025-11-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 67744000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 77111000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "ticker": "TSLA",
+  "date": "2026-04-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-24",
+  "news_cutoff": "2026-04-24T20:00:00Z",
+  "generated_at": "2026-11-30T01:55:56Z",
+  "collected_at": "2026-11-30T01:55:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2026-04-20 before:2026-04-25",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 14,
+    "before_window": 13,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXhzMHpBNXc3TjgxdEhsUTVkNXowTkZ4dndLNWk2U1ZtNjJqaS1RYW5TZGVBZDNFR2p1WDVMODdpQmhmSUxfb0FxZk1yYkttRERHdW1oSExuOG5XaVRJa3pobGNBYWZyaHg0Z2FHMmxmVUYtbEFhSkxPN3dWZVV1M29xVi0tZ3NZcGtTYzlpVDA4a0ZxYXc?oc=5",
+      "title": "Will Elon Musk's New SpaceX and Tesla Joint Venture Disrupt This AI Semiconductor Giant?",
+      "snippet": "The Motley Fool, 2026-04-23T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlNlT3Q1bVc2eGdsLUdRUHVBdHVFemNDTG1BVGpLRGV5cDFnZ1hBT0ZnUzI1VWNLZ2tCaTBLVEYxbzJpSEpMM2pGV1JKRDZBS0NWakdST3dMZHNYaFZ3QmthSERfcEkxR213Q3F6bEJkN0pjUHdjdzVkalpaaWtzYnZITWNhX05QQlF0MlQzQ0NYVDFRTXVtajJqSDk0S056a0NjX04yUlFzRmc?oc=5",
+      "title": "Why Tesla investors should love this version of CEO Elon Musk",
+      "snippet": "Yahoo Finance, 2026-04-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzVtYUtBUHUtdjEyNFIzQ2JVb29MLXUyOEZJb0FPYlJBNlJLTmJvLWR5QjdzMl9yeW1kNXEzTnUyR0JINkxZT1QxN1ZLdlBSQWE1RHI0Mk9wa2VaWF9UZFAwTnZxcWxQc2hXNUwzanF0VXVYSVo0ZVpidnhOcjBTMWZyMVJydTA1RUtBT1ZDWU82NWpnSFE?oc=5",
+      "title": "Why Tesla Stock Is Falling",
+      "snippet": "Investor's Business Daily, 2026-04-23T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQQXNaOUtIa2Z0d2M4MnNpc2s3OFJNYXNqLTdTOUk4amljTE5VYzRTQkpZc0JYWGpXS1l1c202T3d5dFNzWUJ0YkVuWlRYcUEzMmV2V3VTSlBJWE9uMXZvc05LM2M?oc=5",
+      "title": "These Stocks Are Today\u2019s Movers: Tesla, IBM, Oklo, ServiceNow, United Rentals, and More",
+      "snippet": "Barron's, 2026-04-23T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTFXRkpsQWhKb2NWVDdENF9qOW5TdlNpTTBuNmNXSHl0Q1owWmFSTDhJMTRfWUlFVUhRUEFTVDJuU0o5V2RIaVAyMnVnd1pGeFJZb3JubndqaTFJakt3azlVNzlPU2xSV1FxWGpWLXVWTE5iYlg3WmtXVTdTdU1mRVlUVW1ZanJSaTFMbHh0SGJ1M0ZSNll0WjYwM29adw?oc=5",
+      "title": "The Bill for Tesla's AI Expansion Just Keeps Getting Bigger",
+      "snippet": "Business Insider, 2026-04-23T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWotTDJrQjVuWVdzSTdCcjk1SmxHWWpmUEM2bTl1WmdlOVJIVUVZaGZPdW9kTTBmQXpGVmhteGlodzRIdzdTMU9kWEpZbEFUVnZOZWg4T0hGVTVYNUxXVGdyWTN1dlZsUkp1LXhuM0xic2xONVdUeGF5dVZ6Rk5QQ202TklWRFA5LTI2Qk5RMEJUaUR3MFdHQVZSTFRsZWxkLXdLVFFZa21BNWVrS3c?oc=5",
+      "title": "Tesla\u2019s stock drops on Elon Musk\u2019s $25B AI bet: Here\u2019s why investors are worried",
+      "snippet": "New York Post, 2026-04-23T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.572,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZHV3bDFSRThOWXAtOVBRYjM3dXpoclNwaE5kdmJsc1FaeEp0MVY5RHNmd3dGVXYtUElpYVU2N2tQLVljeGlaMWdsV3FyOVkxeHFUVnZjZUxDUDVFdWQ4dGhDemJ5QTVkT2JWLTJDQ2R5T255OHQtU3NqTlhhajhoTG1YNjZaV3VabjY2NnIwalR1OHN5cUxQWg?oc=5",
+      "title": "Tesla's Cybercab Pilot Production Is Underway. Is the Stock a Buy Ahead of a Potential Sales Surge?",
+      "snippet": "The Motley Fool, 2026-04-23T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGlxMWhlT1luVlZMbDN6bEZ3WVZaNGlmUUZlck1NUjlXOEh5WkpYNDY3c0thbXQ5NDVueUpEdDFSNm53c29BSFJtNE5ab1poZjZBWGRSdlh3NVJKSFdsdWwyZHkwRFZqQ1NEMVI0Um1lZkZUcTJldDFEWVc1QmR0RU54NTJVTUVQd3F1WWQ1amVSRUJpWUFDaklaZ1RueHhfS3g2ZjYtVTZYR1FDRVF4a3V0bEdwcnU5enhr?oc=5",
+      "title": "Tesla takes crypto hit but still delivers earnings surprise",
+      "snippet": "TradingView, 2026-04-23T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.392,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnJYeFVQdGRDclFLOGJjR2dyYldXOWRNUzMwUFBoV2dibmdGLXdpWUFBdUZtN243MzdTd01WOXdJTTdpQnVLYXNWcFlvYW5xeVZUSUtFOVNScWF3MkZFbUVlaWZYMWlvbFNiZngyR3oyRm5mMlhCM2hrWElNQzFvZ0ZKZGJod2xxMVpfRG5ZaF95Zmc1MmJpNFBydjBsY2hvWGdVYkVQZUx6emZ5VzVaOF9hYmozWW9IVlBFTjFrQUJzNHpKTmwtQmxYNHdnOXJYeE13?oc=5",
+      "title": "Tesla stock wavers after earnings call despite strong sales and 'tailwinds'",
+      "snippet": "Yahoo Finance, 2026-04-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.276,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWxVeG1TY3dtY0hpUXI4M1lkMlYydDJaVkRkZmJYV0dFcFQxRGJtTFFwZGI5RW04bHJPUXZRWEp6UzZPNVFWOWpaYXFjQUMxcXJqb2V5RlhSS2NBTjZPR2doTlVIXzJPbUdjRVNNb2RYNl9WVkl0NThsRzNTX05uQVkzelBlUGNkUVNyZ05GUTdUek9UMEtSZG01bDY5SURJeVFrTDdNY21jc0VBNkE?oc=5",
+      "title": "Tesla stock falls on capex plans: Here's what investors need to know",
+      "snippet": "CNBC, 2026-04-23T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-04-23T07:00:00+00:00",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026673/tsla-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-23",
+      "snippet": "10-Q",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/tsla-20260422.htm",
+      "title": "SEC 8-K filed 2026-04-22",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 376.3 on 2026-04-24",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026673/tsla-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-23",
+      "published_date": "2026-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/tsla-20260422.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-22",
+      "published_date": "2026-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926047678/tm2612285-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 70018695,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 1.13,
+      "return_5d_pct": -6.07
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-04-23",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026673/tsla-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/tsla-20260422.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-29",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000110465926047678/tm2612285-1_4seq1.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2026-04-24",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 22387000000,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:Revenues",
+        "ttm": 97879000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 491000000,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3865000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 0.15,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.2,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 3755723871,
+        "as_of": "2026-04-16",
+        "filed": "2026-04-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16603000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-23",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 7645000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-23",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1413278892657,
+      "pe_ttm": 313.58
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

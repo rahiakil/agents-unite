@@ -1,0 +1,180 @@
+{
+  "ticker": "PRU",
+  "date": "2026-04-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-10",
+  "news_cutoff": "2026-04-10T20:00:00Z",
+  "generated_at": "2026-11-30T02:53:36Z",
+  "collected_at": "2026-11-30T02:53:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Prudential Financial\" stock after:2026-04-06 before:2026-04-11",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PRU/history",
+      "title": "PRU daily price history (Yahoo Finance)",
+      "snippet": "close 96.9 on 2026-04-10",
+      "published_date": "2026-04-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001137774.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6311 Life Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777425000178/pru-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-30",
+      "published_date": "2025-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000012/pru-20260203.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-03",
+      "published_date": "2026-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2295860,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 4.94,
+      "return_5d_pct": -0.7,
+      "dividend_last": {
+        "ex_date": "2026-02-17",
+        "amount": 1.4
+      },
+      "dividends_ttm": 5.45,
+      "dividend_yield_ttm_pct": 5.62
+    },
+    "company": {
+      "sic": "6311",
+      "industry": "Life Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0001137774.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 37,
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-03",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000012/pru-20260203.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-30",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777425000178/pru-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+      "point_in_time": "facts filed on or before 2026-04-10",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 15690000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 60774000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 895000000,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3535000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2.57,
+        "latest_quarter_filed": "2026-02-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10.05,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 348000000,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19749000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 18856000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 33721200000,
+      "pe_ttm": 9.64
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "BBY",
+  "date": "2026-03-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-02",
+  "news_cutoff": "2026-03-02T21:00:00Z",
+  "generated_at": "2026-11-30T05:48:07Z",
+  "collected_at": "2026-11-30T05:48:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Best Buy\" stock after:2026-02-26 before:2026-03-03",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 5,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEM2S0t6d3JuVHRRYXhvV1pYV3FJY2ZZZjRBS1UwRFhKQk9lbHhhdTlBV2pNTlc4X0paWGJ2STVZQ0xrcFFpOU13ZHJxd1ZZNkN6NVN1Nk1XOEp0Y1F1RHltRmExVWMwc3dOY2xkd0lveEQtRVVUUzBXcDVMN3U4TnZ3?oc=5",
+      "title": "Best Buy Pok\u00e9mon Trade and Play Events (February 2026): Free packs, trades, and exclusive collections",
+      "snippet": "Mashable, 2026-02-28T08:00:00+00:00",
+      "publisher": "Mashable",
+      "published": "2026-02-28T08:00:00+00:00",
+      "published_date": "2026-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.886,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BBY/history",
+      "title": "BBY daily price history (Yahoo Finance)",
+      "snippet": "close 61.59 on 2026-03-02",
+      "published_date": "2026-03-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000764478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5731 Retail-Radio, Tv & Consumer Electronics Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000057/bby-20251101.htm",
+      "title": "SEC 10-Q filed 2025-12-05",
+      "published_date": "2025-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000007/bby-20250201x10k.htm",
+      "title": "SEC 10-K filed 2025-03-19",
+      "published_date": "2025-03-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000050/bby-20251125.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-11-25",
+      "published_date": "2025-11-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4554245,
+      "volume_vs_avg_20d": 1.87,
+      "return_20d_pct": -5.39,
+      "return_5d_pct": -1.79,
+      "dividend_last": {
+        "ex_date": "2025-12-16",
+        "amount": 0.95
+      },
+      "dividends_ttm": 3.8,
+      "dividend_yield_ttm_pct": 6.17
+    },
+    "company": {
+      "sic": "5731",
+      "industry": "Retail-Radio, Tv & Consumer Electronics Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000764478.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2025-12-05",
+        "report_date": "2025-11-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000057/bby-20251101.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-11-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000050/bby-20251125.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-19",
+        "report_date": "2025-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447825000007/bby-20250201x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "point_in_time": "facts filed on or before 2026-03-02",
+      "revenue": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 9672000000,
+        "latest_quarter_filed": "2025-12-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 41825000000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 140000000,
+        "latest_quarter_filed": "2025-12-05",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 645000000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 0.67,
+        "latest_quarter_filed": "2025-12-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.05,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "shares_outstanding": {
+        "value": 209535103,
+        "as_of": "2025-12-03",
+        "filed": "2025-12-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1194000000,
+        "as_of": "2025-11-01",
+        "filed": "2025-12-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1155000000,
+        "as_of": "2025-11-01",
+        "filed": "2025-12-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 12905266994,
+      "pe_ttm": 20.19
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Computer & Electronics Retail",
+      "tier": "sp500"
+    }
+  }
+}

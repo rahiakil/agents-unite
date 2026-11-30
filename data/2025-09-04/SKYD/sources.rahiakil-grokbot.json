@@ -1,0 +1,148 @@
+{
+  "ticker": "SKYD",
+  "date": "2025-09-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-09-04",
+  "news_cutoff": "2025-09-04T20:00:00Z",
+  "generated_at": "2026-11-30T21:38:28Z",
+  "collected_at": "2026-11-30T21:38:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Skydance\" stock after:2025-08-31 before:2025-09-05",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 14.74 on 2025-09-04",
+      "published_date": "2025-09-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-09-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161025000013/npg-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-01",
+      "published_date": "2025-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000122520825007538/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 28434290,
+      "volume_vs_avg_20d": 0.19,
+      "return_20d_pct": 33.51,
+      "return_5d_pct": -0.47,
+      "dividend_last": {
+        "ex_date": "2025-06-16",
+        "amount": 0.05
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 1.36
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 26,
+      "form4_90d": 26,
+      "10-Q": {
+        "filing_date": "2025-08-01",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161025000013/npg-20250630.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2041610/000122520825007538/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2025-09-04",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0,
+        "latest_quarter_filed": "2025-08-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0,
+        "latest_quarter_filed": "2025-08-01",
+        "concept": "us-gaap:NetIncomeLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0,
+        "latest_quarter_filed": "2025-08-01",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 1000,
+        "as_of": "2025-07-31",
+        "filed": "2025-08-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 14740
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

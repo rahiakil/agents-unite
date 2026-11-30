@@ -1,0 +1,364 @@
+{
+  "ticker": "MSFT",
+  "date": "2026-02-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-03",
+  "news_cutoff": "2026-02-03T21:00:00Z",
+  "generated_at": "2026-11-30T07:48:46Z",
+  "collected_at": "2026-11-30T07:48:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Microsoft\" stock after:2026-01-30 before:2026-02-04",
+  "news_stats": {
+    "raw": 67,
+    "no_date": 0,
+    "after_cutoff": 25,
+    "before_window": 19,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWJiQ3lPOEhDanJRbzdVLURJZURJZEw5UUQteXR3aXJmZGhhRGtVbnpBVmMxWE5aVURGTERrc3pWd09pWmlMS1kyZWtKMnNqS3kxYmVwRzFQbWswcktGZk1vR2RLcVhOTWZUQ2ZKNGl2TGhmUDB0ZS0wNEFrXzlNOHJLUlRKbzZFVkQtY0JjTkU?oc=5",
+      "title": "With Shares Down 10% After Its Earnings Call, Is Microsoft a Buy?",
+      "snippet": "The Motley Fool, 2026-02-02T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcm8xMUxTUkg2Q2x0UEFEVkFaNjY3aHlsWW1yNzFuZjdWamZmeDJtTjQtTHF2eEhMbU9TcDVIUWpZbjRoUDJQUUZRRmlIblBIQ0oxYXRWTHI3dm4wdFVtRzFuX3h3WGlBclR1djJ0Ukt0MEwtVHhoekpISnl4WW5QZjlBVjBpSjVtSWJjQW84QXBQMGxvSDUw?oc=5",
+      "title": "What Wall Street Thinks Microsoft Will Be Worth 1 Year From Now. Here's Why It Matters.",
+      "snippet": "The Motley Fool, 2026-02-02T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXByTVNVRTR1a1dtQWVhM19CakZTX3ZKRW1MR1AtN2RJU0kzczg0ZC1ZNWJGMDFxenU1V0pvMVUtSmlGaXBhcnZSbWVIalZYLVZhMTVYV2lZRi1ZeTY0UGpDdGpTdzFqZ0lGMzRZeGtVOUQyRDdBbUp4cGRKZXlScm44d3FyUV85SmFZYTdhSzJzWGVxQ2JWM3VNR25BX1l3Zk0yQ25DMWN1SW9zZDRhVW9FQUZ6REk?oc=5",
+      "title": "Microsoft: It Becomes The Cheapest Stock In The Magnificent 7 (Rating Upgrade)",
+      "snippet": "Seeking Alpha, 2026-02-02T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.796,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzZJeUgwM29wdzh1TWVuVHFIeVBfUnJXRVgxWC13b2w4Wlk0SWhydDJZTWcycDZSOXBscEdILWt2cHFiN0M1YnA0cmxpelNBT0NkajI1SzluM1ZJTjYtdVJxcmdFSkJwMC1pMWZKa3FiSW5VbEFXd2k3aXRNRlFfOXA5dGJKYTN2eUJ3cVlDX0NKUQ?oc=5",
+      "title": "Microsoft Is Tanking. What's Behind the Decline?",
+      "snippet": "The Motley Fool, 2026-02-02T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHYyaWRUdEt4ZGNCMzRoSWdmcWtKN2lkRUJKWUFjTDdkUm1QQVFUV2hsaU9yZmM4SVBvUmxUSUxBZmx3Y3F5SVJpRjhjZU4xQ3J1aUZabThPcFdjUTV4Nlhfd1BfYnRlQ1FrNUtSRldRWEVSTDcwUUVfX1ZLcDRiV0RKOV9BVEQ1ME1EMmpGb3hCblBtOUNvUU5fNWkyLVFudUMwMjBPbEpDNHIxX2dHN2tTWQ?oc=5",
+      "title": "Markets Brief: What\u2019s Clipping Microsoft Stock, Pharma Earnings and Jobs Report on Deck",
+      "snippet": "Morningstar, 2026-02-02T08:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTZFamZrUktUNUc0Uk0yTVUzS1RZMW1TYXVhRFQ1UHJYRmNmVE96ektzeWhTYWlmdDdBR2JfMU5JanNrV0ZlZmF6eExRbk1JOFRUaGxwM2Q4QVRJWHdCWm9JdDVRWXFmQ21Sd2VOSlFaUExROEt3NHhKb09nNWVTTElsN3VPYWVLMTNRay1KYi1ja2h2TVYtVWlvandRS2Y4?oc=5",
+      "title": "Mag 7 Outlook: What Apple, Microsoft, Meta, and Tesla Just Told Us",
+      "snippet": "MarketBeat, 2026-02-02T08:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQThIY3JZcllwWEp6NnVwdllUWnE4bDVHeFloaWg5bTJhTkpZSWpLUm5mT3N0cVhLYWZBaUdqZTlnd1hkcVBkQUFCeGRhX0pCcjJabDlvT296Wkw2VVgyR0phcTNnNVZ5cUhhck54cUFZbVFUM21oZ0d6WU56Vnc?oc=5",
+      "title": "I Predicted Microsoft Would Hit an All-Time High in 2025, but the Stock Is Down 22% From That Record. Can Microsoft Recover in 2026?",
+      "snippet": "The Motley Fool, 2026-02-02T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZk90TmFCbWNWTEpqMWVLcmU0bnhOT0tVNDRWUWdDNlpXZjNfS2ZEMjVnTWRycENkRVkyRUVmQjdJN1F1OVVOaHl3NXhMMm9aLXZ2RlphWldFM19ocWktSVVNWFMzNnBOVi0xYkxZX2J3RWtMdzJZNllxREdPbjZGcnBsR1ZIeVdBdkJSdkw3Z2toNEFOYUNDUWlQUktpSUY0ZXB1OWhLYTZJUmQtdXgtZVFoZl9QVEVWdTI5ZFU3Z1gzVkV1Z1VtNHE2OTNTTG9SbmdfTUdKMFpOYktuY0l0YlVFb9IB6AFBVV95cUxPNkliR0RFV2M3bEVqWnJ2ZG5SMWJZOVR6UVJSdHV0NXE3RkNKUDMyeTJ6X2VuZ0hOWUlMWkJ0YzBMdDJvc1ZucmVvR19nb3pHR2pXbzBVa1hTazBBamJPY1phQ0hSS1Zndm1mamR3VXJWR1p2WDd2aGE0cmlOUjBPZXBwR2tyNzNTWC1yeWhxTjBQTi1EOXNwTl81Qkx1UDlJTE9BRWFlS2FZcm9xeEViV0VDZkNiOS1RMlMzR1d6RkJQVGQtR09sWXJ1M2txTFBzSDJ1WmIzeVJGSnkxVXFkckNhSmhTYmpB?oc=5",
+      "title": "How \u2018friendship\u2019 with Sam Altman cost Microsoft $360 billion in a day",
+      "snippet": "The Times of India, 2026-02-02T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2026-02-02T08:00:00+00:00",
+      "published_date": "2026-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTJwNEctUG9tTHBUbnYta1FFbEtQR0Z5a2stcm40S3NYX2VzbHhEOUp1cnl6R3JraUN0TG9ubkpvcUdVaUZfUVFoVWpfY0RIVW9md3dVenFnRWRFNjNJS2xoUm9YbTByNWNGLUpBWFgtSndreGhBR3FlMHl6ZTBlYmxDa2lwNE0?oc=5",
+      "title": "Why Microsoft Stock Dropped This Week",
+      "snippet": "The Motley Fool, 2026-02-01T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-02-01T08:00:00+00:00",
+      "published_date": "2026-02-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0ZiWW5pUEVUWUU4MHNRZDZibHY0b281MUFpdVJTQWlNajJUR2gyT2ZVRTNKbFFNQVA5ZWZzSmFuRnJwN3lhWm9jX2dFYV9TamYyaFlmUlVjWjFQcmdZWFRjNDZodmVvWkdwOTFGU0w1aE92czBsak1KZzdjWGMwT0V3c0NpNTVhZmdlMUhKYUpiYUQ0eXdzN2l5TU42VFRDaDdUblYyZHFqMGU4N0dOci01VW14MVQ4blh2TmFmVlYzZw?oc=5",
+      "title": "Wall St Week Ahead Heavy earnings week, jobs data to test US stocks after Microsoft swoon",
+      "snippet": "Reuters, 2026-02-01T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2026-02-01T08:00:00+00:00",
+      "published_date": "2026-02-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSFT/history",
+      "title": "MSFT daily price history (Yahoo Finance)",
+      "snippet": "close 411.21 on 2026-02-03",
+      "published_date": "2026-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm",
+      "title": "SEC 10-Q filed 2026-01-28",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "title": "SEC 10-K filed 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-28",
+      "published_date": "2026-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000024/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000023/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000022/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000021/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000020/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000019/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000018/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000017/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 35035545,
+      "volume_vs_avg_20d": 1.75,
+      "return_20d_pct": -13.04,
+      "return_5d_pct": -14.43,
+      "dividend_last": {
+        "ex_date": "2025-11-20",
+        "amount": 0.91
+      },
+      "dividends_ttm": 3.4,
+      "dividend_yield_ttm_pct": 0.83
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 43,
+      "10-Q": {
+        "filing_date": "2026-01-28",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-07-30",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000024/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000023/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000022/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000021/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000020/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000019/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000018/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000078901926000017/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "point_in_time": "facts filed on or before 2026-02-03",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 81273000000,
+        "latest_quarter_filed": "2026-01-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 305453000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-12-31 - YTD 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 38458000000,
+        "latest_quarter_filed": "2026-01-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 119262000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-12-31 - YTD 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 5.18,
+        "latest_quarter_filed": "2026-01-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 16.05,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY 2025-06-30 + YTD 2025-12-31 - YTD 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 7425629076,
+        "as_of": "2026-01-22",
+        "filed": "2026-01-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 24296000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35425000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3053492932342,
+      "pe_ttm": 25.62
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

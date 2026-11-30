@@ -1,0 +1,327 @@
+{
+  "ticker": "AMZN",
+  "date": "2026-05-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-05-01",
+  "news_cutoff": "2026-05-01T20:00:00Z",
+  "generated_at": "2026-11-30T01:26:47Z",
+  "collected_at": "2026-11-30T01:26:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amazon\" stock after:2026-04-27 before:2026-05-02",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 13,
+    "before_window": 15,
+    "irrelevant_or_spam": 9,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaENvVDNydHh2dXl3UTNGQ3dnQ0ZRV1E4TGZDengydVF5ZmdqeWRnN2ZPMmRvc0RPajZud2hkQVEtT3NVNUtiZFIwSEN0WXBRQkZtdlBJdlh2RlN1U2hKX2hyYWJNZUhkR3cwdG9lZDI0WG1sbko2VDcwQVZRSFN2TThvNlJtNFZLVHEwUG1XTXA?oc=5",
+      "title": "Sam Altman wants OpenAI to be the Google or Amazon of AI. There's one big problem with that.",
+      "snippet": "Business Insider, 2026-04-30T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9falQxaENHOUFyb1lGbU1rMl9EU3BvaGtpMklfSE9RVGNUUjhJRVIxT3Nya0NsNGhvVlFlbWx4RlNHWkotZDRJSS1KUzZIVTl1TUw2NVlCaFpfc0ZSczFqZGJSc24?oc=5",
+      "title": "Qualcomm, Microsoft, Alphabet, Amazon, Meta, Quanta Services, Hertz, Caterpillar, Mastercard, and More Movers",
+      "snippet": "Barron's, 2026-04-30T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVlFIMTB5NFFGd3NQcTNRLUUwWWE5em8yMDVZS0prTkxRTEZKa2dmQmlTUXZPYXQtRGV2c0tubXU0YVV0QTVUV2pvUnRXMmVDSmg3akZHLUtVNmtaYkVyN09LTGpscHlicGZrNkZEX0NtM3h5WHk0LTZiYTRqWW9COVpUYkg2S1ZuMFlHZjd4ZHpqT2Z1LVJWbkd2WEh3cjA3SnBPWGVQRElEci0wNTVaQzJsTWZkcGRVUGJYMEpZZVQ4Ym52?oc=5",
+      "title": "KeyBanc reiterates Amazon stock Overweight rating on AWS expansion",
+      "snippet": "Investing.com, 2026-04-30T07:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdGlHMmZNOUpRNzFhQmhyR2pjSWlCM3V4VG1jZ0EwbTVMSWNySkxnTDR5UDczNXpxb0lzQzJlWGc0ejlUQ29OVnZqRDJILXJJdU90cG55dzdFc2p4d1dmT1V5bUhEUE9nbkxSQlhDUGp1UTJ0Mk5uNURJYUNYY3dQRVRmeUtLX3RuR0dHekg0eU5xVzJTWWV3?oc=5",
+      "title": "Is Amazon Stock Still an Undervalued Stock to Buy?",
+      "snippet": "The Motley Fool, 2026-04-30T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmQyUmJOZ3hwdmYwbmtqSjhVSS1pQm9Fam5mSWV2ejZjcmR5R2xpbzZTU2hEVXFPU0k1Ni1xaGJScC15NVNzRHcxWWNiZVA4SHNvTF9rLVFtYVJJLUVheTE2ZUVnRXpmM1ZqSFU4eFJFR1I2UzRuX1hCMVZ6QTVVRHhlSzlEQkJvbTcxTjd2cWx1dFNhM2ZmdQ?oc=5",
+      "title": "Half of Google's and Amazon's 'blowout AI profits\u2019 came from a stake in Anthropic - not from their actual business",
+      "snippet": "Fortune, 2026-04-30T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmxuOXZ5R1NGMmJMWFF5dWZ5NHZfeExYR3Vza0dkN2l5S0RNUk5jME1DQmJxQXZ3NF9BWmZMSnVsWGxnZlBpV20xd0RGdC1iZ29RTWNQOGx6aU11Zi1CSGZ1eV9BSlVMcEtCM2pKNUlGaVRCbzlXSURoRzJTTzRWWUNBTktRLXBWc19KRFIzWDZnTF9rRHFLdzV1YlBPRjlX0gGmAUFVX3lxTFA5WnBpeGJpUnFvMWVMVkpYelFRV0hCT0dJcEFpUktndlEzMGdZWHJlOEFUUG9yU2ZGUm9QeGVRei04dlRrZV92RkZlODV3cVZ4R1YtOVdjWVhXRG8wR19FUzRKZUxHQ3NFcUV0WThjNjlvLXRBb3NMSUpIREhpS1NIeUUzdzZVQmhjS3BTY2NCb2puZ0lBdFNOSlhodlJWZG95VVdsSUE?oc=5",
+      "title": "Google cloud growth tops Microsoft and Amazon as all three beat estimates on AI demand",
+      "snippet": "CNBC, 2026-04-30T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.807,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1VacWFhaWJxN3lqUUpkbG5IX19FREtkRDlVcE56S3R6ZE5zSC1TYmtnLVlIZEt6eXBSZkdzcm04SEZqSjFhTkVkVHA0LXQ2SEtHelNGRGJQN2NNTjJad0lGTExhaVBsdllucUVqaHBoU0FBT0pDSGcxbkxURHRiZ0xXMFVUVUhXMDhJQTMwZFREZWd0SFp1Mw?oc=5",
+      "title": "Amazon, Meta, Alphabet, and Microsoft Just Reported Earnings. Here's the Best of the Bunch.",
+      "snippet": "The Motley Fool, 2026-04-30T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1lhVndyaWcydHg5OEgyU3I3YTBaVExnNV9OTXQyRnhKeDhsWnlLS29JYUQ2bXFmSHByYnpLWnlxc0dEZy02akY5anVrVDRKY1N0aE9kRzhSeVZCTFVqMkRYTFpETXF6RUkyOG1EckNTbjlhZXNBV3ZGMWhoVjlnWjNpMWR1Ulk?oc=5",
+      "title": "Amazon's cloud sales are growing the most in 15 quarters. Investors sent the stock down on AI capex fears",
+      "snippet": "Fortune, 2026-04-30T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUxKc01ZVENoX0FGV0cwbEREZGJtaUtJQUV5ampQaEJwVHRueFc0WUtKQjBlRm5Lc0tjR2NUVDJ5c2VwNTBCSHVlSjFtV21lNmlDZm43bE94d0Y4cUVoYUV5UlJLZlN4TTduX1B2dVc0X0Q4TTJwMUk5ZVJnd2FEM2QyeEJmMVI2a3BiSmZFczVNeTR3cEVwRmRRY2FhRVN4Z3BVR3FadElWZDVjZGhGYTdubFVQZ1Myalo3bUN1X28?oc=5",
+      "title": "Amazon's Accelerating Cloud Business Leave Short Sellers Trapped: Short Seller Tracker",
+      "snippet": "Moomoo, 2026-04-30T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTNwMmpkWEZuRUdjXy1TY0VPQmlKWFpsYXZBM0NuUUh5Q0dVcG1fb0FocjVzY0RjQy1PSTZLM3Z2dmxoNVVVMXBRRWJHUlZ5T1liSHlxRDZMZm5CM0J5WEhISW03MEpSbWEyZVlMTXZYU3gwOVItVm51VHBTblJ1S2lRTQ?oc=5",
+      "title": "Amazon's AI Commentary Helps Stock Reverse Higher",
+      "snippet": "Investor's Business Daily, 2026-04-30T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-04-30T07:00:00+00:00",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "snippet": "10-Q",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm",
+      "title": "SEC 8-K filed 2026-04-29",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 268.26 on 2026-05-01",
+      "published_date": "2026-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-05-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+      "title": "SEC 10-Q filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-29",
+      "published_date": "2026-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000120952226000006/wk-form4_1777408932.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 49127880,
+      "volume_vs_avg_20d": 1.03,
+      "return_20d_pct": 27.88,
+      "return_5d_pct": 1.62
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2026-04-30",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260429.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 3849,
+      "value_bought": 0,
+      "value_sold": 1000740,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000120952226000006/wk-form4_1777408932.xml"
+      ],
+      "net_shares": -3849,
+      "net_value": -1000740,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2026-05-01",
+      "revenue": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 181519000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 742776000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 30255000000,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 90798000000,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY ended 2026-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-03-31",
+        "latest_quarter": 2.82,
+        "latest_quarter_filed": "2026-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.49,
+        "ttm_end": "2026-03-31",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-03-31 - YTD 2025-03-31"
+      },
+      "shares_outstanding": {
+        "value": 10757109436,
+        "as_of": "2026-04-22",
+        "filed": "2026-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14655000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 119074000000,
+        "as_of": "2026-03-31",
+        "filed": "2026-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2885702177301,
+      "pe_ttm": 31.6
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

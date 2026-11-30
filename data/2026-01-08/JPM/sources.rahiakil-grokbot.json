@@ -1,0 +1,306 @@
+{
+  "ticker": "JPM",
+  "date": "2026-01-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-08",
+  "news_cutoff": "2026-01-08T21:00:00Z",
+  "generated_at": "2026-11-30T09:42:13Z",
+  "collected_at": "2026-11-30T09:42:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2026-01-04 before:2026-01-09",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQck5lcTFRSnZKSmFOZmVXTDEzQWJJa0t0S1Z3TEwxdU9uSWdialNDSDhDSVJPaUxrWHpITmU2X2lMbmEtekJocXlEd29TdkdjU0tBSXk0WGJXY2RBRC1GdHBqMVRDT3F2bFBtNWEyQzBCMVhVUkNHTy1MNzBRVjVqSlprektEOFBUY3U0R1hJdmtQU1pHOUcxMGxFX0k4RDlLMEVjUm81XzB5SGRrYXFZRkVZZ25pbHdyOU0ySzMzVVh4MXhKcG5NMGFLaEdIa2vSAdQBQVVfeXFMT19PZkVnLXNSdlRpYmNQN180V1B5MEp5SUhHWTg4NUJyVW9nVmdsZUt5a1kyRlRIX1o2WUJtZzFXVnN2RGxZcDNDRVRKYTVNbkxJeFcxV3hJaFo0a3VjTlJpeGRXYTBLSHg0TjB5dzQ4WU1jU1dzYktOTFZkYU1Mcm5fTS1xN1YwVEd6bU5NM2UxUDVPdVRWXzllc2lNM1l1X21RejIxWlJ1eFVSdlE3T3VEYXRuREdUWXN5SldHMXVfcHh2Ukl6azRtaThVeXpPSHlrazQ?oc=5",
+      "title": "Tata Group stock, down 54% from peak, gets an upgrade from JPMorgan on better demand",
+      "snippet": "CNBC TV18, 2026-01-07T08:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYWZfaGJYcGh3T01RTURWaXBRRE1xcEJOdlNhaXNMMktNVFdVWFdSNG02RTlnZEdOQ1o2VWxtVlhVVmExSDVMZmdzSnpZY2djeXlfR0pXT1VaYzFOVEFYRmxacHpFVzR2WTJzMi1GT3ZmWS1TVWhTYnVxMzN4NHdOZk1rRFNkNHRpNWp1QTJEZ1NudW5ORGtiRHJhYXlhRnRZVlk3QUFuQWJCc3dVeGVLR284QnZtZWtZZ2pvMEJ1RS16d2xTcXluWEJ30gHPAUFVX3lxTE1nQlUzbERpVWRUMnJiM3dxR1UycloxVkVQcWJoZld3OUg0QUNqSm9hektSaGN3WjdOeDBpM0Uyd2w0eWRWbmU5T3gtU1pjdnFJckdRQURva0FYYklrc0QybG1sVzdDX2RnR2o3X3NueEJPa0N5cE84a1dNRnNJUnRZci1TWWJuN2hlT014UFdISmVkdUZwMlR3a2E4OUlYdFZPeklxTUVwWFFkQ2hCVHdRWF9OT3BlRGFScWVQMVk5T1I4UkdCaEVQeWVOTjczRQ?oc=5",
+      "title": "Tata Elxsi, Tata Tech shares jump up to 10% after JPMorgan upgrade",
+      "snippet": "Moneycontrol.com, 2026-01-07T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.802,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQkljM2hrRXI0aTFhbXJlZFRtNllFTzVKQm9YYTVudkNNeFYyeklxNVZjU0Vfd2VxWDU5WWJMTV9QYk0tQjF5UHRyVFV3YkhrUDFRSTJsNm9oMl8tRThSRld1OU9HRWNQdnNmdGU2UmZkRXZvMlJBQWkwUDlBMjhlejRVYUV2eWxyQ0tCVjZYa1YxSGhfMVB3QnBQNzk5MkpnQzdvTWZwT1lQblhRTHlJeXgyaXBKaHJvZmxQLW85eHJOZ9IBxwFBVV95cUxQQUNlV2NxOUcxaktyV1NpbWZOTlpmbGZ6cjdGY1dENTRxQXY5YkU5SkRqbVdTdVBwUGVpWXdiOHBrblZwdEpZYVk1X2xuLXh1UldZTUJYSDdJM2JGOGlNTHFJSDkyTTRCSjEwUG5JX3doUUZsZUZhcUxvRkdHR0RaR2I1OGNYNHExTE5DNzJTbGQ4U0JJQ1A2MndnekFnZEN5b2NaTTdJYWZpSHhTWU4yczRqNlFkZVhQcGJtNXYtcWo3aUdmOHl3?oc=5",
+      "title": "Tata Elxsi shares surge 10% after JPMorgan upgrades stock with high 'sell' ratings",
+      "snippet": "CNBC TV18, 2026-01-07T08:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.836,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlVRN3lPN1pMSVo4ZkIzNFNPWEstVTZ5b3BlaGdPd01fOVlMY1pYRUc1TUxMZFJpdWlvZ2F4SFdmUW5FbWdvS1RJVWhHbU1JSVRGeW9UTGxIeW5BbGFZUVlJX0lzcHdwaHVSRFlVd2EwYVkxVGtfbGo5XzRielNFTHBHd1g?oc=5",
+      "title": "Jamie Dimon rejects Jeff Bezos\u2019 playbook and hoards his JPMorgan shares. He\u2019ll see $770 million in gains for 2025",
+      "snippet": "Fortune, 2026-01-07T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQi1rb0FoMFRhRFN6cC1ENzV1bUZnQjhETTFsV2FjbkU4YUJmVzVyYnQ2V2dTSjRZcTBPTUhYV3VjWjhQYXBkalVuRS1Kb0Y3SER3NVFBY0tLd2dQZXZtTGV4bEhQZFAzWk9Sb1BjakcxbTI3VUFEMXFfY1gyQnI4aF9qWEY?oc=5",
+      "title": "JPMorgan to replace Goldman as Apple Card issuer",
+      "snippet": "Yahoo Finance, 2026-01-07T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVndORmhYMnpjWG5id010NUduV01pSXV6OFhTakp0eExUeEZpUDJDOUpYQUxRZUN2NURick9vVjdGNXlrbTl2VHpPSlZ1MmVxZGpyUDlvZmtaN2cweVY0eVJSU3RCME1LV3c4eEN5ZFJCRG1GUW13TzZjY1ZYTGNtYXFrVjFPQ1pESnhpbG9rSHIzUUI4Z0VrLVZudXhVVnZqRmtFQWE1Sk1udTNHSDIxU0NB?oc=5",
+      "title": "JPMorgan Replaces Proxy Advisers With AI for Voting US Shares",
+      "snippet": "Bloomberg.com, 2026-01-07T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uekpFMTl3YnZWV0JOSmFJYjROM0k0WkFEQ0c5a3hWSnhWMkFTNmhySE14OC1ZRnl6cWxyMVdtYkpWRFZ5ODlXWVRSWGlaOUFMb1FZSEVYekhERkVWcjJIMi15dnBzNW5xNFoxVFhIWGvSAXZBVV95cUxOaU5pUEtqMWZhNVc2endrSElhblZiQXNpeDZGaFo5NjJsX0lIRUhXLU9VaHVqNWF5ZDdxand6b1lNUVlWVHhsRjR0S3lxTXN2MklkVW9IcGtfQ015ekRjVWlxZUlYTGNOV0JVYkpiS3Vhc1JiT2Jn?oc=5",
+      "title": "JPMorgan Chase reaches deal to become Apple Card issuer as Goldman closes chapter on consumer foray",
+      "snippet": "CNBC, 2026-01-07T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-07T08:00:00+00:00",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2d5VEI4TWZRaDdIRC1xYV9ZT1hEaWFkbEY2WTBEUm0wQk42YVJNMmUyNTRpREZ5a1Z1aERHMWtzcDdoMTJSSjNaYmdYM0pWVTRkaWZrX3hoM0UxQ2FEcHZnQnZNNDhsdEVUM1cyLUlBdWtLem5IZzdWclF4SWtJTXFaWEdwa2RKc2dXUk5LNlpoSG1lQ1g5Nw?oc=5",
+      "title": "JPMorgan CEO raked in $770 million in 2025?",
+      "snippet": "The American Bazaar, 2026-01-06T08:00:00+00:00",
+      "publisher": "The American Bazaar",
+      "published": "2026-01-06T08:00:00+00:00",
+      "published_date": "2026-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkhKZTdTRHozYVF6eU1oSHROYWtHRDFlcVowbUJhTjJjcU43N1ZaZVlQMUpVVk9lNUpQSzFkdUZLSS1fU3lDcXRBWFdmaEc5VTl5T1JabHdnTExITmR5TU16ako3eWV0eGY3Vzk4YXQ3c05GZVBkalRJZGdpalNrOTlhWUxuMTUzeU90ZndvZnVPM3ZCMFNkbzJQZEw?oc=5",
+      "title": "JPMorgan\u2019s Jamie Dimon reaps \u2018$770M\u2019 windfall in 2025: report",
+      "snippet": "New York Post, 2026-01-05T08:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2026-01-05T08:00:00+00:00",
+      "published_date": "2026-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjRrRVpoRk5NZElrU2lkbExUck1pUC1IMUIyTjJJNkZITldYM2d4QmN4Ym0xdlVxbW9KdVB5ZU1haTRnM2x6QTVMdkZ5RjJJYXNuR2RYZkVxcXNWSUFXMW4tNFBtUUNFRTNRVm8wRkx5c3daLUFjUlFCbEdtTXk5WC1aRnpXeXdhTUg0SjRfRGZpR3E0dmxvOVVhYlVyX2hrWDFNRUNHdG9oLXhIakt0SVhPcUNSN05nSFVCZDBhdkrSAcYBQVVfeXFMTVFYTV9BczlUT1FhNHlyaWRvR19neW9aY2hDZnRhajZmNFlDZUs1TDNGR0ZoMGctSlFXWU1pR1dlTDA0Zy1JN05iX2stUnE4Mng3U3k2ekFIWU42SHdlRUYzU21tSlpsSWwwOE5nbkQ1eGsyV1NiRThjQmZ1ay1sZWl3dDRBNUhpSWU2a0ZuZlhpLWxOZXRTSld5cFFjdV90c2NNaHdmMW1OcXpuekhzM2txUWNjNWNMT1ZtT0dSUmc5RFlZTC1n?oc=5",
+      "title": "JPMorgan forms special advisory group to share some of bank's 'secret sauce' with clients",
+      "snippet": "CNBC, 2026-01-05T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2026-01-05T08:00:00+00:00",
+      "published_date": "2026-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 329.79 on 2026-01-08",
+      "published_date": "2026-01-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826000024/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826000017/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826000016/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826000015/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10041135,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 9.74,
+      "return_5d_pct": 2.35,
+      "dividend_last": {
+        "ex_date": "2026-01-06",
+        "amount": 1.5
+      },
+      "dividends_ttm": 5.8,
+      "dividend_yield_ttm_pct": 1.76
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 5,
+      "form4_note": "recent filings list is truncated; counts are lower bounds"
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/19617/000122520826000024/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/19617/000122520826000017/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/19617/000122520826000016/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/19617/000122520826000015/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2026-01-08",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 46427000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 179417000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 14043000000,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 56660000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 5.08,
+        "latest_quarter_filed": "2025-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 20.23,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2722262295,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 303436000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 897774882268,
+      "pe_ttm": 16.3
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

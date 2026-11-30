@@ -1,0 +1,183 @@
+{
+  "ticker": "CIEN",
+  "date": "2026-02-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-13",
+  "news_cutoff": "2026-02-13T21:00:00Z",
+  "generated_at": "2026-11-30T06:54:47Z",
+  "collected_at": "2026-11-30T06:54:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ciena\" stock after:2026-02-09 before:2026-02-14",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXNXb2lvb3FHbFJVOEtsTGdpQUZwVUVQZlQxLVl0aXd5eGlrbURUaHhPOU1Rd0Z0RGxwd3pxUmVoUG1sdUtaV1Y5bDZpY3ZvWGtkNm9lanA3MzVMVDZaSDQ0UUpRT0l1QTFud0stLURXVmxvUzZtVTRJSE8xU3BhTG1NbXZBeWs1ajZPT0RnVDBhaU5qOF84TGZFZloxTnBVdkpXVzctQkFiMGcyVDE4N0MxUkI?oc=5",
+      "title": "Ciena Shares Rebound, Climb Over 3% After Key Trading Signal",
+      "snippet": "Benzinga, 2026-02-11T08:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-02-11T08:00:00+00:00",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CIEN/history",
+      "title": "CIEN daily price history (Yahoo Finance)",
+      "snippet": "close 303.92 on 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000936395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3661 Telephone & Telegraph Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000041/cien-20250802.htm",
+      "title": "SEC 10-Q filed 2025-09-04",
+      "published_date": "2025-09-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm",
+      "title": "SEC 10-K filed 2025-12-12",
+      "published_date": "2025-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056425/cien-20251211.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-11",
+      "published_date": "2025-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4270695,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 24.66,
+      "return_5d_pct": 12.02
+    },
+    "company": {
+      "sic": "3661",
+      "industry": "Telephone & Telegraph Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1031",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000936395.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 34,
+      "10-K": {
+        "filing_date": "2025-12-12",
+        "report_date": "2025-11-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-11",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828025056425/cien-20251211.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-09-04",
+        "report_date": "2025-08-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000041/cien-20250802.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "point_in_time": "facts filed on or before 2026-02-13",
+      "revenue": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 1351984000,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-11-01 minus 9M to 2025-08-02",
+        "ttm": 4769507000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY ended 2025-11-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 19489000,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-11-01 minus 9M to 2025-08-02",
+        "ttm": 123338000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY ended 2025-11-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 0.14,
+        "latest_quarter_filed": "2025-12-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-11-01 minus 9M to 2025-08-02",
+        "ttm": 0.87,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY ended 2025-11-01"
+      },
+      "shares_outstanding": {
+        "value": 140854735,
+        "as_of": "2025-12-05",
+        "filed": "2025-12-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1092197000,
+        "as_of": "2025-11-01",
+        "filed": "2025-12-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1524158000,
+        "as_of": "2025-11-01",
+        "filed": "2025-12-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 42808571061,
+      "pe_ttm": 349.33
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

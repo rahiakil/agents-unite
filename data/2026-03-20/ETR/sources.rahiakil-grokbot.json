@@ -1,0 +1,193 @@
+{
+  "ticker": "ETR",
+  "date": "2026-03-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-03-20",
+  "news_cutoff": "2026-03-20T20:00:00Z",
+  "generated_at": "2026-11-30T04:20:45Z",
+  "collected_at": "2026-11-30T04:20:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Entergy\" stock after:2026-03-16 before:2026-03-21",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNHJMb1ZRUEFxNFJWekljdWIzb002Zm44ajVUYjZmbE5SNW5QcWFSbkVaMEcwNzRzblZtaU0zNXdmNHFfVGYtMDJJOTVENlVoczRaMEtwYU9tdFNLZjRQSUJyMUl4RWVsTzN0MmJGMl8zeDJTcjJVeVlmYzVFNzY5cjloVHM1aU1jd0VJdFBZRG1XcEF0YnpxT2dSTzJQMDQ5eUE2Tk9pNEUzTGFUVGdCemxPMHMzM3VUdlFsX3BCbVB3cWpwX0hr?oc=5",
+      "title": "Entergy Texas hosts state emergency management leaders to strengthen disaster response coordination",
+      "snippet": "Entergy, 2026-03-19T07:00:00+00:00",
+      "publisher": "Entergy",
+      "published": "2026-03-19T07:00:00+00:00",
+      "published_date": "2026-03-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.66,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ETR/history",
+      "title": "ETR daily price history (Yahoo Finance)",
+      "snippet": "close 99.9 on 2026-03-20",
+      "published_date": "2026-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065984.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-03-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000065984.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598425000132/etr-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000164/etr-20260212.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2466460,
+      "volume_vs_avg_20d": 2.39,
+      "return_20d_pct": -3.96,
+      "return_5d_pct": -5.38,
+      "dividend_last": {
+        "ex_date": "2026-02-09",
+        "amount": 0.64
+      },
+      "dividends_ttm": 2.48,
+      "dividend_yield_ttm_pct": 2.48,
+      "split_last": {
+        "date": "2024-12-13",
+        "ratio": "2:1"
+      }
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000065984.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 96,
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-12",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000164/etr-20260212.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598425000132/etr-20250930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065984.json",
+      "point_in_time": "facts filed on or before 2026-03-20",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2958944000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 12946686000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 235782000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1758272000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 0.51,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 3.98,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 452989837,
+        "as_of": "2026-01-30",
+        "filed": "2026-02-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 45895000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 27902021000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 45253684716,
+      "pe_ttm": 25.1
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

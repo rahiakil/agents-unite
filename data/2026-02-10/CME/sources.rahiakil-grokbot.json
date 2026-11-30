@@ -1,0 +1,202 @@
+{
+  "ticker": "CME",
+  "date": "2026-02-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-10",
+  "news_cutoff": "2026-02-10T21:00:00Z",
+  "generated_at": "2026-11-30T07:17:00Z",
+  "collected_at": "2026-11-30T07:17:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CME Group\" stock after:2026-02-06 before:2026-02-11",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2N3TTlUbVh4VlVKNFZ1LWwxWVlLTTkybEo3dmxYemZna21jNFcyT0ZtQUk0YjJCa1lTTHFEVlYyak54Z3VnNUlqTFd2end2X1JYZ0dxRkgtcHFkYTlLdEZia0U2QVp1Y3BpWERBT2NqN0EzVHZWMUI4eUVIT1ZpUU9sZlBTWVNzYjZYLXVTWHMtOGROYzVmMFg0RE9OUUdBamc1NVFqemJ6eXRFZmgza2NwNDNiSjg?oc=5",
+      "title": "CME Group Raises Gold, Silver Margin Requirements as Volatility Grips Precious Metals Markets",
+      "snippet": "the deep dive, 2026-02-09T08:00:00+00:00",
+      "publisher": "the deep dive",
+      "published": "2026-02-09T08:00:00+00:00",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CME/history",
+      "title": "CME daily price history (Yahoo Finance)",
+      "snippet": "close 306.76 on 2026-02-10",
+      "published_date": "2026-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001156375.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637525000206/cme-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-24",
+      "published_date": "2025-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637525000021/cme-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000006/cme-20260204.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-04",
+      "published_date": "2026-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026006282/wk-form4_1770660210.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2278995,
+      "volume_vs_avg_20d": 0.99,
+      "return_20d_pct": 15.77,
+      "return_5d_pct": 4.67,
+      "dividend_last": {
+        "ex_date": "2025-12-12",
+        "amount": 1.25
+      },
+      "dividends_ttm": 5.0,
+      "dividend_yield_ttm_pct": 1.63
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001156375.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "earnings_8k": {
+        "filing_date": "2026-02-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000006/cme-20260204.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-24",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637525000206/cme-20250930.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637525000021/cme-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 748,
+      "value_bought": 0,
+      "value_sold": 224400,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1156375/000162828026006282/wk-form4_1770660210.xml"
+      ],
+      "net_shares": -748,
+      "net_value": -224400,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json",
+      "point_in_time": "facts filed on or before 2026-02-10",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1537600000,
+        "latest_quarter_filed": "2025-10-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 6397200000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 896600000,
+        "latest_quarter_filed": "2025-10-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3716700000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 2.49,
+        "latest_quarter_filed": "2025-10-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.33,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 66643583,
+        "as_of": "2010-02-17",
+        "filed": "2010-02-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 151494500000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 29.7
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

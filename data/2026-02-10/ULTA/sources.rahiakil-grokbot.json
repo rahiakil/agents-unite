@@ -1,0 +1,168 @@
+{
+  "ticker": "ULTA",
+  "date": "2026-02-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-10",
+  "news_cutoff": "2026-02-10T21:00:00Z",
+  "generated_at": "2026-11-30T07:17:00Z",
+  "collected_at": "2026-11-30T07:17:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ulta Beauty\" stock after:2026-02-06 before:2026-02-11",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ULTA/history",
+      "title": "ULTA daily price history (Yahoo Finance)",
+      "snippet": "close 679.28 on 2026-02-10",
+      "published_date": "2026-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001403568.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5990 Retail-Retail Stores, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465925118458/ulta-20251101x10q.htm",
+      "title": "SEC 10-Q filed 2025-12-04",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/ulta-20250201x10k.htm",
+      "title": "SEC 10-K filed 2025-03-27",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465925118457/ulta-20251204x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-04",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 537660,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 2.69,
+      "return_5d_pct": 0.87
+    },
+    "company": {
+      "sic": "5990",
+      "industry": "Retail-Retail Stores, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001403568.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2025-12-04",
+        "report_date": "2025-11-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465925118458/ulta-20251101x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465925118457/ulta-20251204x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-27",
+        "report_date": "2025-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/ulta-20250201x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
+      "point_in_time": "facts filed on or before 2026-02-10",
+      "revenue": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 2857623000,
+        "latest_quarter_filed": "2025-12-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 11982078000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 230875000,
+        "latest_quarter_filed": "2025-12-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1190072000,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-01",
+        "latest_quarter": 5.16,
+        "latest_quarter_filed": "2025-12-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 26.14,
+        "ttm_end": "2025-11-01",
+        "ttm_basis": "FY 2025-02-01 + YTD 2025-11-01 - YTD 2024-11-02"
+      },
+      "shares_outstanding": {
+        "value": 44362172,
+        "as_of": "2025-12-01",
+        "filed": "2025-12-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 204921000,
+        "as_of": "2025-11-01",
+        "filed": "2025-12-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 800000000,
+        "as_of": "2020-08-01",
+        "filed": "2021-08-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 30134336196,
+      "pe_ttm": 25.99
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Other Specialty Retail",
+      "tier": "sp500"
+    }
+  }
+}

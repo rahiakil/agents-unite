@@ -1,0 +1,356 @@
+{
+  "ticker": "MS",
+  "date": "2026-02-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-25",
+  "news_cutoff": "2026-02-25T21:00:00Z",
+  "generated_at": "2026-11-30T06:11:52Z",
+  "collected_at": "2026-11-30T06:11:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2026-02-21 before:2026-02-26",
+  "news_stats": {
+    "raw": 26,
+    "no_date": 0,
+    "after_cutoff": 13,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdkdNZ1paNVBZSjh0MFRMaVh2VFc4ZlBrYkI5c094U2FwSV9pMlZtbTMwVTJRMnZISkpoYzFwSExMa3owUWx3NWRoRXFzalVwQWNlc041bU5kaEJwSGNENzBQWU1VendBWTFhMWxOZlhVcGZfOGF3VHRLR0RwSS02T05TZS1JX1R2MjRpN2pmZEN3ajRTbUkwckxEZE5LWnVwNndIWU5GRExmb1pUVnpaN1JDVjl1ZTkyUDRrUVZyUTJJWlRuX3BybC1pU2NMTHNIQU9TUXAwdURENGpaTFVrVTlsLWlKMEhac1dNdzFoMzdkeHPSAfgBQVVfeXFMUGxqcmtkTTlLcldJdkVuY2NBeHBBbnNWOXY1ekF3R2tZdHZxekhBY3ZlRFN5RnZNdmQ4NTcyRFBLTzhtZnhMN1Y2LVRaVEdXdUJ2SEU1RGhpZmxkR0xtdmQ2VWg3RjdaVHVzTzdVLV9BeGhfWWN1blM2cnNIMm5uNEFvbnVaanVVMk9zY0Y2blVzaW80bS1QQWJCcGljLW5OV0hXa19LeHg3ZGRvb3N0b2hJNDlydzREV2JRVExOOXFTQll5MXNaOTVpZkE0eDdGM3RaTHp6Mm1VenlZVGdSMUNfcjhseUhsMHByR0k5VjBacWwwc243VFU?oc=5",
+      "title": "SRF, Navin Fluorine earnings at risk after Morgan Stanley warns of refrigerant price pressure",
+      "snippet": "CNBC TV18, 2026-02-24T08:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.727,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkd5VWtDenpUMWFRS0Z6bzhqRXZ4dkN1emx2aXh5Mks1eU9RR0lfTjR1c2xMLWxZQnJLZzNLd25DT0dnX2RDdlVBWGJoQUtVaGotc0Nrckpoc1NTWDNqZWpONWFHa1JwcC1oMWZGXy1SVi0zVXVTdTZlcTV6NmNLMVhKcmdyaDg0S2ZjVG1XTnBOSUREWW5rYUZqR1NRcGNHX0IyRDN0VQ?oc=5",
+      "title": "Morgan Stanley resets Nvidia stock forecast ahead of earnings",
+      "snippet": "TheStreet, 2026-02-24T08:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcEQyN0FIWHhnc3UwS055UUhJT012S1FDMDNhd1Y1aTBtekdRakk4NkNrWU12ZUh0NGNIQ19SUzRYRjZfRDBSM0loUW54VjBWRC1vZTJQUlA5YXpnN3VaYzN0NXhRcXJqX0Z6aWlfU0xBWUZRbXZNaTlXeVV3dzZkV3hqMWttRk1EV1U1V2VoRE02empqVEVVQlg2S25YSW4wNDEtUEhLX21RNHdGYmI0R09wQ3NobEh1REdTZURHRjYzanltUUJFaTB5SXluczhVSDg0YUptQU1zMnJzWUFxT0lRNm_SAeoBQVVfeXFMTlF0SzEtMjJWLXUzbkJyVUtkMWRwb2FwcmNIVFYxY1pSWWNVdFpDUW5kMms5c0dIOGJ5ZTFnZW5DMzFvbGlBeWpqQXJPZGxSTHgtQVUxT1BFR0JSa1k2V2lGVFJBNk1IT2NCOGZWZG1GV1NZeEc1SjU2NnRaS1RmZlZMWm11TWxudDVPdEJPeEkyQ2ViZ1FrNzdzMUtGTm5TcnlxTXhMSVEya01maWQtZ250eDl2QWtmNkFkbWlCaER6X0k0QnRiSDFZTHRNR1IzMEJvVGRscjBoMlVYV2lnc2pxc1QzREtiVkVn?oc=5",
+      "title": "Indian Oil Share Price: Morgan Stanley maintains overweight; projects EBITDA nearly doubling by FY28",
+      "snippet": "ET Now, 2026-02-24T08:00:00+00:00",
+      "publisher": "ET Now",
+      "published": "2026-02-24T08:00:00+00:00",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZTdzX1VtVmF2c3dsM2tGTlRlVXh3LVNqbW5BSDVfOHR2UlZPb0VqaTZDX1psWFg0Z0lMb2ViREloc0dfblZwaERSbjdHajdPb0ZYMHhKWnVCLVBUYVpuckhIUVRjRXZyN3FjOFo1U1lvRlJpUXhGZE5DT1JJcE9JLUtNVloyX1JIdUtZODJOZ0JPY3BXR3dZZWJyM1llY2VNMjdLb2RYN2xKTW44QnZVTV81UC1oSVg5OVBKNlVpZU8xWng4UGVQMzhpZFMxdElRZ3FmQmNoRThKbTE3eGgzcnEtVURjV0J4MkQ0aGp0NkJkMHk1YVBFSE5kNzN1M3fSAYQCQVVfeXFMTlFuZGhhem9QMWx3XzFkVVhHRXZtdHU2RUZ4RzhGM1VqTnRtbkVyTmlIeXdyOXpjdWpMdUR6eEpUSUlsS1J2b1p5UXExaXdBSmxqSDU3ZzdlSl9qWlBWSW5JLVp3U3A2Sm5mc094aFN5c2hnQ3lERjJ3VnlEcVV0aXNWNVlIamJ6Z2xnOFBYenk0T1l1RnJKU3RpdUZxbkI4YXlmVGlnTThFZWxqT19MTl9Cckk5ZnM0aHh4SFhhYlpody13ZlhTMjhjX0ZoRTRCM0JmWjdlUUJiYVNmWEMxZnJ2anFLNHlsZXdDMjJrY2ZSTWxCUlFEMUllTWNFaEt0S3FFWFk?oc=5",
+      "title": "Stocks To Buy: Morgan Stanley bets on this multibagger defence stock to rise another 20%",
+      "snippet": "CNBC TV18, 2026-02-23T08:00:00+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-02-23T08:00:00+00:00",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSVROUHNKX3NWdkhGZmZ1V0hRV3FQSkFqN01uQ0hBa0duVVJUVmZrakR5bWlZeW94R2x2OXh5MGdEcEFaeW1DNXlOeXVpY01rT0V2V2R0RUE3bnRyNURHZzlIbUVWdEJMR1BEdy0yUWxpZjNwTXkzLVhHOFc2S1J0bGZOYjRma3VpV3BLbm5XNFgwYld5WEVhaVYwQ045NWR0UnRBbFZWNmFEWXZacXN1UUZNU2FuVkdYc3FhTUc5UVVuRTFOZkE?oc=5",
+      "title": "Morgan Stanley upgrades these two stocks on AI-led ABF substrate up-cycle",
+      "snippet": "Investing.com, 2026-02-23T08:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-02-23T08:00:00+00:00",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVhZSGMxUHFXMGhEbFdzMWxWb21yU2hPaHpGNmFDWGF4N0hQN2UyRV9TWVN4THd3d0J0NWRST0RsaElTbTktMTUyMkJmNHQ3MktVekF3VG5MaHpMWXJWOWlJM0sxaWZEZHRSbFZVOFlsa0xhUWdJRVVwYmNNNmVXV1NKdFFsY1ZoVC1HZmVnS1JlT2VjSW44eVJhbVE4NDZRR2xOWWNOMDRCSldDTGVEZjg2b0lWSWpWVm91LXBINnVXSXNWSnJmSXY4UmFjbVU?oc=5",
+      "title": "LITE Stock Heads For 4th Day In Green: Morgan Stanley Bets On AI Optics, Retail Is Bullish",
+      "snippet": "Stocktwits, 2026-02-23T08:00:00+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-02-23T08:00:00+00:00",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQeVpWSmNEcG9tVWdEem1BVDJfaVRfWnBFWTJHNnp6b3JhYndPeFFsQVEyXzhyZkdjWE1qRFY4THdUSnFlbU9XSlNvS3dlR0VMYlg0V0cxYU9Oem5uMHVfOXdOekxGNEJhUVNiQnNWRUlEakx5WUYxdUlNTUtsTHh4VkM0ZGVLaEo5MjFEU2tHb1Q0bUV5RTZUMmJtbUd3RmpLOFhGMlZmaWxsTk5kckkxSWhVUGVLbm1tUWUwRlNzN3JVU1pqN3pKV01XVmtIUTEwdTNyaWpsX3o1azN2Qi01WUppMFlvREgzMzFQOGp0ZEQ1UTR6TU5ydWtaTEdLLWxmRjZsb0R5NHdGX2VRMks1VtIBlgJBVV95cUxOM3JJcm1OdWtDR280TU5UWElBS3pqbC1ISS1jdDE4UjJqTW14VGF2YXdvWFBzNFJYRkFoWEJ4SjZScnNVZlg1QjZiR3NUcDNOWEJJYVZsM21iM2VkVDJRN3c0a0VmaEtJbnBocS0xTHVXYTkybnFVc2ZBbFNVX09GcjYxSUhCcklmZmxhV3dtRHRCNDFQWU10WFRqcVRNMTRibUpGS0tuSXVzOUtsOXJTQk1wWTliZi1xcEtpeXJIWWQ5c09udllPajlJWFZ1TkhKLWdDdy1DbkhqblFRZ2dNTzQtUWxHdmpZTnVIMUsyUDVEaTFZcmZMRGFmSmVDNHZEUi10cjFsX0RMYndvUHZkVUlscW5WZw?oc=5",
+      "title": "Dixon Tech shares fall over 3% as Morgan Stanley maintains 'Underweight' rating; PG Electroplast, Kaynes...",
+      "snippet": "Moneycontrol.com, 2026-02-23T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-02-23T08:00:00+00:00",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3JjTXNfeGVSdzhYcWtpcF8tSl9pQXhicm9BRGNCWXp2ZTEwRUFsbmFoV1BsYmNLOC1DVHl1a0dTcDBSWmJYMGdxajh0MU1wS0g3QmlYcnM0QkIyV1dWMVpFOWoxYUtFQl9rTFQ5NWR3NlFXVXFPZVRxYTBvcmhYSmpZRmNFWk00WDVEOHNLQWxUZHc5QmJsQTgxN29nTno5QlJkR0E5VFJOcDIxVk9rUUEwdEdSY1N0Vnc?oc=5",
+      "title": "Morgan Stanley Raises PACCAR (PCAR) Price Target Following Machinery Sector Model Updates",
+      "snippet": "Finviz, 2026-02-22T08:00:00+00:00",
+      "publisher": "Finviz",
+      "published": "2026-02-22T08:00:00+00:00",
+      "published_date": "2026-02-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1M2cHYxZGx5V2RUWFJ2N1ZnNnhobm1mNWNzU0tUQklla183cHItaWJ1QmZPci10a3BUT0w3SVNTWEF2aFRYOEFCYzQ1QkwyanlPbTBUNS1DWTNVVS1mQ1VFdHYwanR3TEt4TmFKdFcwVVhfY0xBR19CLWxzenZpeUJkWlo?oc=5",
+      "title": "CoreWeave, Inc. (CRWV) Slides as Morgan Stanley Flags Execution Risks and Data Center Delays Ahead of Earnings",
+      "snippet": "Yahoo Finance, 2026-02-22T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-02-22T08:00:00+00:00",
+      "published_date": "2026-02-22",
+      "date_precision": "day",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTHN3d2NlQjVYUjN3U1M4UldteXNGdFIwb2M1N2NZblRCNHI4RVVKZG1fMDg0bDhVb29aa00xdjduVTNVUEw0Tk1fS2x6MWItZ0cyNUdVcWR3V0NNd2hER191QjNselZUeGhaSVFsRGRWbkdTUEZsWGpFZm9LTE5xM2wwZngxRlY2a0hpUVc5V0hRZEZNTWdLb0VXSzlHc3hDU09KMThnZlYzOG1SOGZLVmhlNzZWcTRGXzg1cnNha1lOZktPSlpkY2xaNjhjcm9wOU9KVGpnSzJ5QTVaOFJpMENpY0QwXy05WG41cnFWMlpLb2lpQ19aTWNzOU9sQQ?oc=5",
+      "title": "11 Stocks To Buy For Long Term: Morgan Stanley picks stocks for 2026 with up to 40% upside; Airtel, M&M, DLF on list",
+      "snippet": "Zee Business, 2026-02-22T08:00:00+00:00",
+      "publisher": "Zee Business",
+      "published": "2026-02-22T08:00:00+00:00",
+      "published_date": "2026-02-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 173.73 on 2026-02-25",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-15",
+      "published_date": "2026-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010226/wk-form4_1771622410.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010224/wk-form4_1771622385.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010223/wk-form4_1771622351.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010220/wk-form4_1771622323.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010218/wk-form4_1771622289.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010216/wk-form4_1771622261.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000162828026010215/wk-form4_1771622239.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7838300,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -4.89,
+      "return_5d_pct": -1.62,
+      "dividend_last": {
+        "ex_date": "2026-01-30",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.925,
+      "dividend_yield_ttm_pct": 2.26
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-01-15",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000007/ms-20260115.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010226/wk-form4_1771622410.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010224/wk-form4_1771622385.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010223/wk-form4_1771622351.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010220/wk-form4_1771622323.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010218/wk-form4_1771622289.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010216/wk-form4_1771622261.xml",
+        "https://www.sec.gov/Archives/edgar/data/895421/000162828026010215/wk-form4_1771622239.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2026-02-25",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 14954000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 59063000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4250000000,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 16249000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 2.71,
+        "latest_quarter_filed": "2026-02-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 10.32,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1587860206,
+        "as_of": "2026-01-31",
+        "filed": "2026-02-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 111695000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 341681000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-19",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 275858953588,
+      "pe_ttm": 16.83
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

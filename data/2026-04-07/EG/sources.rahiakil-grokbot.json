@@ -1,0 +1,213 @@
+{
+  "ticker": "EG",
+  "date": "2026-04-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-07",
+  "news_cutoff": "2026-04-07T20:00:00Z",
+  "generated_at": "2026-11-30T03:11:48Z",
+  "collected_at": "2026-11-30T03:11:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Everest Group\" stock after:2026-04-03 before:2026-04-08",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EG/history",
+      "title": "EG daily price history (Yahoo Finance)",
+      "snippet": "close 327.38 on 2026-04-07",
+      "published_date": "2026-04-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001095073.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001095073.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507325000086/eg-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000003/everestre-20260204.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-04",
+      "published_date": "2026-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023597/wk-form4_1775242255.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023567/wk-form4_1775241826.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023562/wk-form4_1775241658.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023560/wk-form4_1775241502.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 327190,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -0.2,
+      "return_5d_pct": 1.25,
+      "dividend_last": {
+        "ex_date": "2026-03-13",
+        "amount": 2.0
+      },
+      "dividends_ttm": 4.0,
+      "dividend_yield_ttm_pct": 1.22
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0001095073.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 32,
+      "10-K": {
+        "filing_date": "2026-02-26",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000003/everestre-20260204.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507325000086/eg-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023597/wk-form4_1775242255.xml",
+        "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023567/wk-form4_1775241826.xml",
+        "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023562/wk-form4_1775241658.xml",
+        "https://www.sec.gov/Archives/edgar/data/1095073/000162828026023560/wk-form4_1775241502.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001095073.json",
+      "point_in_time": "facts filed on or before 2026-04-07",
+      "revenue": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 4423000000,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 17496000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 441000000,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 1573000000,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-12-31",
+        "latest_quarter": 10.74,
+        "latest_quarter_filed": "2026-02-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-12-31 minus 9M to 2025-09-30",
+        "ttm": 37.8,
+        "ttm_end": "2025-12-31",
+        "ttm_basis": "FY ended 2025-12-31"
+      },
+      "shares_outstanding": {
+        "value": 40390151,
+        "as_of": "2026-02-01",
+        "filed": "2026-02-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1318000000,
+        "as_of": "2025-12-31",
+        "filed": "2026-02-26",
+        "concept": "us-gaap:Cash"
+      },
+      "market_cap": 13222927634,
+      "pe_ttm": 8.66
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Reinsurance",
+      "tier": "sp500"
+    }
+  }
+}

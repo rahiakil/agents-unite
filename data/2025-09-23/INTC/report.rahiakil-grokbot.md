@@ -1,0 +1,85 @@
+---
+ticker: INTC
+date: 2025-09-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.25
+lexicon_score: 0.25
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2025-09-23
+news_cutoff: 2025-09-23T20:00:00Z
+generated_at: 2026-11-30T20:17:16Z
+collected_at: 2026-11-30T20:17:16Z
+---
+
+# Sentiment
+
+Sentiment score: 0.25 (bullish, lexicon)
+
+Backfilled report generated 2026-11-30T20:17:16Z from sources published at or before the 2025-09-23 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.25 over 10 headline(s) from the 72 hours before the close; 5 read positive, 0 negative, 5 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- NVIDIA Stock Surges on $100B OpenAI and $5B Intel Deals: Driving Sustainable AI Computing (CarbonCredits.com, 2025-09-22)
+- Intel vs. Nvidia: Which Stock Wins More From This $5 Billion Investment? (Yahoo Finance, 2025-09-22)
+- Intel needs chip factory win to sustain $50 billion stock rally (The Detroit News, 2025-09-22)
+- Intel has a $13 billion headache (TheStreet, 2025-09-22)
+- How Does The Nvidia-Intel Deal Impact Intel And AMD (Seeking Alpha, 2025-09-22)
+- AI Chip Stocks Comparison: Nvidia (NVDA) Stock, AMD Stock, Intel Stock (Markets.com, 2025-09-22)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2025-09-23 close (CarbonCredits.com, Markets.com, Puck, Seeking Alpha, The Detroit News, The Motley Fool, TheStreet, Tom's Hardware). Price data from Yahoo Finance daily bars dated on or before 2025-09-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2025-09-23 (US close) |
+| Close | 29.34 |
+| Prev close | 28.76 |
+| Change % | +2.02% |
+| Volume | 126,317,900 |
+| 52w range | 17.67 to 32.38 |
+| 52w position | 79.3% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Semiconductors |
+| SEC industry (SIC) | 3674 Semiconductors & Related Devices |
+| Volume vs 20d avg | 1.25x |
+| 5d return | +16.11% |
+| 20d return | +19.51% |
+| Market cap (close x shares) | 128.42B |
+| P/E (TTM diluted EPS) | n/a (EPS <= 0) |
+| Revenue TTM | 53.07B (to 2025-06-28) |
+| Revenue latest quarter | 12.86B (to 2025-06-28, filed 2025-07-24) |
+| Net income TTM | -21.05B (to 2025-06-28) |
+| Net income latest quarter | -3.02B (to 2025-06-28, filed 2025-07-24) |
+| Diluted EPS TTM | -4.77 |
+| Shares outstanding | 4.38B (as of 2025-07-18) |
+| Cash | 9.64B (as of 2025-06-28) |
+| Long-term debt | 44.03B (as of 2025-06-28) |
+| Last dividend | 0.125 ex 2024-08-07 |
+| Last 10-Q | filed 2025-07-24 (period 2025-06-28) |
+| Last 10-K | filed 2025-01-31 (period 2024-12-28) |
+| Last earnings 8-K (item 2.02) | filed 2025-07-24 |
+| Form 4 filings | 1 in 30d, 4 in 90d |
+
+# Notable Events
+
+- M&A / deal: How Does The Nvidia-Intel Deal Impact Intel And AMD

@@ -1,0 +1,367 @@
+{
+  "ticker": "T",
+  "date": "2025-12-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-05",
+  "news_cutoff": "2025-12-05T21:00:00Z",
+  "generated_at": "2026-11-30T12:06:00Z",
+  "collected_at": "2026-11-30T12:06:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AT&T\" stock after:2025-12-01 before:2025-12-06",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 4,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2FaVHpleHpEUHZuN2M3cy1Qcjdkb29vYTFRdnVobG80bkRKS2hwZGNEVEtLX2pvcXJjb1IwRWptcmt3S1I0dXo4N1JVQk9jXzNVb0FwbThNOGxBWnBYQzM1cFVjLTRsT3NrQ3pFVU1VMGtVQXpBaHo3TXR3TGhmMVJZRHVtcmZFcmFJXzlrM3RBN3NCZUxsSw?oc=5",
+      "title": "How to claim your share of AT&T\u2019s $177 million data-breach settlement",
+      "snippet": "The Washington Post, 2025-12-04T08:00:00+00:00",
+      "publisher": "The Washington Post",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3VwV3o1eG05cjFjVGxFeUhlQlNXOGlNRTV5ZHhSMWU2QzZOenJTQVgxenpHdUZUaHFxWmxNb2YxSTY2WURzNXBHOWM0cTh5LUxERlhSdi1ZREZuX1BsV2QwQzUxMjZyeEN1QUR4djItVExmN25VOHRZamRZMzJFVUNJVXNNUlF1NUJDT1c2XzhzQ0lLamFYSmpYek9vN0gwMTU3Qlk1dVVfd2FMeTdQRENuREY4clJVLUNpb1Fhbw?oc=5",
+      "title": "FCC approves AT&T $1 billion purchase of spectrum from UScellular",
+      "snippet": "Reuters, 2025-12-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTXRZYmhHUVZDWXNNS2ptZGYxdm5PNjhfNUJRVVpTcXo4cGQwbGE2WHZ3N3M5d3EyLXczM2E3WTZXbE9CZ0FOUnRYRjRTd2NvQWo1WlZ5VlVObHlvNnQ5MnBvQjhvZGp3QzNwWG1XVG5fS0JnRkpmekFvejRVN3BFSEE5cmZSQnpXN3drVm5yeVJPYlhPbDFRakVDeUVNdzAwb0laOVRJQ3RPNFdHeE1xUElKTDZOOEtMSGlMaFUxbXFRVGFwYVdNVXlFSFhBYUlqMFV2czdGNTJpX0ZQRE9tbWxIVVd3SXlnTkZfN0lBcTVvUzk1?oc=5",
+      "title": "Could you get $7,500 in AT&T settlement? Deadline is soon. How to claim",
+      "snippet": "The Clarion-Ledger, 2025-12-04T08:00:00+00:00",
+      "publisher": "The Clarion-Ledger",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUFQyeTQ3SDQzY0ZuSV9aZGNhZzFUbXNFZ0lwNmNDakNjczZUM0RYd1pmVTRadExiQXpFWE91dlpjbTJWak91anBvX2UxYjJlQm01anFseGZRXy0zcDZuenNMeU9VZUtYMWd4enpsWFU4SGVVYTk5Yy1JcGszZVJTVXhVSWZaQ2RFMW1BVTFVVkt3RG5jXzgwYS1fcVJBLWxTOTU4YnVjX2NNeEpqVUJQVjBCcF85Y0RsSlFaOEpLTEZfZWJZdmU4dl80NzI0MFlWOHVxUW5qQUh1SVpXMk8xemhLZ0xGcXRNUXQxNVh4WErSAfYBQVVfeXFMTVFnVXBNSlhXUjlBYm00eC0wdDBOcmppX0RRRmhBR3Q1a0EwY3ZFd1JXSGF6YTgyT3pvN3Jqbm1teUdkNzhHZmJPcTIxMV83Wnd0NXN4SU9oYk9fcWFrTl8zZHVoTE1CaUFTWDQ3NUxrTHhoU1BrSmhxZG00cjU1RWpfeU16bWJoMXU3OTNrLVNhbUEwTEhDemZ3RFhhc0ItdjViNkt1dVF4cDh1S3otMjZGTnAxdGRfbXVlcnQ5dVB3bUUwNWQwZjVwUmRkTjRjbzMyZ0xEN19maDdNTnpydVVMdXhaSUtvcS1UdFpjby1XRnQ2UHdn?oc=5",
+      "title": "AT&T users have just 2 weeks left to claim checks up to $7,500 - here's how to grab yours",
+      "snippet": "The Economic Times, 2025-12-04T08:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFJNVXg2dGszZXcwU29nQ1BMSlpRY2lmLTlpaEIxZG96TnF1ZlBObE9ycFNKLTR6b0xGUVlSUTNmdUFHMU1BV2hQZlhLa1hDVzdBZ081WVhrYjFwNmxmR2JXTG0zZXVSWlJydTkwYWhNVUVScDREVkhrN0wwQW9iSUdpVkhuUjl5S0lIeU42d0hueEM1WXc?oc=5",
+      "title": "AT&T makes a harsh change customers will see on their bills",
+      "snippet": "TheStreet, 2025-12-04T08:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2t2N3RtOHlZLTRBYVc4UDJEcG15U2RxWks4Q3RDX1FJQ0RfWlQ5WkpWNEdhdk1keVZMdWNlVGJVSW9Kd0xwb2ZGWTdibUhxOFowak1nYUQ2clhNTDdDLXROQWZObGlMN1poemszVHlJdFN2bW9vdjZlSm43U2c5UGl3REhQcU1tRk5ZMmpMclBKdkZKUTBPelNER05URnRiM0ZSMFQ1Q1hKUdIBrwFBVV95cUxORU9XTFdDb2FTSWd1VTZISndrbHpaOFV3bGVPeVF1LWNha0luMVcxWlZ0blhMcjRoOThpWks1d2poaXNXTTNlOGJHMUVvNy1kMV9PSEI4MTR1Snc4ZGFaQ3NnTDhOTkNFUHFFNV9GM1BRMDJja2N5aUR1dEFRUDVMenR4c210dzlmcWFCRFlWZHk5bjJ5YUplRHZTY3I1Qmk0T185WHV3LXRWZEN3M2tr?oc=5",
+      "title": "AT&T eliminates DEI programs, says hiring and advancement will now be merit-based",
+      "snippet": "Fox Business, 2025-12-04T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDk3SFphRG53RXhhc25aWkhUSFhEY2lmeE9seU9iQ1laeUhaSERjSEwxME1GZVFqbmJoQlBOTWgxUTM3cHdBLWhEbzNFTDYwZXJobFZRZ0ktVGpQb1MyVXVBODJWSFY0N3VYVjdFblFDLUFiNU5OaXJ4STJYNjNlVVBtN2FSbnQ5UFc1TjZBdl85NlZhZjhJaG1MMGZ1OHc0blVkUXZzVHVrZEVxLUF1czI2QlgtVzlWSzhwTFZPXzVCblBVUjRydWNma3F0Q1gyZ0kzWnVR?oc=5",
+      "title": "AT&T vows to scrap DEI policies -- including worker training that called racism 'uniquely white trait'",
+      "snippet": "New York Post, 2025-12-03T08:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEY2aTBSa016WGw0YkJ1WmVxdnJqd1RTSl9xTTJGUW9oUVNidEVHWUdxeUgycmZ4cFd1MWhnMGpPeTJpOU9jYnhnZ25qVmdRaV9RcmdlVnhQYUJBNDhjbUNON1Itd01hNDh5UWh5VGk4cjRiaWxTSm9iZURLYl9hQjg3dFpzaVJ3VFlBRTV4QnNsdVVyUDZUQWZ6cHhSWEJ6WnJhbjhhbzk0UzZxQ1VCMXZjbw?oc=5",
+      "title": "AT&T sues generic drugmakers over alleged price-fixing scheme",
+      "snippet": "Reuters, 2025-12-03T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmRFWE1kVU0wR2p1WlNVOFNzUUttS2tVOFNNTS1UT3JvcTM1ZHROcFZkbWlWTTlVbGRianBIZEVGcGhhODI3bUNhcERkWUVXeUNGamZvOVNrVWhBX0Y5Q2R5RTc3YVRZb0ZtSUxGWUQtU1IzWU9QOGNmV3pIWC1oUHJtMm92Mk5mNlZkdlNaZGhFdw?oc=5",
+      "title": "AT&T sues T-Mobile for bold new tactic to lure customers",
+      "snippet": "TheStreet, 2025-12-03T08:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNE5uVk9oQ1lPM0dVWnU5MG1vZ25IN3ZaTV9iZU1kYUpmM2Jlc3YxZE5NRTdCZnpZbjNFWnhXRXRWWHBHSkJLdlZlRjY4Q3VJZjl6d1l4VnhzLXVDMWJ5STV2bzh4ZFBXa3o1M2hHTzNiMWduU3UzaVVKQmFHSmVwMVEtRzRIUndlOVpXQmliZGpxSFc2NjFCenl6ZENyTEprbDJzREFITUpRRGN4OE5hSFpfRUNaVXNHamF0T2ZiSTBKc25O?oc=5",
+      "title": "AT&T data breach settlement: How to file a claim. When is the deadline?",
+      "snippet": "IndyStar, 2025-12-03T08:00:00+00:00",
+      "publisher": "IndyStar",
+      "published": "2025-12-03T08:00:00+00:00",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/T/history",
+      "title": "T daily price history (Yahoo Finance)",
+      "snippet": "close 25.28 on 2025-12-05",
+      "published_date": "2025-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732717.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000732717.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4813 Telephone Communications (No Radiotelephone)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000171/t-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-31",
+      "published_date": "2025-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000163/t-20251022.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-22",
+      "published_date": "2025-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000230/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000229/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000228/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000227/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000226/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000225/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000224/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000223/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 42785390,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": 2.18,
+      "return_5d_pct": -2.84,
+      "dividend_last": {
+        "ex_date": "2025-10-10",
+        "amount": 0.278
+      },
+      "dividends_ttm": 1.112,
+      "dividend_yield_ttm_pct": 4.4
+    },
+    "company": {
+      "sic": "4813",
+      "industry": "Telephone Communications (No Radiotelephone)",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000732717.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 34,
+      "10-Q": {
+        "filing_date": "2025-10-31",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000171/t-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000163/t-20251022.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000230/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000229/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000228/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000227/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000226/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000225/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000224/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/732717/000073271725000223/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732717.json",
+      "point_in_time": "facts filed on or before 2025-12-05",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 30709000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 124480000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 9278000000,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 22168000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1.29,
+        "latest_quarter_filed": "2025-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.07,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 7089449495,
+        "as_of": "2025-10-21",
+        "filed": "2025-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 20328000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 128090000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 179221283234,
+      "pe_ttm": 8.23
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Integrated Telecommunication Services",
+      "tier": "sp500"
+    }
+  }
+}

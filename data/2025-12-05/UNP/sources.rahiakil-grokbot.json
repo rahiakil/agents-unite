@@ -1,0 +1,207 @@
+{
+  "ticker": "UNP",
+  "date": "2025-12-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-12-05",
+  "news_cutoff": "2025-12-05T21:00:00Z",
+  "generated_at": "2026-11-30T12:06:00Z",
+  "collected_at": "2026-11-30T12:06:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Union Pacific\" stock after:2025-12-01 before:2025-12-06",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMGJucGRPWnZKc05FVHZWLTFOT21XY3hXWUFDeGFsbVdJSTNJTm5lOGJXSmpLMjNySnZiTTZaY3ZwVkhwd20tdmhRMTVDOUJLcWRra3ItaG5hRHdjSlNJdGc2OVFSUEF2YjExRlBUd1ZKaDhWTmJORXlsdTJlR05rb0t3OGhGSkpKREkyY2d1WmhWZVRvSTdGOXNNaDJ1blIxbVM0SkwzWlQyOGVqZjJCRllqTmZ4bWdkWkZCMERrQUVsVjNkUzloX2FPZ0VrU25Ick01anIweWVrY3Yw0gHiAUFVX3lxTFByRlRtbVBZaGFCX3dyVDRsRERlM3V2aWRndWVaTHNSY19BOXhQRU03c0RQc1BlMmtzLTl2ZjZuSW4yMnhvdURMM1o2UUFUbjMxeXQ0TTd1cUY5dlhfWkZMbUR0T21tS1JkMmtIdFdHRmVXQ19qN2ltSjdaRktVZjFwZjFzNHR5akxsT1Zzd3Nkdk5GOEdmMVJYQ2hSN2o0Y1NTVE40czA5bTJ2U2FWeEY2alVXLVAyUWJzMEYwYUFjVUNsVm5KdVdDNUFoZ2xjdlVrRnFVOVAwak5tZDB3N1RUTkE?oc=5",
+      "title": "Giant Union Pacific freight stops at Lompoc's Surf Beach",
+      "snippet": "Santa Maria Times, 2025-12-04T08:00:00+00:00",
+      "publisher": "Santa Maria Times",
+      "published": "2025-12-04T08:00:00+00:00",
+      "published_date": "2025-12-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UNP/history",
+      "title": "UNP daily price history (Yahoo Finance)",
+      "snippet": "close 235.31 on 2025-12-05",
+      "published_date": "2025-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-12-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100885.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4011 Railroads, Line-Haul Operating",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000321/unp-20250930.htm",
+      "title": "SEC 10-Q filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000042/unp-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-07",
+      "published_date": "2025-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000320/unp-20251023.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000334/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3305150,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": 7.95,
+      "return_5d_pct": 1.5,
+      "dividend_last": {
+        "ex_date": "2025-12-05",
+        "amount": 1.38
+      },
+      "dividends_ttm": 6.78,
+      "dividend_yield_ttm_pct": 2.88
+    },
+    "company": {
+      "sic": "4011",
+      "industry": "Railroads, Line-Haul Operating",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "UT",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100885.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 25,
+      "10-Q": {
+        "filing_date": "2025-10-23",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000321/unp-20250930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000320/unp-20251023.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-07",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088525000042/unp-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/100885/000010088525000334/edgardoc.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+      "point_in_time": "facts filed on or before 2025-12-05",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 6244000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 24546000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1788000000,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 7052000000,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 3.02,
+        "latest_quarter_filed": "2025-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.79,
+        "ttm_end": "2025-09-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-09-30 - YTD 2024-09-30"
+      },
+      "shares_outstanding": {
+        "value": 593160889,
+        "as_of": "2025-10-17",
+        "filed": "2025-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 830000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 30286000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-10-23",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 139576688791,
+      "pe_ttm": 19.96
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "tier": "sp500"
+    }
+  }
+}

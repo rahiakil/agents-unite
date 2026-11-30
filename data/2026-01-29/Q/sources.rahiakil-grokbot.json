@@ -1,0 +1,172 @@
+{
+  "ticker": "Q",
+  "date": "2026-01-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-29",
+  "news_cutoff": "2026-01-29T21:00:00Z",
+  "generated_at": "2026-11-30T08:10:50Z",
+  "collected_at": "2026-11-30T08:10:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Qnity Electronics\" stock after:2026-01-25 before:2026-01-30",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/Q/history",
+      "title": "Q daily price history (Yahoo Finance)",
+      "snippet": "close 99.91 on 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002058873.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002058873.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887325000023/q-20250930.htm",
+      "title": "SEC 10-Q filed 2025-11-18",
+      "published_date": "2025-11-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000002/q-20260112.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-01-16",
+      "published_date": "2026-01-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2058873/000162828026003918/wk-form4_1769639953.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2291310,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": 18.93,
+      "return_5d_pct": 1.16,
+      "dividend_last": {
+        "ex_date": "2025-11-28",
+        "amount": 0.06
+      },
+      "dividends_ttm": 0.06,
+      "dividend_yield_ttm_pct": 0.06
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002058873.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 35,
+      "earnings_8k": {
+        "filing_date": "2026-01-16",
+        "items": "2.02,5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887326000002/q-20260112.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-11-18",
+        "report_date": "2025-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2058873/000205887325000023/q-20250930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 1,
+      "sells": 0,
+      "shares_bought": 1000,
+      "shares_sold": 0,
+      "value_bought": 79120,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2058873/000162828026003918/wk-form4_1769639953.xml"
+      ],
+      "net_shares": 1000,
+      "net_value": 79120,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002058873.json",
+      "point_in_time": "facts filed on or before 2026-01-29",
+      "revenue": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1276000000,
+        "latest_quarter_filed": "2025-11-18",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 223000000,
+        "latest_quarter_filed": "2025-11-18",
+        "concept": "us-gaap:ProfitLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-30",
+        "latest_quarter": 1.01,
+        "latest_quarter_filed": "2025-11-18",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 209463194,
+        "as_of": "2025-11-14",
+        "filed": "2025-11-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 128000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-18",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 1722000000,
+        "as_of": "2025-09-30",
+        "filed": "2025-11-18",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 20927467713
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

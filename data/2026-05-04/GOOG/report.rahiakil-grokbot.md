@@ -1,0 +1,87 @@
+---
+ticker: GOOG
+date: 2026-05-04
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.16
+lexicon_score: 0.16
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-05-04
+news_cutoff: 2026-05-04T20:00:00Z
+generated_at: 2026-11-30T01:21:25Z
+collected_at: 2026-11-30T01:21:25Z
+---
+
+# Sentiment
+
+Sentiment score: 0.16 (neutral, lexicon)
+
+Backfilled report generated 2026-11-30T01:21:25Z from sources published at or before the 2026-05-04 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.16 over 5 headline(s) from the 72 hours before the close; 3 read positive, 1 negative, 1 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Prediction: It's Not Too Late to Buy Alphabet Stock as Revenue Surges (The Motley Fool, 2026-05-03)
+- Is Alphabet Inc. (GOOGL) A Good Stock To Buy Now? (Yahoo Finance, 2026-05-03)
+- Pivotal Research Raises Alphabet (GOOGL) Price Target, Keeps Buy Rating (Yahoo Finance, 2026-05-02)
+- Why Alphabet (GOOGL) Stock Is Trading Up Today (Yahoo Finance, 2026-05-01)
+- Alphabet Stock Can Sink, Here Is How (Trefis, 2026-05-01)
+
+# Sources
+
+5 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-05-04 close (The Motley Fool, Trefis, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-05-04. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-05-04 (US close) |
+| Close | 379.64 |
+| Prev close | 383.22 |
+| Change % | -0.93% |
+| Volume | 18,275,000 |
+| 52w range | 149.49 to 384.18 |
+| 52w position | 98.1% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Communication Services / Interactive Media & Services |
+| SEC industry (SIC) | 7370 Services-Computer Programming, Data Processing, Etc. |
+| Volume vs 20d avg | 1.02x |
+| 5d return | +8.93% |
+| 20d return | +27.54% |
+| Market cap (close x shares) | 4.60T |
+| P/E (TTM diluted EPS) | 28.67 |
+| Revenue TTM | 422.50B (to 2026-03-31) |
+| Revenue latest quarter | 109.90B (to 2026-03-31, filed 2026-04-30) |
+| Net income TTM | 160.21B (to 2026-03-31) |
+| Net income latest quarter | 62.58B (to 2026-03-31, filed 2026-04-30) |
+| Diluted EPS TTM | 13.24 |
+| Shares outstanding | 12.12B (as of 2026-03-31) |
+| Cash | 38.06B (as of 2026-03-31) |
+| Long-term debt | 77.50B (as of 2026-03-31) |
+| Dividends TTM | 0.8400 (0.22% yield) |
+| Last dividend | 0.21 ex 2026-03-09 |
+| Last 10-Q | filed 2026-04-30 (period 2026-03-31) |
+| Last 10-K | filed 2026-02-05 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-04-29 |
+| Form 4 filings | 11 in 30d, 46 in 90d |
+| Insider open-market trades (7d) | 0 buys, 1 sells, net -102 shares |
+
+# Notable Events
+
+- earnings: Prediction: It's Not Too Late to Buy Alphabet Stock as Revenue Surges
+- analyst action: Pivotal Research Raises Alphabet (GOOGL) Price Target, Keeps Buy Rating

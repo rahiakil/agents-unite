@@ -1,0 +1,288 @@
+{
+  "ticker": "INTC",
+  "date": "2026-01-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-01-02",
+  "news_cutoff": "2026-01-02T21:00:00Z",
+  "generated_at": "2026-11-30T10:08:18Z",
+  "collected_at": "2026-11-30T10:08:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intel\" stock after:2025-12-29 before:2026-01-03",
+  "news_stats": {
+    "raw": 28,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 12,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHFEUGpvUklFQ3NCQzVyYlc3Y0ZHZWlQN1hiODJIUVR1cG9naVJPVl9IN3RIYnlJUXdCSTY2NjFicjFBMW1xc3FXODVCOWNZUk9Vc1RGSXI1NC1FTmhoNzV4SHFzUzR5UGtOS3N4bkpVMl8zQmhMeDZycFhlZjlLYndKX2IzaHhyVnp1SERSRWJmVXFjcF82Vw?oc=5",
+      "title": "Is Intel Keeping a (Wonderful) Secret From the Market Regarding Its 18A Node?",
+      "snippet": "The Motley Fool, 2026-01-01T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-01-01T08:00:00+00:00",
+      "published_date": "2026-01-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0b2tockxrVEFCS0R1VkNuWFlQWFJZSllSb2JBb1JEOTFuY2FsbmRjQ3dtVlVqUlg2dGM3Qk0wUmZCa090VGhfNkdwUVVYa2FXQUM3djF3OE1JSUhmaFNjTXR6VVZKMnM?oc=5",
+      "title": "Tower CEO: \"Intel is definitely a competitor now\"",
+      "snippet": "CTech, 2025-12-31T08:00:00+00:00",
+      "publisher": "CTech",
+      "published": "2025-12-31T08:00:00+00:00",
+      "published_date": "2025-12-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTm9aaF9CWDlVcS04NGdzYTlDU3c4ZnUyZGlwaWE5amtOYTBzODUzM3NWby12MnBSbnZzcTBZSjRHUFlNcXdib1VWZUlyaENGcHhkWEtXeHpfVE1hME92X2VEcjRaeDBPSnoyR3g3YUtKdXkwUTZaUXJLekRyY0x0bWZpMFJxNFAxRDdVRw?oc=5",
+      "title": "This Could Derail Intel's Comeback in 2026",
+      "snippet": "The Motley Fool, 2025-12-30T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnRtWk5veTNTaWJ3NTlWc1ltS0pwOUJIQTlVeGZCc1RHb0JMNEhYNG5YWklVM1h4SHRBSndzTmE2TnBhenVteU5sT1RSSV9iTEp4bmtRVy1YWm1tdm5BTVFLMms0amJvbW9nMlpYaVZMX0RDM1pSTzROS3FsZkhRdFFNZVBJRWZkaDVZMnFweHlqLTNoTVhZbExn?oc=5",
+      "title": "Stocks making the biggest moves midday: Molina Healthcare, Intel, AXT, OceanFirst Financial & more",
+      "snippet": "CNBC, 2025-12-30T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGE5MTA4ZHp0UXdOX3VVdGJKa3h1N21SYkZsNlN4WjhIQkdqLTBkSTdacEI0NmtQQzJxTHlobVFST3EtWXJZdTZibUxDLXh3cnR3Q2RCSU1XQ09laTNuQmQyR0lCSmFud29pVEJsN1pNTFg4N0VYdGdjbW1fZU5XMUtWNk9sWlRaTGdEMFBYMjlMb2R4Nm1fQk1NRWJzTGplR0dMYzJFdWo1WUZCVFlj?oc=5",
+      "title": "Nvidia takes $5 billion stake in Intel under September deal",
+      "snippet": "The American Bazaar, 2025-12-30T08:00:00+00:00",
+      "publisher": "The American Bazaar",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU1FFVjBma2gybWx4Zk8wbTN1dVp1UjI1UEVfRXVDMWZUNC1wRklMbUR6aXJObFBPUzBWV2ZiazBjakVJclJQRVM3dE1ZNXpRU2R6M0FBSHlkOWtQRDRHTjI0ZElLZ0FYVEVSb1FfRVlFQVJLR1hEdE5BbVYtLXlWWXpEVEpEdmc4QUc0a2dkQjZhMDB4VmZ1X21jcExDamJoSl95Qi1nd0tMLUs0X0dHX2FTRzlVVC16QWFSYVN6T0hfVElpekQtODRoU2kzN014YzZUSW5LNFdLUzJUWUY4T0wzNkRCNWpNU2VLWkFoY1BIWlBS0gH6AUFVX3lxTE55Vkg4R2RyanJuMVFfa1g0U2RBNE9LM21TMk1kd0hHQ090dTE1UkVabV8yMDJkbzUzSGtFeWppck1xajBHVTJuMmZWQUNsZTN3S1lJVkRRZ29HQVFtUkhQSmFvck1nV1hRRFNnQzBBZDZsLWNrRlk4WW1lRTN0ZF8tUmczaG8weVhyOEZYN1FqMFh1RnpXUFNtX3N1LVlWN3RDUDQ1QktURVJvTjhqUkNCTUFnWUdEaGN5emtVYVptX044czU3aHFETFJpWTJxQkt4UkJKdnFPZzF4OEdHeWFYbVJ2cWVudnN2RUV3bW5OSUxwcWVoWG9LRkE?oc=5",
+      "title": "Nvidia gives an update on the deal seen as \u2060a major financial lifeline for Intel",
+      "snippet": "The Times of India, 2025-12-30T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTN6SFBjVWxabENJcWxVcF9jT1Vhams1ek03TmZSbVEwMW5mYWpUS1JDdWpxM3ZrMlJzV2pVZWtzNEhzUmQ1VkNKZkJrWDRnaEoxZ1JqYVBjcTBRS05hNjJGRmZUaEdCU0YtRVluV01PcFgyUW9pMFpydEJDSjRIMHVZYw?oc=5",
+      "title": "Nvidia Just Officially Bought $5 Billion Worth of Intel Stock. Should You Buy INTC Too?",
+      "snippet": "Yahoo Finance, 2025-12-30T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDRobmtVVzhiWGdFc2dfVlc2QkRnQXNBNkJqdDduN2xGRjdZYjc1SkpBREdISS05SzA0UW5RUEQ0enlTUVZ6ZElnYWZpTmFKX241ZmxZSUlxREdXUDF4dzdxb3BuUjVpVTI3OERBMWtMWW9PbHBmMVZZRlI4Q0VPQg?oc=5",
+      "title": "Nvidia Closes $5 Billion Intel Deal",
+      "snippet": "Yahoo Finance, 2025-12-30T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHFYWkM3cnJTX3NManUtSll5M215eVRqRW54QVpTZGJrcVo2M1FudHFENGhudDUwZUx6OEdCWFlvV19iYWN0SzJTZGtCaVFVelJTRk9nb3JhaHZqbGF4YVJRaG9GYWh6RUlUUHNqTHVkY25RMFI3UU1hZmhXRnVEU3Z3?oc=5",
+      "title": "Intel and Nvidia's superchip plans blend CPUs, GPUs, and big money",
+      "snippet": "TechSpot, 2025-12-30T08:00:00+00:00",
+      "publisher": "TechSpot",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFhzXzNNMXNGQjFjdzZPVWhXREs2TFRRR2lFMU8xSVNEVVJLVW93MFJTd2tsUjJQZThtWmZnMkZ1cFRmT3BsTFN1cjJJN0xEUUhqVXoxYVV4ay11SVJpOHIzQXBDck9PbkVhUEkzZS1Va3djajZ6dHVMMmJ6c2VIY3FtLTM5aU83Z1QzVjFMNWJhNFo1NWl3?oc=5",
+      "title": "Intel Stock: The 18A Reality Check",
+      "snippet": "Forbes, 2025-12-30T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2025-12-30T08:00:00+00:00",
+      "published_date": "2025-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTC/history",
+      "title": "INTC daily price history (Yahoo Finance)",
+      "snippet": "close 39.38 on 2026-01-02",
+      "published_date": "2026-01-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-01-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000179/intc-20250927.htm",
+      "title": "SEC 10-Q filed 2025-11-06",
+      "published_date": "2025-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+      "title": "SEC 10-K filed 2025-01-31",
+      "published_date": "2025-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/intc-20251023.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-10-23",
+      "published_date": "2025-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 69289790,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": -10.01,
+      "return_5d_pct": 8.9
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000050863.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2025-11-06",
+        "report_date": "2025-09-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000179/intc-20250927.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-10-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/intc-20251023.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-31",
+        "report_date": "2024-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "point_in_time": "facts filed on or before 2026-01-02",
+      "revenue": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 13653000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 53439000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 4270000000,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 206000000,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-09-27",
+        "latest_quarter": 0.9,
+        "latest_quarter_filed": "2025-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.06,
+        "ttm_end": "2025-09-27",
+        "ttm_basis": "FY 2024-12-28 + YTD 2025-09-27 - YTD 2024-09-28"
+      },
+      "shares_outstanding": {
+        "value": 4770000000,
+        "as_of": "2025-10-17",
+        "filed": "2025-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11141000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 44057000000,
+        "as_of": "2025-09-27",
+        "filed": "2025-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 187842600000,
+      "pe_ttm": 656.33
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

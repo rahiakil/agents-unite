@@ -1,0 +1,318 @@
+{
+  "ticker": "WMT",
+  "date": "2026-04-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-27",
+  "news_cutoff": "2026-04-27T20:00:00Z",
+  "generated_at": "2026-11-30T01:50:35Z",
+  "collected_at": "2026-11-30T01:50:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2026-04-23 before:2026-04-28",
+  "news_stats": {
+    "raw": 32,
+    "no_date": 0,
+    "after_cutoff": 17,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOGRWejVmbEVYT0NCYVVGTTN3TnNBbDAwY2ZLdlFRaEVhc1E3N25RY0ZwTjRuQ294ODZwdmZ6N2E4MFhHOTlHYzlGa1M3Y1NCQ3dhM0M2T2t6amk1cnp1ZTBIVFZOUUdxVjhRMWUzMGRhN245bHQ0b2NaVTEzSGJYYVBTOXhxZnphcllyaGxOaEhaMGkzdU44?oc=5",
+      "title": "What Really Happens When You Ask Walmart Employees To Check For Products In The Back",
+      "snippet": "Yahoo, 2026-04-26T07:00:00+00:00",
+      "publisher": "Yahoo",
+      "published": "2026-04-26T07:00:00+00:00",
+      "published_date": "2026-04-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0tZeTEzazlDbjdDY2NFb3Q2dFZReno5dUNQdW5RWUlkYnNuMTR0d2tFRHJZVk1qY09ZNlRRRkQtSTNheUNzNEhaTno0cWJrVXVSenMwb2FnMWx5aUk3SEZCajFhR0ZDb0EwSU1lYmd2dDRSY0RLM2VJM1lRNHlaa25jUVNDLVR2RnRtbHhRVVFCVFg0eWVKNHViTUFjZTQ3UU1CT0VJMDM?oc=5",
+      "title": "Walmart\u2019s new Onn 4K Pro Google TV box is finally showing up for more customers",
+      "snippet": "Chrome Unboxed, 2026-04-26T07:00:00+00:00",
+      "publisher": "Chrome Unboxed",
+      "published": "2026-04-26T07:00:00+00:00",
+      "published_date": "2026-04-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUxFQWlzS0VxY1JHTVFwaGZfWW5DWFUwUFRWcDdZOU4wNko4X19hcGhfOWs0ZW1GRUVmSFV4ZFlqSjViNy1Va0I0SEF4UUpSYWlQR192NWpTMnd6REpja0licmhON2g4dFZHVmMwbV80TEpwZ09fLS1IVmpSa3dKb21TSVV2UQ?oc=5",
+      "title": "Walmart\u2019s new Google TV streamers are now available for some as wide launch nears",
+      "snippet": "9to5Google, 2026-04-26T07:00:00+00:00",
+      "publisher": "9to5Google",
+      "published": "2026-04-26T07:00:00+00:00",
+      "published_date": "2026-04-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUGVQNE5TaUF1c0pUMjZZeENPeGxTYlZ4eFZGNTE2UERvRWp3LUd0VmMxdjhteTJIYTZTMVpRMFFWY0lMTlB1a2FVMjJKVUxxVlZaMFk1VEVZWnBjQjl5enNKSkRtZ2N5ZkdyTndTV0Z5VU5fLUFueldqMk5oZWRhVERyOW5xTHVac2pB?oc=5",
+      "title": "Taiwan Semiconductor, Walmart Lead Five Stocks Near Buy Points Without This Big Risk",
+      "snippet": "Investor's Business Daily, 2026-04-25T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-04-25T07:00:00+00:00",
+      "published_date": "2026-04-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.206,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUZFaTJXT2xDV1NTRUwyUmVFQld3aUxUcnVsWVBTWE42QWpsQXRUdFE0RTFvY3R2elZBdEpYMVc0cE5xMGkycjRYTVhqd2VxcElUckQxSklGcTZhNGdCUURMUGVPUV9lVzl3YWJpdkRBZ245QTNVcm41ZmRDOXI5VEYtdTFtbmdUMmVIbU5Ob0NNaHdGOFhmaUpIX1FlOUlaS2JCNA?oc=5",
+      "title": "Maryland is moving to ban companies like Walmart and Kroger from \u2018surveillance pricing\u2019 - what it is and how to avoid it",
+      "snippet": "Yahoo Finance, 2026-04-25T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-25T07:00:00+00:00",
+      "published_date": "2026-04-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWhUeXJLWkdxU3JQYml5ZFlYVVBzWFViRlFIUzlQclVtNElQbndUTWwtMHdVdVRIRnB0N0FaTlFfYkNVWkwxVFpWUHJBQkM4RWRLUmRvQUVnVEJ3WlJWc1JKbm9nVUl4NUw5X29zOFdRNUUzMVF0NEtYMklsUEdsaEU5bFNsbEYyMElRMFlYS0ZPMVRTUk9QNA?oc=5",
+      "title": "Here's What Walmart's $2.4 Billion Investment Across Mexico and Central America Could Mean for the Stock.",
+      "snippet": "The Motley Fool, 2026-04-25T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-25T07:00:00+00:00",
+      "published_date": "2026-04-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVk12YWZBZXlFVXl6X0RzMzlKSThITkNZRTRTcGtVTGZUUWZKMnNLb3BNTEpsak5JWVgzWWQ5OHlSVEtTWG1oTF9TRGU4dHMtX0ZfS1h0UFZBb1M3akZwT3V1amZ5S3g2aFVTbFRkNlptRmRrYmlsdGxGMk9ESlNoZkI4TklYNDZJN1JmdHpaUlhWY0I5ekJVcEVvUGJOQQ?oc=5",
+      "title": "Walmart's Q1 2027 Earnings: What to Expect",
+      "snippet": "Yahoo Finance, 2026-04-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-24T07:00:00+00:00",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajhRVUl5dG1lcGhHV09CMTVaQnNVd01udDlXTnZYRVBSWF9fRGNZQXN6eDlwcFlzSWpIeDNqNmVYdk9kdVNNeUhQMDQxenVCbUZZUHpSZzhlMXEwY3pGaFIyenh1Y1c0VURNUWtZSExVRmtJR01uNlk0WHNSdGN2bExIRTBDZERzcGFFYzFCMVZjRHRLSDVnRllmQXV5UTFCRmUtcTdhczQ2U3lfM1hFcVZRQnd3dnNCdDZEYU9zT3BxQ1FlU1BubWx3RjR6R0RZ0gHkAUFVX3lxTE1CZ3lfSVgzb1FHYVRzbU84V3BrRmhHRkZ3Z05QVFhyWmk2cUxCWVhzd2RMY1NTXzV4aXJvTkIzdEFJLWtwQk9PR082b2dSa3M3UWFvb1Z3bzZTbzhDS1JpSUhtaXpOT041LUZzOFFNdnVBTnBnVlBjWGhFRUR3SHFiS3AwREhfT1BvWHVuUDV0Ny1VZXV0NXp5TWlDU3VZWU5ib3lqRnVoNWV4VlN2YW5VdWFxQWFvSmZ6MGpOZTZ1cW1va2pSYW92UlVJVlJDemNpUGpMQldLMDl1T3pXUXJEdHhSWQ?oc=5",
+      "title": "Walmart just restocked Megan Thee Stallion\u2019s Hot Girl Summer dog swimsuits - shop them ASAP",
+      "snippet": "NJ.com, 2026-04-24T07:00:00+00:00",
+      "publisher": "NJ.com",
+      "published": "2026-04-24T07:00:00+00:00",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTN2Z0pwZTVXSGlSOGdCUzdZdTROb3hCQXFVNUU1SDNBcGhDZEd4b1NiQVZxUWxnR3VIR0NIcDNjWWFDR1hyUFZUVmVWQlZ6ZUl6NzRwZnFLZDJEZ2o4UFZOYzNIOUJPVnpLZTA3R1JzcEQzY3o4S20yRUpwTmtCMkR3?oc=5",
+      "title": "Walmart Just Launched a Food & Beverage Brand Co-Created with BTS - Prices Start at $3",
+      "snippet": "SheKnows, 2026-04-24T07:00:00+00:00",
+      "publisher": "SheKnows",
+      "published": "2026-04-24T07:00:00+00:00",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQi1HUTE5V3RNRzdRNHRkT0J6djlUWk5SdzFGaXhxUXJ1cFZRUUpqZVJYY3Z4MDNaTW5qWnE5ZHBfbkQ1cEtjZTY1c2tyZUVpRnkxZ3h1RjFBSFdEb0RvNVg3UG44NWhkRldfazdPMTg1T3BSQlRmUFM4NjRqVi1hQ2N3MmhPUEl0SUNNRXd2U1RIVU9KSjBhRVdkYzlJZw?oc=5",
+      "title": "Walmart Inc. (WMT): Rare Combination of Defensive Stability and Tech-Driven Growth",
+      "snippet": "Yahoo Finance, 2026-04-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-24T07:00:00+00:00",
+      "published_date": "2026-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 127.59 on 2026-04-27",
+      "published_date": "2026-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000191/wmt-20251031.htm",
+      "title": "SEC 10-Q filed 2025-12-03",
+      "published_date": "2025-12-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "title": "SEC 10-K filed 2026-03-13",
+      "published_date": "2026-03-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/wmt-20260219.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000133578226000014/wk-form4_1777064792.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 16914615,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 3.82,
+      "return_5d_pct": -0.26,
+      "dividend_last": {
+        "ex_date": "2026-03-20",
+        "amount": 0.248
+      },
+      "dividends_ttm": 0.953,
+      "dividend_yield_ttm_pct": 0.75
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 66,
+      "10-K": {
+        "filing_date": "2026-03-13",
+        "report_date": "2026-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-02-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/wmt-20260219.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-12-03",
+        "report_date": "2025-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000191/wmt-20251031.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 19416,
+      "value_bought": 0,
+      "value_sold": 2566987,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000133578226000014/wk-form4_1777064792.xml"
+      ],
+      "net_shares": -19416,
+      "net_value": -2566987,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2026-04-27",
+      "revenue": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 190656000000,
+        "latest_quarter_filed": "2026-03-13",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2026-01-31 minus 9M to 2025-10-31",
+        "ttm": 713163000000,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY ended 2026-01-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 4015000000,
+        "latest_quarter_filed": "2026-04-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2026-01-31 minus 9M to 2025-10-31",
+        "ttm": 21893000000,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY ended 2026-01-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-01-31",
+        "latest_quarter": 0.53,
+        "latest_quarter_filed": "2026-03-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2026-01-31 minus 9M to 2025-10-31",
+        "ttm": 2.74,
+        "ttm_end": "2026-01-31",
+        "ttm_basis": "FY ended 2026-01-31"
+      },
+      "shares_outstanding": {
+        "value": 7972402501,
+        "as_of": "2026-03-11",
+        "filed": "2026-03-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11321000000,
+        "as_of": "2026-01-31",
+        "filed": "2026-03-13",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34624000000,
+        "as_of": "2026-01-31",
+        "filed": "2026-03-13",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 1017198835103,
+      "pe_ttm": 46.57
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

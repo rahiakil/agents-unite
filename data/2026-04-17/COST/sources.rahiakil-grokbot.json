@@ -1,0 +1,267 @@
+{
+  "ticker": "COST",
+  "date": "2026-04-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-04-17",
+  "news_cutoff": "2026-04-17T20:00:00Z",
+  "generated_at": "2026-11-30T02:25:03Z",
+  "collected_at": "2026-11-30T02:25:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Costco\" stock after:2026-04-13 before:2026-04-18",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdVctM3Z4UlRRSVYtN1djQmZBckFkR3pldW0zYlVvNDJ1NGJkVFAxZklFdGtWRGNwNDNpNTVoUjVKVl80MVExNVlsaGFaZ1prUnpVcWVmOVFjZlVCX09UWG1LMGVhcUJmeGhuUzE3WHJtYlN1VWRhcGtVU3lLYkp5TTZwRTNDRUR6b285SXVoa0ZXRldTZTZvYQ?oc=5",
+      "title": "Will Increased Membership Fees at Walmart's Sam's Club Actually Boost Costco's Stock Instead?",
+      "snippet": "The Motley Fool, 2026-04-16T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-16T07:00:00+00:00",
+      "published_date": "2026-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.586,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS21FbHVLRGpiZjIxcjBCb2dGZWpGV3JnV0drbFBoTFZyRkZXVEp3NzQ0YjRxQzJuSzk4V2ZzWS1hVTBTMEZ3WnRVZDgwUlRFSDhyMVFvelBBWHYyV2pYS3NOR0tNdmRVMjJ0dFJHZHlKTHpvQVdnRU9mMzNNN0xkU2VpOHRVUS1kaWd2aDdCRlVIV3RFUUdid1RB?oc=5",
+      "title": "Does Costco's 13% Dividend Hike Make the Stock a Buy Right Now?",
+      "snippet": "Yahoo Finance, 2026-04-16T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-16T07:00:00+00:00",
+      "published_date": "2026-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT09kbVBvUnQxUzlVMUs0YTljLXNLSmRzMkRwVk1PaFZHeXFKYzFEYW5Dam0ySTBUN0hxSG02MURXMXdXNUFmMGZvZVhxWVB3b0dmUkZVYmlWb0ExUTUzeXdDMV9JUVFGWDFicTVaOTRYNHV3alN5RVhqQUhaT1N0bUN0YzlwX0g0blUw?oc=5",
+      "title": "Costco Raises Its Dividend 13%. Why Gas Prices Matters More for the Stock.",
+      "snippet": "Barron's, 2026-04-16T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-04-16T07:00:00+00:00",
+      "published_date": "2026-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVZpb0FZZGNHc1V6RU51bXhjQlczQzJnVjEzOXl2dVY1ZjdxNDJQeS1acU9xMm1RSkZjQV9RTmZDdFFIYXNwanhJY3JWT0xsSWc2c1FsQ0tKSEUtYTllb25ZV21kZ1pkU283V2xydDZacDgxTTdLX1FCM0xLYkp4WHN1X3BqeExMUHNMOQ?oc=5",
+      "title": "Looking for a High-Yield Alternative to Costco Wholesale and Walmart? Consider This Dirt Cheap Dividend King Stock.",
+      "snippet": "The Motley Fool, 2026-04-15T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-04-15T07:00:00+00:00",
+      "published_date": "2026-04-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.412,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmpnbUw0RmdvajRUVnhXVnowWk5rNFZaLXA1LV8xa1oxdHV1NTYtMVVWMHBVOXZTM3Z3TXlEVklvamN1XzlZQ0dkNm80MTliMTlOdDQtUEFBRVR1Qm1FN2NyYkpucTVuTmV6WmdXUEVYbWF6dHpQMlVvQ05iS2F6Wkotc2JFcFdiMlIydXNCYm1pUUZOLThFYVB0UVVacFFz?oc=5",
+      "title": "From Warehouse Powerhouse to Blue Chip: Why Costco Could Be Next for the Dow",
+      "snippet": "Yahoo Finance, 2026-04-15T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-15T07:00:00+00:00",
+      "published_date": "2026-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNajFUUmJjUi1XeHhFd1FQc1o3RWc4Sk5jRjQ2LVV6S1A0dW4tRG5UcVBhWWFlSDRHYXZfWTN4SmZNazVwVWpka3lPWGUzWG5qeXo2NVQ4Vms3cVRhWGZvd2ZXTklwdjlTRi1MaGFFOFJ6YXY5SFd3RVBVUFN5dGd4U1lIUkxTbUNaU3NQdC1DdkpzWlVB?oc=5",
+      "title": "America's Greatest Opportunities: How Costco Slipped Under The Radar",
+      "snippet": "Investor's Business Daily, 2026-04-15T07:00:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-04-15T07:00:00+00:00",
+      "published_date": "2026-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.778,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUVSbndWZVNnVmlPV1RoS0w4cldrSkNMVl9uQTZXaUMwdV96QVY3S015MzFLb3RTaWdOWS1KcHM2dDdxaDVoaHF0Z01pMDZlOTNsZHFETzVwREE5by1mODhvWXk2QnBIenNZcmR2VWxmZV8wNWtYYXNjZ2JqVmkzV0ptTTVOeEJ1SlhRY3hfaFd0dWl2MnRZ?oc=5",
+      "title": "Is Costco Stock a Buy Now After Strong March Retail Sales?",
+      "snippet": "Yahoo Finance, 2026-04-14T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-04-14T07:00:00+00:00",
+      "published_date": "2026-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000041/cost-20260415.htm",
+      "title": "SEC 8-K filed 2026-04-15",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2026-04-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COST/history",
+      "title": "COST daily price history (Yahoo Finance)",
+      "snippet": "close 999.89 on 2026-04-17",
+      "published_date": "2026-04-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-04-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000029/cost-20260215.htm",
+      "title": "SEC 10-Q filed 2026-03-11",
+      "published_date": "2026-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm",
+      "title": "SEC 10-K filed 2025-10-08",
+      "published_date": "2025-10-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/cost-20260305.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-03-05",
+      "published_date": "2026-03-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1820675,
+      "volume_vs_avg_20d": 1.29,
+      "return_20d_pct": 2.58,
+      "return_5d_pct": 0.14,
+      "dividend_last": {
+        "ex_date": "2026-01-30",
+        "amount": 1.3
+      },
+      "dividends_ttm": 5.2,
+      "dividend_yield_ttm_pct": 0.52
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0830",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000909832.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2026-03-11",
+        "report_date": "2026-02-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000029/cost-20260215.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-03-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000025/cost-20260305.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-10-08",
+        "report_date": "2025-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "point_in_time": "facts filed on or before 2026-04-17",
+      "revenue": {
+        "latest_quarter_end": "2026-02-15",
+        "latest_quarter": 69597000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:Revenues",
+        "ttm": 286265000000,
+        "ttm_end": "2026-02-15",
+        "ttm_basis": "FY 2025-08-31 + YTD 2026-02-15 - YTD 2025-02-16"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-02-15",
+        "latest_quarter": 2035000000,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 8549000000,
+        "ttm_end": "2026-02-15",
+        "ttm_basis": "FY 2025-08-31 + YTD 2026-02-15 - YTD 2025-02-16"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-02-15",
+        "latest_quarter": 4.58,
+        "latest_quarter_filed": "2026-03-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 19.25,
+        "ttm_end": "2026-02-15",
+        "ttm_basis": "FY 2025-08-31 + YTD 2026-02-15 - YTD 2025-02-16"
+      },
+      "shares_outstanding": {
+        "value": 443652540,
+        "as_of": "2026-03-04",
+        "filed": "2026-03-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17383000000,
+        "as_of": "2026-02-15",
+        "filed": "2026-03-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5688000000,
+        "as_of": "2026-02-15",
+        "filed": "2026-03-11",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 443603738221,
+      "pe_ttm": 51.94
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "CTAS",
+  "date": "2026-02-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-02-09",
+  "news_cutoff": "2026-02-09T21:00:00Z",
+  "generated_at": "2026-11-30T07:23:28Z",
+  "collected_at": "2026-11-30T07:23:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cintas\" stock after:2026-02-05 before:2026-02-10",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1FtODFCbWR5OUIwSFF0ckVKRFkwQVI5TzFYSUNaT2xCbFhOdTkzcjZyNm9FeExqNXgtRzJTMzZiYjhJZGVHWFpiUEdkbTBrV29VanpTbEk2QURLZ1NRdWtRN2pfZmhPTVlpaGI1Z01GTUV0ZTBJclYzVFR2U3NENkJ5bkRZV3BsWEFVWENYOXI5STd6VEhGNVZ5T1JGNWMzb3UtWURYcUZuUllucy1qYlc1VXJ1LUFtcFhvclVQbDhWR3l6VXItejJhc3B4cUVrZUFv?oc=5",
+      "title": "'Everything perfect about high school sports' | Lakota West defeats Princeton at Cintas Center",
+      "snippet": "WCPO 9 Cincinnati, 2026-02-06T08:00:00+00:00",
+      "publisher": "WCPO 9 Cincinnati",
+      "published": "2026-02-06T08:00:00+00:00",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CTAS/history",
+      "title": "CTAS daily price history (Yahoo Finance)",
+      "snippet": "close 194.76 on 2026-02-09",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-02-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000723254.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2320 Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000002/ctas-20251130.htm",
+      "title": "SEC 10-Q filed 2026-01-07",
+      "published_date": "2026-01-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325425000017/ctas-20250531.htm",
+      "title": "SEC 10-K filed 2025-07-28",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325425000038/ctas-20251218.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-12-18",
+      "published_date": "2025-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1915555,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": 0.85,
+      "return_5d_pct": 2.02,
+      "dividend_last": {
+        "ex_date": "2025-11-14",
+        "amount": 0.45
+      },
+      "dividends_ttm": 1.68,
+      "dividend_yield_ttm_pct": 0.86
+    },
+    "company": {
+      "sic": "2320",
+      "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000723254.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2026-01-07",
+        "report_date": "2025-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000002/ctas-20251130.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-12-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325425000038/ctas-20251218.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-07-28",
+        "report_date": "2025-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325425000017/ctas-20250531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
+      "point_in_time": "facts filed on or before 2026-02-09",
+      "revenue": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 2799992000,
+        "latest_quarter_filed": "2026-01-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10794925000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 493737000,
+        "latest_quarter_filed": "2026-01-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1891881000,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-11-30",
+        "latest_quarter": 1.23,
+        "latest_quarter_filed": "2026-01-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.7,
+        "ttm_end": "2025-11-30",
+        "ttm_basis": "FY 2025-05-31 + YTD 2025-11-30 - YTD 2024-11-30"
+      },
+      "shares_outstanding": {
+        "value": 399889646,
+        "as_of": "2025-12-31",
+        "filed": "2026-01-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 200842000,
+        "as_of": "2025-11-30",
+        "filed": "2026-01-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2426529000,
+        "as_of": "2025-11-30",
+        "filed": "2026-01-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 77882507455,
+      "pe_ttm": 41.44
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "tier": "sp500"
+    }
+  }
+}

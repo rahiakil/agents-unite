@@ -1,0 +1,195 @@
+{
+  "ticker": "CRH",
+  "date": "2025-08-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-15",
+  "news_cutoff": "2025-08-15T20:00:00Z",
+  "generated_at": "2026-11-30T23:00:33Z",
+  "collected_at": "2026-11-30T23:00:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CRH\" stock after:2025-08-11 before:2025-08-16",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 110.84 on 2025-08-15",
+      "published_date": "2025-08-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025038362/crh-20250630.htm",
+      "title": "SEC 10-Q filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025008179/crh-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-26",
+      "published_date": "2025-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025038359/crh-20250806.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-08-06",
+      "published_date": "2025-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312525180766/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4672610,
+      "volume_vs_avg_20d": 0.59,
+      "return_20d_pct": 17.84,
+      "return_5d_pct": 1.41,
+      "dividend_last": {
+        "ex_date": "2025-05-23",
+        "amount": 0.37
+      },
+      "dividends_ttm": 1.44,
+      "dividend_yield_ttm_pct": 1.3
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2025-08-06",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025038362/crh-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-08-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025038359/crh-20250806.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-26",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025008179/crh-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 40000,
+      "value_bought": 0,
+      "value_sold": 4436392,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/849395/000119312525180766/ownership.xml"
+      ],
+      "net_shares": -40000,
+      "net_value": -4436392,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2025-08-15",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 10206000000,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 36347000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1313000000,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3264000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1.95,
+        "latest_quarter_filed": "2025-08-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.8,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 672659283,
+        "as_of": "2025-07-23",
+        "filed": "2025-08-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2876000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-06",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 14642000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-08-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 74557554928,
+      "pe_ttm": 23.09
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

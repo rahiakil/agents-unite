@@ -1,0 +1,255 @@
+{
+  "ticker": "ABNB",
+  "date": "2024-11-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-21",
+  "news_cutoff": "2024-11-21T21:00:00Z",
+  "generated_at": "2026-12-01T21:54:18Z",
+  "collected_at": "2026-12-01T21:54:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Airbnb\" stock after:2024-11-17 before:2024-11-22",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMk9kZXk0Yzl3eWdIclc0c0g1d1ZtdHFEb3Q0amJjejNJQnFfeVVFVnV3MHBfY2N4MUIwMVhSZW41TmtnTDVFaS1lcy1SX2lUNXA0cS1iWWM1V0VmcTNhQUNDV1BEeHBGWDN3U2lMMExvaHFSQm4wdlVBZGJGOHVIR1RBNGd3a1ZfekxKWDZB?oc=5",
+      "title": "Outrage Over Airbnb\u2019s \u201cGladiator Experience\u201d in Rome\u2019s Colosseum",
+      "snippet": "Hyperallergic, 2024-11-19T08:00:00+00:00",
+      "publisher": "Hyperallergic",
+      "published": "2024-11-19T08:00:00+00:00",
+      "published_date": "2024-11-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRXNValRzNG1RQUNJUmQ1VUhFSHRXeHRJUk9RY0VPQm96T0JvQUJUeVVFdW5xRG85Mi1aMnhraWRZOWVkOEtmamU3aGlzMERDRkVkaVZKQkpkZW15U1RTVzZfNTZmYzBBVm5LRmJwMkh2QmRYdWJoRFZ0a29HZFVObDlwODlqTE9YemVtRUpvZ21OUDdZanR4eUdjZmg4QTBXZmJBNmlTR0lvRkNoTjFQRkptOUNWaE9SeFM1dHQtX3hEdHdyYUxMaWNBbFrSAdIBQVVfeXFMUFB4ZXBhR2EtWFE0cVNlbWtoSGtUaHBaUUlwY0ZQYW5kdG9QbGJ0NXQyNmItZUtxcy1oUTNMdnlEdEFyYm1GSjFLSG0wNUQ4dUw5ZlBXTWZheUtpWGM2ZnFZSHVBV003a1FYYmZzYk9oQ185UURBVkNkSS1HNzhRc0t1blBaOEMzc0l4MUJQTmd6Sjdkbk1hMGFzR2RmWE5NX01uQnFNU3VEYUUyWUhlMk5ydjRWY1FRRHhVODhlVHRaOWwtOVVnaHM0a2tjb0pYbUJn?oc=5",
+      "title": "India is one of the fastest-growing emerging markets for Airbnb",
+      "snippet": "Business Standard, 2024-11-19T08:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2024-11-19T08:00:00+00:00",
+      "published_date": "2024-11-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUZIbkNOM2xNWXRIQS1HbkdsRDBDOHpaZHJqQks0ZlpCNWgxT1dpWHlCTUx0MXhJN1lwMl9GTlVSalBJekVXNzhwdDR2dVY2eWtzTWU2R0FBU2VfNk1sUEpmMjVVXzl0R2R2OTcxZE5USW80dXQ4UVVoMGdsMXRWOVZ4dndJTkdTYU5IaV9CSmR1RlA4cWROem0yS3l6M2h4a0FueG1UMDZrbXVFMHdJ?oc=5",
+      "title": "Airbnb urges Barcelona to reconsider crackdown on tourism rentals",
+      "snippet": "Reuters, 2024-11-18T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-11-18T08:00:00+00:00",
+      "published_date": "2024-11-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFNnX1YzWlc4N05hcWNpVEtWQlhRNnA3aEE2OUZDaHR5cVVNRXp3N1VLSS1pdTU4QlZXZVZSTklXcmQ0QjJvQ2RHanRuXzd5enBGMmhySGdMWFc2RzZxdlZ0a0xuU2l0elJaakxyUVFNRi1ZV0hQbnhWVkJRUERDR2M4STM1UFJSanU5eUI0dVNlelpveGJoeFllQjI4X09aSUZpWGwxWExLczRy?oc=5",
+      "title": "Airbnb Ireland in the red as other countries claim slice of taxable profit",
+      "snippet": "The Currency, 2024-11-18T08:00:00+00:00",
+      "publisher": "The Currency",
+      "published": "2024-11-18T08:00:00+00:00",
+      "published_date": "2024-11-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABNB/history",
+      "title": "ABNB daily price history (Yahoo Finance)",
+      "snippet": "close 133.26 on 2024-11-21",
+      "published_date": "2024-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001559720.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7340 Services-To Dwellings & Other Buildings",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000032/abnb-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-07",
+      "published_date": "2024-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/abnb-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524253103/d886752d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-11-07",
+      "published_date": "2024-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129852/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129850/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129815/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129814/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129813/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024127998/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5501085,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 0.38,
+      "return_5d_pct": -0.97
+    },
+    "company": {
+      "sic": "7340",
+      "industry": "Services-To Dwellings & Other Buildings",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001559720.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2024-11-07",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000032/abnb-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-11-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524253103/d886752d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/abnb-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 223888,
+      "value_bought": 0,
+      "value_sold": 29339369,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129852/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129850/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129815/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129814/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024129813/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024127998/ownership.xml"
+      ],
+      "net_shares": -223888,
+      "net_value": -29339369,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "point_in_time": "facts filed on or before 2024-11-21",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 3732000000,
+        "latest_quarter_filed": "2024-11-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10840000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 1368000000,
+        "latest_quarter_filed": "2024-11-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1838000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "cash": {
+        "value": 14198000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1994000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

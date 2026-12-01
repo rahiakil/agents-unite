@@ -1,0 +1,207 @@
+{
+  "ticker": "KR",
+  "date": "2025-03-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-31",
+  "news_cutoff": "2025-03-31T20:00:00Z",
+  "generated_at": "2026-12-01T11:28:44Z",
+  "collected_at": "2026-12-01T11:28:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Kroger\" stock after:2025-03-27 before:2025-04-01",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkZ3bldrWVotZDRGUXR1X29yWG1OZ012UEVycHk2bkFzd1FKYUFWd1pMVXNPTGZnXzdtZjJ3TFhqVUpZT2xISFNPa2pWVVI5RHhWdmNmUlJRY1puQWpWdHowNUVobVVVczNpdWgxenR3MDhKQXVzVlVEMmx3WlJOUGtLaXFkT2x3RHpoMk9XTVpIVnhULTNqeVd6X3Uyci1wQlNMQWhBOGhkQndOTl9aMU5TOEZlRFRFZmNqNWNLeFBCVVc3Tlhr?oc=5",
+      "title": "COMMENTARY: Kroger and Albertsons play blame game after failed merger in billion-dollar battle",
+      "snippet": "Reuters, 2025-03-28T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-03-28T07:00:00+00:00",
+      "published_date": "2025-03-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.71,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KR/history",
+      "title": "KR daily price history (Yahoo Finance)",
+      "snippet": "close 67.69 on 2025-03-31",
+      "published_date": "2025-03-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000056873.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5411 Retail-Grocery Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024016233/kr-20241109x10q.htm",
+      "title": "SEC 10-Q filed 2024-12-13",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024004603/kr-20240203x10k.htm",
+      "title": "SEC 10-K filed 2024-04-02",
+      "published_date": "2024-04-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465925021187/tm258221d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-03-06",
+      "published_date": "2025-03-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000095017025043546/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7177685,
+      "volume_vs_avg_20d": 1.06,
+      "return_20d_pct": 7.63,
+      "return_5d_pct": 3.5,
+      "dividend_last": {
+        "ex_date": "2025-02-14",
+        "amount": 0.32
+      },
+      "dividends_ttm": 1.25,
+      "dividend_yield_ttm_pct": 1.85
+    },
+    "company": {
+      "sic": "5411",
+      "industry": "Retail-Grocery Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000056873.json"
+    },
+    "filings": {
+      "form4_30d": 42,
+      "form4_90d": 44,
+      "earnings_8k": {
+        "filing_date": "2025-03-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465925021187/tm258221d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-12-13",
+        "report_date": "2024-11-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024016233/kr-20241109x10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-04-02",
+        "report_date": "2024-02-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024004603/kr-20240203x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 11000,
+      "value_bought": 0,
+      "value_sold": 719081,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/56873/000095017025043546/ownership.xml"
+      ],
+      "net_shares": -11000,
+      "net_value": -719081,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "point_in_time": "facts filed on or before 2025-03-31",
+      "revenue": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 33634000000,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 149879000000,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 613000000,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2745000000,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 0.85,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.81,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "shares_outstanding": {
+        "value": 723606130,
+        "as_of": "2024-12-10",
+        "filed": "2024-12-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13358000000,
+        "as_of": "2024-11-09",
+        "filed": "2024-12-13",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20568000000,
+        "as_of": "2024-11-09",
+        "filed": "2024-12-13",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 48980898940,
+      "pe_ttm": 17.77
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "ticker": "NCLH",
+  "date": "2024-12-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-12-13",
+  "news_cutoff": "2024-12-13T21:00:00Z",
+  "generated_at": "2026-12-01T20:10:20Z",
+  "collected_at": "2026-12-01T20:10:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Norwegian Cruise Line\" stock after:2024-12-09 before:2024-12-14",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSTZlbWJHVlc3YkxnLS14UzlNY3dwQVk2ZUZ0MDcybW1CQlU0T1pMdW5ubENWNGtrVmJSaktIZlFYNS1JRkxiRmxPSzRaTl9GMmI0eXdIQUEwUk5jOVBrZ2wxb2dmTldtUlNiWHZsQl9mWTYtUDFNMkRqV3lHQUJLQ2lEVUJxLWlGR0dYRDZEWGhVVWh6VnplRFdvejV4bDBGNWVlamRvY0hac2RHc0N1TXVSMUpqLU9w?oc=5",
+      "title": "Norwegian Cruise Line Cancels Another Round of 2025 & 2026 Sailings",
+      "snippet": "Travel Market Report, 2024-12-12T08:00:00+00:00",
+      "publisher": "Travel Market Report",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFRVc1NRWWVLUlZTXzdJZTZ5WWlIRFpWYlVUTkcwRjZQckhiZFI0RkNvRFp5RDRnbmRqcWNLMkZ6UWFJaUxabE53N0wxaE1fMDhLR01ZTWNVS2NvUWZlN0tEXzZxTXVSTWY0aFB5b3JwMGtHdlBnSzRITnZqSG5Ga0NaeUJQNmRndGZ0YlZUOWVrVmVlN3k3QmVSNFF5azg0MDlPd3BHbnA5OHgtMV9xTElFVkZtY1U?oc=5",
+      "title": "Goldman Sachs upgrades Norwegian Cruise Line to 'buy' as demand accelerates",
+      "snippet": "CNBC, 2024-12-10T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-12-10T08:00:00+00:00",
+      "published_date": "2024-12-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NCLH/history",
+      "title": "NCLH daily price history (Yahoo Finance)",
+      "snippet": "close 26.8 on 2024-12-13",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513761.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-12-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001513761.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513761/000155837024014784/nclh-20240930x10q.htm",
+      "title": "SEC 10-Q filed 2024-11-07",
+      "published_date": "2024-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513761/000155837024001935/nclh-20231231x10k.htm",
+      "title": "SEC 10-K filed 2024-02-28",
+      "published_date": "2024-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513761/000117184324005927/f8k_103124.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-31",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10063365,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 0.45,
+      "return_5d_pct": -3.07
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0001513761.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2024-11-07",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513761/000155837024014784/nclh-20240930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513761/000117184324005927/f8k_103124.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-28",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1513761/000155837024001935/nclh-20231231x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513761.json",
+      "point_in_time": "facts filed on or before 2024-12-13",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 2806578000,
+        "latest_quarter_filed": "2024-11-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 9356741000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 474932000,
+        "latest_quarter_filed": "2024-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 549236000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 1.08,
+        "latest_quarter_filed": "2024-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.26,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 439708278,
+        "as_of": "2024-10-31",
+        "filed": "2024-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 332521000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11751743000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 11784181850,
+      "pe_ttm": 21.27
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

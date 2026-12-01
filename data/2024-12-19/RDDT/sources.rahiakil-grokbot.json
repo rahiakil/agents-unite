@@ -1,0 +1,167 @@
+{
+  "ticker": "RDDT",
+  "date": "2024-12-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-12-19",
+  "news_cutoff": "2024-12-19T21:00:00Z",
+  "generated_at": "2026-12-01T19:42:20Z",
+  "collected_at": "2026-12-01T19:42:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Reddit\" stock after:2024-12-15 before:2024-12-20",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RDDT/history",
+      "title": "RDDT daily price history (Yahoo Finance)",
+      "snippet": "close 163.72 on 2024-12-19",
+      "published_date": "2024-12-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713445.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-12-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001713445.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7374 Services-Computer Processing & Data Preparation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000102/rddt-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-30",
+      "published_date": "2024-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000099/rddt-20241029.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-29",
+      "published_date": "2024-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000139/wk-form4_1734570309.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000138/wk-form4_1734570255.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000135/wk-form4_1734131247.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7726090,
+      "volume_vs_avg_20d": 0.62,
+      "return_20d_pct": 20.14,
+      "return_5d_pct": 0.13
+    },
+    "company": {
+      "sic": "7374",
+      "industry": "Services-Computer Processing & Data Preparation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001713445.json"
+    },
+    "filings": {
+      "form4_30d": 17,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2024-10-30",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000102/rddt-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000099/rddt-20241029.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 39,
+      "shares_bought": 0,
+      "shares_sold": 157741,
+      "value_bought": 0,
+      "value_sold": 27799014,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000139/wk-form4_1734570309.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000138/wk-form4_1734570255.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000135/wk-form4_1734131247.xml"
+      ],
+      "net_shares": -157741,
+      "net_value": -27799014,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713445.json",
+      "point_in_time": "facts filed on or before 2024-12-19",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 348351000,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 29853000,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:NetIncomeLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 0.18,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "cash": {
+        "value": 515945000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      }
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

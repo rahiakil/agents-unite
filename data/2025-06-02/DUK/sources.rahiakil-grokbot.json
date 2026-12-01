@@ -1,0 +1,189 @@
+{
+  "ticker": "DUK",
+  "date": "2025-06-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-06-02",
+  "news_cutoff": "2025-06-02T20:00:00Z",
+  "generated_at": "2026-12-01T05:34:44Z",
+  "collected_at": "2026-12-01T05:34:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Duke Energy\" stock after:2025-05-29 before:2025-06-03",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWZjTUlqQko2eV9tYnkxaG5Oak11Njk0WGR5RWdUdkticktqVWJRc09yaG1IOUhGUVZMaGJuTkxCNzlmU2c4clZVVHpmb0RnMHc1MFhsQUV3RmNfdTQxNmt3LWxEaEd1ckNfXzUzRTNZT2pOXzB2Si00amF3NXJ2MGVVLUt2c2xqR01CNGVGM2R0SnQ5SUtQV3NJVFVoQW5IS1dPVFN4bnYzSHdSeHJmZGJ6ODFDSkMyMks0bGV5c3lsN19ob3RTVlJR?oc=5",
+      "title": "Duke Energy settles lawsuit over 2024 data breach",
+      "snippet": "WCNC, 2025-05-31T07:00:00+00:00",
+      "publisher": "WCNC",
+      "published": "2025-05-31T07:00:00+00:00",
+      "published_date": "2025-05-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DUK/history",
+      "title": "DUK daily price history (Yahoo Finance)",
+      "snippet": "close 117.23 on 2025-06-02",
+      "published_date": "2025-06-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326160.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-06-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001326160.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4931 Electric & Other Services Combined",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000150/duk-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-06",
+      "published_date": "2025-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000072/duk-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000148/duk-20250506.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-06",
+      "published_date": "2025-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3964880,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": -3.58,
+      "return_5d_pct": 0.64,
+      "dividend_last": {
+        "ex_date": "2025-05-16",
+        "amount": 1.045
+      },
+      "dividends_ttm": 4.18,
+      "dividend_yield_ttm_pct": 3.57
+    },
+    "company": {
+      "sic": "4931",
+      "industry": "Electric & Other Services Combined",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326160.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2025-05-06",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000150/duk-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000148/duk-20250506.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616025000072/duk-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326160.json",
+      "point_in_time": "facts filed on or before 2025-06-02",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 8218000000,
+        "latest_quarter_filed": "2025-05-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 30736000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1365000000,
+        "latest_quarter_filed": "2025-05-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4668000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.76,
+        "latest_quarter_filed": "2025-05-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.03,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 777257107,
+        "as_of": "2025-04-30",
+        "filed": "2025-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 536000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 79700000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 91117850654,
+      "pe_ttm": 19.44
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

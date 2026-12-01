@@ -1,0 +1,276 @@
+{
+  "ticker": "SYK",
+  "date": "2025-01-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-08",
+  "news_cutoff": "2025-01-08T21:00:00Z",
+  "generated_at": "2026-12-01T18:20:10Z",
+  "collected_at": "2026-12-01T18:20:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Stryker\" stock after:2025-01-04 before:2025-01-09",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0pBMzJaTmhfOHZ1VGdMbTdXTzg1cmE1UXFpNUZPYl9qYXV2ZU5DY0x0TVZzSlVPSHdqMDR5NHFndlI3dUdzbVdHZTFHeDdRYURXenlqLTV5czE1dnpJZ2hTZk1ZR0RseTlqR3p3ckN2NDZfLWV6anV5dGE5S3hOUEUyRTdkYkFOQmpJcnMyUldPY0pfMWc?oc=5",
+      "title": "Stryker inks $4.9B deal for blood clot buster Inari Medical",
+      "snippet": "Fierce Biotech, 2025-01-07T08:00:00+00:00",
+      "publisher": "Fierce Biotech",
+      "published": "2025-01-07T08:00:00+00:00",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSW56UTFCZWxwMmFRZGFLUHR0VGhhWTlTdm00QVlvdmJfQU95dklNS2hfaElRaTZ6UTB4YjJoSkFBNGZWTVRuNXg2MWpyWWFZYXFham1pWS1INllld1BLN09hNXJMaFVkUVlkX2NOdFB5RlJPUEJvb3dZSUY2NlZoY0N2dEc5UnNmZ3J4S2NLQWFzSFk?oc=5",
+      "title": "Stryker announces definitive agreement to acquire Inari Medical",
+      "snippet": "Vascular News, 2025-01-07T08:00:00+00:00",
+      "publisher": "Vascular News",
+      "published": "2025-01-07T08:00:00+00:00",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Uy1QZDFXeWZyeWNMd0pXMG1heHlkSU5Vb3N1X0Rta0VOelZ6LVprZGl5Und1V2dadDlPVy1Od3E1QmlpeC1udTBnUlB0VFFtMDZCVHBzRnRWbU1Xc0xDMXp5eXlfeEt0SmE5aUZfeldLcE1aTmNRT2V3Wk94dFk?oc=5",
+      "title": "Stryker to buy Inari Medical for nearly $5B",
+      "snippet": "MedTech Dive, 2025-01-06T08:00:00+00:00",
+      "publisher": "MedTech Dive",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWlVwZ0c5aklYTHAtNERnWnFDQUl4NG1lbVVKTlZjenVtQTlpWWJlUmNaUk1ndURkVDZOZ0JRajdUUE5wdGtYdHI2V0NFdjkxZklOendMUWlyVzRVRzA3QlVXckZqSkI5VjQ5TndBVWltYnZmbVVORnRtQU16a1NIOGs5ZG5NbVcxVmdicXlZaEFYeFlvRnh3?oc=5",
+      "title": "Stryker strikes $4.9B deal to buy Inari Medical",
+      "snippet": "MassDevice, 2025-01-06T08:00:00+00:00",
+      "publisher": "MassDevice",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHd1RUJJRGZSNlV6a3d4b244bUc4VFJJMEpDS216U3pwTHZHVW0yc1Rfb3V0UkxzZGhvOGkxYnJNck1PSDd5dl91Rk43dXpkLUE2NlJoLWFib0lUMDNsWG5RTWY0Vk41cHdDNk1UcV9hSkc0S1hpSGJ6OHcxcHBONmdxUi0yaTVBUEtreXdfR01FSGx1TVNsSmJ3NDEzZkUzTFEwME9fMlNmN0F1cTVmQkVuRDZ5R0U5ZnEyUkpISjRtR2M?oc=5",
+      "title": "Stryker plans $4.9 billion offer to acquire California medical device firm",
+      "snippet": "Crain's Grand Rapids Business, 2025-01-06T08:00:00+00:00",
+      "publisher": "Crain's Grand Rapids Business",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbkRQaC1vT2NJM0pxRDZtSG9kZFpNMGwwaDlYR2dKbVRCOXY2V1lyejNRb2RKZUNVUlRwSjVsWXpSRUpXMFVCalZ4eDJZVVA4aEJkVHZtdF9lNExSanN5YVFOQnVuTTAzT05qQTllMUFOaXljRDRhYWdTbXQxRmZzOTVrbGdnS2RyU2dwRV9OeEpwelUyc1BLZ0JDMFFaZ2lYd3NXNmk0ME5oOEFpRGMyazNVQWp3S0h1czkxYmtXTHpmVkNEWXMwaDRJa1NUSmlZdzFMcnZiTWZRS2s?oc=5",
+      "title": "EXCLUSIVE: Device maker Stryker strikes $4.9 billion deal for Inari Medical",
+      "snippet": "Reuters, 2025-01-06T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.069,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312525002537/d899660d8k.htm",
+      "title": "SEC 8-K filed 2025-01-07",
+      "snippet": "items 1.01,7.01,9.01",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SYK/history",
+      "title": "SYK daily price history (Yahoo Finance)",
+      "snippet": "close 364.1 on 2025-01-08",
+      "published_date": "2025-01-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000310764.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3841 Surgical & Medical Instruments & Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000115/syk-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-30",
+      "published_date": "2024-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000024/syk-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-14",
+      "published_date": "2024-02-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000113/syk-20241029.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-29",
+      "published_date": "2024-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076425000002/wk-form4_1735854281.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1206730,
+      "volume_vs_avg_20d": 1.27,
+      "return_20d_pct": -4.46,
+      "return_5d_pct": 1.12,
+      "dividend_last": {
+        "ex_date": "2024-12-31",
+        "amount": 0.84
+      },
+      "dividends_ttm": 3.24,
+      "dividend_yield_ttm_pct": 0.89
+    },
+    "company": {
+      "sic": "3841",
+      "industry": "Surgical & Medical Instruments & Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MI",
+      "source_url": "https://data.sec.gov/submissions/CIK0000310764.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2024-10-30",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000115/syk-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000113/syk-20241029.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-14",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000024/syk-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/310764/000031076425000002/wk-form4_1735854281.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json",
+      "point_in_time": "facts filed on or before 2025-01-08",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 5494000000,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 21974000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 834000000,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 3590000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 2.18,
+        "latest_quarter_filed": "2024-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.43,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 381215773,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3850000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 13325000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 138800662949,
+      "pe_ttm": 38.61
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

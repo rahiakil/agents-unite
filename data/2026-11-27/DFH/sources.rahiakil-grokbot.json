@@ -1,0 +1,173 @@
+{
+  "ticker": "DFH",
+  "date": "2026-11-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-27",
+  "news_cutoff": "2026-11-27T18:00:00Z",
+  "generated_at": "2026-12-01T22:04:35Z",
+  "collected_at": "2026-12-01T22:04:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dream Finders Homes\" stock after:2026-11-23 before:2026-11-28",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2RwdjZzamxZQlluTlJXTldaQWlCaVdIOEdyUm9Gd3RDQjl3a05jdm1nS3JrLWVGaDVoVkNVQkRENkw3SXJsLWRMT1Q4VWNHUDBPcC0tblZKQWFSb2gyamoyMnZhQkhyb3phNUVucFhXNi1xT1AxRkhiaVNXQjhDZER5WEgxVnFLMHF6ajN6aw?oc=5",
+      "title": "Dream Finders Homes, Inc. (DFH) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-11-25T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-25T08:00:00+00:00",
+      "published_date": "2026-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DFH/history",
+      "title": "DFH daily price history (Yahoo Finance)",
+      "snippet": "close 11.76 on 2026-11-27",
+      "published_date": "2026-11-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001825088.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001825088.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1531 Operative Builders",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026069387/dfh-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026010837/dfh-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026068063/dream-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1218225,
+      "volume_vs_avg_20d": 0.34,
+      "return_20d_pct": 17.13,
+      "return_5d_pct": 18.43
+    },
+    "company": {
+      "sic": "1531",
+      "industry": "Operative Builders",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001825088.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026069387/dfh-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026068063/dream-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026010837/dfh-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001825088.json",
+      "point_in_time": "facts filed on or before 2026-11-27",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 996049000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4159980000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -322000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 102954000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.97,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "cash": {
+        "value": 294002000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1996015000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "pe_ttm": 12.12
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "tier": "sp600"
+    }
+  }
+}

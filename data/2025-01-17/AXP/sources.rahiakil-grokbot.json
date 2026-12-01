@@ -1,0 +1,312 @@
+{
+  "ticker": "AXP",
+  "date": "2025-01-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-17",
+  "news_cutoff": "2025-01-17T21:00:00Z",
+  "generated_at": "2026-12-01T17:38:00Z",
+  "collected_at": "2026-12-01T17:38:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"American Express\" stock after:2025-01-13 before:2025-01-18",
+  "news_stats": {
+    "raw": 29,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 5,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS1d5YWgzQ2VmTkRkbnotWVBZdDk4OGlrSmY1d0tkTEdacFFWUmgwampRX2R3SDN2dmdDOE40NmtzZlNFLV83cldCRHJMMko4S1pHbUV5QlZJaWxLNk93UUw3ekVGdEc0Q19WRlVTc0RjSjlQWEtWTklCR2pkRWtzdXZMb2pwRGRXMWdTR3pmWElvUU9CdFlLWXZQS0pLTzFjNWZ2TmVxZjd4cUl2NHhJaWYtSS1jc0NMdF9yQUxTZGdPc2Q1Z19kYTRQc1dUZjhGa2hpaEl2bjZoRFNkR1Z6RHpFd3lOWTlnTUhENG5KSWpIUWFqcVE?oc=5",
+      "title": "WNBA Commissioner Cathy Engelbert talks excitement about league at American Express",
+      "snippet": "The Desert Sun, 2025-01-16T08:00:00+00:00",
+      "publisher": "The Desert Sun",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZS1Hd0ZpQ2pjNGxOSlB1S3RwNXZtcFhOZkd4VnBhZ0NSYW1CVFlXSkxLanpxdnB5cHN5cE9CQUtHTF8yUDFKczNKaWgyTzMwVEpyOEhncVZpRi1aRElWSTBqbG4ydWNHMlVlcXVqVXBTemV0QnRsZER1R3puRjBwWnZBWlJ3d19tZ284OGxXQVRram1ORlFVdDhuTDZGckpjdXNiNlVLdVBvV0E1ZGpvMmlsaGNla3dFWS1Ya2JUTXRNM1l3Y3Fldzk3RQ?oc=5",
+      "title": "The American Express is only stop on PGA Tour to use 3 golf courses. Here's a closer look",
+      "snippet": "Golfweek, 2025-01-16T08:00:00+00:00",
+      "publisher": "Golfweek",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUXlTd2RaNUY0ZlFQOVg2ZjdWWlhJMTFwUEwySktSa1VZbERhZDZsS2Npc2JZLUstYVJYc2RrcnBmcTFMVzRQV1dZcDFfU3daWXZGd0I3ZDhXak0yVV9hU2RHRlBINkFnY2NSaDMxeHNKQ1hLUFhnbkV0R1lpQUJnWXAzdXRZZEo5c0JVdFRwZmdiYkVBenJqWXk1UGo5Umg2S2c5QWRzcExEc2pRaW9TN1FrSHFXZFJEb1E?oc=5",
+      "title": "American Express to pay $230M settlement over claims of deceptive credit card, wire service sales tactics",
+      "snippet": "New York Post, 2025-01-16T08:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlWLXBxNmdyS25LQ3FJS2F1dnhFUHFWZURXR0pXWE83RDdnelNtZkFTYUFtQ19Fby1MRVJUQkxLTVhJMW1nWlowR2JHQ0FUcUxmbkVSZktYeTd0NURTUXRpckRnR0F5T0o5dl90ZWtadlpjRTZOazc4Q0t4bUJ3NFI2MTlMeXYySFduaEpIWkZadTBVYVE1TzUxakt1Z9IBowFBVV95cUxQdWFPZElTLXBPT2ZsTUdnMFBtOEQwQ0ZENm1OdDlpZ0hTQWdpclFybmQtMWllel9GcTEtd29PU2tYckRMVlJVWlJEb3RYMGpCNWRQMEMxMWFMYm1HdjRLWnRFNnNjbEo2QWsyN3phdVNlV1BwRjV0bHlhOFVUM3VJLWZTUmtvUFpkN1BsNTV3X01RQ0FqZWdsS1lIQ1U5X0NFV3Uw?oc=5",
+      "title": "American Express to pay $230 million to settle DOJ fraud probe, deceptive marketing claim",
+      "snippet": "CNBC, 2025-01-16T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.772,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2diTjJnZVU2Z25rb1BIRV93N2xpYnJvODQyalZYalhRZVo2bFhHQ0E4R0Vuenp4V2VXZlBKUy1LYWVoUkF1b0dTMUp1VVZHNjFLSkVrUjNXREJ0cXg2RTViLTVaRkktdjExcmFmT0k2aWN5NEFtVnlfVUc5SWJEVkdyT2REcFJoVHd0MDR4TQ?oc=5",
+      "title": "American Express to Pay $230 Million to Settle Deceptive Marketing Claims (Published 2025)",
+      "snippet": "The New York Times, 2025-01-16T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFlQdUI1eS1KaVFZVllRajBKZ1ZvcmU3QW5TMWkyVDRMNmhuYzcybGZmRER4akZqZXN4MkY0emxHWlJZTjc1UzF2Y2NKaW5mLUFHaENQZUpud3hmSDZHd2pPQVo0cFFlV3p1NFh4ZWJzVHU2MmFGRVFjN0UzZVVMT3B5WHIySUlMS0xJclI2aGd1SmZjYUo3R2FMam54VzBRWmpyaUY0emNSSS1RNHJDQlZ3?oc=5",
+      "title": "American Express to Pay $230 Million in Fines for Aggressive Sales Practices",
+      "snippet": "WSJ, 2025-01-16T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWklDMlhGbl9BVzVHY0NzOGxUM05ydnVPbmZMU09KOFZWLUJ5LW5uZzlGTzQyT0RhNVUyenViWFhjYUoyd3NoUkhoVWs1ZVRvUzl1X3ZEQ2haQ1RnM2NQYjNyX3pfQ3ZOV2Z6TWtfLUFueE1RdHNZbGZCbHpJS2JKWGpELUp1OEsxdjJFcklaNkhhWlNuWG9vMzM0eXFtcmwycm50N1p5UkNQUQ?oc=5",
+      "title": "American Express Platinum Card Review 2025: Benefits, Features, and Expert Insights",
+      "snippet": "Business Insider, 2025-01-16T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xNmRkWXBjRHFFSnB0eloyR0dPRXJtM3RPTF9HV29FT1ByN1R4U1ZWb3lCYlRWU3JjaUwzMTlINUp6N29ZaGdBX1ZiT1luWHJoczRYU0syb2pCWjZRSHhsNWhuNFJNaTlGM0ZyUlFxSjJnbDloek1XVC1ILS00UQ?oc=5",
+      "title": "2025 The American Express: Preview, Props & Best Bets",
+      "snippet": "Bilyonaryo Business, 2025-01-16T08:00:00+00:00",
+      "publisher": "Bilyonaryo Business",
+      "published": "2025-01-16T08:00:00+00:00",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWhmclRydm1xQ1laMDE5ekhFREZEU1huZGJPdzF5YzBTM1NoV0czRXNIdnVXU0NxbzlOanRaTnhwSDAwdld5U1V6VEg0anhuMnJjcnlCQTN1blNNS25KZFRWeThWY0x3ZHhvWEd6UHFvX1J1OEVvSjVqSTVyYkZwMHVXR1ZjaGNMLWtJOFg0MWtSUUFqRVJUWnl3TlBtR2RjeXNKWnVPUU9QX3J5MFY5a2RTcGpIWXBfY0NPZjJn?oc=5",
+      "title": "Hilton, American Express to Provide 20,000 Hotel Rooms to Support Los Angeles Wildfire Relief",
+      "snippet": "Stories From Hilton, 2025-01-15T08:00:00+00:00",
+      "publisher": "Stories From Hilton",
+      "published": "2025-01-15T08:00:00+00:00",
+      "published_date": "2025-01-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.7,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Q2tPUkthT2N2ZUlPbnR3RjJIRmlUeVNOM0hlVzlYRHJpUkY1bm5TMUtZX3VXemNiSWxMQVlpZXB5TFlvUlNNUFpITVpUTlRscGtPNk5HS29BajRjLUR6RnBWd1lEblYwdkN0N1ZtaVdOMWtEMmt2V1VTWQ?oc=5",
+      "title": "2025 American Express Thursday tee times: Round 1 pairings",
+      "snippet": "GOLF.com, 2025-01-15T08:00:00+00:00",
+      "publisher": "GOLF.com",
+      "published": "2025-01-15T08:00:00+00:00",
+      "published_date": "2025-01-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496225000005/axp-20250116.htm",
+      "title": "SEC 8-K filed 2025-01-16",
+      "snippet": "items 8.01",
+      "published_date": "2025-01-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496225000002/axp-20250115.htm",
+      "title": "SEC 8-K filed 2025-01-15",
+      "snippet": "items 7.01",
+      "published_date": "2025-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXP/history",
+      "title": "AXP daily price history (Yahoo Finance)",
+      "snippet": "close 312.56 on 2025-01-17",
+      "published_date": "2025-01-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000068/axp-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-18",
+      "published_date": "2024-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/axp-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-09",
+      "published_date": "2024-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000067/axp-20241018.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-18",
+      "published_date": "2024-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2484155,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": 3.72,
+      "return_5d_pct": 6.57,
+      "dividend_last": {
+        "ex_date": "2025-01-03",
+        "amount": 0.7
+      },
+      "dividends_ttm": 2.8,
+      "dividend_yield_ttm_pct": 0.9
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2024-10-18",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000068/axp-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-18",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000067/axp-20241018.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-09",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/axp-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "point_in_time": "facts filed on or before 2025-01-17",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 6149000000,
+        "latest_quarter_filed": "2024-10-18",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 23270000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 2492000000,
+        "latest_quarter_filed": "2024-10-18",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 9833000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 3.5,
+        "latest_quarter_filed": "2024-10-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.62,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 704444890,
+        "as_of": "2024-10-15",
+        "filed": "2024-10-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 47918000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-18",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 53546000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-18",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 220181294818,
+      "pe_ttm": 22.95
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

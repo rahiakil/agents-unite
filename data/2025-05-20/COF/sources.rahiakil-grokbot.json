@@ -1,0 +1,366 @@
+{
+  "ticker": "COF",
+  "date": "2025-05-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-20",
+  "news_cutoff": "2025-05-20T20:00:00Z",
+  "generated_at": "2026-12-01T07:30:48Z",
+  "collected_at": "2026-12-01T07:30:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Capital One\" stock after:2025-05-16 before:2025-05-21",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHZYcXhaczdCU0RaUjBIakNiUmNrWW1XSmlEV3BfVEZEa2RwcFN0Nk1XQWVOMTV1anZZLVk5THZGZ19pcGlmT1YzeGJfQnNZa0lyQ1ZGdkhwLU05RnRSazdLSURRZEh6UHZvMDJjX2ZVNVNrRkR5STJRX05Md1pKLUhweUVxeUIyMVBxYnZfNU1SNkxaZVRzeTZXRDhVOGI5amJhQmpPNA?oc=5",
+      "title": "What Changes Are Coming When Capital One and Discover Merge?",
+      "snippet": "U.S. News & World Report, 2025-05-19T07:00:00+00:00",
+      "publisher": "U.S. News & World Report",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXRaS2J6RnkybDU2TXJUaTBueTRHcVVUbHRjQk1FM0otMU9heGE4ejJWQS1YM3JOaVEzTnNqaUlyRkhDVEo3SEV5NjhCSXFaV0xnajVyLTc0OERaSmFiTDRaS2hSNE5Ta1hVdGZJNGY4YjJiVUx5Q3BrTHZWaTdackt1cw?oc=5",
+      "title": "Wall Street Shocker: Capital One Just Declared War on Visa and Mastercard",
+      "snippet": "Yahoo Finance, 2025-05-19T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.67,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2YtRm1ZZF9GMHFWQUZvbXlLZ243dGRpLWo2MFlTQU91NTNnV292UVRQdmhIaDhycDZfeFpWZW83T3ZDZTdaX2xOaWVTaHNZUEh1UEUwWTZudTFnNmxYd0ptS0l4bnM1d2pfazFCeVhLMmFFQm9rbTUwd0JrdjlyajZEaGhFVHZZelJCakpzTktMRVJkdEc3Tk5iSUFDelc3akoxejBIbjZ6NWFRdllMTGtBOENQRE1P?oc=5",
+      "title": "Discover Financial Services Completes Merger with Capital One",
+      "snippet": "Investing.com, 2025-05-19T07:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSHdLVzNRMTVkWnZXOURuR0dsazE4QVY4cmR6UzFXZnVtSVlxSVV4dHZ4b2huN2VzWVJtNnhzZEJpNUx0TXVfRHZuS0JvdXFlRFp3RVI1SGFBT3pIME0yNVJOSDZlZ1paQ3ExOXRNcTlKRUhrTHBWTktvRTFMeFJDVnRoVQ?oc=5",
+      "title": "Capital One completes $35 billion purchase of Discover",
+      "snippet": "New York Daily News, 2025-05-19T07:00:00+00:00",
+      "publisher": "New York Daily News",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYaXNHblNLYmZZZ0ZCa1I2QWF1b1UzWmhoZklMSk5IdkxFbTBmZldrRG9XYzlkOS1kazlmdE9SRE9ZejRaVnRmSXNid0s5UVlTZVBacjdMblRGaUljRHBVZExrckFHelVKckRTb01hVkpzakI5bk9VcDlsOA?oc=5",
+      "title": "Capital One closes $35.3bn acquisition of Discover Financial Services",
+      "snippet": "Yahoo Finance, 2025-05-19T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeU9ZYjZKc3FBZW9kOGlzdmprWTNMUG5GVHo0aHJfcHR0a3ZWdXYzWUlhYmVoay1MbTFtV0dtMGVRWFkxUUJ3ODdQX2ctWjdyNEdIaVRsejM0bklwd252X2tSQkF3SDduUjRaNmRmY05xWEdjMGVsdmh0Y3ozQnhfT0FWcHBSRGtvcUFv?oc=5",
+      "title": "Capital One Completes Acquisition of Discover After Final Approval",
+      "snippet": "Upgraded Points, 2025-05-19T07:00:00+00:00",
+      "publisher": "Upgraded Points",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUElSbl9YS3pWQTBLS21yRHhKOTdUdThMdndGWjdPdUxnR0xJRnctSGpqZm5hSHVjRUNrMjBFSHFQX1dJcGpoSGR6aU1aNkJmaHMybk93MU9fbXNJS3p5czNxeTBucTYyQ3B2amI4WXVFOHd6bGZzd2JzYkk5QVUzVlpzRndOVTYxY09TRg?oc=5",
+      "title": "Capital One Acquires Discover, Reshapes U.S. Credit Card Industry",
+      "snippet": "Yahoo Finance, 2025-05-19T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-19T07:00:00+00:00",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFBSX2RwQkRxQ19jbGVYa2daTUJselNMREsyN0hud0xsOTV1NHNNOE9oMVBjVXpzTVpQX29nNjFnU0RxLWd0YjIweFBEMGtxVXVNaUJnc0JDc2dZZkdIWjhsRE1HZDYtMTU0ZURGN3dlTWZhcnA0Yml2U3prRnlKdWJ4ZXhucktscVVJ?oc=5",
+      "title": "Capital One Financial Corporation (COF) Completes $35.3B Acquisition of Discover",
+      "snippet": "Yahoo Finance, 2025-05-18T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-18T07:00:00+00:00",
+      "published_date": "2025-05-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXo2SHdEV3pWbFRpMlIxeTAycmNTQU9FVlN0WGZzM2hlbFc1OHNuSXdrTkE5MW54X3luSzhXcGsxNnk3VV8zOEpubTZnNzFkcm9BUFliZnBMV2t5Y1h5aWRYZWRVbDZCdTRHQmp1UVlGNmxqcUZPSUdJNUNBdVRKd2RoVi1XbHFOZ3cxcEU2WjNZNWpKLTd4T2JYTjFQYkY0bWwxTw?oc=5",
+      "title": "Capital One Completes Acquisition of Discover",
+      "snippet": "Business Wire, 2025-05-18T07:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2025-05-18T07:00:00+00:00",
+      "published_date": "2025-05-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312525122059/d934475d8k.htm",
+      "title": "SEC 8-K filed 2025-05-19",
+      "snippet": "items 2.01,2.03,3.03,5.02,5.03,8.01,9.01",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COF/history",
+      "title": "COF daily price history (Yahoo Finance)",
+      "snippet": "close 195.95 on 2025-05-20",
+      "published_date": "2025-05-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927628.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000927628.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000141/cof-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-07",
+      "published_date": "2025-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000092/cof-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-20",
+      "published_date": "2025-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000130/cof-20250422.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-04-22",
+      "published_date": "2025-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000189/wk-form4_1747783788.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000187/wk-form4_1747783731.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000185/wk-form4_1747783671.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000183/wk-form4_1747783586.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000181/wk-form4_1747783524.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000179/wk-form4_1747783446.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000193826125000005/wk-form4_1747257126.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000118866225000011/wk-form4_1747257053.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5652915,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": 15.13,
+      "return_5d_pct": -2.53,
+      "dividend_last": {
+        "ex_date": "2025-02-18",
+        "amount": 0.6
+      },
+      "dividends_ttm": 1.8,
+      "dividend_yield_ttm_pct": 0.92
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000927628.json"
+    },
+    "filings": {
+      "form4_30d": 19,
+      "form4_90d": 46,
+      "10-Q": {
+        "filing_date": "2025-05-07",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000141/cof-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-04-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000130/cof-20250422.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-20",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000092/cof-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 11218,
+      "value_bought": 0,
+      "value_sold": 2235756,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000189/wk-form4_1747783788.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000187/wk-form4_1747783731.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000185/wk-form4_1747783671.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000183/wk-form4_1747783586.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000181/wk-form4_1747783524.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000092762825000179/wk-form4_1747783446.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000193826125000005/wk-form4_1747257126.xml",
+        "https://www.sec.gov/Archives/edgar/data/927628/000118866225000011/wk-form4_1747257053.xml"
+      ],
+      "net_shares": -11218,
+      "net_value": -2235756,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927628.json",
+      "point_in_time": "facts filed on or before 2025-05-20",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 11418000000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 46275000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1325000000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4570000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 3.46,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.93,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 383137556,
+        "as_of": "2025-04-30",
+        "filed": "2025-05-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 48965000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 41200000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 75075804098,
+      "pe_ttm": 16.42
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

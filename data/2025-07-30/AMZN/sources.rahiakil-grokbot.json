@@ -1,0 +1,268 @@
+{
+  "ticker": "AMZN",
+  "date": "2025-07-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-30",
+  "news_cutoff": "2025-07-30T20:00:00Z",
+  "generated_at": "2026-12-01T00:12:13Z",
+  "collected_at": "2026-12-01T00:12:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amazon\" stock after:2025-07-26 before:2025-07-31",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWDNSdjNyNnI5b0NCVnBIOUpqN2ZnWDNUY3JUVTZXT0RyZTYwQ3VxYWE5cjNIRkphb2NIcHNfZWFDTE5MdTVNSktvcGdWNm1YMk5LYzZLRGtUa0ljVjFHRi1qQXlyQ1NWUHFaZDdOWVl3ZTktd2FPcm1Zb2dEcWlNX2R0dDBTMHZyUDJEc0c5b3haUld6U2F6WmFwNHFrNWk1MF9CVWFtYUlybnlzTGt2T0FmU2NYZW1iRmQ5bzBtNlhnS1BfNWxacGdhazZnVEQ1aWN3Vk9VXzFKSElhUVRyNEc3QzJRbWtwRTRRYUVYMmxWZ9IB9wFBVV95cUxPTWZ1OUZZMFNINVNPQmRCV3lxOFItTTA0a2ppNXowRUpuSE1HeldrYS1Rd1psSlRBWFphekpPSGdzSzllX0Q5ekJnaGFuWXFXQUFuRGFTZUhwV1FmbmRiQjB5N1lKN1ZoUXBIQjAxaVFKeEhVemNBSXVmWEVzakVXOTllQk9lTm44OFVLRjFDc3J5QkR3N2tHRVljeFcwUkhvdjVxaG52N1VZVXh0NF9zOVRZTVhZZElldXl3Y2RZWWdfQlFlOVZwZ19HSS1KSkNUT2M0SXh2TU5UM0FWN3FSWGVhaU9tbkhpY194Vy1HVDl2ZWJmTG5N?oc=5",
+      "title": "Jeff Bezos sells $1.5 billion worth of Amazon shares, now holds stock valued at\u2026",
+      "snippet": "The Times of India, 2025-07-29T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2025-07-29T07:00:00+00:00",
+      "published_date": "2025-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.772,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzBfc2g2VURUYURHeGRtVThjSE1IdWt1TGRLcl93WnUyNDRxcHR3QXZENDN2UDV3emtIODNsUFBtbW1hbTU4UkhaOE14cEEtTGVpRm9BSzY3VmVMbGZsUWE4bzB6Wlh1RTltN092dnZuMlNOOUVyeUx2TUt6WGdpWmQwLUI0Y00?oc=5",
+      "title": "Jeff Bezos's honeymoon plans seem to have involved a $5.7 billion Amazon share selloff",
+      "snippet": "Fortune, 2025-07-28T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2025-07-28T07:00:00+00:00",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fZjFteVhFc3M1dGt4SUdXTmRlbEY2cmVPQkR2cjlmbW1FREdKUWc5dWcyVlNGU3hBNnZSZWdoMzhPVXFsdzc3UHZ6b09PWVpCWWdCMUo1Ynl3OFJwUVZVRnVOT1YwWE8xbENuQWZoSFk?oc=5",
+      "title": "Jeff Bezos sells Amazon stock worth billions during wedding season",
+      "snippet": "Quartz, 2025-07-28T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-07-28T07:00:00+00:00",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3NrQk1oeEZBNjFYbFM3bHBmVEpvYzRfUE5XZm8ycmVfTFpZNWxNaFlSRVZTWlp0VkpENUE0Y2ZaSGpUc1lTX1BmMEZTUTFwN2xiMnJsNXdlc3F2c3NFRDFqVnI5UGJ3SjFwSHQzODg4dUR3SkI2OVV1ajAxZUd6REFxaUJ3cFduSzlaUWpNWEVfWkRhVWd5WnNzSk5ZODhTT2s0aWYwVDBVeE0?oc=5",
+      "title": "Jeff Bezos has sold $5.7 billion worth of Amazon stock since star-studded Venice wedding",
+      "snippet": "New York Post, 2025-07-28T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2025-07-28T07:00:00+00:00",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVExPdkkzWkVIR2RkaHFBSE5OU29GWmlTc1NGR09WYzRtRzZmbnBoNGRBNFVOaGYyY3FISTFkQXdnV1hnVDVrWmg1UEh5OXpGZlNneHlyNDlkdTlUcnhMSEVHdjBxejN6Z1E0S19hUjVtd1U2UGpuVGJuM2w3eFkwMVBCalduZEQ1Y3g1QnlvakdIVDhXcnY1QWdUbk92ZUk?oc=5",
+      "title": "Jeff Bezos completes Amazon share sale, netting $5.7 billion",
+      "snippet": "Crain Currency, 2025-07-28T07:00:00+00:00",
+      "publisher": "Crain Currency",
+      "published": "2025-07-28T07:00:00+00:00",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWJqcHJHeFdSTkNfc3lYaGgxeFVMYTJQa2htUmVSdWRpTjVIQUxvQThEZWZmZXRPSG0tVWEtTkFGUnpHRFZBYi1GTEFoM0VpN00wTUJtcV9nekZSa2psZGluVlR0U1BpM0Y4U2NUblh4Rm9tVmIyN1VybV9iemxCRTdhTUdnWjdHNFlVcGwzLVJzTGJ6REdlSl9SeUJQVnU1b1EtVk8wVXNHTzUyRjRGYg?oc=5",
+      "title": "Jeff Bezos wraps up massive Amazon share sale, netting US$5.7 billion",
+      "snippet": "The Business Times, 2025-07-27T07:00:00+00:00",
+      "publisher": "The Business Times",
+      "published": "2025-07-27T07:00:00+00:00",
+      "published_date": "2025-07-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 230.19 on 2025-07-30",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000036/amzn-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-02",
+      "published_date": "2025-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-07",
+      "published_date": "2025-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000034/amzn-20250501.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000082/wk-form4_1753475233.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000080/wk-form4_1753302567.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 35933290,
+      "volume_vs_avg_20d": 0.92,
+      "return_20d_pct": 4.41,
+      "return_5d_pct": 0.83
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 23,
+      "10-Q": {
+        "filing_date": "2025-05-02",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000036/amzn-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000034/amzn-20250501.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-07",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 10,
+      "shares_bought": 0,
+      "shares_sold": 10766805,
+      "value_bought": 0,
+      "value_sold": 2464235007,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000082/wk-form4_1753475233.xml",
+        "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000080/wk-form4_1753302567.xml"
+      ],
+      "net_shares": -10766805,
+      "net_value": -2464235007,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2025-07-30",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 155667000000,
+        "latest_quarter_filed": "2025-05-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 650313000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 17127000000,
+        "latest_quarter_filed": "2025-05-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 65944000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY ended 2025-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.62,
+        "latest_quarter_filed": "2025-05-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.28,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 10616352407,
+        "as_of": "2025-04-23",
+        "filed": "2025-05-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 69893000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 53374000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2443778160567,
+      "pe_ttm": 36.65
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

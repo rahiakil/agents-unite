@@ -1,0 +1,205 @@
+{
+  "ticker": "BRK.B",
+  "date": "2025-01-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-21",
+  "news_cutoff": "2025-01-21T21:00:00Z",
+  "generated_at": "2026-12-01T17:30:47Z",
+  "collected_at": "2026-12-01T17:30:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2025-01-17 before:2025-01-22",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZVB6LUJyd3FlMmZDbkY2bGFQTFNsZ2JNVENYUFlZUmg2cUIzNHdEVXBNSVFPb1cwZVVwVlJ5N09VM2M1c1ExTTZ5UzY0WkpXbDhlODVYbHhPN1BfUkJpUXJqR0lBeWZyRE50MTdHbEc1QjI5NzU1aVZtWFFzY0hwX1JSSXo1ZlRGQTFQdjU5U2lIOTJSa08tMG5JTmN3eHppVnBDNlNn?oc=5",
+      "title": "Berkshire Hathaway hasn't paid a dividend in nearly 60 years - Could that ever change?",
+      "snippet": "CNBC, 2025-01-19T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-01-19T08:00:00+00:00",
+      "published_date": "2025-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDBERFZjZEZ0RDRzMVZpUlhiVmtwVUhTZnRhd1ctcS1Wa2FZSWVZYnRuWFVFbzl6c3ZKa3pzaXlPN2ZJbXBUaDZoanBIcXR1RnhEcDBiN3BiNHhIVkU1UHBIWUxJYUNIN3NMd2MwODJHUFluMmI5UlNBNFJ1d1VSY3dQQnJ1VWh3RUpScTBoQVpBUzA?oc=5",
+      "title": "Possible Bearish Signals With Berkshire Hathaway Insiders Disposing Stock",
+      "snippet": "Yahoo Finance, 2025-01-18T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-01-18T08:00:00+00:00",
+      "published_date": "2025-01-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 468.57 on 2025-01-21",
+      "published_date": "2025-01-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024120241/brka-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-04",
+      "published_date": "2024-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-26",
+      "published_date": "2024-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312524250195/d900981d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-11-04",
+      "published_date": "2024-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000001/primary_doc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4256540,
+      "volume_vs_avg_20d": 1.15,
+      "return_20d_pct": 4.92,
+      "return_5d_pct": 5.56
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 15,
+      "earnings_8k": {
+        "filing_date": "2024-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312524250195/d900981d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-04",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024120241/brka-20240930.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-26",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000172845125000001/primary_doc.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2025-01-21",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 92995000000,
+        "latest_quarter_filed": "2024-11-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 369893000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 26480000000,
+        "latest_quarter_filed": "2024-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 107568000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 37992000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "LIN",
+  "date": "2025-05-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-08",
+  "news_cutoff": "2025-05-08T20:00:00Z",
+  "generated_at": "2026-12-01T08:27:20Z",
+  "collected_at": "2026-12-01T08:27:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Linde\" stock after:2025-05-04 before:2025-05-09",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGVrRENSWXJaSk45UTdOU2drNW44SThpZkg3Y1R5REp0a1RiWlA0azdHSGVHYmtnaUkwZ1ZfQ0R3SzluZFNQdEpOdU1UaXJ6aXgwdHFtN3VzQk5va3Bnc0NUY3dHY1pBdHBGekh2NUdzdWN3VVJGeXVIQ19MbEJxSDRfNk8zU25UMFVrVg?oc=5",
+      "title": "Red Dead Redemption: What Would a Dutch Van Der Linde Game Look Like?",
+      "snippet": "GameRant, 2025-05-05T07:00:00+00:00",
+      "publisher": "GameRant",
+      "published": "2025-05-05T07:00:00+00:00",
+      "published_date": "2025-05-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LIN/history",
+      "title": "LIN daily price history (Yahoo Finance)",
+      "snippet": "close 453.23 on 2025-05-08",
+      "published_date": "2025-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001707925.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2810 Industrial Inorganic Chemicals",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025021379/lin-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025007990/lin-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-26",
+      "published_date": "2025-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425004916/lin_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2113765,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": 1.63,
+      "return_5d_pct": 1.16,
+      "dividend_last": {
+        "ex_date": "2025-03-13",
+        "amount": 1.5
+      },
+      "dividends_ttm": 5.67,
+      "dividend_yield_ttm_pct": 1.25
+    },
+    "company": {
+      "sic": "2810",
+      "industry": "Industrial Inorganic Chemicals",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0001707925.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2025-05-01",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025021379/lin-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495425004916/lin_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-26",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828025007990/lin-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+      "point_in_time": "facts filed on or before 2025-05-08",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 8112000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 33017000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1707000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 6779000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 3.53,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.86,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 471294205,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5294000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 17608000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 213604672532,
+      "pe_ttm": 32.7
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Industrial Gases",
+      "tier": "sp500"
+    }
+  }
+}

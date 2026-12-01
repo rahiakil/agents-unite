@@ -1,0 +1,237 @@
+{
+  "ticker": "TDG",
+  "date": "2025-04-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-01",
+  "news_cutoff": "2025-04-01T20:00:00Z",
+  "generated_at": "2026-12-01T11:22:17Z",
+  "collected_at": "2026-12-01T11:22:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"TransDigm\" stock after:2025-03-28 before:2025-04-02",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TDG/history",
+      "title": "TDG daily price history (Yahoo Finance)",
+      "snippet": "close 1397.4399 on 2025-04-01",
+      "published_date": "2025-04-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001260221.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3728 Aircraft Parts & Auxiliary Equipment, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000014/tdg-20241228.htm",
+      "title": "SEC 10-Q filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000083/tdg-20240930.htm",
+      "title": "SEC 10-K filed 2024-11-07",
+      "published_date": "2024-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000012/tdg-20250204.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045490/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045489/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045487/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045485/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045484/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045483/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045482/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 259845,
+      "volume_vs_avg_20d": 0.86,
+      "return_20d_pct": 3.53,
+      "return_5d_pct": 0.24,
+      "dividend_last": {
+        "ex_date": "2024-10-04",
+        "amount": 75.0
+      },
+      "dividends_ttm": 75.0,
+      "dividend_yield_ttm_pct": 5.37
+    },
+    "company": {
+      "sic": "3728",
+      "industry": "Aircraft Parts & Auxiliary Equipment, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001260221.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2025-02-04",
+        "report_date": "2024-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000014/tdg-20241228.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000012/tdg-20250204.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-11-07",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000083/tdg-20240930.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045490/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045489/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045487/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045485/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045484/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045483/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017025045482/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+      "point_in_time": "facts filed on or before 2025-04-01",
+      "revenue": {
+        "latest_quarter_end": "2024-12-28",
+        "latest_quarter": 2006000000,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 8157000000,
+        "ttm_end": "2024-12-28",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-28 - YTD 2023-12-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-28",
+        "latest_quarter": 493000000,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1826000000,
+        "ttm_end": "2024-12-28",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-28 - YTD 2023-12-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-28",
+        "latest_quarter": 7.62,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 28.37,
+        "ttm_end": "2024-12-28",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-28 - YTD 2023-12-30"
+      },
+      "shares_outstanding": {
+        "value": 56084587,
+        "as_of": "2025-01-31",
+        "filed": "2025-02-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2459000000,
+        "as_of": "2024-12-28",
+        "filed": "2025-02-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 24302000000,
+        "as_of": "2024-12-28",
+        "filed": "2025-02-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 78374839649,
+      "pe_ttm": 49.26
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

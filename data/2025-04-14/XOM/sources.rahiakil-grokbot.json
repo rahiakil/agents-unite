@@ -1,0 +1,100 @@
+{
+  "ticker": "XOM",
+  "date": "2025-04-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-14",
+  "news_cutoff": "2025-04-14T20:00:00Z",
+  "generated_at": "2026-12-01T10:20:24Z",
+  "collected_at": "2026-12-01T10:20:24Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2025-04-10 before:2025-04-15",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbmJ3LUtjMUNYU2trcE5rTHhYQmNGS0VuMlV1ZjBDMERNR2ZmWmtObEdwUzFINWozN1RMNDVpQ3FvaHJqTFRfWjhCeVRTMWlrUGxpOGlfcF9Qb0F1UWJLNERsb2NpUHFhNDM2QmRDUTlSRmJXbTZvUFRtVUxlckF2d1NPamktMWwwa18xN1NTTjNZSjdoMlQyY0xB?oc=5",
+      "title": "Exxon CEO Woods\u2019 compensation rose 19% in 2024",
+      "snippet": "Stabroek News, 2025-04-11T07:00:00+00:00",
+      "publisher": "Stabroek News",
+      "published": "2025-04-11T07:00:00+00:00",
+      "published_date": "2025-04-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 103.39 on 2025-04-14",
+      "published_date": "2025-04-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 21091605,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": -9.12,
+      "return_5d_pct": 0.44,
+      "dividend_last": {
+        "ex_date": "2025-02-12",
+        "amount": 0.99
+      },
+      "dividends_ttm": 3.88,
+      "dividend_yield_ttm_pct": 3.75
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2025-04-14"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

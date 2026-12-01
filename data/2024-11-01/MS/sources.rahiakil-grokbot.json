@@ -1,0 +1,192 @@
+{
+  "ticker": "MS",
+  "date": "2024-11-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-01",
+  "news_cutoff": "2024-11-01T20:00:00Z",
+  "generated_at": "2026-12-01T23:30:48Z",
+  "collected_at": "2026-12-01T23:30:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2024-10-28 before:2024-11-02",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1B1ZV9ZT1pZT0xHYnFZOER1UjRvSnUtUTlQaGF0emxiaEFTNUVKb0dPY3k3ZzU1YWdWeFUyeHJESEVJVzA2MFdidWJ5QVZHOUh2emhOeXU5NXMxSlZNRTdKWlJaeVBxajBRLVdWTHU0VkZxX1hyYzF3eEJLcVpJVEc3ejRYcktrZG8tLVJNWm5JMUR2T2lnVm16djQ5d2NFR2c?oc=5",
+      "title": "Morgan Stanley is letting clients invest in major sports sponsors",
+      "snippet": "Marketing Brew, 2024-10-31T07:00:00+00:00",
+      "publisher": "Marketing Brew",
+      "published": "2024-10-31T07:00:00+00:00",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaG81c1dReUhRTkVzS3BZWDhiWW52VVA0TjNFalFJNDc0SmY1d2lvX2UxOFlKMk9yUUM4MFA1MWtnSno2elNpWDJIXzhOUTZPVVpaRVRFRkk0c1dwTUtqV2NyWFFNeWZJajZWeE0yMXVHOExmOW5uaTlDRkVVa25HUUFCX0U1b1HSAYwBQVVfeXFMTkFacnlORDJ0N2NnWldsbXFlcExoQ0plVDZSWklVcEVPOTQzODlQcF9ZRkJHRjlFM3hoWWxMejF3eHQxelJ3NUQwaWpoRFNkU2tSZ2Y1OVgwUlA1R1I3clJKTFdaeDVaN3BXVlVNMVJzbVA3akJ1WVlTMUUwV2U0azRNZHJ4eXQtQzNvM28?oc=5",
+      "title": "Morgan Stanley is launching an investing index tied to sports leagues",
+      "snippet": "CNBC, 2024-10-31T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-10-31T07:00:00+00:00",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOci0wT2FKamFEWm5RVHBqYV81MFNxQlNUV2Z2ZG9vYVZPbTRWS2RYVkFVOEh1TUdscWx1U3AzVWd5UjdoTUdJbkVnYWxCU09hR2JXSWltUk5veFlLcmxzVTZDUlJiRU56OThXWlVWYTRQX2d2a29GQTN2d1YzQ0hicGNlRFhGRGhBQzNKRGFDM3JDb3AzMXhGRUlUTG5icU14Q0ZfaUtnNUJkRkgw?oc=5",
+      "title": "WTA Foundation and Morgan Stanley host Come Play clinics in Hong Kong",
+      "snippet": "WTA Tennis, 2024-10-30T07:00:00+00:00",
+      "publisher": "WTA Tennis",
+      "published": "2024-10-30T07:00:00+00:00",
+      "published_date": "2024-10-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnM1YWY1UmVsbHcweHBLTWRKd1JZRTdlcGI0Y1lyemd6SHpHT1pOSk9fLXlqWGJEdmRsd2xJYzBzSktUNXVYa3JxLWg5V0VmQU5ydEd6VDVzdlpudl9GajlIV3BTLUpNNkg1U1g5eDVmU1hBZGVramM4N3Y5S3FfS0dmS0xmZEVJTTBPRFRlM0dKY3pNeUNwMnFLN1ZUZVhhQkR6ZkJtSWlrNGJXUE1fblRWY2PSAboBQVVfeXFMTW11QnNkbUZCUGpFcExxbVoyS25YT1FXRnVJU01uS2ltUlk5eFh0STZCS0ltZjFfdWFMbzJLWFVMcWN3aTRfR0Zld1I2NW9zNzJjVlJJZjZldWVEZ25RQ1hDb196cHVVT3oyanJCV2tBUUhoSDBtcnd4TEpPSWM5NkJHbXNNQmdLSk53WjRZZzdnTnBRQXNwdWhibTFadmRvRVR5bUpUQlczOHFZeFd2dUZRNzlma1NTQzNn?oc=5",
+      "title": "Morgan Stanley CEO says the era of zero interest rates and inflation 'is over'",
+      "snippet": "CNBC, 2024-10-29T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-10-29T07:00:00+00:00",
+      "published_date": "2024-10-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 116.85 on 2024-11-01",
+      "published_date": "2024-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6697320,
+      "volume_vs_avg_20d": 0.65,
+      "return_20d_pct": 8.31,
+      "return_5d_pct": -0.03,
+      "dividend_last": {
+        "ex_date": "2024-10-31",
+        "amount": 0.925
+      },
+      "dividends_ttm": 3.55,
+      "dividend_yield_ttm_pct": 3.04
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2024-11-01",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 13529000000,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 55847000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2942000000,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 9853000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1.85,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.15,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1617863626,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 90160000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269898000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-05",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 189047364698,
+      "pe_ttm": 19.0
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

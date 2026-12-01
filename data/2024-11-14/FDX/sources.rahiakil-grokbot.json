@@ -1,0 +1,222 @@
+{
+  "ticker": "FDX",
+  "date": "2024-11-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-14",
+  "news_cutoff": "2024-11-14T21:00:00Z",
+  "generated_at": "2026-12-01T22:28:03Z",
+  "collected_at": "2026-12-01T22:28:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx\" stock after:2024-11-10 before:2024-11-15",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjRxdW10S01mbEljb2ptSmphMHRMbnREVldCOEl6RDgtc2ptbWs0eTdsRWlqQUI2RzJ1dHhpY3l1SnJTQmt3aThDMld4bUdod2kzR096bGxqYXNadzFuNDR3bjhUZGhQdTBLRm1NVURDRktORlp0ZDRmSTZ1eDlUOHNUeTdGdnZB?oc=5",
+      "title": "FedEx builds capacity in Latin America with new flight routes",
+      "snippet": "Yahoo Finance, 2024-11-13T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-11-13T08:00:00+00:00",
+      "published_date": "2024-11-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOE9BWFMyR2hvYW15dG1NTzJ1aV82WDZReHVoc2NGcXlJVXFFTWt3WmNSTmxWaldLTjN2VEt3dWlNV19SVEtwRnVtSm9vcTFndVl2N0g4SVhSamFuY1RubEZLRlJ0d0tKbkEta0dVRjJnNWptdDVSTlJRZXlMbTVuUlBuSDA0QWNOQThSeVBydTRzcHdLYVJkdFRnM0FyeEtXSWd4REZRQQ?oc=5",
+      "title": "FedEx and UPS are targeting smaller customers with lower prices",
+      "snippet": "Voronoi by Visual Capitalist, 2024-11-13T08:00:00+00:00",
+      "publisher": "Voronoi by Visual Capitalist",
+      "published": "2024-11-13T08:00:00+00:00",
+      "published_date": "2024-11-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcjMzdmtaTWdvRHh5bVpjZDFicEQ5RUFTMkRiNk44N3BsTEJiMkhudklVQ2pmN3NOWW5WSy00cE05Z0o0ZGpPNVg1WlA4a21fTU1xb2dQa2FfbEdrVXBOT2xZSDExREVfSFU1a1V5bTdOZmZSTXlBdGJlckh6SHlJRjBFZmxyUVE5MHBlem9HQVdMbEkzeTF5WFh0U2lhMVk5RDBRcFhRXzRqUF9iNllremJfMUphYW1Gdl9KODhkRC1aN285c3lDZHBkTUN5ODNudlhJNdIB2gFBVV95cUxQOFM2Vld2OWlub21HS2JjbnNZa0EwUzhHWEZQLVVJZkRSU2hWX3Z4QXVnOWthRnhENVNtOUJ4eWRFaGJMc0FYQnZMSmVHX25XM19qNEExb3hPZVpkdE1KdHlXU0k0N1gza2xJaWp1RmlTQkQ1UXBzOHdrR1B0RUJQSWd2Z0Iwb3JNU04ya3pnR0VuQ1pVREZBeHZaNG5HZ2VBQ2FvV0wtTVBLbFlXZGg5cmtreEdtNzZjSGNNcVItemY0RmVvTFhrT3JVdlp5TVBTNHdFMVp0VkJQdw?oc=5",
+      "title": "FedEx ties up with Invest India to boost SMEs growth",
+      "snippet": "The Times of India, 2024-11-12T08:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2024-11-12T08:00:00+00:00",
+      "published_date": "2024-11-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.649,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlp2MTNjNGVDblBUYXo2NFlQTWpEcnFEYi1qV2xUbzV0Zml6eUU1V2ZXTkc1amozbm9NM3k5U0hvMTNYTTBIc0JVQzFnSDg0NXN0XzZuRVFHZWhYUnVvUlVzZ0tDVDk4RzFldHpaUFd1bHZGS1VpS2NHRzM5ZHZDbGFaRkFleU9DaUxkMEw1aVE2ZHpINHdKaHl5U2czWEM4djlNOHBHZlA1ekNSVFAtbTZYaGw4bEM3RWFJbGdrNDdrV3pmVlE?oc=5",
+      "title": "Are banks, post offices, UPS and FedEx open on Veterans Day?",
+      "snippet": "The Clarion-Ledger, 2024-11-11T08:00:00+00:00",
+      "publisher": "The Clarion-Ledger",
+      "published": "2024-11-11T08:00:00+00:00",
+      "published_date": "2024-11-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 235.5278 on 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048911.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024108107/fdx-20240831.htm",
+      "title": "SEC 10-Q filed 2024-09-19",
+      "published_date": "2024-09-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024083577/fdx-20240531.htm",
+      "title": "SEC 10-K filed 2024-07-15",
+      "published_date": "2024-07-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024108098/fdx-20240919.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-09-19",
+      "published_date": "2024-09-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1692823,
+      "volume_vs_avg_20d": 0.92,
+      "return_20d_pct": 6.57,
+      "return_5d_pct": 3.21,
+      "dividend_last": {
+        "ex_date": "2024-09-09",
+        "amount": 1.112
+      },
+      "dividends_ttm": 4.2546,
+      "dividend_yield_ttm_pct": 1.81
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048911.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2024-09-19",
+        "report_date": "2024-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024108107/fdx-20240831.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-09-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024108098/fdx-20240919.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-07-15",
+        "report_date": "2024-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024083577/fdx-20240531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "point_in_time": "facts filed on or before 2024-11-14",
+      "revenue": {
+        "latest_quarter_end": "2024-08-31",
+        "latest_quarter": 21579000000,
+        "latest_quarter_filed": "2024-09-19",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 87591000000,
+        "ttm_end": "2024-08-31",
+        "ttm_basis": "FY 2024-05-31 + YTD 2024-08-31 - YTD 2023-08-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-08-31",
+        "latest_quarter": 793000000,
+        "latest_quarter_filed": "2024-09-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4041000000,
+        "ttm_end": "2024-08-31",
+        "ttm_basis": "FY 2024-05-31 + YTD 2024-08-31 - YTD 2023-08-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-08-31",
+        "latest_quarter": 3.24,
+        "latest_quarter_filed": "2024-09-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 16.37,
+        "ttm_end": "2024-08-31",
+        "ttm_basis": "FY 2024-05-31 + YTD 2024-08-31 - YTD 2023-08-31"
+      },
+      "shares_outstanding": {
+        "value": 244323464,
+        "as_of": "2024-09-17",
+        "filed": "2024-09-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5943000000,
+        "as_of": "2024-08-31",
+        "filed": "2024-09-19",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 19664000000,
+        "as_of": "2024-08-31",
+        "filed": "2024-09-19",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 57544967964,
+      "pe_ttm": 14.39
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "tier": "sp500"
+    }
+  }
+}

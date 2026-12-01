@@ -1,0 +1,300 @@
+{
+  "ticker": "DIS",
+  "date": "2024-11-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-15",
+  "news_cutoff": "2024-11-15T21:00:00Z",
+  "generated_at": "2026-12-01T22:21:02Z",
+  "collected_at": "2026-12-01T22:21:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2024-11-11 before:2024-11-16",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjA0a0NxRXJFT0o3OHFMMndNYVg5X2lmRGtvenJ0c1dLdDhBNGpkTV8yNTJKRGtHWmdaTEJ3dTBmamxmaUdVS01ydjh0TFhEelZtQ2l0SzZDZHJQWWpaN1k4OWpTbzVxQWRELWNvNE9kUTlYelJYdmJHaFNaY3JvV3FJZw?oc=5",
+      "title": "Walt Disney CEO Bob Iger Plans to Sell Up to $41 Million of Stock",
+      "snippet": "Barron's, 2024-11-14T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjBreTJkalBXTGs2MTB3WGY0RGFVUG83c1hSVnF2dVZPNVhVWTJGUTc5UHF3aWRlYVloNnVPOUc5bjJHY095bGpVcWRqWmZLa0x5d0lqdk5rRWIzOXo0RGZkVVJvR012X0JvRnhzQUQ4MUFqZ3dOWEJjOXdNZURUOQ?oc=5",
+      "title": "Disney\u2019s Flywheel Picks Up Some Speed",
+      "snippet": "WSJ, 2024-11-14T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DTmpDNFlGM0RZS0FKaDF6TmZjbl9SdktYNXVKcjhiZ1FwUnpkRHpiWHhxQzAxRWl2bW1EdFFhNnJSSDEyX3VFRExzRkIweWNxeHVSXzl6ZnhXR1VzLXpNSnJsREk5ZWxaX3ZMTUlhcUZRZ9IBd0FVX3lxTE8yYjY1a2ZQTWY3SmQ5NkY0TUozcGpyS0lyOFdmNTVIclJyWGJMdDNIc0t4VGFSVDdqSlNtLV9yV2RRcHFncXhkc3Z0S3A2d2ttZ3pMaHN2dW5IVTluZmJBaEhXQ1VzRkRFdS1DVE5qN3dURTZSTEFn?oc=5",
+      "title": "Disney stock surges on streaming growth, guidance",
+      "snippet": "CNBC, 2024-11-14T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.727,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlhVTkJsazlveWRGVnhuWm80aDJJMm5tVEtSLXJBSTVJWmZfRFU5bk94WVZPVm1MaVl6OXQxSVR2a0VWTkdCYWR2T1JXMzkwZVFzVDk4b05HdVY4ZDU1R2l5a1VUM3M1dkhVcjl1WEllOU0zZERwdG1EOGtjYzRJWVRpVmdBcWs?oc=5",
+      "title": "Disney Swings to Streaming Profit of $321 Million in Q4, $134 Million for 2024",
+      "snippet": "Yahoo Finance, 2024-11-14T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk9BbHBnZlJpbVI3cjZZdXFudkdWRTV5cWV6WlZaOGk4a0JDOVdtTHMwcmVjT1BuSW1VczBrUGxLaV9ITlE3TElUX29WWVB3cWpkYjZPU3A5d1VTRG1mWnptc1J4cFpqVVRRVk8xQWl4WTVqYkZXbGh3OEptMkhvNlBuSm5BUFV0Nmt4aG9lQlhVN1A5RmluZXY4THlmV0FnOVF6ZFFkcTV0Zw?oc=5",
+      "title": "Disney Earnings Q3 2024: Five Years After Launch, is Disney+ Enough?",
+      "snippet": "Parrot Analytics, 2024-11-14T08:00:00+00:00",
+      "publisher": "Parrot Analytics",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ1FpZ2pfUThzaVJIUERtV2UzS1RBN3ZSQ3pnQ1ptNFZjajk1WkFLTnNvS1FRSGZHSnpQRkM0TWY3OUdTLUU4RkVwQ3h5emJlb25Rdk9wc3FjdEVndWpTV19HQXFNMEh6UzlJaHVtcTNPWl9PMGMzNEN1ZUFjSGdJN0xzeFpHeVVXVDBDaWI0R1Nqdw?oc=5",
+      "title": "Disney CEO Bob Iger to Sell Up to $41M in Stock",
+      "snippet": "The Hollywood Reporter, 2024-11-14T08:00:00+00:00",
+      "publisher": "The Hollywood Reporter",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvMGp2OGJRU1llSFRNYVhvUXpJX2hFR1lhNVdGT3hFZ185YnUyX0VVeXlVUXY1WUJWZnBsdTQ0dGJrX2tzMjZDZWdZeEs1RGhzbmkzR0NZaWhqclZOc2FENHp3NDE4UVphakdDc3lESlhVbjlXX1ZLZg?oc=5",
+      "title": "Disney CEO Bob Iger to Sell Off Up to $41 Million in Shares",
+      "snippet": "TheWrap, 2024-11-14T08:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2024-11-14T08:00:00+00:00",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000275/dis-20241114.htm",
+      "title": "SEC 8-K filed 2024-11-14",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm",
+      "title": "SEC 10-K filed 2024-11-14",
+      "snippet": "FORM 10-K",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 115.08 on 2024-11-15",
+      "published_date": "2024-11-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000232/dis-20240629.htm",
+      "title": "SEC 10-Q filed 2024-08-07",
+      "published_date": "2024-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm",
+      "title": "SEC 10-K filed 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000275/dis-20241114.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000267/wk-form4_1731423271.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10069045,
+      "volume_vs_avg_20d": 3.18,
+      "return_20d_pct": 18.3,
+      "return_5d_pct": 16.22,
+      "dividend_last": {
+        "ex_date": "2024-07-08",
+        "amount": 0.45
+      },
+      "dividends_ttm": 0.75,
+      "dividend_yield_ttm_pct": 0.65
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 14,
+      "10-K": {
+        "filing_date": "2024-11-14",
+        "report_date": "2024-09-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-11-14",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000275/dis-20241114.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-08-07",
+        "report_date": "2024-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000232/dis-20240629.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 2798,
+      "value_bought": 0,
+      "value_sold": 279772,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000267/wk-form4_1731423271.xml"
+      ],
+      "net_shares": -2798,
+      "net_value": -279772,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2024-11-15",
+      "revenue": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 22574000000,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 91361000000,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 564000000,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 5773000000,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 0.25,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 2.72,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "shares_outstanding": {
+        "value": 1810939306,
+        "as_of": "2024-11-06",
+        "filed": "2024-11-14",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6102000000,
+        "as_of": "2024-09-28",
+        "filed": "2024-11-14",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 38970000000,
+        "as_of": "2024-09-28",
+        "filed": "2024-11-14",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 208402895334,
+      "pe_ttm": 42.31
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

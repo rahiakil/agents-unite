@@ -1,0 +1,176 @@
+{
+  "ticker": "FOXA",
+  "date": "2025-07-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-28",
+  "news_cutoff": "2025-07-28T20:00:00Z",
+  "generated_at": "2026-12-01T00:24:27Z",
+  "collected_at": "2026-12-01T00:24:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Fox Corp\" stock after:2025-07-24 before:2025-07-29",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FOXA/history",
+      "title": "FOXA daily price history (Yahoo Finance)",
+      "snippet": "close 56.4 on 2025-07-28",
+      "published_date": "2025-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001754301.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001754301.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025024466/fox-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-12",
+      "published_date": "2025-05-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828024036123/fox-20240630.htm",
+      "title": "SEC 10-K filed 2024-08-08",
+      "published_date": "2024-08-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025024454/fox-20250512.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-12",
+      "published_date": "2025-05-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3099740,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -0.69,
+      "return_5d_pct": 1.68,
+      "dividend_last": {
+        "ex_date": "2025-03-05",
+        "amount": 0.27
+      },
+      "dividends_ttm": 0.54,
+      "dividend_yield_ttm_pct": 0.96
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001754301.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2025-05-12",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025024466/fox-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-12",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828025024454/fox-20250512.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-08-08",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828024036123/fox-20240630.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001754301.json",
+      "point_in_time": "facts filed on or before 2025-07-28",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 4371000000,
+        "latest_quarter_filed": "2025-05-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 16105000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 346000000,
+        "latest_quarter_filed": "2025-05-12",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1865000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 0.76,
+        "latest_quarter_filed": "2025-05-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.07,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1,
+        "as_of": "2019-03-18",
+        "filed": "2019-03-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4815000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6601000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 13.86
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Broadcasting",
+      "tier": "sp500"
+    }
+  }
+}

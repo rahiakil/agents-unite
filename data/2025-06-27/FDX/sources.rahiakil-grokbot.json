@@ -1,0 +1,373 @@
+{
+  "ticker": "FDX",
+  "date": "2025-06-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-06-27",
+  "news_cutoff": "2025-06-27T20:00:00Z",
+  "generated_at": "2026-12-01T03:35:22Z",
+  "collected_at": "2026-12-01T03:35:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx\" stock after:2025-06-23 before:2025-06-28",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzA3YXl4R09sdi0xZUk1YnFlUDNCYkl3cDVKOHdnOEJkbnFJSXc0UDdmWGZFMUQ1c01hQWhYaDdPZHpaRVBqQnZCeU4wLW1xWmoyVzJ0SEVEdVZkdnZlaTE4YmdyRkZaN3JMMEp5UDlLY1lSMDYxOTdSMjI5cEVwcmpyb1VzQQ?oc=5",
+      "title": "FedEx to close 30% of package facilities as network integration ramps up",
+      "snippet": "Yahoo Finance, 2025-06-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-06-26T07:00:00+00:00",
+      "published_date": "2025-06-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGJNTzlSMlBfaS0ybDdpcTRtN3JiWFNRdTBRcEFLcGx5bGlEZDlPajVCWGNvWEwxNlRlZ0N1anh1Qy02am9iOWFHcXA1ZVlranR2M2ljMXZieFB2dWZ3RVZ6NUZqTXlJemZRVTNFalZ1d3VYeklKcVVxd0RJSmlaWmlDVlNmZ01JMjZyNGh4Qm02SFZ1Q3lCRQ?oc=5",
+      "title": "Watch Analyst Jason Seidl: Fedex Pain & Investor Gain",
+      "snippet": "Bloomberg.com, 2025-06-25T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-06-25T07:00:00+00:00",
+      "published_date": "2025-06-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSjJJS28xNGtfcDVPV0VqRWZ0ZTZSS2RHQXN3WTdTM0N2dWVEdXlacjZYbTNTMWJySTdPdDY1cmtnc242WUY2bEFCeXBKWldqaGp0RmJBMFpyaE45bzJCcW9aRkM4a29WalRTNHZCVTkyMGh6bVdSRkI4d0tQT3oxN2N3?oc=5",
+      "title": "FedEx Vs UPS: Which Delivery Services Stock is the Better Buy the Dip Target?",
+      "snippet": "Yahoo Finance, 2025-06-25T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-06-25T07:00:00+00:00",
+      "published_date": "2025-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjlsMHhJLUpwU2lSSzNnQzhUMHdSM0JUMVc3V0U3UWdDd2VibUJtX3NBU24tTFQ0dTFlaVdOMDdqeE9YRVl6cjkyWlRROG9pS1Z4dllBQ0xzcDdwR25BNFJOVE9Xc0NwN0tFUlRwaTFvcG5BVUFOM3FtODNoSWVjTDczQ2ZmLUc1bkVHR3lESjBuSGpmcHVXd0hLalFzRWhnTm5GSUhzOWQ?oc=5",
+      "title": "FedEx Stock Tanks Over 5%, Forecasts $1 Billion in Cost Savings Next Year",
+      "snippet": "TIKR.com, 2025-06-25T07:00:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2025-06-25T07:00:00+00:00",
+      "published_date": "2025-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWRKaHZXd0xGYTJqM1RCeXplbjVVbTIzVGVtR1dQT1pMVHNwazVYXzhNRE55empKWnBqNDNOSHNyY05Od24zVENXNkJPMjRISTRWdG9hdS1vTTlxV0tGbEg5LTRUeXhVdU9EZXpKczJla0M4NXMzSk81RFNFYk43bF9QN0JvamtRb0xaU1Y4VGtJbm1XTDRSbDZFdmNEdkVqS2lNZkNUVWEzYVZ3VG5KQg?oc=5",
+      "title": "FedEx Stock Sinks After Shipping Giant Does Not Provide Full-Year Outlook",
+      "snippet": "Investopedia, 2025-06-25T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-06-25T07:00:00+00:00",
+      "published_date": "2025-06-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNC1NMkpMUloyZUtjWnAtUlpxVDBxX3J2OGVFUG9CdVZJbTd6dEFqZW1VclpKYWFOc3dXbFZJRTdaUndtcHZRNjFWS2tweG05YTNfb29MQUxteERRRFhvY3lFWDhYdjFGdjRJM1FoTkZCUXJIandnd29tZTQxb2U3WHFtV2dORFQxMWZhXzIyWllnM0dPVWFEX2RQY2xIeHROTHVkaGNDdDkwNEJf?oc=5",
+      "title": "What Analysts Think of FedEx Stock Ahead of Earnings",
+      "snippet": "Investopedia, 2025-06-24T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-06-24T07:00:00+00:00",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUJ0VHdGRnp3SWZXS0VITVl2ZjlmZFB6UHcwX0I3ekViQkJicUtwY2pjRnZjS29JUHhINXp4cWgyZC1zUk5RZEZ0ZHRpb2daZWtpdnlyRjhIdm84UFN0UFhnS0pZZDMtdFVHdDYtVmJ6OXlKYzI1bl9neldsbkFHdVF5Ti1hRjJJM0FSUlhnRjloLWsxUWtlLVVtOTAxaGZ3YXYxclhNM0liLUox?oc=5",
+      "title": "FedEx shares sink 5% after profit outlook highlights tariff challenges",
+      "snippet": "Reuters, 2025-06-24T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-06-24T07:00:00+00:00",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjFNYklzQzVyLVZpYVROVGhveW5aanBJYTZpbTZIdEJmZ09rRENHTnk0d1ZBQ0dLWTBrMkVzS2JIWmw4MEFrbnhIUXZjMXBvdDVLNEd6Mm55Z1F6MmRGQWg3VjRoRjRRbFUxMWxuZy05V3NITnBuRWJRd08tdHJOYTJySV9QUnJrR2JBNQ?oc=5",
+      "title": "FedEx retires a dozen freighter aircraft in efficiency move",
+      "snippet": "Yahoo Finance, 2025-06-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-06-24T07:00:00+00:00",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WaUh0WXpKME40LW8tYmE0VVdha1VuZGsxYTdBZzJHMnhFN1lPeHNVN1FGaWxHVm1GYVVLMVd5VkpHdUtfeFJYRXRMSU1wZ1JmSlo5Q0hXTGgxX25LQWhfLUdORGo4dWxuN0JOY0w5cGbSAXZBVV95cUxQSkNMM0ZiV2llOTFUX1d1LXJaTmpZR083QXJkRTFPY3ZnOWQzS3YtajNKNFhXT0tNY0xpMlZfYzZtSjJPeEprcEtOZVFkWHU3SkhCeEJjMS1hMkZ3SzZZQ1dwV0tYc0tSMUJZaUFWZzJhV0FhdGdB?oc=5",
+      "title": "FedEx beats earnings estimates, forecasts $1 billion cost savings in the next fiscal year",
+      "snippet": "CNBC, 2025-06-24T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-06-24T07:00:00+00:00",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yTHVncWxVSkk0NGM4cXVjckpDWFA4UVFTWHlGOVhrUFJvNXo1X3hkaGdnQS1IVkZsczZmTms1eGpmSWk3ZGx2TXVnWXh5MDdNaFhDd3doeXlaX3ZUUFVwM2NpTUZESi1lVkVRSEVNQQ?oc=5",
+      "title": "FedEx Stock Slumps as Shipping Giant Shelves Full-Year Forecast",
+      "snippet": "Investopedia, 2025-06-24T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-06-24T07:00:00+00:00",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000005/fdx-20250624.htm",
+      "title": "SEC 8-K filed 2025-06-24",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 184.4561 on 2025-06-27",
+      "published_date": "2025-06-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-06-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048911.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017025042672/fdx-20250228.htm",
+      "title": "SEC 10-Q filed 2025-03-20",
+      "published_date": "2025-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024083577/fdx-20240531.htm",
+      "title": "SEC 10-K filed 2024-07-15",
+      "published_date": "2024-07-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000005/fdx-20250624.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-06-24",
+      "published_date": "2025-06-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018208/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018202/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018198/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018196/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018194/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018192/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018190/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018188/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3072704,
+      "volume_vs_avg_20d": 1.64,
+      "return_20d_pct": 3.93,
+      "return_5d_pct": 1.27,
+      "dividend_last": {
+        "ex_date": "2025-06-23",
+        "amount": 1.1684
+      },
+      "dividends_ttm": 4.5044,
+      "dividend_yield_ttm_pct": 2.44
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048911.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 10,
+      "earnings_8k": {
+        "filing_date": "2025-06-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000005/fdx-20250624.htm"
+      },
+      "10-Q": {
+        "filing_date": "2025-03-20",
+        "report_date": "2025-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017025042672/fdx-20250228.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-07-15",
+        "report_date": "2024-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024083577/fdx-20240531.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018208/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018202/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018198/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018196/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018194/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018192/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018190/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048911/000112760225018188/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "point_in_time": "facts filed on or before 2025-06-27",
+      "revenue": {
+        "latest_quarter_end": "2025-02-28",
+        "latest_quarter": 22160000000,
+        "latest_quarter_filed": "2025-03-20",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 87815000000,
+        "ttm_end": "2025-02-28",
+        "ttm_basis": "FY 2024-05-31 + YTD 2025-02-28 - YTD 2024-02-29"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-02-28",
+        "latest_quarter": 908000000,
+        "latest_quarter_filed": "2025-03-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3913000000,
+        "ttm_end": "2025-02-28",
+        "ttm_basis": "FY 2024-05-31 + YTD 2025-02-28 - YTD 2024-02-29"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-02-28",
+        "latest_quarter": 3.79,
+        "latest_quarter_filed": "2025-03-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 16.07,
+        "ttm_end": "2025-02-28",
+        "ttm_basis": "FY 2024-05-31 + YTD 2025-02-28 - YTD 2024-02-29"
+      },
+      "shares_outstanding": {
+        "value": 239598919,
+        "as_of": "2025-03-18",
+        "filed": "2025-03-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5135000000,
+        "as_of": "2025-02-28",
+        "filed": "2025-03-20",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 19530000000,
+        "as_of": "2025-02-28",
+        "filed": "2025-03-20",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 44195482163,
+      "pe_ttm": 11.48
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "tier": "sp500"
+    }
+  }
+}

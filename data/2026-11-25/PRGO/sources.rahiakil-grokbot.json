@@ -1,0 +1,187 @@
+{
+  "ticker": "PRGO",
+  "date": "2026-11-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-25",
+  "news_cutoff": "2026-11-25T21:00:00Z",
+  "generated_at": "2026-12-01T17:47:49Z",
+  "collected_at": "2026-12-01T17:47:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Perrigo\" stock after:2026-11-21 before:2026-11-26",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12QUFGdkd6NkU2bVRTRXFtUXk1ZFhYQ2ppY0xWOFU1a3poQkl4blJpcDZVMnJLV2Y1eE9rVTE3QmRVT3ZoTXNQVg?oc=5",
+      "title": "Perrigo Company Stock Price Forecast. Should You Buy PRGO?",
+      "snippet": "StockInvest.us, 2026-11-24T08:00:00+00:00",
+      "publisher": "StockInvest.us",
+      "published": "2026-11-24T08:00:00+00:00",
+      "published_date": "2026-11-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PRGO/history",
+      "title": "PRGO daily price history (Yahoo Finance)",
+      "snippet": "close 16.3 on 2026-11-25",
+      "published_date": "2026-11-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585364.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001585364.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000162/prgo-20260926.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000009/prgo-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000160/prgo-20261104.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2175960,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 2.39,
+      "return_5d_pct": -3.78,
+      "dividend_last": {
+        "ex_date": "2026-08-28",
+        "amount": 0.29
+      },
+      "dividends_ttm": 0.87,
+      "dividend_yield_ttm_pct": 5.34
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0001585364.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000162/prgo-20260926.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000160/prgo-20261104.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-26",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585364/000158536426000009/prgo-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585364.json",
+      "point_in_time": "facts filed on or before 2026-11-25",
+      "revenue": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 988600000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 4090200000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": -27500000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -1769700000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": -0.2,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -12.77,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "shares_outstanding": {
+        "value": 138801872,
+        "as_of": "2026-10-30",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 436600000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3282800000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2262470514,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp600"
+    }
+  }
+}

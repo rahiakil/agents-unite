@@ -1,0 +1,186 @@
+{
+  "ticker": "UNH",
+  "date": "2025-01-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-03",
+  "news_cutoff": "2025-01-03T21:00:00Z",
+  "generated_at": "2026-12-01T18:41:02Z",
+  "collected_at": "2026-12-01T18:41:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"UnitedHealth\" stock after:2024-12-30 before:2025-01-04",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORENZMGxEWEIzYS1JbS1YQkV2cUZoMmd1UjFpMVQ1UGNGYWx4MUs2Tm1KZFVBVWpaN29yZWR1Sjhpc2R1bWp2N3JlblJwUUZ6b1g3UHJtR01KeVd4U19hQlFNaTVjdzhocGlwdUU5R0QzTkpoRHRLUUJXWjJnbFhiQVNjNlFHalRyRlpISGlhOXlfWTRU?oc=5",
+      "title": "How UnitedHealth Became an American Goliath",
+      "snippet": "WSJ, 2024-12-31T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2024-12-31T08:00:00+00:00",
+      "published_date": "2024-12-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UNH/history",
+      "title": "UNH daily price history (Yahoo Finance)",
+      "snippet": "close 513.0 on 2025-01-03",
+      "published_date": "2025-01-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000731766.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6324 Hospital & Medical Service Plans",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000323/unh-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-04",
+      "published_date": "2024-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000081/unh-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-28",
+      "published_date": "2024-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000320/unh-20241015.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-15",
+      "published_date": "2024-10-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7123595,
+      "volume_vs_avg_20d": 0.42,
+      "return_20d_pct": -16.01,
+      "return_5d_pct": 0.36,
+      "dividend_last": {
+        "ex_date": "2024-12-09",
+        "amount": 2.1
+      },
+      "dividends_ttm": 8.18,
+      "dividend_yield_ttm_pct": 1.59
+    },
+    "company": {
+      "sic": "6324",
+      "industry": "Hospital & Medical Service Plans",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000731766.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2024-11-04",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000323/unh-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000320/unh-20241015.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-28",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000081/unh-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json",
+      "point_in_time": "facts filed on or before 2025-01-03",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 100820000000,
+        "latest_quarter_filed": "2024-11-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 393898000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 6258000000,
+        "latest_quarter_filed": "2024-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 15133000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 6.56,
+        "latest_quarter_filed": "2024-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.53,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 920284334,
+        "as_of": "2024-10-31",
+        "filed": "2024-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 32400000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 74101000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 472105863342,
+      "pe_ttm": 33.03
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "tier": "sp500"
+    }
+  }
+}

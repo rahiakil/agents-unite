@@ -1,0 +1,186 @@
+{
+  "ticker": "WMB",
+  "date": "2025-05-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-29",
+  "news_cutoff": "2025-05-29T20:00:00Z",
+  "generated_at": "2026-12-01T05:47:19Z",
+  "collected_at": "2026-12-01T05:47:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Williams Companies\" stock after:2025-05-25 before:2025-05-30",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3R4MUpPcTNCT0Vhd2hWUUdnUjdxaUhvZjloTXFpNEhDOU1FYWFkSWRjSThBVE9EOXVNc0hIOTEwNXp2MEo4b1lKaFZweksyR3h5a042X1hJY1BlMmJPOTNXXzA1Q1U3MkN3QkE4elFGQ3FQcTJzM0RmbE5SamdsMVlvTWZ3M1JUUkNwQlhoaUhUZG5pTDlhWWt5NXZWbEtpdjBNWW1Raw?oc=5",
+      "title": "Williams (WMB) Revives Pipeline Projects in New York | WMB Stock News",
+      "snippet": "GuruFocus, 2025-05-28T07:00:00+00:00",
+      "publisher": "GuruFocus",
+      "published": "2025-05-28T07:00:00+00:00",
+      "published_date": "2025-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMB/history",
+      "title": "WMB daily price history (Yahoo Finance)",
+      "snippet": "close 60.27 on 2025-05-29",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107263.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000107263.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4922 Natural Gas Transmission",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000102/wmb-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-05",
+      "published_date": "2025-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000031/wmb-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-25",
+      "published_date": "2025-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000100/wmb-20250505.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-05",
+      "published_date": "2025-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6974095,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": 2.9,
+      "return_5d_pct": 4.04,
+      "dividend_last": {
+        "ex_date": "2025-03-14",
+        "amount": 0.5
+      },
+      "dividends_ttm": 1.925,
+      "dividend_yield_ttm_pct": 3.19
+    },
+    "company": {
+      "sic": "4922",
+      "industry": "Natural Gas Transmission",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000107263.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2025-05-05",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000102/wmb-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000100/wmb-20250505.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-25",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000031/wmb-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000107263.json",
+      "point_in_time": "facts filed on or before 2025-05-29",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 3048000000,
+        "latest_quarter_filed": "2025-05-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 10780000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 690000000,
+        "latest_quarter_filed": "2025-05-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2281000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 0.57,
+        "latest_quarter_filed": "2025-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.87,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1221006379,
+        "as_of": "2025-05-01",
+        "filed": "2025-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 100000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 24122000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-05",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 73590054462,
+      "pe_ttm": 32.23
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Storage & Transportation",
+      "tier": "sp500"
+    }
+  }
+}

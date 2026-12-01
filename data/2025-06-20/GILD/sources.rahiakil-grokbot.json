@@ -1,0 +1,262 @@
+{
+  "ticker": "GILD",
+  "date": "2025-06-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-06-20",
+  "news_cutoff": "2025-06-20T20:00:00Z",
+  "generated_at": "2026-12-01T04:06:02Z",
+  "collected_at": "2026-12-01T04:06:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Gilead\" stock after:2025-06-16 before:2025-06-21",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGJ4VHdyMVpLQ2hmNVk1LW1HQTdBWTFjSnRWRjVaQmh1TVFCRlBnYTdZUmwzX2Iyc25Uc3RBVnNNZDlBRTByemU0UThiNjFLek0wYWo0ODRTcWRFVkFmbVZ6YUFyeHZPTXN1UnlQSkl5QXlGbkc1eFotRExpT18yYjU5LWxIRFZXNlFBYzU4RXV0TWdmSHY2ajlIZGExRmRiSXd3QmZwVzhidkpvRGthNkJhdXlPUU1CWFHSAcABQVVfeXFMUE1pZjFCY3FOWXZlR3RtYmFFSHA2cWxfaGVweUs4Sy1rV0V0dEhLRF96ZnZKRnJVQmhTTXN3NVBDVVJlNnVnZzJGLUNCVkVCd1hoUUp2em9lUXo4NzhRNGd4VWh2WFEtUHJxTXdzQTZVT0RPTWFaZ3NMaTNvY2RfX3czeWlaVTlJVE54Mk1fR1lOcDVOSFFqMWFiYTMyN20zUHdtQ2l2UkdLb3VmSXJMT3AwTFNFZnBmbGFoWTg1ckJ1?oc=5",
+      "title": "US approves Gilead's twice-yearly injection to prevent HIV",
+      "snippet": "The Hindu, 2025-06-19T07:00:00+00:00",
+      "publisher": "The Hindu",
+      "published": "2025-06-19T07:00:00+00:00",
+      "published_date": "2025-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREljcXNqNTZONl9vUGhnSWlrSlZPT2pNVTlrZlpIdXJrRk9QM05pWXhtVXRDaVEwVkZMRExnOUtmdkVCS3pybXBPVTFIN3hMUDBUOURCWlpSbG5rQWtMZ2k0TElELVlRLWJNSUxoelNSV0NudnlBRmJvM0xfa25oVE5MdGNxYnFlc0hPVVp0MXRxNWNhRDlHN2RWQ0gzYXR0VVZ2QVVzQk9tYVFxM2Q3VUYybll1VklZdXBub3NFdnE?oc=5",
+      "title": "Global markets live: Microsoft, Gilead Sciences, Ford Motor, Vodafone, UBS\u2026",
+      "snippet": "marketscreener.com, 2025-06-19T07:00:00+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2025-06-19T07:00:00+00:00",
+      "published_date": "2025-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMkM2YXhXN09QdGdWMlA4bm9hRUxjYjBId2NEUTZUanJyTl90aks3NkpLc2Z5bm1vY1VYNGxaanlzMU1DN2lEdXdlTXRnNEZBRkFBRDk2eEpnUXVwV3dHZmtrSHd3bURMNl9CUVBGX0p5SmRFN0pMNmpCNjR4cUhGcG9rX1NsQlZ1SWhxM1UzeUhpXzJPX3lvR29DTnhhR284NWRfU3JwaE5PX29vWHNWUFBBb3AzcDhkZWVidnZpTlVkWG45aF9xQWRqS25zLUZENEtVQks5aW12WWRkczRZQjl6bmtjbFhZejh3VXloaG9rdFhuRWJDbVB6bHprUzRoSWx4dTBaUmdGem9v0gGSAkFVX3lxTFBNZC0wOTc0MFI0cS1wdnhjVWZzcGFFdEdkbzNSRWpaMFBLVkRxRkdvMW0zdGVLMjdHWkpiSjVacXFtTnF1Um9NQjAwdkYwRlBhWGJpVFFvRGgtN0g4dG1JWmQtLThybDdVR3lWM2R5bVE0eExTYkd0NVhkSUNtTWFiMFg5UGpQc1prZkxfYzJMWjRSRkxlSjFaOXZvMTRsekZhRHZlVDhqZ2l0b2dqSVIzYzB2MTE0QXFteGpxSEFPaDJJQlVmS1Z3eGtwV1FwVTB0cjFFZHEtbTdqcUMzX1BydW10eEJxUGJKbWF6elNodFA4OU9HTmR4dVE2ZTJIWWJNQXhoc3ZzRWJDeUNHcDdUYXc?oc=5",
+      "title": "Gilead's bi-annual HIV prevention jab gets FDA approval: How much does it cost and how it works? All you need to know\u2026",
+      "snippet": "Livemint, 2025-06-19T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-06-19T07:00:00+00:00",
+      "published_date": "2025-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVZvekhCNzVsYTBja1ozc0pOdDlyNG9xM0VERHRVcWNhMXFTclh2bHFUUzRPXzlndzRJNGlVbEVoNGVwT0lYb2VTbldqYVM4cEZZTXhOU3BkbHpLTWM5TmVUb19Tb0tZRWJYQkxJTDgyRG9fZXhkWUx3OXJPb2t3WldHWWN1V2p0eXAzUlhPMnJIU1hKYnNZetIBngFBVV95cUxNcFVmSU16QWlZUUU3TUhFZ2pOV2JMclZCNG92b2NxdnB1cnZUclVfdmt1dUJvWjZPTFh1d25odElya09yNTZEamhiQ2tid2RFSG9wRGNxbGJENVctSklHNmdhWDV4ZW9wdS14b3l6SVl6V0dkaVZyYjc3THI5TVpkR0trOWpaY2ZCWkpDQlB0aXRCd0h4a2dHaXl4eGF6Zw?oc=5",
+      "title": "FDA approves Gilead's twice-yearly HIV prevention injection, offering a powerful and convenient new option",
+      "snippet": "CNBC, 2025-06-18T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-06-18T07:00:00+00:00",
+      "published_date": "2025-06-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45Q1VjMGZLRGlnSWhYNkh3dXZ2YzRNMGc0SXN0ZUk5LTRwc0RhN3ZUNnRZbkVocC1RS0MzTVlLUmpaR1hhYXpEbUhoMUR1aGZFUWoyam1TQ29XRGVzV0d0QlR2d3F6dmVsWUcxSTFMaVdNazRrWnZlY3BaRQ?oc=5",
+      "title": "FDA Approves Gilead\u2019s HIV Shot. It Works 99.9% of the Time.",
+      "snippet": "Barron's, 2025-06-18T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-06-18T07:00:00+00:00",
+      "published_date": "2025-06-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GILD/history",
+      "title": "GILD daily price history (Yahoo Finance)",
+      "snippet": "close 108.5 on 2025-06-20",
+      "published_date": "2025-06-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-06-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000882095.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000012/gild-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-07",
+      "published_date": "2025-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000006/gild-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-28",
+      "published_date": "2025-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000009/gild-20250424.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-04-24",
+      "published_date": "2025-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000112760225017692/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000112760225017689/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7836990,
+      "volume_vs_avg_20d": 2.97,
+      "return_20d_pct": 0.72,
+      "return_5d_pct": -3.17,
+      "dividend_last": {
+        "ex_date": "2025-06-13",
+        "amount": 0.79
+      },
+      "dividends_ttm": 3.12,
+      "dividend_yield_ttm_pct": 2.88
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000882095.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2025-05-07",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000012/gild-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-04-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000009/gild-20250424.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-28",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209525000006/gild-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 5500,
+      "value_bought": 0,
+      "value_sold": 605935,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/882095/000112760225017692/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/882095/000112760225017689/form4.xml"
+      ],
+      "net_shares": -5500,
+      "net_value": -605935,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+      "point_in_time": "facts filed on or before 2025-06-20",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 6667000000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 28735000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1315000000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5965000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.06,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.78,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1243929121,
+        "as_of": "2025-04-30",
+        "filed": "2025-05-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7926000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 22146000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 134966309628,
+      "pe_ttm": 22.7
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "ticker": "FFIV",
+  "date": "2025-03-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-11",
+  "news_cutoff": "2025-03-11T20:00:00Z",
+  "generated_at": "2026-12-01T13:08:17Z",
+  "collected_at": "2026-12-01T13:08:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"F5\" stock after:2025-03-07 before:2025-03-12",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FFIV/history",
+      "title": "FFIV daily price history (Yahoo Finance)",
+      "snippet": "close 265.31 on 2025-03-11",
+      "published_date": "2025-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048695.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048695.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3576 Computer Communications Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000026/ffiv-20241231.htm",
+      "title": "SEC 10-Q filed 2025-02-07",
+      "published_date": "2025-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869524000185/ffiv-20240930.htm",
+      "title": "SEC 10-K filed 2024-11-18",
+      "published_date": "2024-11-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000002/ffiv-20250128.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-28",
+      "published_date": "2025-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000032/wk-form4_1741125784.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 571635,
+      "volume_vs_avg_20d": 1.0,
+      "return_20d_pct": -13.96,
+      "return_5d_pct": -5.28
+    },
+    "company": {
+      "sic": "3576",
+      "industry": "Computer Communications Equipment",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048695.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2025-02-07",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000026/ffiv-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000002/ffiv-20250128.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-11-18",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869524000185/ffiv-20240930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 1300,
+      "value_bought": 0,
+      "value_sold": 384098,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000032/wk-form4_1741125784.xml"
+      ],
+      "net_shares": -1300,
+      "net_value": -384098,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048695.json",
+      "point_in_time": "facts filed on or before 2025-03-11",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 766489000,
+        "latest_quarter_filed": "2025-02-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2890012000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 166445000,
+        "latest_quarter_filed": "2025-02-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 594841000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 2.85,
+        "latest_quarter_filed": "2025-02-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.16,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 57652256,
+        "as_of": "2025-01-30",
+        "filed": "2025-02-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1152898000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-15",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 15295720039,
+      "pe_ttm": 26.11
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

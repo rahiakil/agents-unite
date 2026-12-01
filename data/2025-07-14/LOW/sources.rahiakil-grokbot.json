@@ -1,0 +1,186 @@
+{
+  "ticker": "LOW",
+  "date": "2025-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-14",
+  "news_cutoff": "2025-07-14T20:00:00Z",
+  "generated_at": "2026-12-01T02:30:08Z",
+  "collected_at": "2026-12-01T02:30:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Lowe's\" stock after:2025-07-10 before:2025-07-15",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xdTZJOUEwOFUtcnk0R05MOFBiX2Y4ZlZiVjJuVGRrcm1SY19WS1pBU29nQnFFSUwtdS1lRjVmaFkzSTEycGJQTkVza1ZTWTFPdWpNTVVhaUE3M1AwQmREb2txbHA3RjIxeUR4MmNtd1VUWTVa?oc=5",
+      "title": "Hurry, These Lowe's Member Week Deals Beat Amazon Prime Day Deals and Include Free Tools",
+      "snippet": "BobVila.com, 2025-07-11T07:00:00+00:00",
+      "publisher": "BobVila.com",
+      "published": "2025-07-11T07:00:00+00:00",
+      "published_date": "2025-07-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.791,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LOW/history",
+      "title": "LOW daily price history (Yahoo Finance)",
+      "snippet": "close 222.4 on 2025-07-14",
+      "published_date": "2025-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000060667.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5211 Retail-Lumber & Other Building Materials Dealers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000104/low-20250502.htm",
+      "title": "SEC 10-Q filed 2025-05-29",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000049/low-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-24",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000091/low-20250521.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-21",
+      "published_date": "2025-05-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2680730,
+      "volume_vs_avg_20d": 1.03,
+      "return_20d_pct": -0.49,
+      "return_5d_pct": -1.15,
+      "dividend_last": {
+        "ex_date": "2025-04-23",
+        "amount": 1.15
+      },
+      "dividends_ttm": 4.6,
+      "dividend_yield_ttm_pct": 2.07
+    },
+    "company": {
+      "sic": "5211",
+      "industry": "Retail-Lumber & Other Building Materials Dealers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "NC",
+      "source_url": "https://data.sec.gov/submissions/CIK0000060667.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2025-05-29",
+        "report_date": "2025-05-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000104/low-20250502.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000091/low-20250521.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-24",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066725000049/low-20250131.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json",
+      "point_in_time": "facts filed on or before 2025-07-14",
+      "revenue": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 20930000000,
+        "latest_quarter_filed": "2025-05-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 83240000000,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 1636000000,
+        "latest_quarter_filed": "2025-05-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 6826000000,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 2.93,
+        "latest_quarter_filed": "2025-05-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.12,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "shares_outstanding": {
+        "value": 560437659,
+        "as_of": "2025-05-27",
+        "filed": "2025-05-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3054000000,
+        "as_of": "2025-05-02",
+        "filed": "2025-05-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 30541000000,
+        "as_of": "2025-05-02",
+        "filed": "2025-05-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 124641335362,
+      "pe_ttm": 18.35
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "tier": "sp500"
+    }
+  }
+}

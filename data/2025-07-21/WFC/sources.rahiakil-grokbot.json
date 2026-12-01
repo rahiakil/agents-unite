@@ -1,0 +1,154 @@
+{
+  "ticker": "WFC",
+  "date": "2025-07-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-21",
+  "news_cutoff": "2025-07-21T20:00:00Z",
+  "generated_at": "2026-12-01T00:57:30Z",
+  "collected_at": "2026-12-01T00:57:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2025-07-17 before:2025-07-22",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZV9ZSXlVWkNkZ1FBaHlrZUM5bWdPVjZJT3RqS3pxRU9ZMllldlkzTFZ1bWxjNG9mQUhmM2J6RWYydzhSLWRWdkY5RTdfNXZ1ZlVIMmVOT1d4TkphMzFWazgtZU43RGk0SS1za3Q1WG9EZnJ0aHpUNWtPNlNEXzhqYm13eUt6ampQckp1MEtybUNFUlRwcEtZbkxUb2h5cmwtcUltZTRxRm01NnR5OTkzUlNEQnZsbDBENkJ5T3Vn?oc=5",
+      "title": "Wells Fargo's business in China, where senior executive faces an exit ban",
+      "snippet": "Reuters, 2025-07-18T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-07-18T07:00:00+00:00",
+      "published_date": "2025-07-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 80.28 on 2025-07-21",
+      "published_date": "2025-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20563680,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 6.47,
+      "return_5d_pct": -3.78,
+      "dividend_last": {
+        "ex_date": "2025-05-09",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.6,
+      "dividend_yield_ttm_pct": 1.99
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2025-07-21",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 20973000000,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 88910000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 4616000000,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 18909000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.63,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 3254182446,
+        "as_of": "2025-04-17",
+        "filed": "2025-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 176178000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 173660000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-29",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 261245766765,
+      "pe_ttm": 14.26
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "ticker": "A",
+  "date": "2024-11-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-21",
+  "news_cutoff": "2024-11-21T21:00:00Z",
+  "generated_at": "2026-12-01T21:54:18Z",
+  "collected_at": "2026-12-01T21:54:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Agilent\" stock after:2024-11-17 before:2024-11-22",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/A/history",
+      "title": "A daily price history (Yahoo Finance)",
+      "snippet": "close 132.06 on 2024-11-21",
+      "published_date": "2024-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090872.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001090872.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3826 Laboratory Analytical Instruments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087224000033/a-20240731.htm",
+      "title": "SEC 10-Q filed 2024-08-30",
+      "published_date": "2024-08-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087223000020/a-20231031.htm",
+      "title": "SEC 10-K filed 2023-12-20",
+      "published_date": "2023-12-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087224000024/a-20240821.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-21",
+      "published_date": "2024-08-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027863/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027862/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027861/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027860/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027858/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027621/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027620/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027619/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1911555,
+      "volume_vs_avg_20d": 1.51,
+      "return_20d_pct": 1.05,
+      "return_5d_pct": 1.41,
+      "dividend_last": {
+        "ex_date": "2024-10-01",
+        "amount": 0.236
+      },
+      "dividends_ttm": 0.944,
+      "dividend_yield_ttm_pct": 0.71
+    },
+    "company": {
+      "sic": "3826",
+      "industry": "Laboratory Analytical Instruments",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1031",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001090872.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2024-08-30",
+        "report_date": "2024-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087224000033/a-20240731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087224000024/a-20240821.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-12-20",
+        "report_date": "2023-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1090872/000109087223000020/a-20231031.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027863/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027862/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027861/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027860/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027858/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027621/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027620/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1090872/000112760224027619/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090872.json",
+      "point_in_time": "facts filed on or before 2024-11-21",
+      "revenue": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 1578000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6497000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2023-10-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 282000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1413000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2023-10-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 0.97,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.84,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2023-10-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "shares_outstanding": {
+        "value": 287327671,
+        "as_of": "2024-08-22",
+        "filed": "2024-08-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1782000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2137000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 37944492232,
+      "pe_ttm": 27.29
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "ticker": "CNP",
+  "date": "2025-01-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-14",
+  "news_cutoff": "2025-01-14T21:00:00Z",
+  "generated_at": "2026-12-01T17:58:31Z",
+  "collected_at": "2026-12-01T17:58:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CenterPoint Energy\" stock after:2025-01-10 before:2025-01-15",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CNP/history",
+      "title": "CNP daily price history (Yahoo Finance)",
+      "snippet": "close 31.86 on 2025-01-14",
+      "published_date": "2025-01-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001130310.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001130310.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000115/cnp-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-28",
+      "published_date": "2024-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000010/cnp-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-20",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000117/cnp-20241028.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-28",
+      "published_date": "2024-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4758600,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": -0.16,
+      "return_5d_pct": 2.61,
+      "dividend_last": {
+        "ex_date": "2024-11-21",
+        "amount": 0.21
+      },
+      "dividends_ttm": 0.81,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001130310.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "earnings_8k": {
+        "filing_date": "2024-10-28",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000117/cnp-20241028.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-28",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000115/cnp-20240930.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-20",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031024000010/cnp-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001130310.json",
+      "point_in_time": "facts filed on or before 2025-01-14",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 1856000000,
+        "latest_quarter_filed": "2024-10-28",
+        "concept": "us-gaap:Revenues",
+        "ttm": 8563000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 193000000,
+        "latest_quarter_filed": "2024-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 963000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 0.3,
+        "latest_quarter_filed": "2024-10-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.5,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 651727276,
+        "as_of": "2024-10-21",
+        "filed": "2024-10-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 129000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 19729000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 20764031013,
+      "pe_ttm": 21.24
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

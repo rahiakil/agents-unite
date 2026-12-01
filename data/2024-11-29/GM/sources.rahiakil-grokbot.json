@@ -1,0 +1,309 @@
+{
+  "ticker": "GM",
+  "date": "2024-11-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-29",
+  "news_cutoff": "2024-11-29T18:00:00Z",
+  "generated_at": "2026-12-01T21:20:02Z",
+  "collected_at": "2026-12-01T21:20:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2024-11-25 before:2024-11-30",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 9,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXAtaVltcEE5eTlHLVhvNTRnU1FkU01YMHVabTBpeGdvTG9GbFhIZGR6ZWNIeDdzaFVCSFU5a0luaWZiR3RGeWRfMTZjdGJuUklYUWhueTQ3ZFZMVHlEMW9aLUJfc2ZPcDhLVTM3VllPalp2UTB3c2hIbVdwdkFLUHI1Z3NCc2Z6VEh0QU54TUlQYlBjN1B4SjFsdFFuSmZOTnpwYUprMFVlTkhkZmNTYlNNWFZnM0pWc0xfSm13?oc=5",
+      "title": "GM and other US automakers would take big hit from Trump tariffs",
+      "snippet": "Reuters, 2024-11-27T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-11-27T08:00:00+00:00",
+      "published_date": "2024-11-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGMzN243REYtYmgzaEtCSFk3SlB2ZE16ZFRldV85SXZpelh4eDZoV2pjMFNfU0d3WUE0cnV5Z0hnaU1KVG52dzIzRGUxV0xIandwTlVfM1JPWU5kSElzV0E5bVh4ODN4NlU5RE5lX1dFTFZReFRpQmhnWjJkUjFHdThlaEc?oc=5",
+      "title": "General Motors to join F1 with Cadillac in 2026",
+      "snippet": "Drive, 2024-11-26T08:00:00+00:00",
+      "publisher": "Drive",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRXQ3Nk5EMmVNN19wSTVSNGdCaktkbzd2cXduX3JSbWpmUUpMWW4wb21vcDhXY0ZjMTlSNVowbVVHa3ozU2xjdXdXU001MExwek9kNG84anF5REhteV9WczQtcDhWUkVzRmNTbnVYbkJUS2RfaUlLLUIwUjFSd2dOSjM1Qm44bFg2dUtBT1VEeWMxUzBQemZuOGhaMU9IQQ?oc=5",
+      "title": "General Motors officially launches Cadillac Formula 1 team",
+      "snippet": "Driven Car Guide, 2024-11-26T08:00:00+00:00",
+      "publisher": "Driven Car Guide",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXFWQ05FSmEyeDM5alNZY2xnNllKZGt1OWpIR0VlczQ4TVhacDBGaUZnTnA0WGRNN01DTy1DVnVqR1ZJMVR1cDE3WURBWFNiWnF4YTByazFZbk5fTWJXVFVGWWVnQ3hfNDhGRzMyQnVVeWVrV3JIdEY4OTdrSjNqVFh0dkY1cnlEdENPN1NfWFU2RGNkb3AzdEpOTW8zQ1F1YTlTUmU1VDltN1JjRmpZNnBGN1VMdw?oc=5",
+      "title": "General Motors agrees deal to join F1 as 11th team in 2026",
+      "snippet": "BlackBook Motorsport, 2024-11-26T08:00:00+00:00",
+      "publisher": "BlackBook Motorsport",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlUwWDBEQUhGeW9aNmV5MzZJZ2lTb3hDcmpSWGU2ZU5WNm55RU9UMEJzSHY4Q3NLamE4OUNTLUp5anJ3b0FTZjQtYm1SNlM5TEVBZjZqUXBnZVd1ODA1TnEtS0ZuZmJ2LW52NmxtOE5xajFuSFFEMGxBYWFwcElkeXR6MTNJQldTUUJpeUllc0lHYVhSaHZqaTl4SmZtTnZQeXFN?oc=5",
+      "title": "General Motors To Enter F1 In 2026 Under Their Cadillac Brand",
+      "snippet": "2oceansvibe News, 2024-11-26T08:00:00+00:00",
+      "publisher": "2oceansvibe News",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeVUyc19UYks0WDE3VFVwMWtyZDhydnZzOVd4RmVSS1JRTzBNQllFTF9qSEtoZDBPOTR1TFdsWU9UUmk4bDNvanl2N3RCaTA4VlRQQmItTXgwUzlBakIwMENSTVpFRWZmRjQ2RGNsclpaSWlBd28zdll2NlVyTnEtaXBn?oc=5",
+      "title": "General Motors Company (GM) Hits Fresh High: Is There Still Room to Run?",
+      "snippet": "Yahoo Finance, 2024-11-26T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlpsNUxudTJzdVVlNjhhTU01TlBpSndxdmpib3FiT3Fkek9zTVRncVVYV0QtSjZKbHZNNmtzSHhmT0Zha3FRdy01enVmdTR2T0N5UW14Ql9zZkRxV3lLakViM2dPZnh6LVZmeU1Nb2EwenNNUVA5eWlGV1c3WGdfSDFB?oc=5",
+      "title": "General Motors Bringing Works Team to Formula 1 in 2026",
+      "snippet": "MotorTrend, 2024-11-26T08:00:00+00:00",
+      "publisher": "MotorTrend",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IX3U5aFZtT0ZIbUlkN2xlWW1CRkRsY240djdCNDMtdEhqY2llTG0wZ3Y2YzRUWm50Q05oZVFoZ0FBdTFiY01lZ25jbWswQWlybGNRblUyVGw1VUNrWVRESTVnNTJrWlNkbzVwRUFVOHlJMTFrUTRhcjY4bHk?oc=5",
+      "title": "Formula 1 expands grid to add General Motors' Cadillac brand and new American team",
+      "snippet": "NPR, 2024-11-26T08:00:00+00:00",
+      "publisher": "NPR",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tN0ZzcmhiV1NieVFXWWJNN1RMYVBITXZKQXJfd0tsQnRELU5IMXd2WGlmVFFVLUJHNE83TkZiQ3FxUld2MFJBN205UTA3cTVZUkExQWlUTkhzX01YVWI5SmM1ZjRzb01UbGhjT0ZR?oc=5",
+      "title": "Finally: This Kit Adds Apple CarPlay To General Motors' EVs",
+      "snippet": "InsideEVs, 2024-11-26T08:00:00+00:00",
+      "publisher": "InsideEVs",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXlSQTZsSHJhOEczbDhVamdhU1NJTi1vVC1IdXZYaWY0YlZScS1CWndpYXB4RldqTW9pVjR0RnJyS183N0xNYTBBWlZYbGM4aHc0a2lGaXdtdm05Q284Qm9tY2d0LWJldnVkRUxQTEFmaHZ3dkRGM0N0bmxocFZzb3pfc0h4QUFWY1BhNktaT2t0QWR0MklZTWUxRFMxaVc1S3FQZVpZSDlVN1VfeDY5WUpXS3o0RE1nalHSAc4BQVVfeXFMT1NMQ0VQcXljQkpyWDBzX0VCYWl5TzhRRlVORWw2dlBwdktpaksxSTZPQzZMOWtfRGMydDVpQW10STMtZ1dSZ0M2MUhmbEtxNlJiLXZjYWR2Tl9MNW01d3o3RmQxNG9Wam9heWlYTk1UWG5iZnRqckhkT2VvRUN1ZnRfbXNQbXRLbmxyUXc1cDBlUWVGTkpTenU3dmFZNlVCOC1wUjBRM3Jkekt5OUlBRG91eU0xby1TRENXd2NVWGFvZ01fazl4ZVJ2UmI0b0E?oc=5",
+      "title": "Explosion, fire reported at General Motors Proving Grounds",
+      "snippet": "KIRO 7 News Seattle, 2024-11-26T08:00:00+00:00",
+      "publisher": "KIRO 7 News Seattle",
+      "published": "2024-11-26T08:00:00+00:00",
+      "published_date": "2024-11-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 55.59 on 2024-11-29",
+      "published_date": "2024-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000117/gm-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-22",
+      "published_date": "2024-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000031/gm-20231231.htm",
+      "title": "SEC 10-K filed 2024-01-30",
+      "published_date": "2024-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000115/gm-20241022.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-22",
+      "published_date": "2024-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000128/wk-form4_1732742289.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13535315,
+      "volume_vs_avg_20d": 0.6,
+      "return_20d_pct": 9.52,
+      "return_5d_pct": -0.16,
+      "dividend_last": {
+        "ex_date": "2024-09-06",
+        "amount": 0.12
+      },
+      "dividends_ttm": 0.36,
+      "dividend_yield_ttm_pct": 0.65
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2024-10-22",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000117/gm-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000115/gm-20241022.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-30",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000031/gm-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 8919,
+      "value_bought": 0,
+      "value_sold": 535229,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000128/wk-form4_1732742289.xml"
+      ],
+      "net_shares": -8919,
+      "net_value": -535229,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2024-11-29",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 48757000000,
+        "latest_quarter_filed": "2024-10-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 182719000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 3029000000,
+        "latest_quarter_filed": "2024-10-22",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 10990000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 2.71,
+        "latest_quarter_filed": "2024-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.46,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1099595840,
+        "as_of": "2024-10-11",
+        "filed": "2024-10-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 26715000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 61126532746,
+      "pe_ttm": 5.88
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

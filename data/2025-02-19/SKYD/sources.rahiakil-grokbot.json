@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2025-02-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-02-19",
+  "news_cutoff": "2025-02-19T21:00:00Z",
+  "generated_at": "2026-12-01T14:54:20Z",
+  "collected_at": "2026-12-01T14:54:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2025-02-15 before:2025-02-20",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuZ21qRUdxMG56eGY0MGpwQUVLdGpxTE1MS2NSTVJNSlRLQVJlbjRSRWVybF9ySUdPNWdzdUVVM1IxZWZvdl9zTmhhRWE4ZExaMnpReTdkV0JMRWM?oc=5",
+      "title": "Investor group pitches $13B offer to buy Paramount despite Skydance deal",
+      "snippet": "Fox Business, 2025-02-18T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2025-02-18T08:00:00+00:00",
+      "published_date": "2025-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 11.44 on 2025-02-19",
+      "published_date": "2025-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-02-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8918790,
+      "volume_vs_avg_20d": 1.41,
+      "return_20d_pct": 9.16,
+      "return_5d_pct": 8.23,
+      "dividend_last": {
+        "ex_date": "2024-12-16",
+        "amount": 0.05
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 1.75
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2025-02-19"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

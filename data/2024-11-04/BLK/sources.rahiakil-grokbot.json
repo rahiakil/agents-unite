@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2024-11-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-04",
+  "news_cutoff": "2024-11-04T21:00:00Z",
+  "generated_at": "2026-12-01T23:23:27Z",
+  "collected_at": "2026-12-01T23:23:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-10-31 before:2024-11-05",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkdIOE1ENG84TWF0R2RBVjFYMU5pMDVLSEhjakw1TlVMVURpNi1DS1lJVEJGenMyUEc0ZldnYWZaeklFcHlkVXhpdnYwZGpMYjhPQVpySDdydTZwUENOVFRlWmlPMGpRSkx6eERUcW9MMFZRbEtKa2xNYUYtbV9FOFFyaFM4QWhwQnVvNTBGUjJkc2ZsM0pHM2pSb3pFdEVyOVNUVUJUZ0cyZm8?oc=5",
+      "title": "What Does BlackRock Own? A Closer Look at the Prodigious Investment Holding",
+      "snippet": "Tempo.co English, 2024-11-03T07:00:00+00:00",
+      "publisher": "Tempo.co English",
+      "published": "2024-11-03T07:00:00+00:00",
+      "published_date": "2024-11-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeldtb0RHVHBzaEVxb1I3eUFoR0tray1kZGIxZHY1LTJSbEZDcjc4WmtLeHZhNks5LWxGdHRyd1Z2NkFJT0I4NTFQd0pZR2hGYlE5cTJJM1VHUHdoZ0tIbFR2VUNBMTlOT1NaOUl1RklVN1ZLd2RLeEExSmdGdndYTV8yb2xRaC1VYlVrNTJWWG9xMjFhMklNVGN6SkYwNjNOdU15VktoSnpYd1hTS3JaY2UyMFg?oc=5",
+      "title": "BlackRock\u2019s lary fink: The world\u2019s largest Company you\u2019ve never heard Of",
+      "snippet": "SeneNews, 2024-11-02T07:00:00+00:00",
+      "publisher": "SeneNews",
+      "published": "2024-11-02T07:00:00+00:00",
+      "published_date": "2024-11-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 991.5 on 2024-11-04",
+      "published_date": "2024-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 530530,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": 5.4,
+      "return_5d_pct": 0.54,
+      "dividend_last": {
+        "ex_date": "2024-09-09",
+        "amount": 5.1
+      },
+      "dividends_ttm": 20.3,
+      "dividend_yield_ttm_pct": 2.05
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-11-04"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "ticker": "FICO",
+  "date": "2025-02-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-02-13",
+  "news_cutoff": "2025-02-13T21:00:00Z",
+  "generated_at": "2026-12-01T15:15:16Z",
+  "collected_at": "2026-12-01T15:15:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Fair Isaac\" stock after:2025-02-09 before:2025-02-14",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FICO/history",
+      "title": "FICO daily price history (Yahoo Finance)",
+      "snippet": "close 1802.79 on 2025-02-13",
+      "published_date": "2025-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000814547.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-02-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000814547.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000081454725000008/fico-20241231.htm",
+      "title": "SEC 10-Q filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000162828024045719/fico-20240930.htm",
+      "title": "SEC 10-K filed 2024-11-06",
+      "published_date": "2024-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000081454725000007/fico-20250204.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000121465925002567/marketforms-68087.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 277605,
+      "volume_vs_avg_20d": 0.54,
+      "return_20d_pct": -11.21,
+      "return_5d_pct": -4.48
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000814547.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2025-02-04",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/814547/000081454725000008/fico-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/814547/000081454725000007/fico-20250204.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-11-06",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/814547/000162828024045719/fico-20240930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 23,
+      "shares_bought": 0,
+      "shares_sold": 6010,
+      "value_bought": 0,
+      "value_sold": 10843451,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/814547/000121465925002567/marketforms-68087.xml"
+      ],
+      "net_shares": -6010,
+      "net_value": -10843451,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000814547.json",
+      "point_in_time": "facts filed on or before 2025-02-13",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 439968000,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1775435000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 152528000,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 544274000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 6.26,
+        "latest_quarter_filed": "2025-02-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 22.15,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY 2024-09-30 + YTD 2024-12-31 - YTD 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 24418138,
+        "as_of": "2025-01-21",
+        "filed": "2025-02-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 183500000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-04",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 2406100000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44020775005,
+      "pe_ttm": 81.39
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "ticker": "ECHO",
+  "date": "2025-04-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-22",
+  "news_cutoff": "2025-04-22T20:00:00Z",
+  "generated_at": "2026-12-01T09:46:39Z",
+  "collected_at": "2026-12-01T09:46:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"EchoStar\" stock after:2025-04-18 before:2025-04-23",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlI5ODh5a1EyQ3c3ZlA2TXhNR3Blb3QxZEFXQnpZWTFUT3ZSN29yaXhFZ3lHQkZTZFBjMWFjV0huNE96dkNlTGdDTTVRWnNGdmZYRzhSUEo5aEpEQktfdVlHZDBHd0JiVVZrLWluT3JXclcwRlF3RzBEb2owcko1NUkyUlRyRHljb1dsdkUtdTFpdDN5cE8tYTRodFVaYk9iWUpzeA?oc=5",
+      "title": "Top Dish, Sling TV exec Gary Schanman out at parent company EchoStar",
+      "snippet": "StreamTV Insider, 2025-04-21T07:00:00+00:00",
+      "publisher": "StreamTV Insider",
+      "published": "2025-04-21T07:00:00+00:00",
+      "published_date": "2025-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ECHO/history",
+      "title": "ECHO daily price history (Yahoo Finance)",
+      "snippet": "close 21.31 on 2025-04-22",
+      "published_date": "2025-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001415404.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4899 Communications Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000155837024015122/tmb-20240930x10q.htm",
+      "title": "SEC 10-Q filed 2024-11-12",
+      "published_date": "2024-11-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000155837025001663/tmb-20241231x10k.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm",
+      "title": "SEC 8-K item 2.02 filed 2017-02-24",
+      "published_date": "2017-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2238645,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": -20.72,
+      "return_5d_pct": -6.29
+    },
+    "company": {
+      "sic": "4899",
+      "industry": "Communications Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001415404.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 9,
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000155837025001663/tmb-20241231x10k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-12",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000155837024015122/tmb-20240930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2017-02-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "point_in_time": "facts filed on or before 2025-04-22",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 3966938000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 15825516000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 335233000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": -119546000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1.23,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": -0.44,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 47687039,
+        "as_of": "2020-09-30",
+        "filed": "2020-11-05",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4593804000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 25660288000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 1016210801,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "tier": "sp500"
+    }
+  }
+}

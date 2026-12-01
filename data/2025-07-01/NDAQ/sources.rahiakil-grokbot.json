@@ -1,0 +1,294 @@
+{
+  "ticker": "NDAQ",
+  "date": "2025-07-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-01",
+  "news_cutoff": "2025-07-01T20:00:00Z",
+  "generated_at": "2026-12-01T03:21:00Z",
+  "collected_at": "2026-12-01T03:21:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2025-06-27 before:2025-07-02",
+  "news_stats": {
+    "raw": 56,
+    "no_date": 0,
+    "after_cutoff": 18,
+    "before_window": 16,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUZEb3BNSVZoRl9nVy1ncm16bTQ2YU9mLTNxbUN4NU91UzM0ZFROMGFwN3B6a3g0VGRrbHZrc0FtWWFpZkZ4MDRrZXgxY09vVlNFWE1pUzVEM0NXNG5DbHRGSWNzRk5NM3MzbFZlbXo5V21yODNUMXJUT1RwWldZQmg1ay1zbmFMMDRESlAxdVFDTzZzeUNRVkpMcC01Z9IBqgFBVV95cUxOYnBpVTdMS3VJZHV0bzlndFluUGVnX3pIczljV3FmRGR3MGVQVVNrMEVrOVd5d0U1SWxMTVhUN2tPZy1GN1FDMzlWT1FpNm4yZF9NTjFTX0xXeHVNSE5PUWNBLW1TMDYzSTl3NEV5NlVtN3dtbE1MZHlUb0tBdDJBenpJdHg1UkRHeTZ2Znpqb3M3Wk1pVFM0bGREUHNXUmExUVFVVjdxYktSQQ?oc=5",
+      "title": "Nasdaq 100, S&P 500: Seasonality Analysis For July",
+      "snippet": "FOREX.com, 2025-07-01T05:09:22+00:00",
+      "publisher": "FOREX.com",
+      "published": "2025-07-01T05:09:22+00:00",
+      "published_date": "2025-07-01",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcl9LNV9LcmR2UEtieHoyRHlHYjRkYi1JSnAtbU1uTnVVMHd1R0dtNmd1UjFCMFQ0THJpV2p5MzhRSFc5LUd2eUYyNFJtcUM2czhUTC1iSlZYellzb0RQNEJWV1otbVh3bE5rR05PN3VZUHo3TDlfRlByRTJYZllHQQ?oc=5",
+      "title": "Unity Stock Crashes Nearly 50% After Nasdaq Delisting Notice",
+      "snippet": "Yahoo Finance, 2025-06-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLU5xUHExWUZLR05jMjZna2h1WHN2X3JZQU9wUmVQZFBPaU9xbWMzMkRyWVVkNEFTa3d0TUZsSGpVMFJtcklUNnFUZFpMWUNnSnB1UEprMC1jTnc3dlFjS2ZHNE9SOXVDSVNwNDJFNF9UQW90UHdLRm5OeTk0WU1rQTBDaTJ0Z1k2VF9Oa3ZLUmJwZWhKN1Y2M1RrTk5OX28yXzRCUDl5TENsa1F5a0FxMjNPQThfcEtTaTFFRHRROXVqTVpUbFJ5UHdycUd5cnlDNndEN25kYTFHS3V0cGlUNXNsLWFMNC1FcklybnVtSWtoNnRD?oc=5",
+      "title": "Stock Markets June 30 at two speeds: weak in Europe, just above parity in Milan and new records for S&P and Nasdaq. Spread below 90",
+      "snippet": "www.firstonline.info, 2025-06-30T07:00:00+00:00",
+      "publisher": "www.firstonline.info",
+      "published": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkoteG5ONGxEWTc4ZUdmZDFrZVN6bjFpTEdsY1l3YjcxcDZBOV95b1VZN1hyWnlHZXljTzNVejh2RFQ2Rm1DYkZyV3c2enQ5SUFiN3h2QzlrellocUZjRDRJa1NyVThCZ2tyU2hJQkIyUU04VEJGUHBlNzVxeXVaci1zMHQxc0xIVThRdU9ZVUFDWDNiMWUzYmlRRGXSAacBQVVfeXFMTVZkYV9CQXNISDE1cC1pUEliX0pPcldSd1FVY3dCcjRWSlhiY0RUcG1OVTAwT3ZBSVcyZDdTUm8xR3RiNE16a2p3d1VKS3ZHZ3VuaVdCMTVnU1NwazVhLWROMHRjQ0p1V3pVa1NjODc2b0ROdE1DYy1VVUJJRXQ1Y1ZTNWJsRDBhbGNfN2tHR1BKNFlrM1FYNDJVM2ZCMnllaHV0UDdYUUk?oc=5",
+      "title": "QQQI a Top Competitor In Nasdaq-100 Income Category",
+      "snippet": "ETF Trends, 2025-06-30T07:00:00+00:00",
+      "publisher": "ETF Trends",
+      "published": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ3BWUXFqOFV0RkRrSXhBTW8tSDhCNFFJM1RRV1doNm5uSnJMZER5RTB1cUdORHV2ZTUtcXdKRFBIaW84MTYzM3dVMjVzaHdUc2Z5T1BtQm5raWRlVEZja25XTTBJZDd6blhFSU1zaGxJaldPRFZ4dkFzQWpUSlBzcGxOZVpSY3V0NUROQ1BNVXJZOVppQkxyNmItYmVLeG8yNWl0aUVhaXBnLVM5TElOQnAtc1JCczBNLVVocWM0VVY0OXl4U2lybmZnQUY?oc=5",
+      "title": "Marzetti Co changes name from Lancaster Colony, updates Nasdaq ticker to MZTI",
+      "snippet": "Investing.com, 2025-06-30T07:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGo5TlBzYUx0R0UwbEFjbnJ4d3hmWTNGWkJwS1pYV3l2aFhETktRWm85cXJRaGo0bzlHWUNXdEEydW1QakxMRFZTQ3JSMW9rRE1aTUhOSHZrRlRuN0hQVlpaVG8wX043SWpDVDZzYk11M0FFWV9NTDZwcy15TXRsWXh1OC1QalhVVDN1UWZ3bw?oc=5",
+      "title": "June 2025 Nasdaq Stock Market Bell Ceremonies",
+      "snippet": "Nasdaq, 2025-06-30T07:00:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2025-06-30T07:00:00+00:00",
+      "published_date": "2025-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFRFbnVoMnY4QXlzaDNTdkhEbTl4OGIxenVybjBWM05ZY25ETjJSM2lTb2FCcDgtVEpUS3lDbFhKeHFQZ2U0ZS1RUEFHRWlac2p3VnJxRXk1djNYN3BtRmVoUi0zU2lPU0FmV2VEVURVcjRoVG5JMmQ0WXB5TzV0TWN6T0U0bC1o?oc=5",
+      "title": "United Airlines Holdings, Inc.'s (NASDAQ:UAL) large institutional owners must be happy as stock continues to impress, up 6.6% over the past week",
+      "snippet": "Yahoo Finance, 2025-06-29T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-06-29T07:00:00+00:00",
+      "published_date": "2025-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.856,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFp4UVZ2TXlsZFNMdGZQaFNsZlR2eHhqdWJiR3lsVk4wamVpMkxpc3U3M1Y0dmRJX01VRkNxaU5LdEVQRlM2cGUwY0ktM0VOR3RSN1A4OUdkWTZZSmh0WFl5czJraDhVU2tBeUJoZzliNTJUSHgwdEliS1puTGtoLUk2QkFMUVd5bUxEQUNDc3I0bkVXOHFzQjhENXkzRi1UbWFDOGIyM3lYbnPSAbIBQVVfeXFMTm45X2dOekNaVG5oX05qWERhNDFHNDRkMDduTFlHLU5fU1B1YmlxUmloZkhKcVF0SkpKZnNmc0JWZ3M0LXVJdy05TG5ROXhZakN3UVJGV2ZXZ3A5MjE4UzRISW5JczlNLTJtVE1kdWw1eGNCZU9hZjFaWnpyMmw5WU10dUhrRXByckltVlozbndvdmNfeWh6X2k3XzJoY3FYc0t0SkxwUkZ5bmdHWnhpZ28tUQ?oc=5",
+      "title": "Hotel101 becomes first Philippine firm to list on US Nasdaq",
+      "snippet": "Philstar.com, 2025-06-29T07:00:00+00:00",
+      "publisher": "Philstar.com",
+      "published": "2025-06-29T07:00:00+00:00",
+      "published_date": "2025-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNVR0cUhwM3BhWnQ4TVRHWk9vTmNKeWFDZHppUVFZNXNFV3cyZzFkeWs0b3BRMl94NjZYRVl0NENxQXZUWFZ5VkxHSlVuWHNEY1FkSnpKZExXNnFCYlNPVHpKazBuSkNsVml3RVdZckptSGVYR1prWnZvWTZLWHdoSEJ4YWNJYkZUV3VrLVhYZ21GOFhXc0kyNnpMcFdwLVczZzZlNTYwT2RkcDBEM1lSR21FVW52QmQwWVluTjRhcHktMHhHNG5WMGVfTTlyWnVF?oc=5",
+      "title": "Hotel101 becomes first Filipino company to list on Nasdaq after $2.3 billion SPAC merger - New York & New Jersey",
+      "snippet": "Asian Journal News, 2025-06-29T07:00:00+00:00",
+      "publisher": "Asian Journal News",
+      "published": "2025-06-29T07:00:00+00:00",
+      "published_date": "2025-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVEFQTnYtakpkS2JpMXhleWhZbEk2Y2hhN216ekcwZ3EzdFlTQl9aaEV2cHpLUE5iemNfeFVhVmZnalV2Q3JLQUdCazFURXRBay1VRFM2Y1dtT3JSeTdKVkg0aC1KcTVwTzNWaFFxUGt6Ym1hNVM2VFNHMTBISENLZnpTRkpvVy0xbU1YYUlwd2ZTRDJOZVBja0JianlpbVNlVHBtcmcxOG5idXNqVTZRVWt5em5pMXpGY0VZN3pmZ1A0WmRYbWNQSUYwOU03Y1dLT2xkS0ZEYktJZ3owMVhIYk1IWWFnUGlpaE0tNTBqVndKVHdjZThoZ9IB_gFBVV95cUxOOXVHQy1QSXUxdTNDbHpNdXZwUzI1RDUxam5FTHJsdk1IYUZIUGJFZ2dveW5KSEtvLVQ1MGVPbFQzNHgzWTVsWVAxWTZIWkFHYzRUTjlsVEI5a1hacTNpM1FGbEpmZkRnYnJqLUhuZmExZXRIU01Rem4ycHdRN0hrZklVaTZINjk1cDRvMHJmMWFrZlRHMTYyS3B2N0dmVWpJdVdCaHlqNlNpbkJnelZHVzJmaTFJLWtQUmdYWHp1TXFUY256Y2VCc0Nwb3VSV0ZRbGg5MC1QaC1EWUlxYlZDNEpLcjJVWUR2RGx6UEZFTW0wejJpR3dnX0dpbG9YQQ?oc=5",
+      "title": "US stock market ends higher; S&P 500, Nasdaq hit record close on trade deal, US Fed rate cut hopes",
+      "snippet": "Livemint, 2025-06-28T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-06-28T07:00:00+00:00",
+      "published_date": "2025-06-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 88.94 on 2025-07-01",
+      "published_date": "2025-07-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000012/ndaq-20250331.htm",
+      "title": "SEC 10-Q filed 2025-04-28",
+      "published_date": "2025-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000008/ndaq-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-21",
+      "published_date": "2025-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525092227/d859494d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-04-24",
+      "published_date": "2025-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3521245,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 5.88,
+      "return_5d_pct": 0.93,
+      "dividend_last": {
+        "ex_date": "2025-06-13",
+        "amount": 0.27
+      },
+      "dividends_ttm": 0.99,
+      "dividend_yield_ttm_pct": 1.11
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 34,
+      "10-Q": {
+        "filing_date": "2025-04-28",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000012/ndaq-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-04-24",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312525092227/d859494d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-21",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019325000008/ndaq-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2025-07-01",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 2090000000,
+        "latest_quarter_filed": "2025-04-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7816000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 395000000,
+        "latest_quarter_filed": "2025-04-28",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1277000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 0.69,
+        "latest_quarter_filed": "2025-04-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.22,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 574121620,
+        "as_of": "2025-04-22",
+        "filed": "2025-04-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4731000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8926000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 51062376883,
+      "pe_ttm": 40.06
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

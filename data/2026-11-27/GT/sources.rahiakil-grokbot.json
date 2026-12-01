@@ -1,0 +1,181 @@
+{
+  "ticker": "GT",
+  "date": "2026-11-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-27",
+  "news_cutoff": "2026-11-27T18:00:00Z",
+  "generated_at": "2026-12-01T21:58:45Z",
+  "collected_at": "2026-12-01T21:58:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goodyear Tire and Rubber\" stock after:2026-11-23 before:2026-11-28",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFlkeEk5VGRybDFOb0FlMncwSkNleEdqQWNoTGYtdFVzb1Q4U0hqZnFtNjNxMEpEZ1pBbTU1dnI0NGs1amt2cG56MWZSRTk3c0ZsbVJWb2xaUzQtVzUxUDU3Y2E5TEc1dHVUcDQ3aFh5Y0VBRjkzUzVPdVlNVkVoMHRvVWg2eTFo?oc=5",
+      "title": "Goodyear Tire & Rubber (NasdaqGS:GT) Stock Forecast & Analyst Predictions",
+      "snippet": "Simply Wall St, 2026-11-25T08:00:00+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-11-25T08:00:00+00:00",
+      "published_date": "2026-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GT/history",
+      "title": "GT daily price history (Yahoo Finance)",
+      "snippet": "close 3.47 on 2026-11-27",
+      "published_date": "2026-11-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000042582.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000042582.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3011 Tires & Inner Tubes",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026070703/gt-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-05",
+      "published_date": "2026-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-10",
+      "published_date": "2026-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026070193/gt-20261104.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 11188430,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": -21.67,
+      "return_5d_pct": -3.88
+    },
+    "company": {
+      "sic": "3011",
+      "industry": "Tires & Inner Tubes",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000042582.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-11-05",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026070703/gt-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-04",
+        "items": "2.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026070193/gt-20261104.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-10",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000042582.json",
+      "point_in_time": "facts filed on or before 2026-11-27",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 4540000000,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 17588000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -239000000,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -594000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -0.82,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -2.03,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 287952468,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 869000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6030000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-05",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 999195064,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Tires & Rubber",
+      "tier": "sp600"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "ticker": "BXP",
+  "date": "2025-02-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-02-20",
+  "news_cutoff": "2025-02-20T21:00:00Z",
+  "generated_at": "2026-12-01T14:47:56Z",
+  "collected_at": "2026-12-01T14:47:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"BXP\" stock after:2025-02-16 before:2025-02-21",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BXP/history",
+      "title": "BXP daily price history (Yahoo Finance)",
+      "snippet": "close 69.57 on 2025-02-20",
+      "published_date": "2025-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-02-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001037540.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642324000059/bxp-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-05",
+      "published_date": "2024-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642324000007/bxp-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-27",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642325000006/bxp-20250128.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-28",
+      "published_date": "2025-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1266830,
+      "volume_vs_avg_20d": 0.92,
+      "return_20d_pct": -4.34,
+      "return_5d_pct": -1.22,
+      "dividend_last": {
+        "ex_date": "2024-12-31",
+        "amount": 0.98
+      },
+      "dividends_ttm": 3.92,
+      "dividend_yield_ttm_pct": 5.63
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001037540.json"
+    },
+    "filings": {
+      "form4_30d": 24,
+      "form4_90d": 34,
+      "earnings_8k": {
+        "filing_date": "2025-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642325000006/bxp-20250128.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-05",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642324000059/bxp-20240930.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-27",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642324000007/bxp-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+      "point_in_time": "facts filed on or before 2025-02-20",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 859227000,
+        "latest_quarter_filed": "2024-11-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3378081000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 83628000,
+        "latest_quarter_filed": "2024-11-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 363051000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 0.53,
+        "latest_quarter_filed": "2024-11-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.31,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 158110697,
+        "as_of": "2024-10-31",
+        "filed": "2024-11-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1471484000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3300000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 10999761190,
+      "pe_ttm": 30.12
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Office REITs",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "ticker": "SCHW",
+  "date": "2025-04-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-10",
+  "news_cutoff": "2025-04-10T20:00:00Z",
+  "generated_at": "2026-12-01T10:32:53Z",
+  "collected_at": "2026-12-01T10:32:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Schwab\" stock after:2025-04-06 before:2025-04-11",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkhyMlE3VzlBYlgxVXIySHBEN3lSM0hkeTlXb0JaNXgxNUNLdHdweDhMelAtb2cyQk9wU2dSTW1zMFRxS1Frbl9Gd2xHNXA0MHQ0VDlsVDl2RkYwUGpkeVAzdElmYVBJSkJDdWR5eFJyb01jM1BmWUh2WUZJZU5wdTFrS3hWcVF5ZGxJQTBn?oc=5",
+      "title": "Charles Schwab and Fidelity Are Blocking Access To These 3 ETFs: What You Need To Know",
+      "snippet": "Yahoo Finance, 2025-04-07T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-04-07T07:00:00+00:00",
+      "published_date": "2025-04-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SCHW/history",
+      "title": "SCHW daily price history (Yahoo Finance)",
+      "snippet": "close 73.85 on 2025-04-10",
+      "published_date": "2025-04-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000316709.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000069/schw-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-08",
+      "published_date": "2024-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000010/schw-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-26",
+      "published_date": "2025-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/schw-20250121.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-21",
+      "published_date": "2025-01-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000195078725000009/wk-form4_1744066973.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000180418325000005/wk-form4_1743722386.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000156156325000004/wk-form4_1743721653.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000117169425000004/wk-form4_1743720536.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000173992925000006/wk-form4_1743719997.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12115120,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": 0.46,
+      "return_5d_pct": -1.36,
+      "dividend_last": {
+        "ex_date": "2025-02-14",
+        "amount": 0.27
+      },
+      "dividends_ttm": 1.02,
+      "dividend_yield_ttm_pct": 1.38
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000316709.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 30,
+      "10-K": {
+        "filing_date": "2025-02-26",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000010/schw-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-01-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000005/schw-20250121.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-08",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000069/schw-20240930.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 24000,
+      "value_bought": 0,
+      "value_sold": 1798473,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/316709/000195078725000009/wk-form4_1744066973.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000180418325000005/wk-form4_1743722386.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000156156325000004/wk-form4_1743721653.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000117169425000004/wk-form4_1743720536.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000173992925000006/wk-form4_1743719997.xml"
+      ],
+      "net_shares": -24000,
+      "net_value": -1798473,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json",
+      "point_in_time": "facts filed on or before 2025-04-10",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 5329000000,
+        "latest_quarter_filed": "2025-02-26",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 19606000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1717000000,
+        "latest_quarter_filed": "2025-02-26",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 5478000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 0.94,
+        "latest_quarter_filed": "2025-02-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 3,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1813567665,
+        "as_of": "2025-02-12",
+        "filed": "2025-02-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 65514000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 22428000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 133931972060,
+      "pe_ttm": 24.62
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

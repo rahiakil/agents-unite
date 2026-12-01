@@ -1,0 +1,249 @@
+{
+  "ticker": "HD",
+  "date": "2025-04-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-10",
+  "news_cutoff": "2025-04-10T20:00:00Z",
+  "generated_at": "2026-12-01T10:32:53Z",
+  "collected_at": "2026-12-01T10:32:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Home Depot\" stock after:2025-04-06 before:2025-04-11",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BUVVuX2dmVVRwcFFWZlh3Y2ZWVGRHQlk3RmpGYnNjZ0xZM0VpU1NNSUpFN2U2V1VzdHFxeEpELTdJWmYwWjFFR3U5aW9CdFdNR2pjLXloc3Yybm10aVM2aUVTZmFrZzlBZUprd0N6SVpncXB6X0d1Y00yX1o?oc=5",
+      "title": "The Home Depot Has Mulch on Sale for a Wildly Low Price",
+      "snippet": "Dengarden, 2025-04-09T07:00:00+00:00",
+      "publisher": "Dengarden",
+      "published": "2025-04-09T07:00:00+00:00",
+      "published_date": "2025-04-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ2NyUzdfclBqTUtrcE81WkVpMXdGb3FCV2U3STZqS2xRdnNveW1uUkVZNS1kVUk5YUwyNUdzM0cyQzF2eU9iLVdFVEVkMHhLV0w4Ri10Wmtad2pRc0FhR0U1dDVCWkU4VFZKbVFIdUZXanQ2NGFrX3hRQXVOZmFCdUJaUzBzU2ZUODZwMFdTTng2dGY3SjJxMjVQMnB3UW5GLXZ3S3hfdGhQbC0zV2Nn?oc=5",
+      "title": "Black Friday came early at The Home Depot! Save over $1,000 on appliances, power tools",
+      "snippet": "USA Today, 2025-04-09T07:00:00+00:00",
+      "publisher": "USA Today",
+      "published": "2025-04-09T07:00:00+00:00",
+      "published_date": "2025-04-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.541,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnJscXJGa2l3SlFIY2hKdUM0UjUzQzFFWHIwVTlJM0F5ZENjNnNLbXBsUU96OWRUN2tUaTZMc0FRZHFZNU9VcW9FemRQSXNEdlRLcGVDSUljNmlvYWxUcWxfZ0lUZ0hWMGJwSU1MbEZSZXZJR2RMZzN2X1dESXZ0OXhRcFY3YzZySXpWbDViY1liZ1VHckJ2MDJ5SmZtd2lDYUdIdENTcw?oc=5",
+      "title": "The Home Depot: The World's Largest Home Improvement Retailer",
+      "snippet": "Quartr, 2025-04-08T07:00:00+00:00",
+      "publisher": "Quartr",
+      "published": "2025-04-08T07:00:00+00:00",
+      "published_date": "2025-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUlSUUdtLVFhSjUtRmh6N1hqc2pXVzRlYk9vZ2tId1FuREpFQnZuQ2N3Z2ozd3QzS09yQnpaMHp6Ukc2S2FOWnZONXM0QWNMWEVwSlY1cGhHbFFDU1BVb1VEbG9MYXZSbGZVVmxqbFhXa3ZSa2llRjhmb1BqaS16MWVHN3ZVUzVhSFloemlzWUQxM05mUmUyZDNBZFVmaDFUeFYyOTY0T0JzaVFoZWx1d0tNTWFacG9EMFE?oc=5",
+      "title": "GOP megadonor and Home Depot founder blasts Trump\u2019s \u2018bull****\u2019 tariffs",
+      "snippet": "The Independent, 2025-04-08T07:00:00+00:00",
+      "publisher": "The Independent",
+      "published": "2025-04-08T07:00:00+00:00",
+      "published_date": "2025-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWF4MDNMZDZBWDQxSGJDQll5YmNWLWQtSFpLbWNKbFZLdWlCRVc4b3ZqNVlUUnNYcU9NdGZuMkxlMHpqZVZBdzVXc3hIblVkbEVjdUlpbk1YX2xTSjU3T1VIdEZsSWZKNm42ckEwZ2NpVzhkNnJIeEpjbzRuVlhaQjYwa0FJMS10M3c?oc=5",
+      "title": "Former Home Depot CEO\u2019s blunt seven-word warning to shoppers after market crash",
+      "snippet": "The Sun, 2025-04-08T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2025-04-08T07:00:00+00:00",
+      "published_date": "2025-04-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWXAzWko5cUYtbmJpOXFob3paaUt5ZWNkeXRRWlo2TEI5bzRtd0o0SFlFRmttM18zZzdLSE9iMWE0QnF5a3BVMFhKYU5BRjFPMzBGeWZYTER4UnJITy1hT010X3I5Rnlvdnk0eHJfVWxBVWJmYzczanpyNUZmakJhR05ZWlBCM09ubEd1cFpqQ1pSblFjN0NtZVNBYw?oc=5",
+      "title": "Home Depot CFO Richard McPhail says tariffs are 'just another cost' in retailer's overall business equation",
+      "snippet": "The Business Journals, 2025-04-07T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2025-04-07T07:00:00+00:00",
+      "published_date": "2025-04-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HD/history",
+      "title": "HD daily price history (Yahoo Finance)",
+      "snippet": "close 353.62 on 2025-04-10",
+      "published_date": "2025-04-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000354950.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5211 Retail-Lumber & Other Building Materials Dealers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495024000240/hd-20241027.htm",
+      "title": "SEC 10-Q filed 2024-11-19",
+      "published_date": "2024-11-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm",
+      "title": "SEC 10-K filed 2025-03-21",
+      "published_date": "2025-03-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000030/hd-20250225.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-25",
+      "published_date": "2025-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4593470,
+      "volume_vs_avg_20d": 1.21,
+      "return_20d_pct": 1.83,
+      "return_5d_pct": -0.64,
+      "dividend_last": {
+        "ex_date": "2025-03-13",
+        "amount": 2.3
+      },
+      "dividends_ttm": 9.05,
+      "dividend_yield_ttm_pct": 2.56
+    },
+    "company": {
+      "sic": "5211",
+      "industry": "Retail-Lumber & Other Building Materials Dealers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000354950.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 39,
+      "10-K": {
+        "filing_date": "2025-03-21",
+        "report_date": "2025-02-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000030/hd-20250225.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-19",
+        "report_date": "2024-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495024000240/hd-20241027.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "point_in_time": "facts filed on or before 2025-04-10",
+      "revenue": {
+        "latest_quarter_end": "2025-02-02",
+        "latest_quarter": 39704000000,
+        "latest_quarter_filed": "2025-03-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2025-02-02 minus 9M to 2024-10-27",
+        "ttm": 159514000000,
+        "ttm_end": "2025-02-02",
+        "ttm_basis": "FY ended 2025-02-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-02-02",
+        "latest_quarter": 2997000000,
+        "latest_quarter_filed": "2025-03-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2025-02-02 minus 9M to 2024-10-27",
+        "ttm": 14806000000,
+        "ttm_end": "2025-02-02",
+        "ttm_basis": "FY ended 2025-02-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-02-02",
+        "latest_quarter": 3.03,
+        "latest_quarter_filed": "2025-03-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2025-02-02 minus 9M to 2024-10-27",
+        "ttm": 14.96,
+        "ttm_end": "2025-02-02",
+        "ttm_basis": "FY ended 2025-02-02"
+      },
+      "shares_outstanding": {
+        "value": 994032168,
+        "as_of": "2025-03-05",
+        "filed": "2025-03-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1659000000,
+        "as_of": "2025-02-02",
+        "filed": "2025-03-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48485000000,
+        "as_of": "2025-02-02",
+        "filed": "2025-03-21",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 351509655248,
+      "pe_ttm": 23.64
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "tier": "sp500"
+    }
+  }
+}

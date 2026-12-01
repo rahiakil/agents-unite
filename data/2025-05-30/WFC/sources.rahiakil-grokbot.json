@@ -1,0 +1,202 @@
+{
+  "ticker": "WFC",
+  "date": "2025-05-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-30",
+  "news_cutoff": "2025-05-30T20:00:00Z",
+  "generated_at": "2026-12-01T05:41:04Z",
+  "collected_at": "2026-12-01T05:41:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2025-05-26 before:2025-05-31",
+  "news_stats": {
+    "raw": 14,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUFSZ1BhVTlCaDFHZnNMdTdBZDcyQjg4dlpSbEktOWpBOG94WURUZ3FOdzBFVEpHSExPN0gxRE5YamVCb2xtUUpQZTc0ZXNPVWZPdmMwelBUcjhEc09MUF9fRGJrRVFaVDRFMGhic3RKZFdzVjIyX1kyMkpMWFIyNVpkcU9MczdEUWY5dVRqNFlHUQ?oc=5",
+      "title": "Wells Fargo to close all 5.6k branches for 24 hours in weeks & Chase won't help",
+      "snippet": "The Sun, 2025-05-29T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.067,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcjd1RXBTMEZFVkxNQ216c3VXdTB6TzVUNWpPQkdDcGRHbUFXMHA0WE1keDNJcEt0QlFsWU45YnJoT01iV3ZmMXo4Vm5QVjB6bDlRVllMQzRUNm9ZYWJPVnNrNTRYUEhHb2ltZGRlRVQ5T3R5aUJpWnROcEFGaDVSVm4tbVNBU1dzbGRxcWEtSmoyTEJrUU9rR1pVbmdJemM1czI3ejBuTkVoU2ZoMFk3RVJvUQ?oc=5",
+      "title": "Wells Fargo signs deal to sell $4.4 billion rail assets portfolio",
+      "snippet": "Reuters, 2025-05-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDJiYWtjaHI2T0taWHBlbmpIdU0tWEptMTZkREo2Sm1tczBTVG5rMGNleHlhM2hwRFdQQmFkZmpkQWtQaFJ6b0YzN09fcldZc1dMTmdhc001MFNVVHZhSHREbFVSaW1KbjRLTkpFYTNsdXN4Z1diZFlWQ2xVcjI5Nnl5WXR2c0hfWHgxbTlPek5NLVZVeDRkZk9vMm5NOC1NMjFHQk4xMmFUUQ?oc=5",
+      "title": "Wells Fargo moves closer to lifting asset cap after US regulator closes consent order",
+      "snippet": "Reuters, 2025-05-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV1Z4bTdkUEtwQUZwSEVWQ1BDblR0Ymkxcy1ncDc1YzEyM1JiY2Ixc0M1cW0tRmc4Rkk3WGJVSndCR1UyMm4zWGpkYkVoSnc4R1VhYXN3YVI3dHhhYVlZdmp4SFFmdkpXTHdTVkY5T3I1TjA1UEVUYjFHbF90ZHA4RWpoQnBLbEs5Mnd2MFBqd196Wi1Od0Z6cXdGZWpkX1BWRDhpZ1NyU25RdFdnaTdtQVdtYkpvMmh0dXNhcFR3ZXlLRU16MHpQYlBLLVc3MGRoV0JxZXd6YTdydUZYZEZ30gHkAUFVX3lxTE5WUENfTWhXZUhoaFhWcTFxOE84R25pRW5pdkpCOUhDTE5BN1pjdlJBRDhKRlpsVGRnSFRDUUNmaS1tZWRqNHNaODk5bU5ZQk82b0dUZGFPQ05fOTNhYWZXbDBiNWxobW1hRE9CTF90aU8tdVN6LUlPR3pNZDlMdVVmeV9IY1VtZVd6b3BqNHVUMWtORklCdW1nSkZPbWJ6Q1JNNGdWc0lQMG1HeWd2cUdoN0RKSTVaTmRUaXNuY2tHQVlVNkVGMm92WEFDbU5wZHRPb3gtTWhVeWotSzVMMmhGMmkyRg?oc=5",
+      "title": "Wells Fargo Raises Price Target for One US Financial Stock That\u2019s Up 48% Since Liberation Day-Induced Crash: Report",
+      "snippet": "The Daily Hodl, 2025-05-28T07:00:00+00:00",
+      "publisher": "The Daily Hodl",
+      "published": "2025-05-28T07:00:00+00:00",
+      "published_date": "2025-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRnl5cDdXNGxPYTdxbzhDVnc5a2RmWWN3TzZITHBlQVJ0QkVLeW5pV2dEbVhWd0RZSlhMd2VELVRPSFhFaTRWc3Z1dXBENk1KdVZwOFJKT1hEN2VObm1wUnVaSWxwMF8xcXptRnV6QU5JNEVTZ01hYjV5QlEzWmJ4QlJnVGRXZHBzQU9fZlo2N2FOUQ?oc=5",
+      "title": "Chase, Bank of America, and Wells Fargo quietly planning new 'digital dollar' after US penny set to disappear",
+      "snippet": "The Sun, 2025-05-27T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2025-05-27T07:00:00+00:00",
+      "published_date": "2025-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 74.78 on 2025-05-30",
+      "published_date": "2025-05-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14434670,
+      "volume_vs_avg_20d": 1.18,
+      "return_20d_pct": 4.14,
+      "return_5d_pct": 1.89,
+      "dividend_last": {
+        "ex_date": "2025-05-09",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.6,
+      "dividend_yield_ttm_pct": 2.14
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2025-05-30",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 20973000000,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 88910000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 4616000000,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 18909000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2025-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.63,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 3254182446,
+        "as_of": "2025-04-17",
+        "filed": "2025-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 176178000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 173660000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-29",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 243347763312,
+      "pe_ttm": 13.28
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

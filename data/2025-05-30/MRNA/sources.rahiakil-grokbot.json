@@ -1,0 +1,258 @@
+{
+  "ticker": "MRNA",
+  "date": "2025-05-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-30",
+  "news_cutoff": "2025-05-30T20:00:00Z",
+  "generated_at": "2026-12-01T05:41:04Z",
+  "collected_at": "2026-12-01T05:41:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moderna\" stock after:2025-05-26 before:2025-05-31",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeEc5TGJMVU43VWVGV09EWUxGUHFnQTBybHN4cXk2dzBGbGtZbkpvTkJpa3Z5ZGY3WGdnS1pVRmczNDZjamxrXzhrQlM2czl0SHYyc1dENzRBX1lKS29FMVhmWTNraXRTMzNOdVVUT0U0QTJpOTMzSG9NT3ZrTUVPVmpNbjhySldNUktCc0pVZnpVZG96NFpaMnU5LWlMRkVLSHp0eGRnRXZHbXc3bFhlamd4ZzlnZkFmQjBLWU5xc2p3cHBYbS1mTFRkUVE?oc=5",
+      "title": "US cancels more than $700 million funding for Moderna bird flu vaccine",
+      "snippet": "Reuters, 2025-05-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2JGOXRYaUg0b2EwcUs2ZXk3Z3NBUDZtQjYzNk9JdVVrcDliMTVMZzRZeXhNbk42Mm5WaEhIdlZjUEN4R1kySUVHSVhvaGZjRnc2LWl6Y2cwVC1OcDEtZVZzeEVGV3V3MUhraHBhQ0RSNWEzbmVWRHBCQmYzYlRMVXpuNFZRNnhIYUJwWElSU2l0ekt5NVJTVjZjS1NMODN4RGVxNVl0d0E4WGNpVDV2eXhwLVFycnBT0gG-AUFVX3lxTFAxLTdLakhaUk1Cd1Q2WmVITEZ2b1JONXV6SjFSbkM5TkRQZE5VNHluWVlTN2VBd0taVFBaR3oxbGw2aTlXRXJBUVhRb3VuQVoxSThMUzdfcnNaX1lKQXJONzdTbWlTTzlEN3poRnRLOXVMTGVsQWkwaHNQb2hhazUzVkt1Y0tkdk14bktDTTJGTG1UbDM2bXVyaDBlMDJ4ZE9xMnZuSXNUS1dSaEktVVc1UlIxM1REUVUxSXZuVnc?oc=5",
+      "title": "Trump administration cancels $766 million Moderna contract to fight pandemic flu",
+      "snippet": "CNBC, 2025-05-29T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.727,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXN1MUdzaWpjdGVDeFFveFN6VGtNWGprRWRSdkNUV05WZk9xeUJDWE55bWV1SzBVaHQ4VlhWcGVWeWtMcFBVRFppUVVvR2NuY3JaSzRBWUlfSlQ2SHVaSDhzN2RIekwxNTgyRjdPSmJuX1JxanNvSFFsWkhFeWFJNzNxOFRaSkZ2R1F4c2RSUDBIYXc4R0JmV2hOaXBVYlNzb1ZwVw?oc=5",
+      "title": "HHS Stops Funding Moderna\u2019s Bird Flu Vaccine, Cancels $590 Million Award",
+      "snippet": "Drug Topics, 2025-05-29T07:00:00+00:00",
+      "publisher": "Drug Topics",
+      "published": "2025-05-29T07:00:00+00:00",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0tMOWxRTFJQckRHeTcyakZlZ0czdGlJS3lfeE0zYWhOM2hiYllOOVIzXzhnMlVjLXNnc1Y5RUprMTFWMWNubzB3YmdGYkJNNmV3Y0NGQnRQbWFVQ3hUOU9OQmJ6WDZCTnk2SGNTc0FuaktLZDEyN0g2M1hYalo0Z2Zjb0h0ZEdxMTlJXzN6VzY0ZS1GQktOVlhXVmNSS3FGX2xHV2NWbWZaZTZKNTk2aDBJcUM?oc=5",
+      "title": "HHS Cancels $766 Million in Funds for Moderna Bird Flu Shot",
+      "snippet": "Bloomberg, 2025-05-28T07:00:00+00:00",
+      "publisher": "Bloomberg",
+      "published": "2025-05-28T07:00:00+00:00",
+      "published_date": "2025-05-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclljdXhzeU1sQl8xNEN2YkQyUHYyV2MwelRweVYzSXVHOVVlSlZGRHNPZDRpS2FnWlNiWlVVeklUcEhuLUstNDRPRUlQYzBDX2FyVWRLVFE4WGF4alVqbTBsWkY5c2s2TFB6aHduN0FtZFFRQlhjd2JPek1KN3Vpa21FX2c3MnotaE9PQUhyMHl4VVBSSGxDbnUtdkU3d0FxRUxjWA?oc=5",
+      "title": "Arbutus and Brinkhof celebrate interim success in mRNA case against Moderna",
+      "snippet": "JUVE Patent, 2025-05-28T07:00:00+00:00",
+      "publisher": "JUVE Patent",
+      "published": "2025-05-28T07:00:00+00:00",
+      "published_date": "2025-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.813,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRNA/history",
+      "title": "MRNA daily price history (Yahoo Finance)",
+      "snippet": "close 26.56 on 2025-05-30",
+      "published_date": "2025-05-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001682852.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000034/mrna-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000022/mrna-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-21",
+      "published_date": "2025-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000031/mrna-20250501.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015911/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015908/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015904/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13405540,
+      "volume_vs_avg_20d": 2.29,
+      "return_20d_pct": -1.74,
+      "return_5d_pct": -0.6
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001682852.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2025-05-01",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000034/mrna-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000031/mrna-20250501.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-21",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000022/mrna-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015911/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015908/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760225015904/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "point_in_time": "facts filed on or before 2025-05-30",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 108000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 3177000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": -971000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -3357000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": -2.52,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -8.73,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 386741820,
+        "as_of": "2025-04-25",
+        "filed": "2025-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1626000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 10271862739,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

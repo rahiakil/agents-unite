@@ -1,0 +1,112 @@
+{
+  "ticker": "XOM",
+  "date": "2025-05-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-13",
+  "news_cutoff": "2025-05-13T20:00:00Z",
+  "generated_at": "2026-12-01T08:07:31Z",
+  "collected_at": "2026-12-01T08:07:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2025-05-09 before:2025-05-14",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3YxOUJsUXd5dFBBT1JsSTdjRlUxZ0VLNlJKSkl3R1RNaXNFN1I2VFZkYTQxMVNKekNVYmVQZ1dqNGJBZ2lnbFpvOTJJZGdWa3pGeFZHRjlVeFBCU2dCaU1YdW5QZVlFajhKSTFxNTk1bWhpbTRfbXV4TGFjSmZWckx1WnZYTGY4NGg1aDFtc0RfZWJ1YXYyRzllNlB6bmJxSl9PSVhRRVlwZ1QzdEpyRzNrQVV1eXVaSVloZk9lU3lEaE0?oc=5",
+      "title": "Colorado top court allows Boulder to sue Exxon, Suncor over climate change",
+      "snippet": "Reuters, 2025-05-12T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-05-12T07:00:00+00:00",
+      "published_date": "2025-05-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3N0TUN6eXVScUJrczV6YkhvaTNYQjdYZ1pBcDk3bmM1WjlBb3dZc2ZYZ2k2OE5qVWI2NFU4aGZ0a3VlSDc1aDFTV1Z2UnhuQ3RtbC0yX1FRS3ZRTmlSbDIxR3pFbG16R1hLN0lFQXNDa25TYzJGdV9oR3dCZHVMZEJCZmw?oc=5",
+      "title": "Is Exxon Mobil Corporation (XOM) the Best Energy Stock to Buy Right Now?",
+      "snippet": "Yahoo Finance, 2025-05-10T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-10T07:00:00+00:00",
+      "published_date": "2025-05-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 109.46 on 2025-05-13",
+      "published_date": "2025-05-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14987565,
+      "volume_vs_avg_20d": 0.89,
+      "return_20d_pct": 5.87,
+      "return_5d_pct": 4.54,
+      "dividend_last": {
+        "ex_date": "2025-02-12",
+        "amount": 0.99
+      },
+      "dividends_ttm": 3.88,
+      "dividend_yield_ttm_pct": 3.54
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2025-05-13"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

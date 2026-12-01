@@ -1,0 +1,195 @@
+{
+  "ticker": "CVS",
+  "date": "2025-05-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-13",
+  "news_cutoff": "2025-05-13T20:00:00Z",
+  "generated_at": "2026-12-01T08:07:31Z",
+  "collected_at": "2026-12-01T08:07:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CVS Health\" stock after:2025-05-09 before:2025-05-14",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CVS/history",
+      "title": "CVS daily price history (Yahoo Finance)",
+      "snippet": "close 60.5 on 2025-05-13",
+      "published_date": "2025-05-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000064803.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5912 Retail-Drug Stores and Proprietary Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000013/cvs-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000007/cvs-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000012/cvs-20250501.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-01",
+      "published_date": "2025-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000090514825001466/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10817340,
+      "volume_vs_avg_20d": 1.77,
+      "return_20d_pct": -12.57,
+      "return_5d_pct": -8.65,
+      "dividend_last": {
+        "ex_date": "2025-04-22",
+        "amount": 0.665
+      },
+      "dividends_ttm": 2.66,
+      "dividend_yield_ttm_pct": 4.4
+    },
+    "company": {
+      "sic": "5912",
+      "industry": "Retail-Drug Stores and Proprietary Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000064803.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2025-05-01",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000013/cvs-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000012/cvs-20250501.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480325000007/cvs-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 6,
+      "shares_bought": 0,
+      "shares_sold": 3750000,
+      "value_bought": 0,
+      "value_sold": 253695413,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/64803/000090514825001466/form4.xml"
+      ],
+      "net_shares": -3750000,
+      "net_value": -253695413,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064803.json",
+      "point_in_time": "facts filed on or before 2025-05-13",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 94588000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 378960000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1779000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5280000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.2,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1265019429,
+        "as_of": "2025-04-23",
+        "filed": "2025-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10346000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 59040000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 76533675454,
+      "pe_ttm": 14.4
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "tier": "sp500"
+    }
+  }
+}

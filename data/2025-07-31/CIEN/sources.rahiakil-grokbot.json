@@ -1,0 +1,168 @@
+{
+  "ticker": "CIEN",
+  "date": "2025-07-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-31",
+  "news_cutoff": "2025-07-31T20:00:00Z",
+  "generated_at": "2026-12-01T00:05:43Z",
+  "collected_at": "2026-12-01T00:05:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ciena\" stock after:2025-07-27 before:2025-08-01",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CIEN/history",
+      "title": "CIEN daily price history (Yahoo Finance)",
+      "snippet": "close 92.84 on 2025-07-31",
+      "published_date": "2025-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000936395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3661 Telephone & Telegraph Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000025/cien-20250503.htm",
+      "title": "SEC 10-Q filed 2025-06-05",
+      "published_date": "2025-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639524000044/cien-20241102.htm",
+      "title": "SEC 10-K filed 2024-12-20",
+      "published_date": "2024-12-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000023/cien-20250605.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-06-05",
+      "published_date": "2025-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1961965,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 16.75,
+      "return_5d_pct": 6.48
+    },
+    "company": {
+      "sic": "3661",
+      "industry": "Telephone & Telegraph Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1031",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000936395.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 24,
+      "10-Q": {
+        "filing_date": "2025-06-05",
+        "report_date": "2025-05-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000025/cien-20250503.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-06-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639525000023/cien-20250605.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-12-20",
+        "report_date": "2024-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/936395/000093639524000044/cien-20241102.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936395.json",
+      "point_in_time": "facts filed on or before 2025-07-31",
+      "revenue": {
+        "latest_quarter_end": "2025-05-03",
+        "latest_quarter": 1125878000,
+        "latest_quarter_filed": "2025-06-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4264558000,
+        "ttm_end": "2025-05-03",
+        "ttm_basis": "FY 2024-11-02 + YTD 2025-05-03 - YTD 2024-04-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-05-03",
+        "latest_quarter": 8969000,
+        "latest_quarter_filed": "2025-06-05",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 104799000,
+        "ttm_end": "2025-05-03",
+        "ttm_basis": "FY 2024-11-02 + YTD 2025-05-03 - YTD 2024-04-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-05-03",
+        "latest_quarter": 0.06,
+        "latest_quarter_filed": "2025-06-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.73,
+        "ttm_end": "2025-05-03",
+        "ttm_basis": "FY 2024-11-02 + YTD 2025-05-03 - YTD 2024-04-27"
+      },
+      "shares_outstanding": {
+        "value": 141367218,
+        "as_of": "2025-05-30",
+        "filed": "2025-06-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 949943000,
+        "as_of": "2025-05-03",
+        "filed": "2025-06-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1528776000,
+        "as_of": "2025-05-03",
+        "filed": "2025-06-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 13124532519,
+      "pe_ttm": 127.18
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

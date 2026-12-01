@@ -1,0 +1,228 @@
+{
+  "ticker": "TPL",
+  "date": "2025-05-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-12",
+  "news_cutoff": "2025-05-12T20:00:00Z",
+  "generated_at": "2026-12-01T08:14:25Z",
+  "collected_at": "2026-12-01T08:14:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Texas Pacific Land\" stock after:2025-05-08 before:2025-05-13",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TPL/history",
+      "title": "TPL daily price history (Yahoo Finance)",
+      "snippet": "close 447.04 on 2025-05-12",
+      "published_date": "2025-05-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001811074.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001811074.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6792 Oil Royalty Traders",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000060/tpl-20250331.htm",
+      "title": "SEC 10-Q filed 2025-05-07",
+      "published_date": "2025-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000044/tpl-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-19",
+      "published_date": "2025-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000058/tpl-20250507.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-07",
+      "published_date": "2025-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015996/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015702/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015411/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015001/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925014690/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811074/000143774925014437/rdgdoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 292770,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 8.5,
+      "return_5d_pct": 1.48,
+      "dividend_last": {
+        "ex_date": "2025-03-03",
+        "amount": 0.5333
+      },
+      "dividends_ttm": 5.18,
+      "dividend_yield_ttm_pct": 1.16,
+      "split_last": {
+        "date": "2024-03-27",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "6792",
+      "industry": "Oil Royalty Traders",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001811074.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 75,
+      "10-Q": {
+        "filing_date": "2025-05-07",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000060/tpl-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-07",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000058/tpl-20250507.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-02-19",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1811074/000181107425000044/tpl-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 36,
+      "sells": 0,
+      "shares_bought": 60,
+      "shares_sold": 0,
+      "value_bought": 76908,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015996/rdgdoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015702/rdgdoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015411/rdgdoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925015001/rdgdoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925014690/rdgdoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1811074/000143774925014437/rdgdoc.xml"
+      ],
+      "net_shares": 60,
+      "net_value": 76908,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001811074.json",
+      "point_in_time": "facts filed on or before 2025-05-12",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 195983000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 727664000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 120652000,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 460195000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 5.25,
+        "latest_quarter_filed": "2025-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 20.03,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 22987326,
+        "as_of": "2025-04-30",
+        "filed": "2025-05-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 463796000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 10276254215,
+      "pe_ttm": 22.32
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "tier": "sp500"
+    }
+  }
+}

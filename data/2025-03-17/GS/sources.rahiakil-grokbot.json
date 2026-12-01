@@ -1,0 +1,166 @@
+{
+  "ticker": "GS",
+  "date": "2025-03-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-17",
+  "news_cutoff": "2025-03-17T20:00:00Z",
+  "generated_at": "2026-12-01T12:41:22Z",
+  "collected_at": "2026-12-01T12:41:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goldman Sachs\" stock after:2025-03-13 before:2025-03-18",
+  "news_stats": {
+    "raw": 14,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 8,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbE5FbGs3c1VPUFJxZHhVQkcxRHBmc1hkQmZOMWhrMzJTOEdOMFhGaU9oaWhsaC02VmFzWXRNX0FVaG5mc3dpc0dfSVZBWkRfcFNoc0ZBU3ZKSHY1blU5TGxwd3h2alB5SUZKZHNyWHQ2akVOaTFzZm5rY2RseTZjV2VQSnZ6bUk0SXdiT3J0RFVmN1o3alRYM0JMeVYzVTE2djhUWmJZQmPSAa4BQVVfeXFMUFloMDhQSTJfbG9OcDkyaTJuOVdaVmhzbWx1X0VVYWVkNE8yX0Q0MDlDeWY1ZHcydTlpcjliMU1HWGFKbGxWWmM4T0NseFpOMXc1bDBMTWFNNF9WZXN3aGR4V2s3UnBnYjFGam82V2Job1ZRSzBvY1Nrc3N1em9nanlrU2xhdHAyME9ZM2o4Z3BJcEJoR3VwODV4dXVVSnhWbVM5cGNjb04ydUIzUHdB?oc=5",
+      "title": "Goldman Sachs offers its newest option for downside protection in volatile markets",
+      "snippet": "CNBC, 2025-03-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-03-15T07:00:00+00:00",
+      "published_date": "2025-03-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1BnNTVJT3c2RGFrRjAwU0UwTGxwcjdmYlNZNHF0TXR2OGZudEFoeVo4SThaX01RVFVoNDVCbVZ3Rm9UWHMtMXAwSTlxcExrMzZZSFlRcXlaNmZSd0RpSXh5blJDSjZqREpZZlYwN0JCV2R6SzRNTHVkUW5iak1LQnl0VDJqalp0VkFYOVdGbWNkR3ZEa2RGTWV3cU9MZw?oc=5",
+      "title": "Goldman Sachs Ultimatum: Dallas, Salt Lake City, Or Bust",
+      "snippet": "Dallas Express, 2025-03-15T07:00:00+00:00",
+      "publisher": "Dallas Express",
+      "published": "2025-03-15T07:00:00+00:00",
+      "published_date": "2025-03-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GS/history",
+      "title": "GS daily price history (Yahoo Finance)",
+      "snippet": "close 551.34 on 2025-03-17",
+      "published_date": "2025-03-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3173395,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": -16.53,
+      "return_5d_pct": 3.7,
+      "dividend_last": {
+        "ex_date": "2025-02-28",
+        "amount": 3.0
+      },
+      "dividends_ttm": 11.75,
+      "dividend_yield_ttm_pct": 2.13
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000886982.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "point_in_time": "facts filed on or before 2025-03-17",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 19954000000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 81397000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 3923000000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 13525000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 12.09,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 41.07,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 312039033,
+        "as_of": "2025-02-07",
+        "filed": "2025-02-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 182092000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 228723000000,
+        "as_of": "2019-09-30",
+        "filed": "2019-11-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 172039600454,
+      "pe_ttm": 13.42
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

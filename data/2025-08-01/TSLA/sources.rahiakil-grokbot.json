@@ -1,0 +1,240 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-08-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-08-01",
+  "news_cutoff": "2025-08-01T20:00:00Z",
+  "generated_at": "2026-11-30T23:58:45Z",
+  "collected_at": "2026-11-30T23:58:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-07-28 before:2025-08-02",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 7,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlJfTjBORld1dExpbmZ3aU9DNkZQZTNrUlBZTjcxZ0tkQm5OQzZGVmNmZzZkZkhuWF9MRTVUaGlKSFNVRjhIVFJ2ZTRrVE9QajdCNjl3eC1LMWMyQ0s3eFhhY092T2x6WVdadmV2eUtuQ1ItbmxJRThia3ZuVEgxODNONEdCbzZ6RV9NcmhoWE4tN1hSVU81Mw?oc=5",
+      "title": "Tesla cofounder's advice to managers facing ultimatums from their engineers? 'March them to the door'",
+      "snippet": "Business Insider, 2025-07-31T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-07-31T07:00:00+00:00",
+      "published_date": "2025-07-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaExoYWJESHphTW5aVkNmMkpnd0RjQ3NxZFMyU1ZNUEQtcFl2TVhtTHcybUdBdFpEWlh4QWVlNDFUajBTSjFuUExKQUJXU2pwQU9VdmNkb0NCWXRGbzhWS3ktVS1GVTRfRU91VmFyYzhmNm9wX09ORUdlUHVEWDBLaHZrVl9KNzgyRjVDRFVJOWhMSy1GWUJqdA?oc=5",
+      "title": "Tesla signs multi-billion dollar battery deal with LG",
+      "snippet": "Quartz, 2025-07-30T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-07-30T07:00:00+00:00",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtV3RKUHVQYWtJZXRrNE1LZktfYmtISHBYMW1kMTNDdFhTTGJnVWFlUjBmUkc4cXlpYjVtSzR1M2l4VGZYSnE3ckV2cHBjU1dreHVsY0JmUVJUdXJTc2tjTGtIVGNnVEw0N2xuY2dkdUJJS1FaRTJSVVRLd2RmLTg?oc=5",
+      "title": "Tesla Worth $30 Trillion? Elon Musk Says Yes But Investors Say No",
+      "snippet": "Yahoo Finance, 2025-07-30T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-07-30T07:00:00+00:00",
+      "published_date": "2025-07-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3BiNWx2NWNHa0EwY2FuQzZ4VHUwYm0zb2JIZDNnNGdHSmpHNmhxcHcxZjFnZ1pySEhXYWhIMnFSN1VfNnNkZUFudGQ1V24ydHVjaE5GTExjUkY4cWNoRmhQaDJCbG10T0gwZGg4NTBESXFiWDVBYVRKdllBVXFTS1VoZFczaGNCM1VGQUJ3bVlWRjJCX2RlSlNTODJ3OWREUC1rb1IzelpNT1VJbFE?oc=5",
+      "title": "Why Munro Partner\u2019s Nick Griffin won\u2019t touch Tesla",
+      "snippet": "AFR, 2025-07-29T07:00:00+00:00",
+      "publisher": "AFR",
+      "published": "2025-07-29T07:00:00+00:00",
+      "published_date": "2025-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0dncEZUOS1FdHFnQ1FoS1cxeVA0MW1wRVY3ckNzM3VDLXdlWThGeXpxZldiU21KdkFkcWdXMDVKNlNEeExacmRzemJBcF9XN2k5YWU1OTNUVVhHX3huRi1OQ3M1NFJQaHdmdmpYSElKVktVV1gzY3ZaaXlFQXY0UFFsUUJVTDFuZm1pQXNSMWZXNTg?oc=5",
+      "title": "TSLA Long-Term Bold Projection (2025-2035) for NASDAQ:TSLA by msezng",
+      "snippet": "TradingView, 2025-07-29T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2025-07-29T07:00:00+00:00",
+      "published_date": "2025-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd3dGRVhEUkVkMmxyVFloeUJQZzhkQURGb1ZtYW1QUnZNSnprOGNMQ1kzbzRacWU0N2NBRUF3Y2Nkd2ZfeHJGN0JxSjVWSVlnN3lJSlM2cFB2ZjVGUGlzeWJZRjZZYmh3bER3QVprY0lkUVljNnFHUS1hdXQ4a05jTmpFYWlVZm1KbEppdnVEYzFzUmoxR3VIbU9GT1dZdWw3QXZwSi1wNEQ5YWtkcTZOeXpBajBlbVo0bUJCLUk0OHRfTFlFVEljNko5b0VYYmtlUzJKS2lXUQ?oc=5",
+      "title": "Samsung Electronics shares extend gains after Tesla deal, but challenges remain",
+      "snippet": "Reuters, 2025-07-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-07-29T07:00:00+00:00",
+      "published_date": "2025-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.485,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 302.63 on 2025-08-01",
+      "published_date": "2025-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-08-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm",
+      "title": "SEC 10-Q filed 2025-07-24",
+      "published_date": "2025-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-30",
+      "published_date": "2025-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035738/tsla-20250723.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-07-23",
+      "published_date": "2025-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 94641965,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -4.03,
+      "return_5d_pct": -4.25
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2025-07-24",
+        "report_date": "2025-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035806/tsla-20250630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-07-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025035738/tsla-20250723.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-30",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-08-01",
+      "revenue": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 22496000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 92720000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 1172000000,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5879000000,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-06-30",
+        "latest_quarter": 0.36,
+        "latest_quarter_filed": "2025-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.83,
+        "ttm_end": "2025-06-30",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-06-30 - YTD 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3225448889,
+        "as_of": "2025-07-17",
+        "filed": "2025-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 15587000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 4994000000,
+        "as_of": "2025-06-30",
+        "filed": "2025-07-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 976117597278,
+      "pe_ttm": 165.37
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

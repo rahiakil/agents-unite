@@ -1,0 +1,244 @@
+{
+  "ticker": "DELL",
+  "date": "2025-07-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-23",
+  "news_cutoff": "2025-07-23T20:00:00Z",
+  "generated_at": "2026-12-01T00:44:44Z",
+  "collected_at": "2026-12-01T00:44:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Dell\" stock after:2025-07-19 before:2025-07-24",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DELL/history",
+      "title": "DELL daily price history (Yahoo Finance)",
+      "snippet": "close 127.22 on 2025-07-23",
+      "published_date": "2025-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001571996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000063/dell-20250502.htm",
+      "title": "SEC 10-Q filed 2025-06-10",
+      "published_date": "2025-06-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm",
+      "title": "SEC 10-K filed 2025-03-25",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000046/dell-20250529.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-05-29",
+      "published_date": "2025-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000087/wk-form4_1753214985.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096693/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096689/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000084/wk-form4_1752782903.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096445/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096444/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096443/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096442/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5176930,
+      "volume_vs_avg_20d": 0.81,
+      "return_20d_pct": 5.5,
+      "return_5d_pct": 2.95,
+      "dividend_last": {
+        "ex_date": "2025-07-22",
+        "amount": 0.525
+      },
+      "dividends_ttm": 1.94,
+      "dividend_yield_ttm_pct": 1.52
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001571996.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2025-06-10",
+        "report_date": "2025-05-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000063/dell-20250502.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-05-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000046/dell-20250529.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-03-25",
+        "report_date": "2025-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000034/dell-20250131.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 46,
+      "shares_bought": 0,
+      "shares_sold": 386897,
+      "value_bought": 0,
+      "value_sold": 48796668,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000087/wk-form4_1753214985.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096693/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096689/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000084/wk-form4_1752782903.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096445/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096444/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096443/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1571996/000095017025096442/ownership.xml"
+      ],
+      "net_shares": -386897,
+      "net_value": -48796668,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "point_in_time": "facts filed on or before 2025-07-23",
+      "revenue": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 23378000000,
+        "latest_quarter_filed": "2025-06-10",
+        "concept": "us-gaap:Revenues",
+        "ttm": 96701000000,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 965000000,
+        "latest_quarter_filed": "2025-06-10",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4560000000,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-05-02",
+        "latest_quarter": 1.39,
+        "latest_quarter_filed": "2025-06-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.49,
+        "ttm_end": "2025-05-02",
+        "ttm_basis": "FY 2025-01-31 + YTD 2025-05-02 - YTD 2024-05-03"
+      },
+      "shares_outstanding": {
+        "value": 683000000,
+        "as_of": "2025-05-02",
+        "filed": "2025-06-10",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7700000000,
+        "as_of": "2025-05-02",
+        "filed": "2025-06-10",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 23936000000,
+        "as_of": "2025-05-02",
+        "filed": "2025-06-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 86891260000,
+      "pe_ttm": 19.6
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

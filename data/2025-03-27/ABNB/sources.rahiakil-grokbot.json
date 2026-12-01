@@ -1,0 +1,267 @@
+{
+  "ticker": "ABNB",
+  "date": "2025-03-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-27",
+  "news_cutoff": "2025-03-27T20:00:00Z",
+  "generated_at": "2026-12-01T11:44:36Z",
+  "collected_at": "2026-12-01T11:44:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Airbnb\" stock after:2025-03-23 before:2025-03-28",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 4,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUnJzb3k2bS1KZ3diX3RzRnQ1bThrTkp4SkxNT01GZGhkNVhNZzNpeEhPYWNHUEowX2h1ekxZREhwcGsxa2NRVy15QkZxR05ibldwelNUeHh5a1psVlNYWE9vSkhCUm1Ua3NNakZYYlVhUQ?oc=5",
+      "title": "Vrbo\u2019s ad strategy: Poking fun at Airbnb",
+      "snippet": "The Hustle, 2025-03-26T07:00:00+00:00",
+      "publisher": "The Hustle",
+      "published": "2025-03-26T07:00:00+00:00",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW1pc3BHX1dkaXB6REJZQnQyZzkwN2Vza1RBODQ4d1VRMlB5T2ZVZjZhd0l0WmFXQ2FZNGEyMFRIUXFnNUg2cTNpYnFwWlhHd2lrR3BZdW0tSEpUck1WamxFUVRSOEROUkJUTlA4ek1OUHc3THdpVmdKV0VNUE5aNjRXaXNqYTFNbVd3Z1RSSUFUOV9Wd2c1VQ?oc=5",
+      "title": "The Airbnb Transparency Effect: The Impact of Pricing on Consumer Behavior",
+      "snippet": "University of Nevada, Las Vegas | UNLV, 2025-03-26T07:00:00+00:00",
+      "publisher": "University of Nevada, Las Vegas | UNLV",
+      "published": "2025-03-26T07:00:00+00:00",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GcjRjdk5JbWtDTmRyVTF5RXJXc042ZVVKT2lDcUV6Z1hOU2tZUEptd3JSS0s0TnkzNndJYkVpc2JQYzhJbXRzV3NldXVXUWxUUDJoZVdQc1czdGU5SVVpejlRVzlBNVlLRlpFRWM3ejBfb2NjQ0RULXBxemtjQQ?oc=5",
+      "title": "Airbnb, Inc. (ABNB) Stock Moves -0.95%: What You Should Know",
+      "snippet": "Yahoo Finance, 2025-03-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-03-26T07:00:00+00:00",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVVxTkhoSUtJTnhTdGVULTlhUzJnXy1MMzM3LWFWN0xfT1lsTVc3U1pHbVBoVS1Rb2xZOXpsLTVpMGFORjdIOWdJV09NQmozeWkxLVRJZlBXMGJlMnhnU3A0NzQ1VlV5TXRGSmcxRDdwTUFhNFpGTHduVnZ4MFRzWS1XczByWGN1M1pRR2pSVS1adHRPQ1oxUk9fLWdZMWE3MHdrUEtxdw?oc=5",
+      "title": "Airbnb called rival Vrbo 'desperate' for putting a sarcastic billboard outside its office",
+      "snippet": "Business Insider, 2025-03-26T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2025-03-26T07:00:00+00:00",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYWp2STM1b3BnSlRfQTd1SUhJZVBULUZnX0c4czI3QjVQS1B6OW1xeGh3WTBjYUZiTXoxUHozN09uVFdjSUFudGVLYXhPMzAtUzMzeXlUMmIwS2NkeVZ1R0duRkY1X2doa3BoQVlqQVRhTGk0VjhxZFpUc0VPMk50NVZvcUdxV0tST0R2QWhCYmIzWTFrUFZyTlFrYTJnWTA4Y2dRSg?oc=5",
+      "title": "Why a Fairbanks lawmaker wants to put the governor\u2019s mansion on Airbnb",
+      "snippet": "KTOO, 2025-03-25T07:00:00+00:00",
+      "publisher": "KTOO",
+      "published": "2025-03-25T07:00:00+00:00",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONFRubjZOMXdmZkVMaGl0cHZ5NDZiTnpDR2lVVHk3UERGZnRKTC1FYW1uZnZrNkNPaDRKLXFoVjVkaVB5YWFRRkROeHlaZXN6U3dNSk5fNS1XLWhGa09oTi1lRmJNU2hsNmZNbjBMZF9CLW1xelI0U1NtS01GMGxMOWtuZw?oc=5",
+      "title": "Airbnb\u2019s Mich Goh\u2019s blueprint for empathetic leadership",
+      "snippet": "Tatler Asia, 2025-03-25T07:00:00+00:00",
+      "publisher": "Tatler Asia",
+      "published": "2025-03-25T07:00:00+00:00",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABNB/history",
+      "title": "ABNB daily price history (Yahoo Finance)",
+      "snippet": "close 125.65 on 2025-03-27",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001559720.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7340 Services-To Dwellings & Other Buildings",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000032/abnb-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-07",
+      "published_date": "2024-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/abnb-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-13",
+      "published_date": "2025-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-13",
+      "published_date": "2025-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017025046051/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017025046047/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017025043821/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017025042804/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5419125,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -9.9,
+      "return_5d_pct": -0.4
+    },
+    "company": {
+      "sic": "7340",
+      "industry": "Services-To Dwellings & Other Buildings",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001559720.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 43,
+      "10-K": {
+        "filing_date": "2025-02-13",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972025000010/abnb-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-13",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312525026054/d915198d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-07",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000032/abnb-20240930.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 215685,
+      "value_bought": 0,
+      "value_sold": 27903035,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017025046051/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017025046047/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017025043821/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017025042804/ownership.xml"
+      ],
+      "net_shares": -215685,
+      "net_value": -27903035,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "point_in_time": "facts filed on or before 2025-03-27",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 2480000000,
+        "latest_quarter_filed": "2025-02-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 11102000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 461000000,
+        "latest_quarter_filed": "2025-02-13",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 2648000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "cash": {
+        "value": 12760000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-13",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1995000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-13",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

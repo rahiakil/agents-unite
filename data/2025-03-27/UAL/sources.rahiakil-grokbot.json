@@ -1,0 +1,255 @@
+{
+  "ticker": "UAL",
+  "date": "2025-03-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-27",
+  "news_cutoff": "2025-03-27T20:00:00Z",
+  "generated_at": "2026-12-01T11:44:36Z",
+  "collected_at": "2026-12-01T11:44:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"United Airlines\" stock after:2025-03-23 before:2025-03-28",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDBYZWxkMGdTN3RjWG5aS29naVF0ZXVhaVlRN3NZU0ZKdTIwZ0Q0UHVqcVNZcFFyYnNTM2Z1VkdDQVpyU0otWHZPTXdzZ21jTVNiMFAyMGF5WkxKRUxkcXFXT1dUVGR1TldONEF2ZUh1WEJpYkZKRHNibWtpazZ6RGRQTzhFeTRHRjYzcEZCRVJtQlV6dG83N18zZw?oc=5",
+      "title": "United Airlines Flight to China Forced to Turn Around After Pilot Realizes He's Forgotten His Passport",
+      "snippet": "People.com, 2025-03-25T07:00:00+00:00",
+      "publisher": "People.com",
+      "published": "2025-03-25T07:00:00+00:00",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFo5Q0F0Wms1bHg0VkVueVdsMXJIMmZ4Vy1zVVN4cEJjQ3IwTUJFdnZqa0k4dUhGbUM1b3ZHU0E4U2RzM1dhemZMcS02RGRPalJJX21KS3plVW1GaUVEVUQyX2JjdkNzNy03U2NuVjZldl9JTE5udktFOHk4d1FEdWtENGhsV1dSZE9mdjgwV3VBeVdjVEhoZ0xxcVgyZHRZWFJB?oc=5",
+      "title": "Your United Airlines Credit Card Is Going to Cost More",
+      "snippet": "WSJ, 2025-03-24T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTY4a0h3alptbkhHZTJteFYtSVNHem14WmFDa3ZTOU1xODFzUWRLOTJGTmstVjZUODk4Z2lFUGI5dUZSem1WU3Q0b0wtem8wOF9FcVpuNGcwc2NpaVVBS0ZUWUZoUFcyZnZLVHFmd041SGo3RXBJWjdPT19ZU3AxazQ2OXBqbl9EdHIwcE5Kd9IBlAFBVV95cUxNX0ladFpTbEU3TkZ5U01IeVd6MG14VDBxdE54Z2dfWG44aUNFWWRWT0poV2hjZURGdUpwTER0WThMMWRJczRyM1FGcWdTM2hZR3R4cWVxblVJQlg2U0tRSlJldlZub2V4QnJQZ09KbUdyRU5HWW14QngtMTNJdHpvbkFVQURjU1N1NnJROGc4U281VEps?oc=5",
+      "title": "United Airlines is raising annual fees for lounges and rewards credit cards. Here's what you need to know",
+      "snippet": "CNBC, 2025-03-24T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.818,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2RXZjYyQTd3WjJsLXdwc2VXUmMyRjl3MklMNDZhem8xbk9sZXREVlFUeEJMcnFDM1d4SVN3NnpwR2VMa3Q4TE1sa0RSbERVWHNFTlRYdEN6Mm1ISVlZaTN5TXR3ZXI2aFoycUtkd0cwR2ZyQTQ4UzZIVnIzR1ZmWFdMbjlsbFRiN0FYbm95Tjc5Yzd6MU5ya0c4SV9faVJMdFBVa9IBqgFBVV95cUxQVWZ2Sm1zbWZPdHhFNU4wcTlDVTY2ZFFOQnJCLTU3TDl5U01QZ1l3T3l3RFA4SWt1UVhwLVpyZkZXX2llcndkVUNpbUo5akVfbktnWE5iclJHcnNpVlR6N2p3N0R2OEc0WEo4TXBCamtMWTJ5TWxIQmR6amNpSG9lRWRwUzJpNC1MbkJ5VFVRV2FzazBGWm1DNk4ta080ZGczZFpfNnZxOFo4Zw?oc=5",
+      "title": "United Airlines flight from LAX bound for China turns around after pilot forgets passport",
+      "snippet": "ABC7 Los Angeles, 2025-03-24T07:00:00+00:00",
+      "publisher": "ABC7 Los Angeles",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGtlZjlCamNCLUxzWUpXcldoaVBQa1VuLUtDczRyTTBsb2t6Z1lSRVNLSDVZQkdKNG1qMkhQWW14d0dZZGtELW0yc09xX3NjTGMzbXlDQ0F0NnZlUjY0LTJ1NXRScVZmUXRodG8yZmZFMlZBTzctZnB2WVRpd2ZrM1JwLThLSnhreC01ODNVdkwwX1lZRWpUZjBOdzdoVWNYTjJCa1doUnNyaC1fOC1lOU83TWNVcGc0aHNyUjc2UUdoZ2RPczBTM09hMEplaGgzREkw0gHnAUFVX3lxTE93bGxic2pvVENfS1RYRGRjTmtrT2RtR25YaTh4OV9qQV8zNVpTd2F5eXJKUDQ5MC1DNU5uazNYekx2OWg5VlRpWmxadDZwaGtMMzRhMTNjOFlfSHdVZ0RwVjYyd3hOTk5kOFEyTDZ5bUxvNjVhWDBrUVk4dGtLb2w0bHZCTjEwd0w3bFZRczlmM25jRm5WX2FVU0cwYWpPUXZycGd6NkVRMFZTTXdJdWdqdExBTkhzYW1KSUF0SHhZMDdUY0RxVUw5OG5tTzdXVkNSbTFsOFpncjZieEE1TUF2cWdLU3c4NA?oc=5",
+      "title": "United Airlines apologizes after crew tells mother to remove son\u2019s ventilator",
+      "snippet": "KIRO 7 News Seattle, 2025-03-24T07:00:00+00:00",
+      "publisher": "KIRO 7 News Seattle",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.649,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT25KNllqUmpqS2VCb3k5eHFyb2hPSms4V3NPc3ptY0xuQlhOSDJlVjVEVm45M3pSYmJzLUtma3RIeDVtODJZelFWX1U0QXIxUEs4RFVpai01MThJV2tXbHdZUk9kRlFscDNKd05vRGhieWNpd01Sc3BzUU1heW9XUXhOOTdVT3pKMWhUY0dkMWJSZ1U4OUNlT0pUMGppeThWNzFDenQ2anN1dFdoYnBsVy0yd1J0aDFzSDAtZVdIVlVCcG1wT18zcQ?oc=5",
+      "title": "Taking Off with Customer Experience: An Interview with Jennifer Schwierzke from United Airlines",
+      "snippet": "Boston University, 2025-03-24T07:00:00+00:00",
+      "publisher": "Boston University",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlVZTmRub05haDZHNU03N0FBOWUzeHV5RXh1MmFTM1VFbjZKWmVSWVRMSUVQdjZGYU44V1ZJMUo5WU9IRzI4aGNvUVBzX3B2b2I3U1hYalFGRFpKanByZ0hyX183MGMwR2kyLUs5bDl4Q2RmQWt4N3pnWHcxZ2dseUNGTjdfMnREUV9hU29lNXBQOHRVaVJhS3VIeE9qZnpQSUZVWVhMNjN0cldyWXc?oc=5",
+      "title": "January Jones slams United Airlines for offering $15 food vouchers following 16-hour flight delay: \u2018Do better\u2019",
+      "snippet": "Page Six, 2025-03-24T07:00:00+00:00",
+      "publisher": "Page Six",
+      "published": "2025-03-24T07:00:00+00:00",
+      "published_date": "2025-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UAL/history",
+      "title": "UAL daily price history (Yahoo Finance)",
+      "snippet": "close 73.53 on 2025-03-27",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100517.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051724000136/ual-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-16",
+      "published_date": "2024-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-27",
+      "published_date": "2025-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000013/ual-20250121.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-21",
+      "published_date": "2025-01-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10054550,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": -20.22,
+      "return_5d_pct": -0.69
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100517.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 19,
+      "10-K": {
+        "filing_date": "2025-02-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-01-21",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000013/ual-20250121.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-16",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051724000136/ual-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "point_in_time": "facts filed on or before 2025-03-27",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 14695000000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 57063000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 985000000,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 3149000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 3.0,
+        "latest_quarter_filed": "2025-02-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 9.58,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 327339564,
+        "as_of": "2025-02-24",
+        "filed": "2025-02-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8946000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 25203000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 24069278141,
+      "pe_ttm": 7.68
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

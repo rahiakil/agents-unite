@@ -1,0 +1,291 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-03-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-03",
+  "news_cutoff": "2025-03-03T21:00:00Z",
+  "generated_at": "2026-12-01T13:55:56Z",
+  "collected_at": "2026-12-01T13:55:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-02-27 before:2025-03-04",
+  "news_stats": {
+    "raw": 44,
+    "no_date": 0,
+    "after_cutoff": 20,
+    "before_window": 13,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUFIa3A5RnNObkNkdXV2Vk1XSzNYWGN5bnZicHk0ODBLWXJXVEFJcGliTzE0M2xzWWhRZEwxYlFicDlBN0pVcDM4emNSSVNDMERXSklNbkktQXcwdk00N1gyTHJNdmh0VGJnaXVrQnZldERhSlppZUcwaXNDYjV6dHBtaTBnR2VnZjVpOVVaN21LNUxiTXc?oc=5",
+      "title": "\u2018I\u2019m selling the Nazi mobile\u2019: Tesla owners offload cars after Musk\u2019s fascist-style salutes",
+      "snippet": "The Guardian, 2025-03-02T08:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ga3Y0TEVOS2twdm1aQTROWG9tR3RpbWZiNWVpUFhjaUxmVVg1V1FHdUY5TFRXbUdNMUFJb3ZWeElrbjZVeV9SUEdWeEwyWmg4M1BiaUpZRk5BMWNuTjlya1c2N05YZW1uNW9yRkttT1dIcmtMc2xWeEpn?oc=5",
+      "title": "Will Tesla's Stock Troubles Result In Cheaper Cars?",
+      "snippet": "CarBuzz, 2025-03-02T08:00:00+00:00",
+      "publisher": "CarBuzz",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxejFGR1JqMHpuN0szWXVqV3o5NGE5dFZwZUFleWxiaTdqUTBSN2JDT2VMMWI3eDJxbFZMS21XaDd1cGZkbHRTSGJSU29ObmlQN1NHempwTVViRF9uXzdyd1h2VHFoWTJZTTJJeWU3N3VHcUh5dWJ5QnhLNWFUQQ?oc=5",
+      "title": "Tesla stock: a slow-motion car crash?",
+      "snippet": "Livewire Markets, 2025-03-02T08:00:00+00:00",
+      "publisher": "Livewire Markets",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOV2NDcF9CbFY3MmY4X2xnc1MtU1ROOW1OdjE1bTA3RkI0MXNhQ3A3T3VfM0N5VEZ4NXhpbzNoaEpTcXRCd29pX0VGUXdZcUEzdXZRcFRldzZ5VDFfcjNFLVBqRjJVaENMSE9SWTNGVHBSTUtNTVJtOVQ5MGxZckdGRVJTZGJRQnptYlpSVUt0Q3d5SHRWaEhtbG1WT1NqRkdCdlFLeXU1RVVCVWR1T1VJWE05X2VRb1BlelJvMHkwSkkzeUNqVlo4dS1GWUpIZkpIa1ZaYjdnb1NGZ19vdEo4d2x4SDZsbHpLOVVuWUtmQ2VtamdBNm5aLXpHYWI2cHoxRkY5akpsd3h2bm4tRzViaFlRSDZSRklzZGh0T01kUmljOXUxTk5ILWZ1TjlBZWJSc1NwblRwZ2R0Umo5aHdaQndSN2RvNW43Q2RMZDZlUWdVQVRfYlluMlNIZ3hfY2JHejJNUGppX3M5QdIB7wJBVV95cUxOWGNKQml4eUtydXh0RkpGZmVQcC15MTJEYlJlX0JPWTVKU0ozUHdPMy1IeGNnTmFXRmItaXZQMjdKOGhMUnlBSzlwMnpPc0VzQTUwQ1RDWTNQdy11RVJmWkNtUXI3UW5JNjVZWnRNV0Q1NlhlWjI1dU42djFNZWxYb3ZORkF1VV9Sa2FPd1hEUlFMbFhwWk5yaUxGcWFISkRwN2txeklWcHVMSEZYUDRLaEpHMHlmMU9XclNsMmRyTTFaU1FOZ0JKdnZTNDJOa29qc0tMRGJrek5JRTZ1Q3pYVFVFRnk4T093TTFUSVFIMVAxd1UyaFh6TnF6VlZjQnRDTU5nZ0pVUWd2Qm8yOWktSll6enZRWDNsek54cmxtdlNuZHpDNmZFSGlMaEp5RGVlWnl2VWFmUzRwZ2V1X2NyV3FYcVFMcUdjNWJCS3dNY21ONTlKREZfVE04UEIzc1BBREFzWE4xU0xmTVlpSW5r?oc=5",
+      "title": "Tesla shareholders furious, want Elon Musk to get a taste of his own medicine, and ask him what five thing",
+      "snippet": "The Economic Times, 2025-03-02T08:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0VCalZPYXQ2RERFWk5kOHlpd2lXaDFSSGZ1Z1JKS2hhOWRTOThzQmhxeXgyM0dQUWVDbjhpZGVRZlRUeGlOSTNDR251aXJSODg3VTlfWXlhVzg1YmhFM1RXdTd2R01pN0hDX2xKNVNIenNQeExXREtfX19YQ25qYUdub2NpMVhrUlBjQjlPODIwd1RhYlhRQU52N3hKeXhfZkhTTE9aWk7SAa4BQVVfeXFMUFBQekJxaERpM0hnODVfNXctRlBYZWJKeFg0eE9XdzlaTnAxWGpWNW9vNnpMbWxZa2p5ME9ET2ZmazBlSHNaTTJEUF9odTN6VnNpekZKWUprR3RCSmFZaHBOUDBySHNIdmZKaDJwRFpKWU9kcl9hNnJHWjRYUkpxakY4cU82SkQwMkVJLW51eG1vVTgzSXFHUFd2TmQyenR3cUpISTRtM0N6cWFQUkdB?oc=5",
+      "title": "From Nvidia to Palantir and Tesla, investors are getting an education on the riskiest way to trade the market",
+      "snippet": "CNBC, 2025-03-02T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pb3NXLVdMb0FZVEtOMDc0cTZGdzl5VEdyRy0tN2JibUZVcU5aYjhoXzJ5eWlzTDB6cExDeXdPOVdqQ3NLZ0ZyVzhaSTZic1JENGl2SHM4ZkFRdXEzdFNHa0ljMDY?oc=5",
+      "title": "3 ETFs That Tesla Drives",
+      "snippet": "Investopedia, 2025-03-02T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-03-02T08:00:00+00:00",
+      "published_date": "2025-03-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUOFR4bGZiRGplSzFqc2EteXJmX21lTkN1UHFCNWtmRHhfMzJmNXg5bF9YdEZRYzBzOHRZYVBIUEE2bTdYZkphelpmb1RVZTgzcVc3ejJOclJCQVo1VDJ2TUlYOVB5Z2JjZTJR?oc=5",
+      "title": "Tesla Is So Screwed. No, really, you don\u2019t realise how bad\u2026 | by Will Lockett | Predict",
+      "snippet": "Medium, 2025-03-01T08:00:00+00:00",
+      "publisher": "Medium",
+      "published": "2025-03-01T08:00:00+00:00",
+      "published_date": "2025-03-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.627,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUlqM1AtdVFqWnRZd3hLY1pFX25aMFlCYU9yUzlrSFo1YWlDVTlEYVFKU0ZRNzhHUVVjeDdYZ2hxU1ZvZmthRFlMbFpFeW9XeVh4LVdiblNFZnozZW5EWEFtRHk4Qlp6Vk9WWlFRX1RRRmJ3bzBtdHdLRDR4YnVJU1U2VmtOMjZ5a084YUN0NGoyQi13X2Nub3hpbHpreFV0YVdjZ3dnT0xMS3Z2Q0Q4M253?oc=5",
+      "title": "Tumbling Tesla Shares Leave Investors Bracing for More Losses",
+      "snippet": "Bloomberg.com, 2025-02-28T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-02-28T08:00:00+00:00",
+      "published_date": "2025-02-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.248,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUem1CTGhsWW9CVlVaTkF1Ump3LVB0eXk0TDV0WGVldEUtUmRndVBJZ3Q4OEhIVTh2MDZjYXoyZENsbzAtemc5NGlNWTg0OWtoSE5Vd29RQlhNeURsR0VHdDl2UVZ1VnZu?oc=5",
+      "title": "Tesla stock just had its second-worst month ever as Elon Musk's investors turn jittery",
+      "snippet": "Quartz, 2025-02-28T08:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2025-02-28T08:00:00+00:00",
+      "published_date": "2025-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01bUJPSldCUEpacjlYNlF1c3ptLXduTks5a2FtQWRHRkFmNEhKZTdFTFVVVGc0RERKellWMDhVdmp5UWs0S1NPUDRwVDRublZuRFRxOWV1czlfdnBJWlJ5YWJMQVR6UXoycGtJZ1Atdw?oc=5",
+      "title": "ETFs for Lovers and Haters of Tesla",
+      "snippet": "ETF.com, 2025-02-28T08:00:00+00:00",
+      "publisher": "ETF.com",
+      "published": "2025-02-28T08:00:00+00:00",
+      "published_date": "2025-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 284.65 on 2025-03-03",
+      "published_date": "2025-03-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043486/tsla-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-24",
+      "published_date": "2024-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-30",
+      "published_date": "2025-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025002993/tsla-20250129.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-29",
+      "published_date": "2025-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 83264110,
+      "volume_vs_avg_20d": 1.39,
+      "return_20d_pct": -29.65,
+      "return_5d_pct": -13.88
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 11,
+      "10-K": {
+        "filing_date": "2025-01-30",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-01-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025002993/tsla-20250129.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-24",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043486/tsla-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-03-03",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 25707000000,
+        "latest_quarter_filed": "2025-01-30",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 97690000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 2314000000,
+        "latest_quarter_filed": "2025-01-30",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 7130000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 0.72,
+        "latest_quarter_filed": "2025-01-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 2.23,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 3216517037,
+        "as_of": "2025-01-22",
+        "filed": "2025-01-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16139000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-01-30",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5535000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-01-30",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 915581574582,
+      "pe_ttm": 127.65
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

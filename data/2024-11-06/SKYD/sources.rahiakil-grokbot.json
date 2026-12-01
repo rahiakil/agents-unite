@@ -1,0 +1,113 @@
+{
+  "ticker": "SKYD",
+  "date": "2024-11-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-06",
+  "news_cutoff": "2024-11-06T21:00:00Z",
+  "generated_at": "2026-12-01T23:09:48Z",
+  "collected_at": "2026-12-01T23:09:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2024-11-02 before:2024-11-07",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPclJlbkdfNmNxNkpuWE11ZmxJWDhrSnNPYkVhS0FrY2l1ZGxPdlhrUTU5LUZxSlJqenVJVVFyWGplVzJxU2dFQlYtLVpUWTJMdHc5Y2JaTS1VWThlbDV1dEVDOVgwb2RIMTktUTNuWVc3LXNoRU5ZQTZ6WTM3NFl4ZFpKSEtJRGdhZW9RNTJJSERibjFN?oc=5",
+      "title": "Shari Redstone to Exit Paramount Board Following Skydance Deal Close",
+      "snippet": "Variety, 2024-11-05T08:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2024-11-05T08:00:00+00:00",
+      "published_date": "2024-11-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXVjRmQ4SDVfazVMRGZ5djk0cUluRFVEYXBEb01KRFlxRUJWSWg4Nm4zdmZkSWFLME8yNVpPajRLYUhBX0R0Y1VobENmLUp4a1ZXaGZTTHY0dVJWQmJSOFgyV19VRktJVmhuTnJlb3NFUTRKUENjOWI3eWlJejRVTDJUYnJ2SElLTWoteWRpUk5LblE0UnZWeEhkdXVpU3N1bUpKRm1WOHNBMC1PZ0haRmFJVkQ1R05XZkZlSEhWeGZIcGFGbXowNkUxWTd6b0EzWUJtSA?oc=5",
+      "title": "Paramount chair Shari Redstone will leave board after Skydance merger, Bloomberg News reports",
+      "snippet": "Reuters, 2024-11-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-11-04T08:00:00+00:00",
+      "published_date": "2024-11-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 11.38 on 2024-11-06",
+      "published_date": "2024-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5556470,
+      "volume_vs_avg_20d": 2.26,
+      "return_20d_pct": 7.87,
+      "return_5d_pct": 6.75,
+      "dividend_last": {
+        "ex_date": "2024-09-16",
+        "amount": 0.05
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 1.76
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2024-11-06"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

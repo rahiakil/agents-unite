@@ -1,0 +1,212 @@
+{
+  "ticker": "PRU",
+  "date": "2024-11-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-14",
+  "news_cutoff": "2024-11-14T21:00:00Z",
+  "generated_at": "2026-12-01T22:28:03Z",
+  "collected_at": "2026-12-01T22:28:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Prudential Financial\" stock after:2024-11-10 before:2024-11-15",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PRU/history",
+      "title": "PRU daily price history (Yahoo Finance)",
+      "snippet": "close 125.75 on 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001137774.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6311 Life Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000247/pru-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-31",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000045/pru-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000243/pru-20241030.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-30",
+      "published_date": "2024-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026975/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026821/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026820/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1521685,
+      "volume_vs_avg_20d": 0.78,
+      "return_20d_pct": -1.62,
+      "return_5d_pct": 1.51,
+      "dividend_last": {
+        "ex_date": "2024-08-20",
+        "amount": 1.3
+      },
+      "dividends_ttm": 5.15,
+      "dividend_yield_ttm_pct": 4.1
+    },
+    "company": {
+      "sic": "6311",
+      "industry": "Life Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0001137774.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2024-10-31",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000247/pru-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-30",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000243/pru-20241030.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000045/pru-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 8,
+      "shares_bought": 0,
+      "shares_sold": 264075,
+      "value_bought": 0,
+      "value_sold": 33397667,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026975/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026821/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1137774/000112760224026820/form4.xml"
+      ],
+      "net_shares": -264075,
+      "net_value": -33397667,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001137774.json",
+      "point_in_time": "facts filed on or before 2024-11-14",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 19490000000,
+        "latest_quarter_filed": "2024-10-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 72966000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 443000000,
+        "latest_quarter_filed": "2024-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4056000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 1.24,
+        "latest_quarter_filed": "2024-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.27,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 356000000,
+        "as_of": "2024-10-28",
+        "filed": "2024-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 20228000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 19076000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44767000000,
+      "pe_ttm": 11.16
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Life & Health Insurance",
+      "tier": "sp500"
+    }
+  }
+}

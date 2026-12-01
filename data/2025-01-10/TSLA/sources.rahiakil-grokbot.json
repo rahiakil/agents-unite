@@ -1,0 +1,280 @@
+{
+  "ticker": "TSLA",
+  "date": "2025-01-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-10",
+  "news_cutoff": "2025-01-10T21:00:00Z",
+  "generated_at": "2026-12-01T18:13:12Z",
+  "collected_at": "2026-12-01T18:13:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2025-01-06 before:2025-01-11",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWSGpYUmxrdUFtZ2I3QVFqUXRPTlY3dmxyV25neE5rQWlIUWRQbElaNGd2cE80dG42N3NJbkRnZVlIZl9SZFN1RG9KSVhMbzQ1dFdTRURSeFJEQ2tZUzdOdlJWWkpTdV95c3JVeWRGdktWUQ?oc=5",
+      "title": "Tesla\u2019s Robot Business Is Closer Than You Think",
+      "snippet": "Barron's, 2025-01-09T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2025-01-09T08:00:00+00:00",
+      "published_date": "2025-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRHpnYUJnc1RHNXBqS0V6QkxhYks5alAyVURXUFdLaFpWNVd6bS16T2Z2Q2JZSjRSVnZzTzV5RW05QzhidVk5T3NVckpPdUwySjlsUm5SS3cwVWNGY2F2VTNoYXV2Xzd1ZGpEYlhsVVNtd0lXczZ6al9DTkNvTTd1WktmM250cENuWmE0aVAycS12WE00Q0tTWDZWSGpuWTA0RnVFMm5R?oc=5",
+      "title": "Tesla board will return more than $900M in shareholder settlement",
+      "snippet": "Legal Dive, 2025-01-09T08:00:00+00:00",
+      "publisher": "Legal Dive",
+      "published": "2025-01-09T08:00:00+00:00",
+      "published_date": "2025-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3REY2d1YjBZbXhiNm04UjZWdnNiSVk5eDBweHZqV0otbVhHeDFRaElMSWFXYWhPUEdxeU9XZUZvR3VyVjU2RkdvVG9wSEtuY3dxdndUbHBldmMzYl9jRHdBZGhBZlQtME5qSS1odlZmMU5RVVQyRlA0WWQ3R3dQSUVR?oc=5",
+      "title": "Why One Analyst Believes that Tesla (TSLA) Stock Is \u201cReally Expensive\u201d",
+      "snippet": "Yahoo Finance, 2025-01-08T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-01-08T08:00:00+00:00",
+      "published_date": "2025-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXdjaEVGU3hiX0xVdUwxX0ZUdlRFVUpXWWlrOTkzZjhLOGVDS3BfbUoyVW54a2FpVl9WeDBJNUN1UGZqWXpxQ3FGSGdzb2ViR2t2ME5VcURkbzBMVmh3OTJvTExBbkNWaFZ3V0RVbkpEM0M4YnEwWVdkbzNWRlJxN0czR1N3YjBjM2tUQm9IVGxEVEFrdGZHaGpXcklOQQ?oc=5",
+      "title": "Judge approves Tesla directors' deal to end excess pay case",
+      "snippet": "Reuters, 2025-01-08T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-01-08T08:00:00+00:00",
+      "published_date": "2025-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTdDSURrQXlILWlVdUt1cUVOVlFfazRUY3k1ODVjbjlDWHk5X291Rmd6Ykd3X01FVHN2QTF1anBjc0dpX1V4VE9ObFdrSDJmMkllUW1LcENSLTF3bWhPckZEY1Y0cThzMnBOU2dZdzg3YU0wc1UyTFJPUWoxRmsxOFVCR1c2SVNEUmdiUUhnYnBvdEZRa1dHdFJ6dnNVRkVBY3A0TTk3S1V3c3NUNFF5bDdBYktNZEJMSW1xUkFxOEJWdUllUkRyTk55VGN3cTFQaFFRMWpBY0N6Z09K?oc=5",
+      "title": "Tesla Vehicle Delivery Trends Are Concerning, and Shares May Be Overvalued (Jan 7, 2025)",
+      "snippet": "www.sharewise.com, 2025-01-07T08:00:00+00:00",
+      "publisher": "www.sharewise.com",
+      "published": "2025-01-07T08:00:00+00:00",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXBSa3JSLUlfbjZvOHV2SGxmZDlUTFpRenFtTlhBQS1OTlpGT0UybThMT2lKSlRjazhkMjZXZUQyLUV6RWJOUlJvWUM3NWlWWVZQTjlNNGdRXzNtNDFTMmpOdGpsTU5jN0pFR0ViVk83OWpDbkJiQU10cHlBU0tFYy0zdndXUHNzSTBXQ3g4aG4tYlNMUzAtWUc3WWRaM2Z4a3NCakFPaFowNXliT2UtNDNTYkIwNk0?oc=5",
+      "title": "Tesla Slides as Regulators Investigate Crashes, Bank of America Downgrades Stock",
+      "snippet": "Investopedia, 2025-01-07T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-01-07T08:00:00+00:00",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.691,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WXJ0ZHJEc0VISUg5UUNaSGs2SFpLVXlnTmZwWlpvQzhYSTVmS2F3LU9nUTB6R0syRHY1MDJjQVVudGpTRDlTWXZUTGNhWThCdEdvZkd1cF9wbW1hSW1MV0c1QUNnVEl4UXdES1RLSHVnSUI1cWlmUElISWhiNGs?oc=5",
+      "title": "Coming Soon to Our Musk-Trump Hellscape: AI-Trained Tesla Robotaxis",
+      "snippet": "The New Republic, 2025-01-07T08:00:00+00:00",
+      "publisher": "The New Republic",
+      "published": "2025-01-07T08:00:00+00:00",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 394.74 on 2025-01-10",
+      "published_date": "2025-01-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043486/tsla-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-24",
+      "published_date": "2024-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "title": "SEC 10-K filed 2024-01-29",
+      "published_date": "2024-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025000007/tsla-20250102.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-02",
+      "published_date": "2025-01-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000177134025000001/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017025003585/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 94823575,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": -1.56,
+      "return_5d_pct": 4.08
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 14,
+      "earnings_8k": {
+        "filing_date": "2025-01-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025000007/tsla-20250102.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-24",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043486/tsla-20240930.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-29",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 37,
+      "shares_bought": 0,
+      "shares_sold": 107000,
+      "value_bought": 0,
+      "value_sold": 44057716,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000177134025000001/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000095017025003585/ownership.xml"
+      ],
+      "net_shares": -107000,
+      "net_value": -44057716,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2025-01-10",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 25182000000,
+        "latest_quarter_filed": "2024-10-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 97150000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 2167000000,
+        "latest_quarter_filed": "2024-10-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12743000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2024-10-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.01,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3210059659,
+        "as_of": "2024-10-18",
+        "filed": "2024-10-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 18111000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5275000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1267138949794,
+      "pe_ttm": 98.44
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

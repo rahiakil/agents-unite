@@ -1,0 +1,238 @@
+{
+  "ticker": "ORLY",
+  "date": "2025-02-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-02-03",
+  "news_cutoff": "2025-02-03T21:00:00Z",
+  "generated_at": "2026-12-01T16:25:51Z",
+  "collected_at": "2026-12-01T16:25:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"O'Reilly Automotive\" stock after:2025-01-30 before:2025-02-04",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORLY/history",
+      "title": "ORLY daily price history (Yahoo Finance)",
+      "snippet": "close 87.7373 on 2025-02-03",
+      "published_date": "2025-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898173.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-02-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000898173.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5531 Retail-Auto & Home Supply Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000043/orly-20240930x10q.htm",
+      "title": "SEC 10-Q filed 2024-11-08",
+      "published_date": "2024-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000009/orly-20231231x10k.htm",
+      "title": "SEC 10-K filed 2024-02-28",
+      "published_date": "2024-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000040/orly-20241023x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-23",
+      "published_date": "2024-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002740/form4-02032025_090242.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002739/form4-02032025_090251.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002738/form4-02032025_090259.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002737/form4-02032025_090208.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002736/form4-02032025_090223.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002735/form4-02032025_090207.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002734/form4-02032025_090221.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000141588925002733/form4-02032025_090233.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4863375,
+      "volume_vs_avg_20d": 1.35,
+      "return_20d_pct": 10.81,
+      "return_5d_pct": 2.61
+    },
+    "company": {
+      "sic": "5531",
+      "industry": "Retail-Auto & Home Supply Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0000898173.json"
+    },
+    "filings": {
+      "form4_30d": 19,
+      "form4_90d": 26,
+      "10-Q": {
+        "filing_date": "2024-11-08",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000043/orly-20240930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000040/orly-20241023x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-28",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817324000009/orly-20231231x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002740/form4-02032025_090242.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002739/form4-02032025_090251.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002738/form4-02032025_090259.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002737/form4-02032025_090208.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002736/form4-02032025_090223.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002735/form4-02032025_090207.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002734/form4-02032025_090221.xml",
+        "https://www.sec.gov/Archives/edgar/data/898173/000141588925002733/form4-02032025_090233.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898173.json",
+      "point_in_time": "facts filed on or before 2025-02-03",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 4364437000,
+        "latest_quarter_filed": "2024-11-08",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 16444893000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 665464000,
+        "latest_quarter_filed": "2024-11-08",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2388054000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 11.47,
+        "latest_quarter_filed": "2024-11-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 40.68,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 57730693,
+        "as_of": "2024-11-04",
+        "filed": "2024-11-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 115613000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5359810000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-08",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 5065135131,
+      "pe_ttm": 2.16
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automotive Retail",
+      "tier": "sp500"
+    }
+  }
+}

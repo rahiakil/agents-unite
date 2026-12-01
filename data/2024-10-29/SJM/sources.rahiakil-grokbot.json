@@ -1,0 +1,174 @@
+{
+  "ticker": "SJM",
+  "date": "2024-10-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-29",
+  "news_cutoff": "2024-10-29T20:00:00Z",
+  "generated_at": "2026-12-01T23:51:15Z",
+  "collected_at": "2026-12-01T23:51:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"J.M. Smucker\" stock after:2024-10-25 before:2024-10-30",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SJM/history",
+      "title": "SJM daily price history (Yahoo Finance)",
+      "snippet": "close 113.79 on 2024-10-29",
+      "published_date": "2024-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091419.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000091419.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2033 Canned, Fruits, Veg, Preserves, Jams & Jellies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000077/sjm-20240731.htm",
+      "title": "SEC 10-Q filed 2024-08-28",
+      "published_date": "2024-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000054/sjm-20240430.htm",
+      "title": "SEC 10-K filed 2024-06-18",
+      "published_date": "2024-06-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000075/sjm-20240828.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-28",
+      "published_date": "2024-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 663340,
+      "volume_vs_avg_20d": 1.11,
+      "return_20d_pct": -6.12,
+      "return_5d_pct": -3.32,
+      "dividend_last": {
+        "ex_date": "2024-08-16",
+        "amount": 1.08
+      },
+      "dividends_ttm": 4.26,
+      "dividend_yield_ttm_pct": 3.74
+    },
+    "company": {
+      "sic": "2033",
+      "industry": "Canned, Fruits, Veg, Preserves, Jams & Jellies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0430",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000091419.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2024-08-28",
+        "report_date": "2024-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000077/sjm-20240731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000075/sjm-20240828.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-06-18",
+        "report_date": "2024-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141924000054/sjm-20240430.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091419.json",
+      "point_in_time": "facts filed on or before 2024-10-29",
+      "revenue": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 2125100000,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 8498600000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-04-30 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 185000000,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 745400000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-04-30 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 1.74,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.09,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-04-30 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "shares_outstanding": {
+        "value": 106406222,
+        "as_of": "2024-08-21",
+        "filed": "2024-08-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 39500000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6775300000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 12107964001,
+      "pe_ttm": 16.05
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

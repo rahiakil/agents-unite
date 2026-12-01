@@ -1,0 +1,203 @@
+{
+  "ticker": "NVDA",
+  "date": "2024-10-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-29",
+  "news_cutoff": "2024-10-29T20:00:00Z",
+  "generated_at": "2026-12-01T23:51:15Z",
+  "collected_at": "2026-12-01T23:51:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nvidia\" stock after:2024-10-25 before:2024-10-30",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUF5VW1TQVhMWFAyU3BmVzlmMWd2dDBPMTdwdFhzcVc4dEtOSGRJeXpHSWVqT2J5VWVfellOMkFnZ2k0QzJnMXdBSi1fSFFONDVwWHpYa3I5NjBsV0hTc1NBWDh0dm5fZ2tTamRqdzhUNUVFUWRLdXZmU3VXXzdVdUp5UXQ1dXJZYkRXUmhJYlU5OFBvblVJdA?oc=5",
+      "title": "If You Had Invested $500 in Nvidia's IPO 25 Years Ago, Here's How Much You'd Have Today",
+      "snippet": "The Motley Fool, 2024-10-28T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2024-10-28T07:00:00+00:00",
+      "published_date": "2024-10-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2tXaDhMQVdTODduN0RKNVBBMVlMcEJBSFZlVEdrYVY0Nk02S3pvYUhBZkt4UG9WYXo4ellxVFhrb3FLZlhJbGoyeUxNMy1oeGtFak9Xd1Y3NHBfdmsySDVpcUFaX2JKQ3k5Wm5Dc2hkZ212WXM1WEVnSjZOQmtfTTh3SWMtMldxLUtnWEctdmJCdlQ2d3NJOEc0Y082T1NKT1J1RkNqYw?oc=5",
+      "title": "Nvidia overtakes Apple as world's most valuable company",
+      "snippet": "NBC News, 2024-10-26T07:00:00+00:00",
+      "publisher": "NBC News",
+      "published": "2024-10-26T07:00:00+00:00",
+      "published_date": "2024-10-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVDA/history",
+      "title": "NVDA daily price history (Yahoo Finance)",
+      "snippet": "close 141.25 on 2024-10-29",
+      "published_date": "2024-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+      "title": "SEC 10-Q filed 2024-08-28",
+      "published_date": "2024-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/nvda-20240828.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-28",
+      "published_date": "2024-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 251043295,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 20.73,
+      "return_5d_pct": -1.63,
+      "dividend_last": {
+        "ex_date": "2024-09-12",
+        "amount": 0.01
+      },
+      "dividends_ttm": 0.028,
+      "dividend_yield_ttm_pct": 0.02,
+      "split_last": {
+        "date": "2024-06-10",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2024-08-28",
+        "report_date": "2024-07-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/nvda-20240828.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2024-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "point_in_time": "facts filed on or before 2024-10-29",
+      "revenue": {
+        "latest_quarter_end": "2024-07-28",
+        "latest_quarter": 30040000000,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:Revenues",
+        "ttm": 96307000000,
+        "ttm_end": "2024-07-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-07-28 - YTD 2023-07-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-28",
+        "latest_quarter": 16599000000,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 53008000000,
+        "ttm_end": "2024-07-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-07-28 - YTD 2023-07-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-28",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2024-08-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.0,
+        "ttm_end": "2024-07-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-07-28 - YTD 2023-07-30"
+      },
+      "shares_outstanding": {
+        "value": 24530000000,
+        "as_of": "2024-08-23",
+        "filed": "2024-08-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8571000000,
+        "as_of": "2024-07-28",
+        "filed": "2024-08-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8461000000,
+        "as_of": "2024-07-28",
+        "filed": "2024-08-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 10.87
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

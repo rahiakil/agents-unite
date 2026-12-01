@@ -1,0 +1,164 @@
+{
+  "ticker": "C",
+  "date": "2025-04-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-09",
+  "news_cutoff": "2025-04-09T20:00:00Z",
+  "generated_at": "2026-12-01T10:39:08Z",
+  "collected_at": "2026-12-01T10:39:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Citigroup\" stock after:2025-04-05 before:2025-04-10",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMXd0Skw3YnBxMFhaR1F5QktVcnItd1RJd1NxREFOOENOSUNSSUFwMTFRa0xwVFlxQjNNdmNQVUtXTDV5TUFxQk9SOFo0b2Z3M3ZBZ2UzdVZGSHgyT05qSHVBQkVVdWhZUE1Fa1Y2MmRJWEl3Xzc2RFBaNHlPN0dEVkt5d015empqNzFKck0zeS0wRm5BS0xuUnpLS3RvMFZHMlQzSDJMQmswNUJabW5SVkFvVkczd3pPYjlIdDFpdmJEcmJFdzVkcg?oc=5",
+      "title": "Citi, BofA pay packages spur pushback from proxy advisers",
+      "snippet": "Banking Dive, 2025-04-07T07:00:00+00:00",
+      "publisher": "Banking Dive",
+      "published": "2025-04-07T07:00:00+00:00",
+      "published_date": "2025-04-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVBjVG1RTzF6RUpKMWZZcHVVRnE5dnVFU3hDVTFXSGx1YnlCVVI4M0pTYXVRczlDSC1jN3NtVy1Pckp1TTY4VnFJREVIaTBlQXVEWEFmN0k0VkdXZm90MXRYeHo1Mnl0ZHEzZFJhN1p0UklxWjFkZTZPampDdVBHT0RoZmZXRWJncFFUa3QtOGU0V3dLU0I2cThrNzlVVkxwQXlPV0oycUx6d1ZyazJlWV9xODc?oc=5",
+      "title": "Citi Confronts Trump, DOGE Fallout as US Government\u2019s Go-To Bank",
+      "snippet": "Bloomberg.com, 2025-04-07T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2025-04-07T07:00:00+00:00",
+      "published_date": "2025-04-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/C/history",
+      "title": "C daily price history (Yahoo Finance)",
+      "snippet": "close 64.15 on 2025-04-09",
+      "published_date": "2025-04-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831001.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19141385,
+      "volume_vs_avg_20d": 2.58,
+      "return_20d_pct": -5.59,
+      "return_5d_pct": -10.6,
+      "dividend_last": {
+        "ex_date": "2025-02-03",
+        "amount": 0.56
+      },
+      "dividends_ttm": 2.21,
+      "dividend_yield_ttm_pct": 3.45
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831001.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "point_in_time": "facts filed on or before 2025-04-09",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 35047000000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 143713000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 2563000000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 11458000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1.36,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 6.03,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1884479551,
+        "as_of": "2025-01-31",
+        "filed": "2025-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 276532000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 287300000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 120889363197,
+      "pe_ttm": 10.64
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

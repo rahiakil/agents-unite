@@ -1,0 +1,151 @@
+{
+  "ticker": "GEV",
+  "date": "2024-11-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-11-25",
+  "news_cutoff": "2024-11-25T21:00:00Z",
+  "generated_at": "2026-12-01T21:41:19Z",
+  "collected_at": "2026-12-01T21:41:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"GE Vernova\" stock after:2024-11-21 before:2024-11-26",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUpFMUxvSWtpYVZLVFI3SU9NeVNRUG01aWtkSElFX2tFRW9PWUhzUHFjOFFlaG1GQ04xc2lTZzhnZzBuS0pZZ1V1c0hab3hUUEFFbkFvNTFjZTJNWVBFOGpPaXVQdzROajgtQmJleHk5Q1VLVXlSeEp6RTR2VHJmOGhSdlFkS3dRVXgwUklpcV9wd0xscm94bld2WFl4aVhhVE1kbXIwZVhPd3M?oc=5",
+      "title": "Norway\u2019s One Grid Operation taps GE Vernova for grid orchestration software",
+      "snippet": "Enlit World, 2024-11-22T08:00:00+00:00",
+      "publisher": "Enlit World",
+      "published": "2024-11-22T08:00:00+00:00",
+      "published_date": "2024-11-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEV/history",
+      "title": "GEV daily price history (Yahoo Finance)",
+      "snippet": "close 328.98 on 2024-11-25",
+      "published_date": "2024-11-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-11-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001996810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3600 Electronic & Other Electrical Equipment (No Computer Equip)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000083/gev-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-23",
+      "published_date": "2024-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000080/gev-20241023.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-10-23",
+      "published_date": "2024-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2738380,
+      "volume_vs_avg_20d": 2.27,
+      "return_20d_pct": 13.74,
+      "return_5d_pct": 1.11
+    },
+    "company": {
+      "sic": "3600",
+      "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001996810.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2024-10-23",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000083/gev-20240930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-10-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000080/gev-20241023.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "point_in_time": "facts filed on or before 2024-11-25",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 8913000000,
+        "latest_quarter_filed": "2024-10-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": -99000000,
+        "latest_quarter_filed": "2024-10-23",
+        "concept": "us-gaap:ProfitLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": -0.35,
+        "latest_quarter_filed": "2024-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 275652970,
+        "as_of": "2024-10-16",
+        "filed": "2024-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7395000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-10-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 90684314071
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Heavy Electrical Equipment",
+      "tier": "sp500"
+    }
+  }
+}

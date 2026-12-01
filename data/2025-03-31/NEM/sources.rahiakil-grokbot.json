@@ -1,0 +1,178 @@
+{
+  "ticker": "NEM",
+  "date": "2025-03-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-31",
+  "news_cutoff": "2025-03-31T20:00:00Z",
+  "generated_at": "2026-12-01T11:28:44Z",
+  "collected_at": "2026-12-01T11:28:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Newmont\" stock after:2025-03-27 before:2025-04-01",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NEM/history",
+      "title": "NEM daily price history (Yahoo Finance)",
+      "snippet": "close 48.28 on 2025-03-31",
+      "published_date": "2025-03-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001164727.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1040 Gold and Silver Ores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472724000061/nem-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-24",
+      "published_date": "2024-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000011/nem-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-21",
+      "published_date": "2025-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000008/nem-20250220.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-20",
+      "published_date": "2025-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10809870,
+      "volume_vs_avg_20d": 1.13,
+      "return_20d_pct": 13.98,
+      "return_5d_pct": 3.12,
+      "dividend_last": {
+        "ex_date": "2025-03-04",
+        "amount": 0.25
+      },
+      "dividends_ttm": 1.0,
+      "dividend_yield_ttm_pct": 2.07
+    },
+    "company": {
+      "sic": "1040",
+      "industry": "Gold and Silver Ores",
+      "exchanges": [
+        "NYSE",
+        "OTC"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001164727.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 30,
+      "10-K": {
+        "filing_date": "2025-02-21",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000011/nem-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472725000008/nem-20250220.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-24",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472724000061/nem-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+      "point_in_time": "facts filed on or before 2025-03-31",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 5652000000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 18682000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1421000000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 3381000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1.23,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 2.92,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1126861075,
+        "as_of": "2025-02-13",
+        "filed": "2025-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3650000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7552000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 54404852701,
+      "pe_ttm": 16.53
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Gold",
+      "tier": "sp500"
+    }
+  }
+}

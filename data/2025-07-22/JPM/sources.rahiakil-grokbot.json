@@ -1,0 +1,155 @@
+{
+  "ticker": "JPM",
+  "date": "2025-07-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-07-22",
+  "news_cutoff": "2025-07-22T20:00:00Z",
+  "generated_at": "2026-12-01T00:51:10Z",
+  "collected_at": "2026-12-01T00:51:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2025-07-18 before:2025-07-23",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjhHTUpGb0M1QXoyOFJsX1I3NDVNdDI3c2xUUHYyNVFHQVJSOHRhWmsyT2t2bGVnMmZvQVZpaXhRWEtBV1ZWRE91dUlpLWlfU0tSWVVPakhrZUhOcWdkYXlleU9OSWUyd1drVEFaOUpWR1l0NFdzX2tRY24wcmlpRzZRTllTeFAtMEhtU3pJaENZZU1yMmk3VVlmaGV5TkIyTHdKX2xzY216U3BVMjRQQWh4UGhHMnV5R29oNllndy1taHd1THVyTkc1TQ?oc=5",
+      "title": "JPMorgan considers offering loans backed by clients' cryptocurrency holdings, FT reports",
+      "snippet": "Reuters, 2025-07-21T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-07-21T07:00:00+00:00",
+      "published_date": "2025-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 291.43 on 2025-07-22",
+      "published_date": "2025-07-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-07-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9963715,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": 4.73,
+      "return_5d_pct": 1.7,
+      "dividend_last": {
+        "ex_date": "2025-07-03",
+        "amount": 1.4
+      },
+      "dividends_ttm": 5.3,
+      "dividend_yield_ttm_pct": 1.82
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2025-07-22",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 45310000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 180932000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 14317000000,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 58243000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 5.08,
+        "latest_quarter_filed": "2025-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 20.42,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2779094488,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 425903000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 809911506638,
+      "pe_ttm": 14.27
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

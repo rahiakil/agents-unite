@@ -1,0 +1,349 @@
+{
+  "ticker": "MRK",
+  "date": "2025-02-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-02-05",
+  "news_cutoff": "2025-02-05T21:00:00Z",
+  "generated_at": "2026-12-01T16:06:13Z",
+  "collected_at": "2026-12-01T16:06:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Merck\" stock after:2025-02-01 before:2025-02-06",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfdkN2RTRNNjB1VDJ4RDU5MDNlMDJJS0szNy02b0JlTkRUdTNvbXdFSldpaDRHQ1pocGJTdlFLOHRpMlVfaHNBVGkyaVZuVXFaSnFKWmZkMTZGYkZwRDBCLThrOUxYRUVVZ0xRZ3RTaF8xSERSakxpU01VWUkxZw?oc=5",
+      "title": "Why Merck (MRK) Stock Is Falling Today",
+      "snippet": "Yahoo Finance, 2025-02-04T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1FuMnc0dTF2QUlWdzh0cGJ3aTg5T2RtalphREZ2NW1nVVJmTjRkem1IVW05bGg5bGJGY3JrWkVfSGFoNWd0UU1sbUV4Z0cwbENKY1ZjNm8wbTNVUENwS0Zod2ZhM3p0enZwYll3SFZxb2JrS1dVb281bTBxZ1R2aHItYVY?oc=5",
+      "title": "Merck\u2019s earnings miss focused attention on Gardasil. The real issue is Keytruda",
+      "snippet": "STAT, 2025-02-04T08:00:00+00:00",
+      "publisher": "STAT",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlVZSGRDeWxHa3dqbXdRTGNnQWlIWC1KUFlYOVE0UUtyanRTU25QMm10U2FrcjNZQS1GZmo5OXZpbVBKNFhnT1B6b2lhb3ZxV3lWX0puWTFQb05ZSW9GVVhXNHlwUTJqeEJWeDVoV1RpeGRiNkltVkVSd1ZVOEU2NGk0anFlTXhvLTQxNDJsd0dfckE0NEwwQldiVTF5dzdRMGtqZ0k0SFg0a0hRU2FsWVNmY05pekJuRndneHhDNEJ6RVJQS05HX0JITDI5OWM?oc=5",
+      "title": "Merck stops Gardasil shipments to China, hitting 2025 outlook; shares tumble",
+      "snippet": "Reuters, 2025-02-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXM5enVmM191TWhZcjVtS0o0YW9SNHFTNUh3YU1IUkRRRW5wZUFIVHFaTnVfdmQ1N3JlRW5vRjRINWg2R0JsRERPeUJLLWtROXZreUFvWWpoN0N0a2tBUmFRdWxPV1k2dUtYMl9MVll0eHdGM20yY0haM1E0OWtKaVU0c2Y?oc=5",
+      "title": "Merck shares tumble as company pauses Gardasil shipments to China",
+      "snippet": "BioPharma Dive, 2025-02-04T08:00:00+00:00",
+      "publisher": "BioPharma Dive",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4Q0hGSENHM0FhQ1pTRUctRnViZUwyMzJWZ2ZMbVRWUG81TUZhQjdsclN6Nng1UFRMcFIyd05zcGhycTU0OEN0VW9GQzNOMF9CMWRsZG54Zi02X3dUb3VHRnBuVWdVd1pleTJHbzBYMUfSAXZBVV95cUxNaVZiTWsxdjBQbWFtOUxvWmNjR051YUhCc0tMWkc5RVhkN1VhenFWRWRlcVY1ZU1QTWNpM19DZ201WTdPQ0JOeHVlSVFsYzgtOVZMMzJiaU5ZZlh6TWI1YXBiN0RZM05mYkhNWkJDRkQxQW5EbFJB?oc=5",
+      "title": "Merck shares plunge as company pauses Gardasil vaccine shipments in China, hurting 2025 outlook",
+      "snippet": "CNBC, 2025-02-04T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.649,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEk3RHFNWUJlMHE3Y2JrdEVhNmVqdmo4MTg2cnRzQldJcFVaNm5zMU9lbTE4cXlqV0NiSFNuYW1sU1F5VlllZ2gxcWswWXNGU09QbFVZeE11WXRlSURETFVCekl6SGdvLURXdjlnTkVGUGViSGVxcnZ4QnA4cDRnUC00MDVSNjg1MHpWQ1FkX1hNMzZOSVV6Y2ZTRTh2aHhMdmlYbDhsSENXRXdMS3FuTWV5WkktVEFfek1jLWMtYkg?oc=5",
+      "title": "Merck halts Gardasil shipments to China, withdraws $11B sales target as demand nosedives",
+      "snippet": "Fierce Pharma, 2025-02-04T08:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUNYNlFwWHZPc2EtMDBBNzB5SGhIVUhGb21pd0Frb3p6bjVsZk42TzYxaTlrU0Jsby11THlGM00wdmxsNlZ5Tk1kT1VUR2NxM1k1VS05OEY2dU5MVHozT0ltSWhqc2wwWjhIb1dZdDdaeGs0MGstaHc5Rm1LQ3V5cUdiRWktX0pncTN2cWplOHR3akVaTFc4bndR?oc=5",
+      "title": "Merck Stock Slumps as Q4 Profits, 2025 Forecast Fall Short",
+      "snippet": "Investopedia, 2025-02-04T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzJ0SWNFbWdhbTNMd3JIbl92bmwxZUg2ekxPM284Q3RIZEcxc3IzcnVaNFk0Snk0YlV4T3lqcERuVWNYMW1tWUtMMlNYaV9wQ1I4dnRGcGItTHN3SG9rdG8zM3pVeUVmdWk2dXlFX3ZmZm5kcGNZSWJpWVhhZDJkbF9IVWZ4THZxbXJFU1NIQXNPd2FHSWtZQ2ZrSWhMQkJGZ3c?oc=5",
+      "title": "Merck Earnings: Gardasil Weighs on 2025 Growth, but Firm Still Undervalued",
+      "snippet": "Morningstar, 2025-02-04T08:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2025-02-04T08:00:00+00:00",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_8k.htm",
+      "title": "SEC 8-K filed 2025-02-04",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRK/history",
+      "title": "MRK daily price history (Yahoo Finance)",
+      "snippet": "close 89.67 on 2025-02-05",
+      "published_date": "2025-02-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-02-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000310158.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024045689/mrk-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-06",
+      "published_date": "2024-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-26",
+      "published_date": "2024-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002357/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002355/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002353/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002351/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002349/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002346/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002344/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760225002341/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13586170,
+      "volume_vs_avg_20d": 1.6,
+      "return_20d_pct": -10.08,
+      "return_5d_pct": -8.76,
+      "dividend_last": {
+        "ex_date": "2024-12-16",
+        "amount": 0.81
+      },
+      "dividends_ttm": 3.12,
+      "dividend_yield_ttm_pct": 3.48
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000310158.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 15,
+      "earnings_8k": {
+        "filing_date": "2025-02-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-06",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024045689/mrk-20240930.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-26",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002357/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002355/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002353/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002351/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002349/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002346/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002344/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760225002341/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+      "point_in_time": "facts filed on or before 2025-02-05",
+      "revenue": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 16657000000,
+        "latest_quarter_filed": "2024-11-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 63174000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 3157000000,
+        "latest_quarter_filed": "2024-11-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12148000000,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-30",
+        "latest_quarter": 1.25,
+        "latest_quarter_filed": "2024-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.79,
+        "ttm_end": "2024-09-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-09-30 - YTD 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2529635645,
+        "as_of": "2024-10-31",
+        "filed": "2024-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14688000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34982000000,
+        "as_of": "2024-09-30",
+        "filed": "2024-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 226832428287,
+      "pe_ttm": 18.72
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

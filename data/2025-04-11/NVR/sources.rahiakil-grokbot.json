@@ -1,0 +1,171 @@
+{
+  "ticker": "NVR",
+  "date": "2025-04-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-04-11",
+  "news_cutoff": "2025-04-11T20:00:00Z",
+  "generated_at": "2026-12-01T10:26:40Z",
+  "collected_at": "2026-12-01T10:26:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"NVR\" stock after:2025-04-07 before:2025-04-12",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVR/history",
+      "title": "NVR daily price history (Yahoo Finance)",
+      "snippet": "close 7203.2998 on 2025-04-11",
+      "published_date": "2025-04-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906163.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-04-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000906163.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1531 Operative Builders",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616324000123/nvr-20240930.htm",
+      "title": "SEC 10-Q filed 2024-11-05",
+      "published_date": "2024-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616325000011/nvr-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616325000003/nvr-20250128.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-01-28",
+      "published_date": "2025-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 26285,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": -0.46,
+      "return_5d_pct": -2.8
+    },
+    "company": {
+      "sic": "1531",
+      "industry": "Operative Builders",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000906163.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 7,
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616325000011/nvr-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-01-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616325000003/nvr-20250128.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-11-05",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616324000123/nvr-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906163.json",
+      "point_in_time": "facts filed on or before 2025-04-11",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 2845608000,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 10524479000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 457432000,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 1681928000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 149.51,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 540.88,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 2990451,
+        "as_of": "2025-02-10",
+        "filed": "2025-02-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2664667000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 600115000,
+        "as_of": "2013-12-31",
+        "filed": "2014-02-20",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 21541115090,
+      "pe_ttm": 13.32
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "tier": "sp500"
+    }
+  }
+}

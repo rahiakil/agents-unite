@@ -1,0 +1,363 @@
+{
+  "ticker": "KR",
+  "date": "2024-12-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-12-13",
+  "news_cutoff": "2024-12-13T21:00:00Z",
+  "generated_at": "2026-12-01T20:10:20Z",
+  "collected_at": "2026-12-01T20:10:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Kroger\" stock after:2024-12-09 before:2024-12-14",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEFlcl9JSU5pS1BBdkYtX253OW1PZ0JiZGpzdHhyaVFKa0RpR3VuQTdvaGRtWE1mak5BNUZWUm4yTldNeHJCeFpsbk1CZjlEUkNKVGZKM3RFeVBKcnQwemdQQ2JpbU9ILUJTV2VUUnVfSFBaMUN5XzVnVTIxLXI2Vmc2dmx3MlZEelVTdHJiUER6UXNxZC1V?oc=5",
+      "title": "With merger off, Kroger doubles down on new stores, remodels; restarting buybacks",
+      "snippet": "Chain Store Age, 2024-12-12T08:00:00+00:00",
+      "publisher": "Chain Store Age",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXAtbmU4MjB3YXhsUG5rOS1qUkQxNzJYRzFpZ3N1X1ZHdGtkTGVXdG9mdl9lX0hfZ1JTV2ZmdEJYSXB3WDRqWFhibHFFN2dyakpkZ0dFVzNRbDU5bDNiZGo0NnlPdEJ4eWVIaFVtc1pZVWIyVENJNDA3Qk9hTW1HTmN6WHdrT3E2V205QTlSOG45b1MxaFdUZm9sclE4am1TaWFSaV93?oc=5",
+      "title": "Kroger and Albertsons look ahead after merger deal collapses",
+      "snippet": "Grocery Dive, 2024-12-12T08:00:00+00:00",
+      "publisher": "Grocery Dive",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVdYR1JYTHQxUVBsQ3lXYjhfNW42YXQ4MXJ4d3RoWS1KVnlWYllKWDhMZUo2Tkp2Ul8zdHE1WnFweUVFSy1IdVVGcHB0ZHk5VEZ3emhIcy1YeWNnRWRMYXdyY0pIQWNiNWF5T2hUNE5TM3E1ZEo1QUs3aHhxN2NXbmZoRnBFZXZHWTlMZC1DNHlEb2R1NDVxZ0c1TU9CbkZYR0JRZ0VNcjBiemh3WFdmSUlDTGdxcUxsRGthRjd0MTR2X2czNWc?oc=5",
+      "title": "Kroger and Albertsons are spending billions to reward shareholders after their blocked merger",
+      "snippet": "NBC News, 2024-12-12T08:00:00+00:00",
+      "publisher": "NBC News",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHFaMEM3YjdRM2hVT25Eb1lMQnlLdWM2MWdycTYya2tUbXczTjdsLUVJUTZXVElrTHJIWTZ6VE52RklCZ0x6MGtmYVQ1SUxxNmtyV0s2Z0s3WXR6UHlnNUktWV9Ua0FlYWdWREJ1em1jVHZnR0hNSXNXalRTT2ZsYWp5NFB3LV9RN21ETVExMWZ5UE5XWjFOM0xEbG5GSlF0cHRueWhR?oc=5",
+      "title": "Kroger Vs. Albertsons: Which Stock Is The Best Bet After The Merger Breakup? (NYSE:ACI)",
+      "snippet": "Seeking Alpha, 2024-12-12T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4RjJrc1owaF9IN0Q5UDJXaXVNekJxTm5GZXF5YUdXenJtR0RmZlYxS1VVbVF6Mk1oUkM1WUhlZi1kVWhISm8td1BxZS1FbTlYWnpFMWpfbTZpajlfMkcwZnRzMTF1MGNBYzlNa0pwZlpjSG5PLU1NeWlB?oc=5",
+      "title": "Kroger Reveals $7.5B Share Buyback Program",
+      "snippet": "Progressive Grocer, 2024-12-12T08:00:00+00:00",
+      "publisher": "Progressive Grocer",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNi1jVGx0V2d6aG8yZWJ0VjdXYl9BSE1DdFZVUGNrTmZjU0RIR3loWG05REJ0aFJEeFZCenBhUzBWdngtZmhyTEFFLWwxR1FXZHlzQ2k1VEVqOUhGOG9jLVprSVFPVjFfT3ZxLWlWMVozU05XQnZ2RW1ob2dVZw?oc=5",
+      "title": "Kroger (KR) Vs Albertsons (ACI): Which is the Better Stock After Merger Gets Denied",
+      "snippet": "Yahoo Finance, 2024-12-12T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVHA0VndKNC1RSnVHMVNjYTNlZFlrblR5VTR2bC02S0J6MFRNRDVtX21vczk1N1hGTERfUEdqVk5tbk10NlZSSEdDMmdMQm1oejJJdFRGUWJhdWlkeUNscDlweTZoNU43U1pWYkRwSHVzUnE5N01xMUEzbndmVFhScFFmazBSSkFQeEVfRzNqQzlNTUNwY1dBWE1TM3ZtVzZQVHNDTVN5Z1FZUEFCcDZMRzViV0U3LTZwVnBBOXNxNA?oc=5",
+      "title": "Here's why the Kroger merger with Albertsons was killed",
+      "snippet": "Cincinnati Enquirer, 2024-12-12T08:00:00+00:00",
+      "publisher": "Cincinnati Enquirer",
+      "published": "2024-12-12T08:00:00+00:00",
+      "published_date": "2024-12-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.67,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSFFzOU5GVi1JVjdtZVNiRjNoMENmSm9fVzBpb1JIdi1KMXdmSy1JdU4tc3FpRmhuc3hjZWNsUzEzREJ1cUE4LVhDS2ZXeWJzUUJSQm1FUFVzcHF5X3RUU1FBQ0ZTeWptb1RiZGxjd2puck1CU3pQYjJzcFJlbGJRQkdTblRTWXRMWkx0TldJQlN6NmpidU41dkpudEZIWDlEVlNUMXlCSUhoTktyYnlMUTN3bGU1OGF5Q2FJaTZSTlV0YnFvYlhGODRWMmxabThJZkE?oc=5",
+      "title": "Albertsons is now suing Kroger for billions. That won\u2019t help it find another buyer, analysts say.",
+      "snippet": "MarketWatch, 2024-12-11T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2024-12-11T08:00:00+00:00",
+      "published_date": "2024-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWEdSLVN1eWV2T1M0MWtrb3Q5Z2RtWDhuaDBOQ3d3dUowVHBtTkdDdE8yaTRkREo4SmtubUhVcVFrUC14Y2lja0J2blR6aThKNTFueUJwREJnaS1IbVl0SUlZWHU0OGs0Qzloa2JjY1FPUWRaRGRLdVlkbVgzZVZlQXluVFNLXzM1eXlpV2g1UEp1d0FBTDE4TkRGeVJUeTR4TkdCeE1Iemh0TEVZRUhZZEM4cl9fVWM1cmdiWEdVa0k5cTFYRnhJWDRVVQ?oc=5",
+      "title": "Albertsons gives up on Kroger merger, sues the grocery chain for failing to secure deal",
+      "snippet": "www.marketplace.org, 2024-12-11T08:00:00+00:00",
+      "publisher": "www.marketplace.org",
+      "published": "2024-12-11T08:00:00+00:00",
+      "published_date": "2024-12-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0xQaU5KQ2N5YTYzLWp2TDUtSGFjRUxPTkw4SkRmM0c4RXI0WWp2QVdHUzVSS1paaDhWZXRMRmhOcy10a0NwOTgwYlZpMUNlZk9nV1NwUXFkMWZZQzIyYnBaVVdoUHlPbEVGZkR2MFp4NW5jNU1Cc1M4b3VYWndRWXhkeUF2MGRhMGJPVDN6c3ZfTmx6N285Ml9HUFJLM0dVUXNsaTZDeFk5ajQ2XzB4U0tYSDVEY3NobDQ0dEI0UnpoSnc?oc=5",
+      "title": "Albertsons demands billions from rival Kroger after terminating merger bid",
+      "snippet": "Reuters, 2024-12-11T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-12-11T08:00:00+00:00",
+      "published_date": "2024-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465924128106/tm2430972d1_8k.htm",
+      "title": "SEC 8-K filed 2024-12-13",
+      "snippet": "items 2.04",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024016233/kr-20241109x10q.htm",
+      "title": "SEC 10-Q filed 2024-12-13",
+      "snippet": "10-Q",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465924127669/tm2427516d10_8k.htm",
+      "title": "SEC 8-K filed 2024-12-11",
+      "snippet": "items 1.02,7.01,9.01",
+      "published_date": "2024-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KR/history",
+      "title": "KR daily price history (Yahoo Finance)",
+      "snippet": "close 62.06 on 2024-12-13",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-12-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000056873.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5411 Retail-Grocery Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024016233/kr-20241109x10q.htm",
+      "title": "SEC 10-Q filed 2024-12-13",
+      "published_date": "2024-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024004603/kr-20240203x10k.htm",
+      "title": "SEC 10-K filed 2024-04-02",
+      "published_date": "2024-04-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465924125772/tm2429993d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-12-05",
+      "published_date": "2024-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000095017024134840/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000095017024134563/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000095017024134395/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000095017024134389/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4981535,
+      "volume_vs_avg_20d": 1.07,
+      "return_20d_pct": 5.04,
+      "return_5d_pct": 4.78,
+      "dividend_last": {
+        "ex_date": "2024-11-15",
+        "amount": 0.32
+      },
+      "dividends_ttm": 1.22,
+      "dividend_yield_ttm_pct": 1.97
+    },
+    "company": {
+      "sic": "5411",
+      "industry": "Retail-Grocery Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000056873.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2024-12-13",
+        "report_date": "2024-11-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024016233/kr-20241109x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-12-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465924125772/tm2429993d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-04-02",
+        "report_date": "2024-02-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837024004603/kr-20240203x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 75889,
+      "value_bought": 0,
+      "value_sold": 4480638,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/56873/000095017024134840/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000095017024134563/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000095017024134395/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/56873/000095017024134389/ownership.xml"
+      ],
+      "net_shares": -75889,
+      "net_value": -4480638,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "point_in_time": "facts filed on or before 2024-12-13",
+      "revenue": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 33634000000,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 149879000000,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 613000000,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2745000000,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-11-09",
+        "latest_quarter": 0.85,
+        "latest_quarter_filed": "2024-12-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.81,
+        "ttm_end": "2024-11-09",
+        "ttm_basis": "FY 2024-02-03 + YTD 2024-11-09 - YTD 2023-11-04"
+      },
+      "shares_outstanding": {
+        "value": 723606130,
+        "as_of": "2024-12-10",
+        "filed": "2024-12-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13358000000,
+        "as_of": "2024-11-09",
+        "filed": "2024-12-13",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20568000000,
+        "as_of": "2024-11-09",
+        "filed": "2024-12-13",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44906996428,
+      "pe_ttm": 16.29
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "tier": "sp500"
+    }
+  }
+}

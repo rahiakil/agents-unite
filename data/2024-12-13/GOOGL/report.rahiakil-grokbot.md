@@ -1,0 +1,88 @@
+---
+ticker: GOOGL
+date: 2024-12-13
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.42
+lexicon_score: 0.42
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2024-12-13
+news_cutoff: 2024-12-13T21:00:00Z
+generated_at: 2026-12-01T20:10:20Z
+collected_at: 2026-12-01T20:10:20Z
+---
+
+# Sentiment
+
+Sentiment score: 0.42 (bullish, lexicon)
+
+Backfilled report generated 2026-12-01T20:10:20Z from sources published at or before the 2024-12-13 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.42 over 7 headline(s) from the 72 hours before the close; 7 read positive, 0 negative, 0 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Google’s New Quantum Computing Willow Chip Leads To Surge (Quantum Zeitgeist, 2024-12-11)
+- Google-parent Alphabet hits record high after Trump taps Andrew Ferguson as FTC chair (Reuters, 2024-12-11)
+- Google parent Alphabet jumps on quantum chip breakthrough (Reuters, 2024-12-10)
+- Alphabet stock adds $136 billion in market value after it unveils quantum computing breakthrough (markets.businessinsider.com, 2024-12-10)
+- Alphabet shares jump 6% after Google touts 'breakthrough' quantum chip (CNBC, 2024-12-10)
+- Alphabet Stock Jumps After Google Touts 'Breakthrough' Quantum Chip (Investopedia, 2024-12-10)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-12-13 close (Bloomberg.com, CNBC, Investopedia, Quantum Zeitgeist, Reuters, markets.businessinsider.com). Price data from Yahoo Finance daily bars dated on or before 2024-12-13. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-12-13 (US close) |
+| Close | 189.82 |
+| Prev close | 191.96 |
+| Change % | -1.11% |
+| Volume | 25,143,500 |
+| 52w range | 130.67 to 195.61 |
+| 52w position | 91.1% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Communication Services / Interactive Media & Services |
+| SEC industry (SIC) | 7370 Services-Computer Programming, Data Processing, Etc. |
+| Volume vs 20d avg | 0.82x |
+| 5d return | +8.65% |
+| 20d return | +8.11% |
+| Market cap (close x shares) | 2.33T |
+| P/E (TTM diluted EPS) | 24.94 |
+| Revenue TTM | 339.86B (to 2024-09-30) |
+| Revenue latest quarter | 88.27B (to 2024-09-30, filed 2024-10-30) |
+| Net income TTM | 94.27B (to 2024-09-30) |
+| Net income latest quarter | 26.30B (to 2024-09-30, filed 2024-10-30) |
+| Diluted EPS TTM | 7.61 |
+| Shares outstanding | 12.26B (as of 2024-09-30) |
+| Cash | 10.75B (as of 2024-09-30) |
+| Long-term debt | 12.30B (as of 2024-09-30) |
+| Dividends TTM | 0.6000 (0.32% yield) |
+| Last dividend | 0.2 ex 2024-12-09 |
+| Last 10-Q | filed 2024-10-30 (period 2024-09-30) |
+| Last 10-K | filed 2024-01-31 (period 2023-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2024-10-29 |
+| Form 4 filings | 10 in 30d, 48 in 90d |
+| Insider open-market trades (7d) | 0 buys, 6 sells, net -74,000 shares |
+
+# Notable Events
+
+- legal / regulatory: Google-parent Alphabet hits record high after Trump taps Andrew Ferguson as FTC chair
+- product / launch: Alphabet stock adds $136 billion in market value after it unveils quantum computing breakthrough

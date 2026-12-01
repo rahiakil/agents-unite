@@ -1,0 +1,222 @@
+{
+  "ticker": "NFLX",
+  "date": "2025-05-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-05-19",
+  "news_cutoff": "2025-05-19T20:00:00Z",
+  "generated_at": "2026-12-01T07:37:46Z",
+  "collected_at": "2026-12-01T07:37:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2025-05-15 before:2025-05-20",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHZNazB6R3pzcU1LN3VaTlZadkZTdkM5MGF4TGRPUGE2Wjl6MllqNTVhT210aXdmS2N0QVhneEZaSUQtVFNlVEZ3OGtyM2RFWHZpX1JnSGRIbG1kZHNCR01rVTV1N3NyQzBaX1N1WGxMOXA4M09KZXJEc05xa0FDS0xyQ2F6amV4OGlF?oc=5",
+      "title": "Netflix vs. Paramount Global: Which Streaming Provider is a Better Buy?",
+      "snippet": "Yahoo Finance, 2025-05-16T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-05-16T07:00:00+00:00",
+      "published_date": "2025-05-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 119.164 on 2025-05-19",
+      "published_date": "2025-05-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-05-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000176/nflx-20250331.htm",
+      "title": "SEC 10-Q filed 2025-04-18",
+      "published_date": "2025-04-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm",
+      "title": "SEC 10-K filed 2025-01-27",
+      "published_date": "2025-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000175/nflx-20250411.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-04-17",
+      "published_date": "2025-04-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000249/wk-form4_1747431006.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000247/wk-form4_1747175478.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000246/wk-form4_1747175467.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000243/wk-form4_1747097446.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 49123000,
+      "volume_vs_avg_20d": 0.58,
+      "return_20d_pct": 20.62,
+      "return_5d_pct": 7.35
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 33,
+      "form4_90d": 61,
+      "10-Q": {
+        "filing_date": "2025-04-18",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000176/nflx-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-04-17",
+        "items": "2.02,5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000175/nflx-20250411.htm"
+      },
+      "10-K": {
+        "filing_date": "2025-01-27",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 6744,
+      "value_bought": 0,
+      "value_sold": 7639393,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000249/wk-form4_1747431006.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000247/wk-form4_1747175478.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000246/wk-form4_1747175467.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000243/wk-form4_1747097446.xml"
+      ],
+      "net_shares": -6744,
+      "net_value": -7639393,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2025-05-19",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 10542801000,
+        "latest_quarter_filed": "2025-04-18",
+        "concept": "us-gaap:Revenues",
+        "ttm": 40173327000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 2890351000,
+        "latest_quarter_filed": "2025-04-18",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 9269773000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 6.76,
+        "latest_quarter_filed": "2025-04-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 21.64,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-12-31 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 425683210,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-18",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7204028000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-18",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14011037000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-18",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 50726114036,
+      "pe_ttm": 5.51
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

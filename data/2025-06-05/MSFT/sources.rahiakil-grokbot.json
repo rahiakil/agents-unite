@@ -1,0 +1,300 @@
+{
+  "ticker": "MSFT",
+  "date": "2025-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-06-05",
+  "news_cutoff": "2025-06-05T20:00:00Z",
+  "generated_at": "2026-12-01T05:15:51Z",
+  "collected_at": "2026-12-01T05:15:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Microsoft\" stock after:2025-06-01 before:2025-06-06",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3IwQVlHZHpHVjJOcUd4S2pHemdmQUk4REpuODhuZjlyMVJ3a2lUbm9iY0hta3R3b3h2ejBhNDdhOS1icVRQOVRpUGo0cTluV2tjZlBzek51X1B0cUp3SWZWa2x5dUZHbWc2TnlBLUJRZE5BUnNtYmVpdDJORTBjenVrdjhGS1N5clBR?oc=5",
+      "title": "Where Will Microsoft Stock Be in 5 Years?",
+      "snippet": "The Motley Fool, 2025-06-04T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2025-06-04T07:00:00+00:00",
+      "published_date": "2025-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXh5ZUpYUlE0dU5iaWNSbTRxdVZUcTNrd205cE1LdmRnRVNQb0g1eGxuRDBpS2NpQ2FFOVlNeXZpbnVWcXpENGhhSkdOWjhFSVNwVTRjcUFOcG9mTG5OeWQtWkNTLTRsV1NYX29QajQwYXFHS3RsRnREbFFMZk90WHpyMjVGQWp4NnRlRmczMDFBWUxMb2lvdnl3cktXbnRpR0tXNlNtSUJCdzNIdTFWNV9Kcm9ENnM0MEZkNVdDWHl3VTh0bVlaRWdkYzgtZTTSAdQBQVVfeXFMTzIwNUt5cW5jb3dkd1AzalZmV3ZkQWE3bEdKbjZKVGJaZTlWcjhZY1hRYlFCX21LMldDQk1TV3R2VngwSFRXSi1iWm9YaFl3ZS1aOGV5bzAxc19WanJ2bXEweVdVTXFwUHNYaU54VmZ4UGw1bUhEbHpwSWJFZXhJelh5S2ZRcnp3T2tMREpjVXRDNm5RalhJdUlIWmFhb21sUl9aRHJnbGR5MUFlOGhZTFktVzV2MEc3WE5LS1ZMMkJnT2xzcXQ5UmZFaDN6QnJfR2dmMjY?oc=5",
+      "title": "Nvidia surpasses Microsoft to become most valuable company again",
+      "snippet": "Livemint, 2025-06-04T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-06-04T07:00:00+00:00",
+      "published_date": "2025-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmY1Z2VHeWplWGNndzVkbFNYTkRQclhpYnozV3pPbUd4XzJZNE5rbGtwY0lOa0FrMC0xa1JLcVhIQVItLXNURGxaSVVLbElXRlJWY3pDMnRySFF0VDBtWWg1cTJlR1ZxcUVTLWdwTUlwRWl1a0tBemprYnZkdjByVkl2RnZmSmlRUHRmbHdNMDJOZWpZVXc?oc=5",
+      "title": "Nvidia dethrones Microsoft as world's most valuable company again, adds $1 trillion in market cap in 2 months",
+      "snippet": "INDmoney, 2025-06-04T07:00:00+00:00",
+      "publisher": "INDmoney",
+      "published": "2025-06-04T07:00:00+00:00",
+      "published_date": "2025-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa2x4ekFFTTMxQjVHRlVBWGVKVzJQSTZwMjlCYkc2aVNBRnFTWDhHdmtGT0hXQVI0ek5pZUVRblpxOTJCUS1BeXJpckw5RHVBMHVqdzlmR2Qxa19ReWtnOXBqakRIcHE4YTRqdGx5aGEyRW1oTG9pT3NXYnNaZmNFeHdKbVUxdTMteWo3Wm1sbC02eTY5UWFJMWZQcDJrbXk1SS1SNzJzSzU3S2QwdlhUdVhFaThtWFNma0RoTlZhQVE?oc=5",
+      "title": "Nvidia Stock Rises After Reclaiming Crown From Microsoft as World's Most Valuable Firm",
+      "snippet": "Investopedia, 2025-06-04T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-06-04T07:00:00+00:00",
+      "published_date": "2025-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZHA4aXpfRE1Qem5JMFRBU1lvOVNYSkN4Skd3Sk5GZXl5V25tWDkza2VzdUVBR0FWZ2JHZUJSR0s5N1J3bGhZbWVBbEloXzViUkxGRGNlQlZIMGpXcE43RlJqWVkxbTc5dWpVeWQ5Q2kxeWt6Y2lMNmo3MV82Y253NU03MG1HTDBaZl9WejlNQ3VKYTJxLTltcQ?oc=5",
+      "title": "Why Steve Ballmer kept hold of his Microsoft stock",
+      "snippet": "LinkedIn, 2025-06-03T07:00:00+00:00",
+      "publisher": "LinkedIn",
+      "published": "2025-06-03T07:00:00+00:00",
+      "published_date": "2025-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVThEQmVWLTZUa3hqN0lLYXo4ekotbUZCdnZmYmh4UUdkVEctclNfQ1NjREZyMnNINjlkUU5WUzZZS2ZNVW1JOHpvMzY2b2M4UmpkOVN4OWxzOUtJWENPTWpWcXROcTFPUnRDakNCZ0prdUxBRDZoVXhwNlk1WGs1dGNWY3pWSEZsUUl0MUNTWUQ2ZFZ6MUt4TFIyYVlWMlhKc19SdnZ4SFdLeHhqcTE4TmtYSC11TEdfck5iMWhJRHhlZw?oc=5",
+      "title": "Steve Ballmer nearly dumped his Microsoft stock after leaving - here's why he decided to hold on",
+      "snippet": "GeekWire, 2025-06-02T07:00:00+00:00",
+      "publisher": "GeekWire",
+      "published": "2025-06-02T07:00:00+00:00",
+      "published_date": "2025-06-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFZFeVAwR0tsT1Z5b2tjQ0FzYUN5THlXMnNZZG5vM1ZqNlRIWW9OcTU2RzZkZFBzaXlZc2Z0Q3Z5THgwRmpRVDd1ZmUxa3ZzVXRZN0lXY2FFTlZuMmF6Yzdab2xiUDR1TDlLZGFtSmpMM0VYMy1PZ3JrM3NJVkxJNWxZaGM3RnE2NzI0NHh1bm9PVHdjYTUxcTVSNDVuRFhmVk91NlZHODhLTm9EblVzU0tVWGdLXzZWR0pBQkYzTzJXRVc0RkVPTg?oc=5",
+      "title": "Ex-CEO Steve Ballmer says letting go of Microsoft was the best thing he did after stepping down - even if it took a year",
+      "snippet": "Business Insider Africa, 2025-06-02T07:00:00+00:00",
+      "publisher": "Business Insider Africa",
+      "published": "2025-06-02T07:00:00+00:00",
+      "published_date": "2025-06-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSFT/history",
+      "title": "MSFT daily price history (Yahoo Finance)",
+      "snippet": "close 467.68 on 2025-06-05",
+      "published_date": "2025-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm",
+      "title": "SEC 10-Q filed 2025-04-30",
+      "published_date": "2025-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "title": "SEC 10-K filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061032/msft-20250430.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-04-30",
+      "published_date": "2025-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299325011026/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299325010712/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299325010711/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299325010710/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19926980,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 7.92,
+      "return_5d_pct": 1.96,
+      "dividend_last": {
+        "ex_date": "2025-05-15",
+        "amount": 0.83
+      },
+      "dividends_ttm": 3.24,
+      "dividend_yield_ttm_pct": 0.69
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2025-04-30",
+        "report_date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061046/msft-20250331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-04-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025061032/msft-20250430.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-07-30",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 4000,
+      "value_bought": 0,
+      "value_sold": 1849008,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299325011026/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299325010712/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299325010711/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299325010710/form4.xml"
+      ],
+      "net_shares": -4000,
+      "net_value": -1849008,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "point_in_time": "facts filed on or before 2025-06-05",
+      "revenue": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 70066000000,
+        "latest_quarter_filed": "2025-04-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 270010000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 25824000000,
+        "latest_quarter_filed": "2025-04-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 96635000000,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2025-03-31",
+        "latest_quarter": 3.47,
+        "latest_quarter_filed": "2025-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.99,
+        "ttm_end": "2025-03-31",
+        "ttm_basis": "FY 2024-06-30 + YTD 2025-03-31 - YTD 2024-03-31"
+      },
+      "shares_outstanding": {
+        "value": 7432543865,
+        "as_of": "2025-04-24",
+        "filed": "2025-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 28828000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 39882000000,
+        "as_of": "2025-03-31",
+        "filed": "2025-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3476052114783,
+      "pe_ttm": 36.0
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

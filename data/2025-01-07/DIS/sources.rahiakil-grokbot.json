@@ -1,0 +1,340 @@
+{
+  "ticker": "DIS",
+  "date": "2025-01-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-01-07",
+  "news_cutoff": "2025-01-07T21:00:00Z",
+  "generated_at": "2026-12-01T18:27:12Z",
+  "collected_at": "2026-12-01T18:27:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2025-01-03 before:2025-01-08",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ldE1RQjB4dklHZ3ZLamxxWGZtbFRBYW83QVdBdXRlRDhpUEdTdWlWZ0ROMWRlQlRJV0JMN19kT3Bpd0FUZTYxZURBZFVJS3dVWnktSTlaaWdyTUpQM0xHQlQxOXVqVDljeEVtelBfRk1IVl9ncVFIR2I3eGNuQQ?oc=5",
+      "title": "Walt Disney (DIS) Stock Sinks As Market Gains: What You Should Know",
+      "snippet": "Yahoo Finance, 2025-01-06T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlgyMFQwZjJrNGh5WmdYMmpwbTVaSHdpajZoNDQ1c3RLOTc1Z29kcnAydW1mdXFKNFp6dWt1anczZ2tyMVFkWTJ4TXN2QUtqME04bzJjTXJ5aHFxX2NkRjk5dXF6aXhrUDF6N1d5UUVxTThHejVSd0oxeVFfa1pxUEY2NHR4amF1Vi16NWtrM3hrV3RpZnRxaUJVMTdtNEFqdXN4dnRfUHljWVhQS2lLU29n?oc=5",
+      "title": "FuboTV Stock Soars as Streaming Service Will Merge With Disney's Hulu + Live TV",
+      "snippet": "Investopedia, 2025-01-06T08:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LbHF4NWN3WjItQ1VfQUhoN19KbVF0SVBfWGx5VUxOd0xUV3JHc2N1bWtmeEVoMEJTd1h1NGhPbmtPaGdIWFdiQ3VsU21YelZ0M2RnRWJ6UkFrZFlLVkswMDNNaEl0YlVVQzVSelc4X3dwUQ?oc=5",
+      "title": "Fubo And Disney\u2019s Hulu + Live TV Virtual MVPD Businesses To Combine",
+      "snippet": "The Walt Disney Company, 2025-01-06T08:00:00+00:00",
+      "publisher": "The Walt Disney Company",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbF9tUUgwNHkwWWRqTmx0dzd0QW0yT0xBc3hWOVBSc1pPTHZudjAwRERyYXVzNmlqa1E1MTJKUWkwb3dENWhxUW8tQzFNVGdLS0dPazgxeGxyTGZpb0R0LWRHRThFb09BR1VqWjRiXzFZX2JzZWktR2pha2E3anpTOVlOZlh6Zw?oc=5",
+      "title": "Disney\u2019s Hulu + Live TV service and Fubo to merge in surprise deal ending Venu lawsuit | CNN Business",
+      "snippet": "CNN, 2025-01-06T08:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOam93X29DMkVLM1FrMHBDLXN3WE9XakVhU1YwZW01TzltUUpfQWVOUDZ1T1NGRzB4Yk1WSlFwdHRaWlVFV2xRUXFXZVRrbVJ4RUQyX0c0V2ZXN1pJSmlHYWdkR2dKSXhwZW1Jb2EwZENoeFJ0aS1GNl9RbUZvWDJXVXZxUHNKaGxaRzFBZTl1QzlMNXUxXzlCWjlCSXMyaVVhWFNrMndfanJFMTN6d1A0SllvQ0ctV09PaTlsdVJybVhUZ0FoTXdvazZrX0V0UW44X3lJ?oc=5",
+      "title": "Disney's Hulu + Live TV business to combine with Fubo, clearing way for Venu Sports",
+      "snippet": "Reuters, 2025-01-06T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01ak9jcnViS1liRVdDOC1PcEZQMzE0UHN3Zm9JLTZlZmhiUlg5SS1zZHYzaGVKOEtrX1JJbEVxMEwzdUNmd1BqdTNXaDlsVnRGai1qekFQaVA5T2FwajNnWUtFc0xLeGFoYjc1ZEVn0gFzQVVfeXFMT1F1WEdTUF9VdUVNcW5FbmNDYVBvbXRIRmJYa1kxelNSTDdJMWlVYVczdDNLYklrTmlxclR6REZkd2cxWmxSVDR1ZU51VEZGOUhFZDA1UXo1cWk1bi1TbmNZUTFGRGJFS0J4aFRiUFM0STF3Yw?oc=5",
+      "title": "Disney to combine its Hulu+ Live TV with streamer Fubo",
+      "snippet": "CNBC, 2025-01-06T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3ZMckpiWEc3U3N3WUx4SlVfalZzR01OTERfVmRHUEJOdlNuTGZuNDFVek81RW1WMTFzX2g4WDJmSkJVZm01MEdVZFllamVlMFMzMGxPb3lLXzlWTFdWdFNtRFcxdGZOYjVUWjhxQTNfWDlEQmJqS1NYb2dYbFVwei04TDRBOWI0R080?oc=5",
+      "title": "Disney Acquires Majority Stake in FuboTV to Form a New Streaming Competitor",
+      "snippet": "Yahoo Finance, 2025-01-06T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2025-01-06T08:00:00+00:00",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000095015725000034/form8-k.htm",
+      "title": "SEC 8-K filed 2025-01-06",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2025-01-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 111.39 on 2025-01-07",
+      "published_date": "2025-01-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-01-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000232/dis-20240629.htm",
+      "title": "SEC 10-Q filed 2024-08-07",
+      "published_date": "2024-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm",
+      "title": "SEC 10-K filed 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000275/dis-20241114.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-11-14",
+      "published_date": "2024-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000030/wk-form4_1735861501.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000029/wk-form4_1735861488.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000028/wk-form4_1735861478.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000027/wk-form4_1735861468.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000026/wk-form4_1735861458.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000025/wk-form4_1735861449.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000024/wk-form4_1735861436.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000023/wk-form4_1735861425.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7478865,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": -4.57,
+      "return_5d_pct": 0.53,
+      "dividend_last": {
+        "ex_date": "2024-12-16",
+        "amount": 0.5
+      },
+      "dividends_ttm": 0.95,
+      "dividend_yield_ttm_pct": 0.85
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 28,
+      "10-K": {
+        "filing_date": "2024-11-14",
+        "report_date": "2024-09-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000276/dis-20240928.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-11-14",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000275/dis-20241114.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-08-07",
+        "report_date": "2024-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000232/dis-20240629.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000030/wk-form4_1735861501.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000029/wk-form4_1735861488.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000028/wk-form4_1735861478.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000027/wk-form4_1735861468.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000026/wk-form4_1735861458.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000025/wk-form4_1735861449.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000024/wk-form4_1735861436.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000023/wk-form4_1735861425.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2025-01-07",
+      "revenue": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 22574000000,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 91361000000,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 564000000,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 5773000000,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-09-28",
+        "latest_quarter": 0.25,
+        "latest_quarter_filed": "2024-11-14",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-09-28 minus 9M to 2024-06-29",
+        "ttm": 2.72,
+        "ttm_end": "2024-09-28",
+        "ttm_basis": "FY ended 2024-09-28"
+      },
+      "shares_outstanding": {
+        "value": 1810939306,
+        "as_of": "2024-11-06",
+        "filed": "2024-11-14",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6102000000,
+        "as_of": "2024-09-28",
+        "filed": "2024-11-14",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 38970000000,
+        "as_of": "2024-09-28",
+        "filed": "2024-11-14",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 201720529295,
+      "pe_ttm": 40.95
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

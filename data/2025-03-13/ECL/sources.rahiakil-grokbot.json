@@ -1,0 +1,203 @@
+{
+  "ticker": "ECL",
+  "date": "2025-03-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-13",
+  "news_cutoff": "2025-03-13T20:00:00Z",
+  "generated_at": "2026-12-01T12:54:33Z",
+  "collected_at": "2026-12-01T12:54:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ecolab\" stock after:2025-03-09 before:2025-03-14",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ECL/history",
+      "title": "ECL daily price history (Yahoo Finance)",
+      "snippet": "close 251.11 on 2025-03-13",
+      "published_date": "2025-03-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031462.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000031462.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2840 Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837024014051/ecl-20240930x10q.htm",
+      "title": "SEC 10-Q filed 2024-10-31",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837025001263/ecl-20241231x10k.htm",
+      "title": "SEC 10-K filed 2025-02-21",
+      "published_date": "2025-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837025000782/ecl-20250211x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-11",
+      "published_date": "2025-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000141588925007544/form4-03102025_090345.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000141588925007258/form4-03062025_100331.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1423800,
+      "volume_vs_avg_20d": 1.57,
+      "return_20d_pct": -4.17,
+      "return_5d_pct": -5.69,
+      "dividend_last": {
+        "ex_date": "2024-12-17",
+        "amount": 0.65
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 0.94
+    },
+    "company": {
+      "sic": "2840",
+      "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000031462.json"
+    },
+    "filings": {
+      "form4_30d": 21,
+      "form4_90d": 32,
+      "10-K": {
+        "filing_date": "2025-02-21",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837025001263/ecl-20241231x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-11",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837025000782/ecl-20250211x8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-31",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837024014051/ecl-20240930x10q.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/31462/000141588925007544/form4-03102025_090345.xml",
+        "https://www.sec.gov/Archives/edgar/data/31462/000141588925007258/form4-03062025_100331.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031462.json",
+      "point_in_time": "facts filed on or before 2025-03-13",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 4005200000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 15741400000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 479500000,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 2131900000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1.67,
+        "latest_quarter_filed": "2025-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.43,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 282997058,
+        "as_of": "2025-01-31",
+        "filed": "2025-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1256800000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 6949200000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-21",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 71063391234,
+      "pe_ttm": 33.8
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "tier": "sp500"
+    }
+  }
+}

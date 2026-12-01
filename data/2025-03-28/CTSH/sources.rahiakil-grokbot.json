@@ -1,0 +1,258 @@
+{
+  "ticker": "CTSH",
+  "date": "2025-03-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-28",
+  "news_cutoff": "2025-03-28T20:00:00Z",
+  "generated_at": "2026-12-01T11:36:19Z",
+  "collected_at": "2026-12-01T11:36:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cognizant\" stock after:2025-03-24 before:2025-03-29",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUFF6NkstZWdQaXZIYk12OGdTTmhkTmJrdGRWakdXZTFSZU0ySnFJM045NjFSVDdyN3RndDVUTnRna3dHWGl2cFRVcXFWWXVyaXZ0bS1FcWZUd2pGT1pVN0pDcERZaWMyTWtaSDNQTVJmM0FNa3RaWmxMelFXdjhneGN4LS1PaVNPRGZmNlJYN0FDQThtWDAtNHNVUzZyU3RHUHRZT0xHZW5wajZUOHd1WTEydjhtUVg0b3NhX3ZqRFRqTXhva3NVekdRZVdKNHRCWEHSAdcBQVVfeXFMTjd2VTFtVEQ5Ykc4ZF9oT3B0UFFlNFhtTURISFAxdlZXVlQtZ1luN0pkQ1ZVeGp6ZDRvaEhSM19ZMG00Tl8zbkg0RGRUQUFqZTBDWHB4R1VzN3BjamtIZ3Y1WUVpeVMtVkJ5M1NBNGpDTnNwZ3dvdXgzVThIQ3pUb29GT1F6M3ZkejJleWhxdFZvYzRsV2NnQUl4MWxseVJ2b1VXdXhpdzFKQ1NKV0dWOExOOEpZVV9WX3NtQ2g5QTZUUUhyM2FYckdHY3JFWml2WDVza044V2M?oc=5",
+      "title": "Cognizant looks to break into top four IT services companies by 2027",
+      "snippet": "Business Standard, 2025-03-27T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2025-03-27T07:00:00+00:00",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc29fTV9KZDVSYS1qUXlTSWsyMTZ4VmIxb3p6bG5CaGRabXRrbUhnOWFrTE1VckNBLU5fSUtha29QR0hlUHFKOEduWjRxUFFiMVl1TlJ4R25jN2hLTUctQmlsbXlrSG8xTFUxS2ZuSjUyckwycEotS2Zfck1WOHZZdlN6dWRzQWJObXhoblZqcU9WeFhPWkxjanFTRmFzdmxEczJUUE5Yc1I1RFFhbldZWnZqaXVBZ29WMzVtTzBJWXFHSl9JcG9WYU9iVTnSAdIBQVVfeXFMT3d5UmJTR3VuYVhua0dTNXdHVjFSdElraVpvSldjR1JaRTNGMU9aeGt3dmJDTmNLYW1xNXBlMVVQOHlDdEk5cDBBc3lERFF2RDNHb2NNNjJrLTJfZ3hMV2tNV0ZJWVJPRWFuS3lRTjZzeTN2VnZUWFFnVHJ0blY3dW1jSWViZXU3MF9FbmJnYnpRZEVTXzRjUS1rTUQwX3ZaOGhtUDk5dzZQNnQzWWE0MWFvMFZWV2xoM0ZGSE5VeGtmUGI5RW9HcTdHMjd3eG9NbDZR?oc=5",
+      "title": "Cognizant has message for TCS, Infosys, Wipro, HCL Tech & other peers",
+      "snippet": "Business Today, 2025-03-27T07:00:00+00:00",
+      "publisher": "Business Today",
+      "published": "2025-03-27T07:00:00+00:00",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY3JnNkJGblZ2SkwzeldIM1pHLTZ5aW02Rms3QnN4SHpyMGRzd2RLTktFbjgwdm9RMm5GbElsTmVQRG5BUV92VGFnOWg5ZE9wYUlaVzUzRVRoX3d6TDFlaG5Na0IzVWJfemxXRExsZnBQa3IwWld6RV9VZmI2SVgxVUZtWVFLcEkxUl9zb1JPaGZySXNTMmlsSDA1YXB1T05DZUw4WjdrMU9Bd1hqMnlQSk5KSzZFREtpRWlhR0NKdC1jRFBDbXpkQmpRRGd0MDZuVWxIM3cyM1NQV2lHWG1CYzJGUmJZV3FMcXdZ0gH4AUFVX3lxTE1kVUdnNWt2Uk45dlNYSFMzY2Q4RnJkejN4azJGaWdXWkV5clZ6ak9pSWdqb3I4REttLUptOExYLXdGN3VNcTFpMXJqdjdhNktNWFlCOWRJdXFNbzRDS3NCekc1VXBsc3N4dWVzNjZfcEZWRUl2OUFzTHZRUjlZSG4yS2VWalpNRnBRdWVETFZKX0JKOFJmYjJhVlRPcUV2c2RTT2hMUWM5c05ZR3h1aENYRFFFaWV4aHo5WDN5WGwwcEU1Tm5TV1NCZDU0OWM5VVJLMW5FQ04yS2RzdW5IS1RkOVh1c3I5WGxuR1JhMjN5cE0xQ0lzOVl1?oc=5",
+      "title": "Cognizant aims for the sky: Under CEO Ravi Kumar software giant looks to break into IT\u2019s top league by 2027",
+      "snippet": "Fortune India, 2025-03-27T07:00:00+00:00",
+      "publisher": "Fortune India",
+      "published": "2025-03-27T07:00:00+00:00",
+      "published_date": "2025-03-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3pSMHRNRUF3c2Zmcy0zNmZsUUFoSkU5YXB1eERnbzhTdnNmM0FVNjRndjY3YzVfMmswbWpVbHJNTm40VFFJS0lEMTJTd3ZnNjJDaXJoVDZoWDVzbkhhRGFMTHR1ekxxM2ZiU0RQTUptdE40eE9kUExRU3pPY1FZVTJ6R1FSaVlSSXZLN0hLUHVBSnhTOFM5VEpoQkNvTzRaekhKVVlEX1JtWkJ6UDdZTnB6WVVOM01HSlJ5U0RrQVFMTUtLMEU4N2hPQnJoTWI2dE400gHYAUFVX3lxTE5NbTNvbXF0ZHBsbUJweVlBanVuaXVuUHpmNHlsd2dXWmlJTy1WU1Y5RjRHUW9nbDlqUlJUR05EQ2VORkRRRnBqdzFRWDMzNDhLV18yQlhlX3Z1Q0FuQmlNMVpVSzF0bWNqQ2U0azFxMTZTRkh2bkZOVlM1dHpXTlVNS2lsUkNEVTFTYTRmSWFqbzJ2Vmd0azJMSmQ0dnlBTU9GSlZJMDRrMFFNUVFOU2RsVTNfVUJkbUswNlkzNVZtSWFHZjVRZk9zaWNhbnNFSDV4TUMxb2g1cw?oc=5",
+      "title": "Cognizant eyes a place amongst world's four largest IT services firms",
+      "snippet": "Livemint, 2025-03-26T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2025-03-26T07:00:00+00:00",
+      "published_date": "2025-03-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeVRDWTY1ZUNuQllkNWEzRUdTYU5sZFc5c05fcXRobzkxZXd3ODFlbXZ4RzFaTllQaTRMZnNjb2UwTm1tMEp6SHZWQ2diV0xIWHRJdkdUVG9KTVBrbUJFSXowblB4RjB6RVl0ZloyUjd3RXA1WWJsd1EtQXlnSVd2OHRVMWhaVFk3M2llZW4tQ0ZYODh0Y2VXV0hxZ05kQ1NvVGdfczg0dVBUQQ?oc=5",
+      "title": "We're prepared for 'extraordinary opportunity' of AI: Cognizant CEO",
+      "snippet": "CNBC, 2025-03-25T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2025-03-25T07:00:00+00:00",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0VLWGx2aWVqbW1vVDNXdWx1MVgwMlhPU3JKcGRxT2l5TFE3TldoclhTUU1penk4X05RNG9PYkZibkVaTlU0SWs1cUlrdTRpek5iOTZkOXloMDJKekh1R0lhWGJNdVFHRFE0STNvZ1RKWFhUTWE2TDdGOV8tUFJ2c2dLdUplZzJKZEszeWFRNE5uZF8zYTFRRV9vRQ?oc=5",
+      "title": "Cognizant boosts share buyback plan by $2 billion",
+      "snippet": "Reuters, 2025-03-25T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2025-03-25T07:00:00+00:00",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000112/ctsh-20250324.htm",
+      "title": "SEC 8-K filed 2025-03-25",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2025-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CTSH/history",
+      "title": "CTSH daily price history (Yahoo Finance)",
+      "snippet": "close 75.9 on 2025-03-28",
+      "published_date": "2025-03-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001058290.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7371 Services-Computer Programming Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829024000327/ctsh-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-31",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000017/ctsh-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-12",
+      "published_date": "2025-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000007/ctsh-20250205.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-05",
+      "published_date": "2025-02-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4690195,
+      "volume_vs_avg_20d": 0.81,
+      "return_20d_pct": -8.92,
+      "return_5d_pct": -0.68,
+      "dividend_last": {
+        "ex_date": "2025-02-18",
+        "amount": 0.31
+      },
+      "dividends_ttm": 1.21,
+      "dividend_yield_ttm_pct": 1.59
+    },
+    "company": {
+      "sic": "7371",
+      "industry": "Services-Computer Programming Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001058290.json"
+    },
+    "filings": {
+      "form4_30d": 38,
+      "form4_90d": 47,
+      "10-K": {
+        "filing_date": "2025-02-12",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000017/ctsh-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-05",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829025000007/ctsh-20250205.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-31",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829024000327/ctsh-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058290.json",
+      "point_in_time": "facts filed on or before 2025-03-28",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 5082000000,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 19736000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 546000000,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 2240000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1.11,
+        "latest_quarter_filed": "2025-02-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 4.52,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 494615514,
+        "as_of": "2025-02-07",
+        "filed": "2025-02-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2231000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 875000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 37541317513,
+      "pe_ttm": 16.79
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "tier": "sp500"
+    }
+  }
+}

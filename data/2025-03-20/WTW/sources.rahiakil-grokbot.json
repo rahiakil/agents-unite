@@ -1,0 +1,178 @@
+{
+  "ticker": "WTW",
+  "date": "2025-03-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2025-03-20",
+  "news_cutoff": "2025-03-20T20:00:00Z",
+  "generated_at": "2026-12-01T12:18:44Z",
+  "collected_at": "2026-12-01T12:18:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Willis Towers Watson\" stock after:2025-03-16 before:2025-03-21",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WTW/history",
+      "title": "WTW daily price history (Yahoo Finance)",
+      "snippet": "close 334.51 on 2025-03-20",
+      "published_date": "2025-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140536.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2025-03-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001140536.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6411 Insurance Agents, Brokers & Service",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140536/000095017024119420/wtw-20240930.htm",
+      "title": "SEC 10-Q filed 2024-10-31",
+      "published_date": "2024-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140536/000095017025026278/wtw-20241231.htm",
+      "title": "SEC 10-K filed 2025-02-25",
+      "published_date": "2025-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140536/000117184325000589/f8k_020325.htm",
+      "title": "SEC 8-K item 2.02 filed 2025-02-04",
+      "published_date": "2025-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 594260,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": 3.01,
+      "return_5d_pct": 4.83,
+      "dividend_last": {
+        "ex_date": "2024-12-31",
+        "amount": 0.88
+      },
+      "dividends_ttm": 3.52,
+      "dividend_yield_ttm_pct": 1.05
+    },
+    "company": {
+      "sic": "6411",
+      "industry": "Insurance Agents, Brokers & Service",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0001140536.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 41,
+      "10-K": {
+        "filing_date": "2025-02-25",
+        "report_date": "2024-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140536/000095017025026278/wtw-20241231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2025-02-04",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140536/000117184325000589/f8k_020325.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-10-31",
+        "report_date": "2024-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140536/000095017024119420/wtw-20240930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140536.json",
+      "point_in_time": "facts filed on or before 2025-03-20",
+      "revenue": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 3035000000,
+        "latest_quarter_filed": "2025-02-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": 9930000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 1248000000,
+        "latest_quarter_filed": "2025-02-25",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": -88000000,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-12-31",
+        "latest_quarter": 12.15,
+        "latest_quarter_filed": "2025-02-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-12-31 minus 9M to 2024-09-30",
+        "ttm": -0.96,
+        "ttm_end": "2024-12-31",
+        "ttm_basis": "FY ended 2024-12-31"
+      },
+      "shares_outstanding": {
+        "value": 99692639,
+        "as_of": "2025-02-19",
+        "filed": "2025-02-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4998000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5309000000,
+        "as_of": "2024-12-31",
+        "filed": "2025-02-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 33348184672,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "tier": "sp500"
+    }
+  }
+}

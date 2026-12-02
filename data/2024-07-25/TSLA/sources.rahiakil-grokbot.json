@@ -1,0 +1,306 @@
+{
+  "ticker": "TSLA",
+  "date": "2024-07-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-25",
+  "news_cutoff": "2024-07-25T20:00:00Z",
+  "generated_at": "2026-12-02T08:08:47Z",
+  "collected_at": "2026-12-02T08:08:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2024-07-21 before:2024-07-26",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWk4yVXZQbXd0VTRaY1l1eUtxenI3V1JqYWtDTVhocjA1dUQxeUZ3dkRTaGk3bW5jWFVIOVFCaXE5S1piejJ1OHp3Y1pPbTlJNVVidEJScDZQMGdSTmlzcjV3QUVETGdJUlVUNzZacHVEOVdZUldGcmJsZHpfaGl5Tk1uZThsMUg0UUJrTkt3?oc=5",
+      "title": "Will The Tesla Roadster Arrive in 2025?",
+      "snippet": "Investopedia, 2024-07-24T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVk9CLWd5MnRHYVQtSF93M2c3dmhjV29rMmhaNHJRUk94Z0FXb2F4bEVfU2QyWk56bG1aNzd3QTRjaFlNRkx3RXRFdVFGUUpwLXZUYzRQRjNqSmp5a09RU2IycGdqM3FhbS1VUGk4XzFZa0M4SUN1ell0N3BFcEJzeHEyaXBYM0tqbXh4TkszYVVidmJsdTV3NV9kTlRkSDNtVWNaLVVLcVJsUWhv?oc=5",
+      "title": "Tesla\u2019s Energy Business Grew 2x In Q2. What\u2019s Next?",
+      "snippet": "Trefis, 2024-07-24T07:00:00+00:00",
+      "publisher": "Trefis",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNXZuX0xiY3E5Y2QwS0hhOHZFS0tGVFpMOVR5Y2JsQlhzdFhpR3R2OTRvTXFfWnlZd2FPRUdxVFJiaFRXR3VoNWpsaWxGVm96RE1LVGp4SnR1VFNCR21VdklkeGJGR2dDb0VpbjZIeG9DWDQ0NVhwOG9lZ1lzRG5pcThDTHY5ZU5LUWVlN0p1X3VIUzlTWVhtYXE4eXlPd0lZNDdMeDdpc0dqRmlzZmlRaHFmY2FIQTlvZjdTaWExdEM2WmlYVmc?oc=5",
+      "title": "Tesla's bleak margins sink shares as Musk hypes everything but cars",
+      "snippet": "Reuters, 2024-07-24T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjU2RXMwTHZsWWVtV3ZpSlpSdnlxZ0FxMy1IaGkwQ3c5cG9VdjRLMUNaVmlocjRISDRfY2U1akVqQ0NrczJfYlE4bHNOd1NVYThySDdQekxsTkZDUlEzczVtM1BHaFlWRlVFNWNvRzdXWkYxQXptcXdlRUY5akg4YTlWQTJ3ci1kVkVfOHNCRmhoRFl0WkRXX2h0WTZzUERDVXhTNHJjUHZnNEk3LUNXQzlpeVlkY21pdHM2ZtIBwgFBVV95cUxQTDc4YU4wSDhEVkYwMzEtV19aOU1xVm01dUtSVkNLWUFwd3JwVFk3TGJuTFpGUS11Q0hZWlZMMjVpbE5xb2VUTG9EcEVGREU5MVA2aHNhZE9vanUyeVRvOUNrR2FiVTI4RjNyV2xTUXlxZ2xfVUNvNUpxMU4ybEx1SmJBY0RxUVFDLVh2QllhempTZ3FjSUc2eE1DMFJUcC1GdHAxNC1YeWRPY1R6enpsQnMtMWxWOXBaVHJfcUpSX1Bvdw?oc=5",
+      "title": "Tesla shares close down 12% after earnings miss for biggest slump since 2020",
+      "snippet": "CNBC, 2024-07-24T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.612,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEtyTGZ2RWM1SEtaWDRiQldTSF9uSW8tWjdjT2hWQUFzMDJtWjBDbjVTb3pSNkVUV1pYYzEwMmMySy01dWVSakNmblNjQnNaQXdVenp5N0s3M1dTMG5yV0FncG45R0VLYldVVWR4VDNXR3pSZ0pjTWFxMkVrTG8wcDZ2VUlPa2w4S3YwZ19mUklXXzdWUEN3aHdPYmRYbUU2NlR5NXFn?oc=5",
+      "title": "Tesla Stock Analysis: 3 Red Flags for Investors Despite Delivery Beat",
+      "snippet": "InvestorPlace, 2024-07-24T07:00:00+00:00",
+      "publisher": "InvestorPlace",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.357,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdlJVRm00cFphaHpfdkRGMjU0QVI2Z21FVkZuWGd3Ykc2WDY0NTNpT2hidUk5aTl3anhlLTdfTWZiN1VnaVhtaVI2SVk1LXVmc245YUVnbTk5N05qd3lpUE1QaHpfM0FxSTQ3QTRSTVFlQVFLZWVGTUhBQkhtaGNpTWd1X2lKejRZSkE?oc=5",
+      "title": "Tesla Q2 profit drops 45% despite revenue increase",
+      "snippet": "ig.com, 2024-07-24T07:00:00+00:00",
+      "publisher": "ig.com",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.144,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeHVNVVRCcU5kQTVCNnE2S1d2SnN4SnYtM3oxVHNoVmVzLTRVbE9wbUNxbW1BVE9jQTJzcHhfS04wa042bXVCZy1zQjVfZnp5X2JXMHNvRUFBY19Wd3dIYlU3Um1MdDdIVTRnd0ZFVDAxQnVFSk5xWVR5eEZ2Vkd4bnI4b0I5ekw3YjdsNVBQOWgxNEFwV2w3bElOUzN0dVUzQ0xlT3JteTVsbV9ZU0E?oc=5",
+      "title": "Elon Musk\u2019s Net Worth Falls $16 Billion As Tesla Stock Tanks",
+      "snippet": "Forbes, 2024-07-24T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-07-24T07:00:00+00:00",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1RnaFN5N2xfWXkyZ1JvWFl4V2NoRGVWQmJiMDJ2b3A5VVBJM2NiblpoY1dDX0sxZmVGcTZXZTQ2YlRzTkV3cVBNN2tVVVJZMFdnUG1tTHdRMWh5b1BIS3RNS1A2OV9wQ0Rld1RKQURxcEg4Mzk4WldMTDVtSFotdjJn?oc=5",
+      "title": "Tesla\u2019s Profit Fell 45% in the Second Quarter on Weak E.V. Sales (Published 2024)",
+      "snippet": "The New York Times, 2024-07-23T07:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2024-07-23T07:00:00+00:00",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzdPSm5PbHgzc0hDUDRORk9EZ2tHdXFvNFB5YzQ0dEhFUHR3S3diQ2loaE81LWlxMk5Mc1BIdHRLbTJobW50Q1htS2dnVEZObUxVOFZhM0Vienh2VXo5dTFSZW5wVUFOMWc0Tm05UHJvWTQtdHhNZEtFV0FtNzktVXJlMmtxSTQtaUMzZ2IyUDY0aFZiZUF1M29NQi1MUmJaU0xtTdIBqgFBVV95cUxQOTJpRDYwWnFiZ0k3U1VlWldSbFhYemZCZ3BvYXduU0FOZEVKdGxZUndWY1EweUxiVjlLb2dUQUQtb1pwYnltRHBQVDlWSXEzQ2wtNWJiVGl0NTNZNVNtalVvRGtsdmk3RFV1NHpPS2RIOWowaG9ZcG53emdVNHpmUFNhVWFxeDF3aFc4ZHAxbXVFdy1pelVwdWJQd2FyNGplRU9yODdRaUFnQQ?oc=5",
+      "title": "Tesla's profit margin is getting hammered by EV discounts and hefty AI spending",
+      "snippet": "CNBC, 2024-07-23T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-07-23T07:00:00+00:00",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN191TEVDbWd5djZ4M3NZRFRnNVBmSGZFRV9EMF9YRGRidURna1F2RWxRNk9Kc0pya09PZ3dVR0ktYWNNVjF2UVd3dmpBV1BfQnpOcDExTE55d2Fya00xekVBaWRKTFFUWll2cTQtN3BLRS1Bd2pwV2t2UGlwTlhsZkxaLVBRbm8yZU5TVzBHYm4xX3dLeE1WUmZpaWwxS1ZDRUQxNnZ2eDNOME1BclppWWxIVW5lTzRjR0s1YzRCaU8tcno3X1NjQlZFN3Y?oc=5",
+      "title": "Tesla shares could swing 10% either way after earnings, options show",
+      "snippet": "Reuters, 2024-07-23T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-07-23T07:00:00+00:00",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032662/tsla-20240630.htm",
+      "title": "SEC 10-Q filed 2024-07-24",
+      "snippet": "10-Q",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032603/tsla-20240723.htm",
+      "title": "SEC 8-K filed 2024-07-23",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 220.25 on 2024-07-25",
+      "published_date": "2024-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032662/tsla-20240630.htm",
+      "title": "SEC 10-Q filed 2024-07-24",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "title": "SEC 10-K filed 2024-01-29",
+      "published_date": "2024-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032603/tsla-20240723.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-23",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 135876815,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 12.16,
+      "return_5d_pct": -11.63
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2024-07-24",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032662/tsla-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024032603/tsla-20240723.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-29",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2024-07-25",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 25500000000,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 95318000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1478000000,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12427000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 0.46,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.91,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3194640415,
+        "as_of": "2024-07-18",
+        "filed": "2024-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14635000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5338000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-07-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 703619551404,
+      "pe_ttm": 56.33
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

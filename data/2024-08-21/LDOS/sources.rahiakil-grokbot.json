@@ -1,0 +1,195 @@
+{
+  "ticker": "LDOS",
+  "date": "2024-08-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-08-21",
+  "news_cutoff": "2024-08-21T20:00:00Z",
+  "generated_at": "2026-12-02T05:50:01Z",
+  "collected_at": "2026-12-02T05:50:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Leidos\" stock after:2024-08-17 before:2024-08-22",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LDOS/history",
+      "title": "LDOS daily price history (Yahoo Finance)",
+      "snippet": "close 150.84 on 2024-08-21",
+      "published_date": "2024-08-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001336920.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-08-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001336920.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7373 Services-Computer Integrated Systems Design",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000049/ldos-20240628.htm",
+      "title": "SEC 10-Q filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000008/ldos-20231229.htm",
+      "title": "SEC 10-K filed 2024-02-13",
+      "published_date": "2024-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000045/ldos-20240730.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1336920/000162828024037261/wk-form4_1723668448.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 971540,
+      "volume_vs_avg_20d": 0.5,
+      "return_20d_pct": 0.49,
+      "return_5d_pct": 2.38,
+      "dividend_last": {
+        "ex_date": "2024-06-14",
+        "amount": 0.38
+      },
+      "dividends_ttm": 1.5,
+      "dividend_yield_ttm_pct": 0.99
+    },
+    "company": {
+      "sic": "7373",
+      "industry": "Services-Computer Integrated Systems Design",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0101",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001336920.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2024-07-30",
+        "report_date": "2024-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000049/ldos-20240628.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000045/ldos-20240730.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-13",
+        "report_date": "2023-12-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692024000008/ldos-20231229.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 1000,
+      "value_bought": 0,
+      "value_sold": 144017,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1336920/000162828024037261/wk-form4_1723668448.xml"
+      ],
+      "net_shares": -1000,
+      "net_value": -144017,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001336920.json",
+      "point_in_time": "facts filed on or before 2024-08-21",
+      "revenue": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 4132000000,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 16008000000,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-06-28 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 324000000,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 441000000,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-06-28 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 2.39,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.25,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-06-28 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 134713696,
+        "as_of": "2024-07-23",
+        "filed": "2024-07-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 941000000,
+        "as_of": "2024-06-28",
+        "filed": "2024-07-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4109000000,
+        "as_of": "2024-06-28",
+        "filed": "2024-07-30",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 20320213905,
+      "pe_ttm": 46.41
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Diversified Support Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "ticker": "NDAQ",
+  "date": "2024-06-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-07",
+  "news_cutoff": "2024-06-07T20:00:00Z",
+  "generated_at": "2026-12-02T12:07:23Z",
+  "collected_at": "2026-12-02T12:07:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2024-06-03 before:2024-06-08",
+  "news_stats": {
+    "raw": 32,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 4,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnkyVlVobmI2bjYyMzZ4d3VVSzdCUWV1Z3VNRzJpc2lXUnM3bVRJZ2laRklBS0JkZ2dFQU9RdmNCdHk0TGZ4TU1mSll5X2lqN0dNMTMzZU42TkppMnFjeGxPeDZlb0ZWQVNGYTV6eGk4RnBLYW9nQU85Nkg0T2pNSlNTVmxfLWJ1RXRobVVfWjRoTmppeWNpRXZQbWc?oc=5",
+      "title": "Dilution adjustment of Vivid Seats Inc. - NASDAQ:SEAT",
+      "snippet": "TradingView, 2024-06-06T21:49:11+00:00",
+      "publisher": "TradingView",
+      "published": "2024-06-06T21:49:11+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnRWMkdwMDdVRW9uZWc0aG82MnpSSThUaDltTG9QQXMzVm1WSlBZdm9wLWNrdWRUYkRsMF9nMXdLaEo2Qi1NRWpoRGZfVDdQSmFXVHh3ZVl1ZS1PWUhuXzJYYi1OU1RJN1BNNXNvd1ItSzFDTHdkRzBfVDlrd3Z0QTBBMVN1bWxYc1FBNVZ0YWZLUGpvelE?oc=5",
+      "title": "The Nasdaq 100 Has Become Entirely Dependent On Nvidia (NDX)",
+      "snippet": "Seeking Alpha, 2024-06-06T07:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUwwYU9oUF9ieWUzQ2hPZGg4R1g4cVAyX0hZaFllSlNBVGtrMjc0YkNjM1V6UjdadEtxbnN3ZndMVlNsQ1ROdHhyMjZ1QUpncTktc254VjVRUGNRQm5CdGt1MFZ5ZXdEOFpMb19fa0QwS2s3ZjFqSnZJbV9MTmVuc0VzTGVnenN0dVB3RHpTN1pmSWlOS1gyNVlBcTZGbWtZdnZJSEpPeFE1dVA2cnllNFBNU2JnNU1HYVFEUTNyU1ZwdjZLSWc1ajhXRUM5d3c?oc=5",
+      "title": "TLX ASX: Telix Pharmaceuticals preps $300m Nasdaq IPO",
+      "snippet": "AFR, 2024-06-06T07:00:00+00:00",
+      "publisher": "AFR",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGQzWC1mekJ4SGRjMF9TSTZHd3dkbWpXby1tdGhrd1Y5eGxicEw4a0Y0MlJTS3RnSUxJZ2I1bFhVQXA3d3BHWEVqV0ZpUE9BalVlXzQzT0M0UFhSOUllT2ZiUmFTRWJ5aXJTWG56ajVnZmYtX3NkZEU1MS1la01sVHZEOWFNaGE1Z2FUUmV6eDNqU1pRS3JEd2FTYw?oc=5",
+      "title": "New Texas-based stock exchange looks to take on Nasdaq, NYSE",
+      "snippet": "CBS News, 2024-06-06T07:00:00+00:00",
+      "publisher": "CBS News",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTU9zTHpoOWp3UTFRc2tFNExSdFAwOHoxbTJGSUo3WEtpWDFqRGQ2RUsxTXBPcm9VejBocF8zbVRQVk1Qa0M1eDZIVzFSWXJ4QVRvOE9vQ2Raczh1aDAzUDhiTjdFNG1UREExZU5QemQxUk9jZm9WUmQyb0twVjZnUy1tN3ZCM1BaSWk1Vk9FOXBtM3FwX3hlbXlROGVZbjg?oc=5",
+      "title": "Life360 IPO: Stock price closely watched today as tracker app and Tile parent lists on Nasdaq",
+      "snippet": "Fast Company, 2024-06-06T07:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGdpWURUOG82QW9CN3hwT3hwcXpiRnUxa3FVSUhabElGR1RQQXMzb0tTUkctVXU5TDhEampfakd5d1dyemI1bV9reWwxMERtNV81QlV3VWdFYzVWVmUtUTNBVFFXNDNudVQ2UllVZWRLSHQydU9YbXFiUmsxWWJ2R2RFRkpLVm50NGJmNmd0VUJnaE1HcEhWeENQVEpMcmNO?oc=5",
+      "title": "Texas is poised to get its own stock exchange - with less red tape than the NYSE or Nasdaq",
+      "snippet": "Business Insider, 2024-06-05T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15Z193MC1FVUV3bTRfRkJuQmJWaHRPN0MzSzJhTS1mMmNIYXhwTmtVdnBaUVdmeC1SdUE1OHVMZ2xNN3dCVjB1VW84Z24wN2NmNFhpNS1Td2YzcHJwNHRhNFpMaGdESlMtTm11MGdPcw?oc=5",
+      "title": "Texas hopes to start its own \u2018anti-woke\u2019 stock exchange to take on NYSE and Nasdaq",
+      "snippet": "Fortune, 2024-06-05T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93bmVSN3NLaTlidGJpcVRnZDJRU0JoOXhJb3hFTTNRTVBtMlJqR1ZtZVhkWFVhVE9EejQ1a01VSVN0aUNjWlFpRS1BZm5scWhqbGZlekt2VWIzbUhVX0JvdmMyZ1lkNzM3M0dpTGRYTTFaNXJpNGFKXw?oc=5",
+      "title": "New Stock Exchange in Texas Takes Aim at N.Y.S.E. and Nasdaq (Published 2024)",
+      "snippet": "The New York Times, 2024-06-05T07:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWk5bEZ6Qnhtb2k5NWV0QktTN3kwLXBGWEJGU3BoaTBpdG03dWNYX0RtbWpVT2N0M0hjcWdOVGR2MktZdV9xYUZ4ekNGWS0zOVVFUDdlZnpMOWdVUzNFZUI0T2pqOHZRWk9MWUNRb2pMejBGNFRlN0lFRWV2aFdxOURiRmwxQmIzeXZjT0ZLeU9fUHlHbHZWZElNS3E0czZLQnFLOFRyUDB6NExXRG5pNmNfdE1EbzZwN0Rpdw?oc=5",
+      "title": "Dallas Gets Bullish: Texas Stock Exchange To Launch with $120M, Locking Horns with NYSE & Nasdaq",
+      "snippet": "Dallas Innovates, 2024-06-05T07:00:00+00:00",
+      "publisher": "Dallas Innovates",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLTk0cU5vNFczc2JuY09USWZrMWFVYVNKMU5nd0ZwajBmeWlFRmlHM1ozR1dsclg1NmZEQ19LRjJ2SGNpQlZTTW5TQzVscWFvZFhkcTFWejlPd2lUOUZ0eWs0d1hhZVJOcEhsaWFDcGlBTXFYTlJISno4WWFHbVJsM3dfdkVzZw?oc=5",
+      "title": "Qualcomm Stock (NASDAQ:QCOM): Energy Efficiency Is Key to Compete in AI",
+      "snippet": "Yahoo Finance, 2024-06-04T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-06-04T07:00:00+00:00",
+      "published_date": "2024-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 58.78 on 2024-06-07",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019324000010/ndaq-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019324000006/ndaq-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312524111540/d806601d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2264085,
+      "volume_vs_avg_20d": 1.25,
+      "return_20d_pct": -2.33,
+      "return_5d_pct": -0.42,
+      "dividend_last": {
+        "ex_date": "2024-03-13",
+        "amount": 0.22
+      },
+      "dividends_ttm": 0.88,
+      "dividend_yield_ttm_pct": 1.5
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2024-05-02",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019324000010/ndaq-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312524111540/d806601d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019324000006/ndaq-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2024-06-07",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1674000000,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6205000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 233000000,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 989000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.41,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.89,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 576532584,
+        "as_of": "2024-04-24",
+        "filed": "2024-05-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5230000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9765000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 33888585288,
+      "pe_ttm": 31.1
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "ticker": "AIG",
+  "date": "2024-02-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-09",
+  "news_cutoff": "2024-02-09T21:00:00Z",
+  "generated_at": "2026-12-02T23:18:40Z",
+  "collected_at": "2026-12-02T23:18:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"AIG\" stock after:2024-02-05 before:2024-02-10",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527224000011/aig-20240207.htm",
+      "title": "SEC 8-K filed 2024-02-07",
+      "snippet": "items 5.02,9.01",
+      "published_date": "2024-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AIG/history",
+      "title": "AIG daily price history (Yahoo Finance)",
+      "snippet": "close 69.12 on 2024-02-09",
+      "published_date": "2024-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000005272.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000005272.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000045/aig-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000007/aig-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-17",
+      "published_date": "2023-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000041/aig-20231101.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-01",
+      "published_date": "2023-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465924012332/tm245543-3_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3316250,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": 2.72,
+      "return_5d_pct": -0.73,
+      "dividend_last": {
+        "ex_date": "2023-12-13",
+        "amount": 0.36
+      },
+      "dividends_ttm": 1.4,
+      "dividend_yield_ttm_pct": 2.03
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000005272.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 34,
+      "10-Q": {
+        "filing_date": "2023-11-02",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000045/aig-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-01",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000041/aig-20231101.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-17",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527223000007/aig-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/5272/000110465924012332/tm245543-3_4seq1.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000005272.json",
+      "point_in_time": "facts filed on or before 2024-02-09",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 12774000000,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 50808000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2020000000,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4122000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2.83,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.8,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 702040343,
+        "as_of": "2023-10-27",
+        "filed": "2023-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1994000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-02",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 27179000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-17",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 48525028508,
+      "pe_ttm": 11.92
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "tier": "sp500"
+    }
+  }
+}

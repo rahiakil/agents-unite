@@ -1,0 +1,315 @@
+{
+  "ticker": "AAPL",
+  "date": "2024-06-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-07",
+  "news_cutoff": "2024-06-07T20:00:00Z",
+  "generated_at": "2026-12-02T12:07:23Z",
+  "collected_at": "2026-12-02T12:07:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2024-06-03 before:2024-06-08",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHF0SXU3emVnZDdkbkJDRXRCT25uVml4M3dCZFEtdnRvc3UtUjU0UnFsQTUyYVpvRGFqMkZsc2lnVks0enl5RS1TYzlLNWp3d1RTOUNnMlJEZlQ2cmtRaGRNX3lFTDVjelZlRF9qaFhTcGZBQTg2Nnh4emFmT1RHa2FLRlJWcWY4WHY5MEh4UFlxb2JHeDEycF9pN0NuanpvcC1qSkJSUUhfMVYwYVVYc195ZGg?oc=5",
+      "title": "Nvidia, Microsoft and Apple Are Bigger Than China\u2019s Stock Market",
+      "snippet": "Bloomberg.com, 2024-06-06T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFUwMGtPaHVuUzVGLWVneHlxMW85Q09JRDJSS0lOLTZlMkphX0t2N09XQ3VsMnFiRHkweENVNjZTNlotcHQzcmxpd0ZYTlQ3UnFwc1dkbmhLUHU2SVoxRnJyWXc0am9OajhaV2NTRXJ2RVZSdEZEbVpOSE9wV2l2U2ppLVVSamExQXZTTnhXQ0RhU1NYWWfSAZsBQVVfeXFMT1ozLTg1R0l6ZUU2ODJsRmJ4alF2YlowdXlXc3VOYXZKQ0t2c1I4TjJpTFozSmdGc1BUOXNzdlJOZkJXRW02U0JYeHBib2pYSU13MGE5eGExRncwMXBkY0tYM05kODMxNU1Nc3VMLXN4akt3MFYyUGFuSmRNY0h6RUFCZDl3ZUNsY2pOZVRwVGNHcnF5YzBqVG9RdkU?oc=5",
+      "title": "Nvidia surpasses Apple to become the second-largest public company in the US",
+      "snippet": "ABC7 Bay Area, 2024-06-06T07:00:00+00:00",
+      "publisher": "ABC7 Bay Area",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6eWRCci0xMGR6X0IwUm16X3dqRFNPMkpRdkJ1dnFsdU9IcFVDNkZaOFM0Y1RXclpsSU4wMFoxN3A1N3ZNbU12Vk40czJrWGZXbTRieXlUYkVZbE9fQkh2TF9JYS1ybVZrUzZxN0lBSS1rbFNLQmxLcA?oc=5",
+      "title": "Nvidia passes Apple as world's second-most valuable company",
+      "snippet": "Axios, 2024-06-06T07:00:00+00:00",
+      "publisher": "Axios",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHNIcm1Fc2ozTUlmbHVKUEtoRkF1T0dDeWxqZzNodU9SblNEZzdCUFpJQ2ZzT2xLSjV4SW94TUV4eDRHVG95al96V0FtbHY2eEVvR0NUVUVQMmFUZFV2VlhnV21DRThUTllQckh4a09hY05mWFcyUUNFU3JvWU5iZlBvVlRpTkItVkNyTFpWLU8yRExyWGpnbFBFUVZYTE41TTRhZ3dPeVFOR0JRNHRGNdIBtgFBVV95cUxOem9ta1dqZk5Kd21XZ0txeXM1MXdSS1hMVlpRaS1yd2xlN2pVYk40ZVdxazN5XzhEZUcxb3NPQ3NDeWN2MTFFajFhSVQwc2hJQ2ZtZlgwWkdISmpxaldpWmR1elg2UHI2M19GaVVwRkZpWTl6MDhYT054LVUxX2cyTkZSNzBtZzZlMS1lUnVIcmQ5NEg1LWlQTWhBRVl6djJLTEFPS3hScE9SY1hDV1BWU2ZWR1RaUQ?oc=5",
+      "title": "Nvidia overtakes Apple to become world\u2019s second-most valuable company",
+      "snippet": "Al Jazeera, 2024-06-06T07:00:00+00:00",
+      "publisher": "Al Jazeera",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHNuN0hiUmR4SkxmX1ZIOXR3dERGWTBTR0xVRThIWXNhUjVqbUVNdVRuZlAzUFlSd21qNjMtaDh5WHZraGYtQy1CRnlnSzlueGxNWFhIeWxMc1J0UnFLV3FHUzdNSk5CdzZfMHc2NHZwMUc2YjJMekxMdVF0eGhrMXE1S2ZMaWtsM3NOMFRXc1diT0FtdWhTYzBXYXg4eWJIQUp6WHJn?oc=5",
+      "title": "Nvidia overtakes Apple as No. 2 most valuable company",
+      "snippet": "Reuters, 2024-06-06T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVItRXd3LUhpUHpGeDZmZHlsUzljS3VoVjNidGZfSTZ2NGtFcEJWTm5OWXZXUVdjdWdId0liQkVUVElzT20xVVM0WnhtMERJQzJIREN0VGRUVmF1aUk5Tkw5Nm5UMFZvaDdwTEJvS2xyUm5LNUdQc3JLQURXZGlSZXB3bVVTNGlLSDdjbnNqVExONmxaQ3NjT0IySm5sTDVFYWlkSE9qMFJ6Zk5sN3hmeERjdzI3eHp2ZFE?oc=5",
+      "title": "Nvidia surpasses Apple to become the 2nd-most-valuable company in the world",
+      "snippet": "markets.businessinsider.com, 2024-06-05T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ka3Q2d1JQWUo3QWdLRGJ4cEdnbm5OS2NWbVBMa0R0c1ZlaDJZT3k4bTNsWFVmUVNkblQ1ZmFfOXVyS2dReVRNUEFCVHhEQ0stejQyb3ozaV9UampsS0xNSGptVjhZX0xUckk2Uko5aGRSNFJUa0VWQ0FR0gF_QVVfeXFMTnlIWDJ5SHdDTVcwRWpfYWVIOVNWbldiOWhLTFBwM2o4VjB4VVdITHZOWU1JMFlqaDZDNndJUFczc2hwLXV0dU5FYVRseXBIcVYwTWNTTlFhMDkxaUY3OE1JOWxLdVpqd3lzTDYyWGZ3VDVLQnJNSkFkd1JVN1BSYw?oc=5",
+      "title": "Nvidia passes Apple in market cap as second-most valuable public U.S. company",
+      "snippet": "CNBC, 2024-06-05T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1B0N0dZUHZhVkMzQndfb19Fdm54S1ZrSEdyY29NQ3VGaXBwS2NoaFY3T2ZNOXhqcVBkUUJTOEVSVU5rNnBpVWRMNTRVSDdEQmNfUjJQUHo4NzlWZG9pRUczZjFNRnJzTXlDeWFTYTNGX0xnc3JGY0x1a09HVWN2RjVNNUFFVVBxY290YU9KU3ZqLTdiRlJzTjBGZE5BZzVkYjk5eWRCZ2s2c21UeUdXVWFCSHpRTGNiVzk4Zw?oc=5",
+      "title": "Nvidia is now worth more than $3 trillion - and worth more than Apple",
+      "snippet": "MarketWatch, 2024-06-05T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPay1iaGlCajVTNXJMZXN6MFY1MEEyNkRjSVVNN0xLQlZmb3VQUlNrNWcxZEJzNTYzem1YTzBRdlVJYWxJUlBUYnFPMDhZOFlUamtkRkNNOVpVaW03WVNXV2ZYa25uMmpUcXE1bHNaSjQ0S0dBanBGSWV5S2RsQzNBS0pDdjB6N0Z1Y2hrdjkySEZpcjdBT0Zpa01MRHdseE9hU25ueC01dDh2dw?oc=5",
+      "title": "Nvidia hits $3tn and surpasses Apple as world\u2019s second most valuable company",
+      "snippet": "The Guardian, 2024-06-05T07:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDBPS3REWm85Y0hGbVhSSWZBOWdveW56VmRoLWVrWUZwXzBXaG1kU2MySkF1aWxuRTFISzFPbDVoMFphT0wxMHBOMUUteDBrSjNFUWVGd2hfcUVwUnhpVkNMRWRlbjA5RWdOTjFsUzZTbGFJZnlKYkhVUUE1U2wtQ2xIYm9jR2tqbHA3SWtmOWgxbFFTTlluTkllSFVFMEM4aTVHTEJoZl9vVU5lQTQxaEZXNVFjM3dEOUNDSk5tN2NlMFNGQU9ySlc5eTBGZw?oc=5",
+      "title": "Nvidia Tops Apple to Become World\u2019s 2nd Most Valuable Company",
+      "snippet": "Forbes, 2024-06-05T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.709,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 196.89 on 2024-06-07",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000069/aapl-20240330.htm",
+      "title": "SEC 10-Q filed 2024-05-03",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000067/aapl-20240502.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000075/wk-form4_1717453877.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 51032355,
+      "volume_vs_avg_20d": 1.04,
+      "return_20d_pct": 6.67,
+      "return_5d_pct": 2.41,
+      "dividend_last": {
+        "ex_date": "2024-05-10",
+        "amount": 0.25
+      },
+      "dividends_ttm": 0.97,
+      "dividend_yield_ttm_pct": 0.49
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2024-05-03",
+        "report_date": "2024-03-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000069/aapl-20240330.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000067/aapl-20240502.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 75000,
+      "value_bought": 0,
+      "value_sold": 14368500,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019324000075/wk-form4_1717453877.xml"
+      ],
+      "net_shares": -75000,
+      "net_value": -14368500,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2024-06-07",
+      "revenue": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 90753000000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 381623000000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 23636000000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 100389000000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 1.53,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.46,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "shares_outstanding": {
+        "value": 15334082000,
+        "as_of": "2024-04-19",
+        "filed": "2024-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 33921000000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 91831000000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3019127404980,
+      "pe_ttm": 30.48
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

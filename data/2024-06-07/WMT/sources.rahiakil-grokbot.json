@@ -1,0 +1,386 @@
+{
+  "ticker": "WMT",
+  "date": "2024-06-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-07",
+  "news_cutoff": "2024-06-07T20:00:00Z",
+  "generated_at": "2026-12-02T12:07:23Z",
+  "collected_at": "2026-12-02T12:07:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2024-06-03 before:2024-06-08",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORXYwWTBXWnZCSk1OMkpud2xvWW9xUVFwVXpkZm5ucnlHeXpJS1ZOSEJXcHp5T0VlYW9aZWJGQUk1SHBNcjR1ZEpRNmhCaVM5T0k5azY2OUdSMlo1NVUtV01YN085bHItVWljR1NVaThvc0puLWtSUk1KSi1Da2lYMENDaHk4emxjTEZZbWRVcFozdWJxOGt2ZGp4cG9fQQ?oc=5",
+      "title": "Walmart's new way to track customers - you're being watched before you even buy",
+      "snippet": "The Sun, 2024-06-06T07:00:00+00:00",
+      "publisher": "The Sun",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDVJNEdzNHhGXzlFQTZ5MG1Ja3JwamRES2NlQ1dXODkzX1l1bWVGaFBGa00xU0F3Vk1qWS1nemljQjMtLXM2WEstdHRBcnJqazNaalJzeDhGS212bFlkWXlVS1JDY0xIeXZQU3FxVlIzd1NuRERWVXVHOURGXzRCNw?oc=5",
+      "title": "Walmart managers can now earn $400,000 a year, no college required, thanks to stock grants",
+      "snippet": "Yahoo Finance, 2024-06-06T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeENaNjZjb0JDVGFVMGlZY0cwRnVLZ2tkZVlZY1JuRW1xaHQwUUVJWWpHOHk0bFlicnNMN2ZhMUpZTUYwcEZOV2hTMzJIem1xeTQ3bkNid0dHaEJYMF9RWE01LTRVaTBiYUZaWjVmc3QtQlNqa0NjVTE3cmw1dXowZXZzc25zUGZ3?oc=5",
+      "title": "Walmart (WMT) is an Incredible Growth Stock: 3 Reasons Why",
+      "snippet": "Yahoo Finance, 2024-06-06T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-06-06T07:00:00+00:00",
+      "published_date": "2024-06-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.439,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDhkY0ZlZzJyQ0p1LUVDcHZhYmNkX3FxY1FTUFpiN18tcHh4V2M4YnlpWXVES2tId25rcnpVN1VMZlY2VGM3X3lSeFFSekYyQ2o2X2d3QUlxWjVXMU92cVVjb1BCVUVfeTFBeGxFb3ZJbUhZZFJCUmpPdnJDTFZIYmZSWWVsQzBxZG43cTlrdW4wVi15RklQaXhR?oc=5",
+      "title": "Walmart shareholders elect new board, bid Rob Walton farewell",
+      "snippet": "Talk Business & Politics, 2024-06-05T07:00:00+00:00",
+      "publisher": "Talk Business & Politics",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXRZWTB6TmVweFJFUGRNN2ROQzI1WG9VRzBmZ0FPbk44RmpiaWVXbkNjQW9ic1paR1dBdlU4SGNqTkM4UjVjUWx4N0FmLW5uRUZZN0lmb0R3U2RHMW5IcmR4Mk1wdlI5eDJSZHliS0dxaXNEODlyV2NQQndENVZpT3c0T0Zzek02bVR2UV9BcjIwQTE2R2hmdW5rSjRzUXRVOTVWNtIBqgFBVV95cUxNQTZTSkREQzNERlVtV2ZWT1l6cjQ2X1BYRzVQYnNmVkFndUZWOGE1c05PYlMzN2d5eFlNaGlCTzlBUGFRbERxM1ZoZ0lUNTNDcFF1UXluRWo2b3Y4NmRpTGo5YjhBTENVOWdaYVRrTGp1RVZNNHp3bWdBUDh6UGJtTU94bncyanpYN052b3BpQXVGUzdxWDVsODhfOC1IWWluNzhzNVBZcDI0UQ?oc=5",
+      "title": "Walmart rolls out new training programs for skilled trades as it tries to fill high-demand roles",
+      "snippet": "CNBC, 2024-06-05T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3hEMXZKb3VPNE5yOGFfeTVrTVNzRXNjZ1o4VTZ2cTN2SzNDSjBBX3diT2RBWFBtS1FLT2l3Zm80TUhjMDdocVlkZVZxRkRTbWhnZmpZWUIyVHA0OVZZYUxpZ25qRlFNa1BnVjBqR2JFUEluS1k4dndmajJIVVMxaFdrOTFvSV9fR080RTd5NlQ5T1JPd1lQcHNlblh2N3Ra?oc=5",
+      "title": "Walmart paying bonuses, offering new perks to hourly workers after raising managers\u2019 pay",
+      "snippet": "New York Post, 2024-06-05T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWx4TlQwNTlGME9LdFpUbTByYjktMTh0YXY3THZsaGZrcTh3VlVPb2hmSS14Tm53RjhNeGpYRWZjTFhKYVN1NFpIdVRUeDVOalhXWXBHR3lrZ1ZLdEF5T1Nld0JxR1N2Uk5aRkstNzJQYzV2UGpnZ0UwWjNWV1NPOU9ENXpVM0FzWXA4YkxxTGw2ejJtc0tvMTFPbTRaOVBLaVBscE10QUhtcFZIWENUMzJ0eEtPTlZYYUliNQ?oc=5",
+      "title": "Walmart offers bonus program to about 700,000 hourly US store workers",
+      "snippet": "Reuters, 2024-06-05T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkpCdy10NjRYS3JxWHNfeDRUeHV0VHI3THZ4WEY0VkU1SXFoQ3BNeDlDMjlYZlYwZXloUC02bXR1RmtrdVlZN3FtT29MVUxLWHpKRzg2dlBGRDFvOWNTWkN0NE9lTV9RX3h0QjhfZVJIVzVBemtTeE05cjh5aFNCOGlZeWIycDlPUFZEb9IBkgFBVV95cUxQUW1sRTY4aFhnWTBLNkoxUkdBa3RGZ3Z4bXBlV1BHUzdka0piYzdPR2ZSa2cyMjI5aVZpcDZGeDFoVTEyREgyRkdvN0hBczlIbHprUmJ2Y1JqRnBxeF9jZ0V2cURiZWstS0xzY2hsWmltRm53Q2Mtc0l1bFMzTUg5bUVLRHdVd2tSNlRkM1pPQW9udw?oc=5",
+      "title": "Walmart introduces new bonus plan and skilled trade training for US workers to boost retention",
+      "snippet": "Irish Star, 2024-06-05T07:00:00+00:00",
+      "publisher": "Irish Star",
+      "published": "2024-06-05T07:00:00+00:00",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wbVNvMDM0cVhJYWdDRzA2M3JJVGtuMVdRaHdGNFZ2NkdfalA3R0tiNE5tZ0JMTUJxS2l6ZkJDS3Y4U1pKTkh1dE1aRDBmYU5OaVpJb1BlZlBWRm5ZUGdSWnhNTzFlSWZXd1E?oc=5",
+      "title": "Who owns Walmart? How the company's 8 billion shares are divided",
+      "snippet": "khbs, 2024-06-04T07:00:00+00:00",
+      "publisher": "khbs",
+      "published": "2024-06-04T07:00:00+00:00",
+      "published_date": "2024-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3h2RHJDQWdxeVRWYUgxamp4aEs3LUVoNXY4UVRObmRzYjA2UDFRSlBHOWxkVXhDblhuUUpLNDBvVDNkTGdtV2RseUNxWXhJLUYtSElXVnJKMU9WaHZ3VUQ1Q05TVHd1cGhpZlR0YVZwRGl6S0JfLVVHZ21nTlI5ZkpVMU9qUjJXcmREQ1VpQQ?oc=5",
+      "title": "Walmart CEO Doug McMillon's success story",
+      "snippet": "Fortune, 2024-06-04T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2024-06-04T07:00:00+00:00",
+      "published_date": "2024-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000103/wmt-20240605.htm",
+      "title": "SEC 8-K filed 2024-06-07",
+      "snippet": "items 5.07",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/wmt-20240430.htm",
+      "title": "SEC 10-Q filed 2024-06-07",
+      "snippet": "10-Q",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 65.88 on 2024-06-07",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/wmt-20240430.htm",
+      "title": "SEC 10-Q filed 2024-06-07",
+      "published_date": "2024-06-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+      "title": "SEC 10-K filed 2024-03-15",
+      "published_date": "2024-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/wmt-20240516.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-16",
+      "published_date": "2024-05-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018206/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018205/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018204/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018189/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018185/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018184/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018181/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224018179/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18613260,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": 9.0,
+      "return_5d_pct": 0.18,
+      "dividend_last": {
+        "ex_date": "2024-05-09",
+        "amount": 0.208
+      },
+      "dividends_ttm": 0.796,
+      "dividend_yield_ttm_pct": 1.21,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 30,
+      "form4_90d": 49,
+      "10-Q": {
+        "filing_date": "2024-06-07",
+        "report_date": "2024-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000105/wmt-20240430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/wmt-20240516.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-03-15",
+        "report_date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 6,
+      "shares_bought": 0,
+      "shares_sold": 3750000,
+      "value_bought": 0,
+      "value_sold": 247913949,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018206/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018205/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018204/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018189/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018185/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018184/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018181/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224018179/form4.xml"
+      ],
+      "net_shares": -3750000,
+      "net_value": -247913949,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2024-06-07",
+      "revenue": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 161508000000,
+        "latest_quarter_filed": "2024-06-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 657332000000,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 5307000000,
+        "latest_quarter_filed": "2024-06-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 19681000000,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 0.63,
+        "latest_quarter_filed": "2024-06-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.34,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "shares_outstanding": {
+        "value": 8043543330,
+        "as_of": "2024-06-05",
+        "filed": "2024-06-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9460000000,
+        "as_of": "2024-04-30",
+        "filed": "2024-06-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35928000000,
+        "as_of": "2024-04-30",
+        "filed": "2024-06-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 529908634580,
+      "pe_ttm": 28.15
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

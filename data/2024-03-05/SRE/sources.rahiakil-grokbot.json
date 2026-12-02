@@ -1,0 +1,210 @@
+{
+  "ticker": "SRE",
+  "date": "2024-03-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-05",
+  "news_cutoff": "2024-03-05T21:00:00Z",
+  "generated_at": "2026-12-02T21:08:03Z",
+  "collected_at": "2026-12-02T21:08:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Sempra\" stock after:2024-03-01 before:2024-03-06",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SRE/history",
+      "title": "SRE daily price history (Yahoo Finance)",
+      "snippet": "close 70.21 on 2024-03-05",
+      "published_date": "2024-03-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001032208.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001032208.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4932 Gas & Other Services Combined",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220823000057/sre-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220824000007/sre-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-27",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220824000004/sempra-20240227.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-27",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000106299324005299/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000106299324004868/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2705865,
+      "volume_vs_avg_20d": 1.37,
+      "return_20d_pct": 0.23,
+      "return_5d_pct": -1.2,
+      "dividend_last": {
+        "ex_date": "2023-12-05",
+        "amount": 0.595
+      },
+      "dividends_ttm": 2.38,
+      "dividend_yield_ttm_pct": 3.39,
+      "split_last": {
+        "date": "2023-08-22",
+        "ratio": "2:1"
+      }
+    },
+    "company": {
+      "sic": "4932",
+      "industry": "Gas & Other Services Combined",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001032208.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 32,
+      "10-K": {
+        "filing_date": "2024-02-27",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220824000007/sre-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220824000004/sempra-20240227.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220823000057/sre-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 50703,
+      "value_bought": 0,
+      "value_sold": 3595857,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1032208/000106299324005299/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1032208/000106299324004868/form4.xml"
+      ],
+      "net_shares": -50703,
+      "net_value": -3595857,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001032208.json",
+      "point_in_time": "facts filed on or before 2024-03-05",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 3491000000,
+        "latest_quarter_filed": "2024-02-27",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 16720000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 737000000,
+        "latest_quarter_filed": "2024-02-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 3030000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1.17,
+        "latest_quarter_filed": "2024-02-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 4.81,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 632149916,
+        "as_of": "2024-02-20",
+        "filed": "2024-02-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 389000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 27759000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 44383245602,
+      "pe_ttm": 14.6
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2024-07-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-29",
+  "news_cutoff": "2024-07-29T20:00:00Z",
+  "generated_at": "2026-12-02T07:53:25Z",
+  "collected_at": "2026-12-02T07:53:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2024-07-25 before:2024-07-30",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45WWw5LTZ6anUyQVR6S2lJdWdFUjh3bWJkUlIwZ0t5d2xyT0xmc29jX18ycTVZQ1AtUWhsTk10QU44aXZlTXVPamZzMWJEbDhQRVJmSk9qaXRZLUNCTXpSOXotNWcwZjZMcUczN1lULWxTby11MmwtNjlTQQ?oc=5",
+      "title": "Paramount-Skydance Merger Could Cost Shareholders $1.65 Billion in Damages, Class-Action Lawsuit Argues",
+      "snippet": "TheWrap, 2024-07-26T07:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2024-07-26T07:00:00+00:00",
+      "published_date": "2024-07-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.807,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 11.06 on 2024-07-29",
+      "published_date": "2024-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14246070,
+      "volume_vs_avg_20d": 0.56,
+      "return_20d_pct": 6.45,
+      "return_5d_pct": -4.16,
+      "dividend_last": {
+        "ex_date": "2024-06-17",
+        "amount": 0.05
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 1.81
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2024-07-29"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

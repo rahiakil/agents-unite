@@ -1,0 +1,265 @@
+{
+  "ticker": "RDDT",
+  "date": "2024-03-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-25",
+  "news_cutoff": "2024-03-25T20:00:00Z",
+  "generated_at": "2026-12-02T19:21:07Z",
+  "collected_at": "2026-12-02T19:21:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Reddit\" stock after:2024-03-21 before:2024-03-26",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 12,
+    "before_window": 65,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc09SZHpJX2pJYnAzaHZ3NDRnaTc3MVluZEt5UGVodnpMZ0FJRE1IN1d6WmxvWHd3YnZVYUszWV9zSzdQZDV3amZCTnVOSC0wcDZZWVRwTkI2OFZTQXdVTllhTXpUTmdnQTNKMnViUnhfcUFyTHMzSFlVclhTQmNwLTlNN0V6SnR6VElUSTRnaDFfbmVsQmFFM1hTUWZIWXRSWXQ4QXI4SGpla3hjWmhwR0tn?oc=5",
+      "title": "Reddit, Galderma Fire IPO Starting Gun. Now Investors Want More",
+      "snippet": "Bloomberg.com, 2024-03-24T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2024-03-24T07:00:00+00:00",
+      "published_date": "2024-03-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHduVUxpWG9OLUYweGtyZmFJYUUtczlHdklnMlZBQV82WkdSVTkwLTJKSnJHTFgtRmF5OEM2Vk9zeC1ycDNwejJvdEdkeTh5dGJhNUxGVVhpb2JqX0NYZkhFMmJCd01VTDNrNGpENjFBbzVsTWtxUDR5ZFNPbnhnNmc4YmZCaEVwNDJjcWN4NA?oc=5",
+      "title": "Read it at Reddit: A right way for social media",
+      "snippet": "New York Daily News, 2024-03-24T07:00:00+00:00",
+      "publisher": "New York Daily News",
+      "published": "2024-03-24T07:00:00+00:00",
+      "published_date": "2024-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQemlzZU9uaGFpRm0tYnMzX3pybW9SV245OTBqRXdDYUlzdVQ4aW5BRkFPR2hVWEllSE5ySEkzTHozWXJJdXRzX1VuTFdPTFVwM2wzNXJ2VVFEVnFoT3VRLWZ2cnB4ekpzNmNfWlRfOEpIZFFyQWZzSUp4eHUzVmRWd2ltSkFwOXhpTFp6bmNVaG9ocEpQeGdWZUh3?oc=5",
+      "title": "Reddit\u2019s popularity is a response to media failures",
+      "snippet": "UnHerd, 2024-03-23T07:00:00+00:00",
+      "publisher": "UnHerd",
+      "published": "2024-03-23T07:00:00+00:00",
+      "published_date": "2024-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PX3h2TU1hUTE2Q0lUb0NBNEpqSEt5MEZDcENHX2hDRGZHV1B6VmRZcC00YkMyTGVrYmROV0o2cGIxTFdIVWhreF9UbE1xQkd4bkt5ZG83eWNDdUNwbG5wc0FkaHNyb0pwZ3NzejdyYkh0bFF3V0U2UDFFb1E?oc=5",
+      "title": "Reddit pops, Bitcoin drops, and millionaires want out: Money and markets news roundup",
+      "snippet": "Quartz, 2024-03-23T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-03-23T07:00:00+00:00",
+      "published_date": "2024-03-23",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUE3ei13SGx6dVF2OUhOb3h4OEFFdHlzVDJQN1hHeWhGR2ZJXzJUMmxvVUx2UnZQV0xiSUVFZGdKYm82Y2tXMVJsNGZuSEFfS3VJdXBEOEMwLVBoNlRoRHMzVHRNVm10WE1FamRMSWJRUDlOdWVEWkYtMXBPbVlLclpSdmpjSUJSS21rNDVDYlBkejJJWXFSRlF6cVlrdw?oc=5",
+      "title": "Reddit faces new reality after cashing in on its IPO",
+      "snippet": "Ars Technica, 2024-03-23T07:00:00+00:00",
+      "publisher": "Ars Technica",
+      "published": "2024-03-23T07:00:00+00:00",
+      "published_date": "2024-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaWlnUzV2V0dURWFQN212LTRMQVFyRURMTnY4elBfcVhBVkZwX3VPWGkxd3RJQ2dBSzNlaGpLWDFRWEptdEdCb2dDdm9tWTJ0WHp2cGZ2aUk5al9QTGZrejlBMkxmUzR2cFRXajdidktyMDgtWU5Sc2lQS3U1b2ZBdXA1VzNmelBWSkZOc1BxczB2cFBnR0pzbElnMUw4NWE4Q3lWcVVMUdIBrAFBVV95cUxPUFhlTUkzaXFmS2VGTjdBUGtuNDZxZ2VTbGQ0R0FaSktrbFNwRzdST1hhQ1pXZG9oanNibERlTS1QQ1p3RnNBc21wUkd6NmhZMlN6czk0cXJRdnhla0FIQlFHMVJZNmp2MXU4X0pSaFQtVEREY29RYmpoaDJKMDVWWGJXY2ZoWjVDdzZmcEZJVzlXSHN5NXRnbURCbGFmTHVQLVUzWUthdVpKN0Ux?oc=5",
+      "title": "Big week for tech IPOs Reddit, Astera boosts Morgan Stanley after extended lull",
+      "snippet": "CNBC, 2024-03-23T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-03-23T07:00:00+00:00",
+      "published_date": "2024-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzRNcXFEZGczdy1GUDM1akRidGdBWEZyRFN2V0lZNnMxb1ZxUktocGpYVm5ZQlJCT2FwTEkzVmsxUlBUNlItbDh4Vmt2aWZ0a21neC0tekpoTkRFb3JibHVFR2U1UTBERGZqUkpMcldVWDVIQURPYUNRUVhQbE1ScGYwWWhNRzNuZXVHSw?oc=5",
+      "title": "Why Reddit Founder Was Left Out of $6.4 Billion IPO",
+      "snippet": "Newsweek, 2024-03-22T07:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2024-03-22T07:00:00+00:00",
+      "published_date": "2024-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0FhY1JrdVdXcWlZcUdZM1FIRUdsZmtXS1ZpSzRkdDdxVU1kbGdfNnBGOWpsV3RQUW5CWkIyX3Q3MWJZdDFIMWRfUTk1N3BEb3pkeXNCbWFwMUpzOVByNHNqQmhYVUcxNGtiLW8zNlJBMUY4c3VxZTg4VGFYMFl5YjdkNHZxM09zb2ZtUnY5TG1hcEtp?oc=5",
+      "title": "Social media company Reddit surges after NYSE debut",
+      "snippet": "The Guardian Nigeria News, 2024-03-22T07:00:00+00:00",
+      "publisher": "The Guardian Nigeria News",
+      "published": "2024-03-22T07:00:00+00:00",
+      "published_date": "2024-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2VMakZaLUpnTTk1dlVTNkxxM2VQYkM4aTZHRFpmUDVGX1ctWmFSTkxxOUNXZGo3cFJVeVc4VEJ2ZFE2T1c4NHJVRjd1V3RDRHEyYVlvM2NudEJmclZWMDJmcktJZjdXYnZOcS1KcHQza2lwYTU2WHJNSFE5eEVMd3I3TnhtcUExS0d4d1gyVGFSemhUMld2SlBWUy1KMnItT2FDQzVDOC03SUNLRFBnV2hQaTVXd9IBuwFBVV95cUxQa20tdzBhbjFrWVdlRXR1Q3FfcUE2eXkxbHY4ZlBqdUtYQ3JKbFNwYUZtbmtjZmFjMnRZRDFzQzBld0ljZDB0Z1UyQVJFcmxuNjJjMUdhQkRZQXl5UjVuLXByU0MySjNpQUctbDJuWGhBLWpBWC1DdV9JVDRzWFNkUmFBeF9hWHdwSFcwaVZiRlo3MjBJUVVjeDhTcmdiZTBqNWh4eVV6QlNfaXNJWVB5ZldEWXlLMkVsV0pF?oc=5",
+      "title": "Social media company Reddit soars to $9bn valuation in Wall Street debut",
+      "snippet": "Al Jazeera, 2024-03-22T07:00:00+00:00",
+      "publisher": "Al Jazeera",
+      "published": "2024-03-22T07:00:00+00:00",
+      "published_date": "2024-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0Q0bFlHX0hCNEp6TE9EemJadWYzUEpZTFZmLUViYnNoUlFwWWFucWdETVcxbnVGbENZdDAyV3RKbkFFODB5SVRJT21oaEZWRmNDTXVqbVRxLTFDVlR4a2VRTjlleTFWaWMxeHdXUFl3S0hCMHI5NnlUNklKdTVDOVQ0MFB1SnljMXhIbGdwM3BGaHlwOWFDZlU3UmZ1R05t?oc=5",
+      "title": "Reddit\u2019s IPO Surges on Back of AI Hype, but It May Not Last Forever",
+      "snippet": "Inc.com, 2024-03-22T07:00:00+00:00",
+      "publisher": "Inc.com",
+      "published": "2024-03-22T07:00:00+00:00",
+      "published_date": "2024-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.307,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012880/reddit-8xk.htm",
+      "title": "SEC 8-K filed 2024-03-25",
+      "snippet": "items 5.03,8.01,9.01",
+      "published_date": "2024-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RDDT/history",
+      "title": "RDDT daily price history (Yahoo Finance)",
+      "snippet": "close 59.8 on 2024-03-25",
+      "published_date": "2024-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713445.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001713445.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7374 Services-Computer Processing & Data Preparation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012772/wk-form4_1711148167.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012771/wk-form4_1711148153.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012770/wk-form4_1711148141.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012769/wk-form4_1711148128.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012768/wk-form4_1711148115.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012767/wk-form4_1711148100.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 32344300,
+      "volume_vs_avg_20d": 0.75
+    },
+    "company": {
+      "sic": "7374",
+      "industry": "Services-Computer Processing & Data Preparation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001713445.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 6
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012772/wk-form4_1711148167.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012771/wk-form4_1711148153.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012770/wk-form4_1711148141.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012769/wk-form4_1711148128.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012768/wk-form4_1711148115.xml",
+        "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012767/wk-form4_1711148100.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713445.json",
+      "point_in_time": "facts filed on or before 2024-03-25"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "ticker": "AAPL",
+  "date": "2024-03-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-22",
+  "news_cutoff": "2024-03-22T20:00:00Z",
+  "generated_at": "2026-12-02T19:30:16Z",
+  "collected_at": "2026-12-02T19:30:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2024-03-18 before:2024-03-23",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHllSUxxZ3BTNjBmV1I0NDdjX0Y3V2ZCS2dWUTJILUhEcVRSa0x5UVg3RThLS3ZVcjdtcFJsMjkzYmZTeW9sUEM4alE1dnhuZTg4R1llUjhHeGh0Ull3dmg2WWZrNVZTNG13R3R5bVBiTi1KWklXYkJfUjBNYTZ0LUlRZWZTX3h0clRnOTAzX0ltTVowdEFhcmRTYzRjX2N2c21OSUprS1hWdW5sbzZvblVRYndxNHdxaW9rTjdsa2ttYTFxR1E2d1B1dk11dTlL0gHWAUFVX3lxTE1fSTYxLTB5NTJSM083SkVvVjNfeVdxWWZVRUtzS3FDM1hQU04zdXRoNGFQLVJYNTV5WDYzS1dXNjcwVjJFZzNyQ1VwbGp3Tk5mV3JkSTdqUzE4UGJodV95TUsyb3ZaclpZZTlycTBNTk1EUWt1eU54cnV0SUtzRnNBZkxEOTlsR0dQVF9HQl9rTmpOZkd1ckJLR2lSWnVfZFBzZWNUanV4bmxPTmh5TDdVZWxPMjg5YTdkRUlLVnE3eThEems4dVhTdXBwSHZTRkRjQVhjLUE?oc=5",
+      "title": "WATCH: Garland holds news conference as Justice Department files antitrust suit against Apple",
+      "snippet": "PBS, 2024-03-21T07:00:00+00:00",
+      "publisher": "PBS",
+      "published": "2024-03-21T07:00:00+00:00",
+      "published_date": "2024-03-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SV2Fid012LXdzRmZXOTJJM2dPcUN4V21LVV85VHdNVE9fN0kyVWtaU3FiRl8xTzRKQTNuMFltdXpfeExOc0YySmVGd0t1T1lnem1yRUROaEFLTmNCMm4xNDRaMElzR09OQm80OEJ6cFR0UQ?oc=5",
+      "title": "U.S. government sues Apple for smartphone antitrust violations",
+      "snippet": "CBC, 2024-03-21T07:00:00+00:00",
+      "publisher": "CBC",
+      "published": "2024-03-21T07:00:00+00:00",
+      "published_date": "2024-03-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGI2aUlSSzk1cmtBd1owR0hTUW1uWTZkVTMwX1Q2MXpHMnFWaXRUc1ZTekhMRTZTTjR4b213aUdyVllySEg2WWpnV1lxcEdGUnJWWVpQVDE4cDN1TjRnV0RXNWloQ3kyNmVrTnRmQ203cmdVS2kzalZCcUxzbDlvYTZobXl6MXl4b3JzREgtSQ?oc=5",
+      "title": "Justice Department files antitrust suit against Apple, Reddit starts trading",
+      "snippet": "Yahoo Finance, 2024-03-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-03-21T07:00:00+00:00",
+      "published_date": "2024-03-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNUY4SU5kVDFvODlTeENzdmR4QWZDMlpWVm9YQnFvb1ZJNldSbmliaUU4VlNETUpGZVJWUmlSVTdmb2J0eURiVFk2YmVpOThVVW13eWlybGJFQVpXSWx0TmthVVpTbThWcHlzZmZvMG5tN3RPZ1FDeWVjUlc5b2w0UlF3Y3V1bUVtSndwendFR0Q2aExOVjdGWnppaUppY0ZHOXNNc0owcHQ1ZEpMSURrZS1mc1NHQW8zbUpGcUg5UHZVN2VEdGVyRnhwamRkX21ja2x3MDl4QnVncWxQTGNyZkc2eWxrc2pTNjZtZ000WE9INnhzek4zT05PeElDTFEtbUVMRC14TjTSAY4CQVVfeXFMTTZQal9qN2NqQV8telYxQXo0YTVIQ1ZobzRfeEdYbDBVdGN2ZU56LXBkWkxvSm83TGo3QkVvUHEzbW5KUnJhejlRVDM5cVo2WXh4M3prQjdGbUJuSG1oeUM0NFVMdzRFZjFmYlZwVTVjbHFfeXAwVXdRdDhVemN1WEZ5N2IzZ3dsWTdUT1RrSkZaRkc0QmtNZnZQMHpsc1JSTk8ycTVYOXBUbVhxZ2JPTF9qRURXM3gzd0M1WHpZWHRUdUxOaUNwNzZRV3ozdEZnRnpBbUhQRWQtbjc3UEZ0YUFqNDdPbk9hY0ZqeDNqYmtZRG1DWkFFNkVzdVdyVVZ2Wm5DQ2NaUnAtdk0wWXBR?oc=5",
+      "title": "\u2018Looks like a job interview\u2019: Picture of Apple CEO Tim Cook, Google CEO Sundar Pichai at a restaurant goes viral",
+      "snippet": "Business Today, 2024-03-20T07:00:00+00:00",
+      "publisher": "Business Today",
+      "published": "2024-03-20T07:00:00+00:00",
+      "published_date": "2024-03-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNd0FZZHRMbUpJNjBxaU9JdFZ4eXlGVkxIU05CNTZLUEotQ3JLRjFJUEYwejNPS2tCMmpVS2FzUG9NWURhMEFqVmQ2RVl3UFJZTDgyMUh4ZXNIVUVPdFhsUXp0Sk9ud05xRzhaRXprWkEwd1pzaWctRHE2bWlfNWhQa1NaY01vNUhnelZqd1NWdlRPT3d2ZUhKZXA4X3VoYzZNd2lkTUZpWmlScHN6Q3ZqblZkS0pzV3BsUzF1TWUtdkJNSGNORnlPeEJrQ1dCSzlCa0E2bzZZRnYxa3JENnlTU3cxTGhrTTN4QkkzZXZPRnRtYzTSAfgBQVVfeXFMTmRnejNYT1podGE1dlluTUdZVUpzS3d2bWVtNFdrWWxIRXYweGx6NmEtODVtSzROclc1cGQ4SW9udElaSy1fWjBiODhBYVZiX2VITlBlVkJ4dE9aZnJhOWM1aHJLc0FMSXdPdnctTzQ0ck1UMDFiNUJEdVZSZFdyeXB2Q3dDN1l1U1BhZGo2djdJa0dMbFJlRkJZajU1YWdCRGxId1M2d0E5ZlNmLWZ1S01XdDFtWXNhaUZ1U2s5NXo3SXhxN1hFTDhzZ1ZpeWl5UERFQ3g0V3lyZ3hSZTJLaWt5YTNhUFFUZnEtaWlsZWtBZHZ0SU5KVnQ?oc=5",
+      "title": "Apple taps big and small retailers to boost iPhone market share in India",
+      "snippet": "The Economic Times, 2024-03-20T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2024-03-20T07:00:00+00:00",
+      "published_date": "2024-03-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmg3eHE3OFY4NGlCWUZTVmFsSl9XRHhKalNKb09fZkZfdXlFdXliMEpDMWwyWmx5aHF4SHY0b2hlYTR0bWJOeGd0WEVYQWlxSThXa25wSzVDNW54VkZzOFhuaV94NzJLM2o0b1ROTUJoMm1hTFF6WHAzSG41YVFYbV9BQjVkTHViUDhBWXBn?oc=5",
+      "title": "iOS 17: How to share contacts using Apple\u2019s amazing NameDrop feature",
+      "snippet": "Digital Trends, 2024-03-19T07:00:00+00:00",
+      "publisher": "Digital Trends",
+      "published": "2024-03-19T07:00:00+00:00",
+      "published_date": "2024-03-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 172.28 on 2024-03-22",
+      "published_date": "2024-03-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000006/aapl-20231230.htm",
+      "title": "SEC 10-Q filed 2024-02-02",
+      "published_date": "2024-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000005/aapl-20240201.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-01",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 72515575,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -5.61,
+      "return_5d_pct": -0.2,
+      "dividend_last": {
+        "ex_date": "2024-02-09",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.96,
+      "dividend_yield_ttm_pct": 0.56
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2024-02-02",
+        "report_date": "2023-12-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000006/aapl-20231230.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000005/aapl-20240201.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2024-03-22",
+      "revenue": {
+        "latest_quarter_end": "2023-12-30",
+        "latest_quarter": 119575000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 385706000000,
+        "ttm_end": "2023-12-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2023-12-30 - YTD 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-30",
+        "latest_quarter": 33916000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 100913000000,
+        "ttm_end": "2023-12-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2023-12-30 - YTD 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-30",
+        "latest_quarter": 2.19,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.46,
+        "ttm_end": "2023-12-30",
+        "ttm_basis": "FY 2023-09-30 + YTD 2023-12-30 - YTD 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 15441881000,
+        "as_of": "2024-01-19",
+        "filed": "2024-02-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 41974000000,
+        "as_of": "2023-12-30",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 95088000000,
+        "as_of": "2023-12-30",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2660327258680,
+      "pe_ttm": 26.67
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

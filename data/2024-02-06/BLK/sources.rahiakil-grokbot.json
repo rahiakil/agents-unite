@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2024-02-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-06",
+  "news_cutoff": "2024-02-06T21:00:00Z",
+  "generated_at": "2026-12-02T23:40:54Z",
+  "collected_at": "2026-12-02T23:40:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-02-02 before:2024-02-07",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3c1QXFmVTFoWFJjOWd6MW1hSnROVmtsbnZvRmdGNXJmZjNXRGs4OWJSbnNJdTdpTklNOTN1UE40ZzMtcmxPS0RJWGZlWVRObTZkOW1FUEhXWGxtSTJGRGZidmQ1Q0tmMmJjVEs5ckZTV0loV19FZXJocGdDQU45WW04VzBCSWZnaUd3WDhvb1ZuZmVGS1ZWOXQxRDdTQ2w4MTFBWDNKbWp5ZmFaYk84?oc=5",
+      "title": "BlackRock Commentary: Earnings unlikely to spoil stock rally",
+      "snippet": "MeDirect Bank Malta, 2024-02-06T11:04:24+00:00",
+      "publisher": "MeDirect Bank Malta",
+      "published": "2024-02-06T11:04:24+00:00",
+      "published_date": "2024-02-06",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWjk5NVdaS3UzeDBQekxSWnlRMkV4Q0RUaVpOSVlLbS1Ucmw4cm1ZcHlIWVBHbGZvX2pGWktXUlV4eUg4S1YzSmZPV25jOHh2SDZ5UmotYWhNeERoaThGajdNQW1jNk1CR0F4Z0Nyamp4OEJHUk84VHp3c1I2cVh3ZnRMSEpZTkxHZ1ozVEd6d09IY2FGNE1peWsxLS1GOVM2UFRJeWZxVW9vVHNfdWsxbDRfcjZnMF9BekJTQ3RiMG1ic3JkQjJhZFRLYlhSMzM3SEhr?oc=5",
+      "title": "Bitcoin ETFs See $700M Net Inflows as BlackRock, Fidelity Gains Offset GBTC Outflows: CoinShares",
+      "snippet": "CoinDesk, 2024-02-05T08:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2024-02-05T08:00:00+00:00",
+      "published_date": "2024-02-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 787.98 on 2024-02-06",
+      "published_date": "2024-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 663645,
+      "volume_vs_avg_20d": 1.0,
+      "return_20d_pct": -1.16,
+      "return_5d_pct": 0.8,
+      "dividend_last": {
+        "ex_date": "2023-12-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 20.0,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-02-06"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

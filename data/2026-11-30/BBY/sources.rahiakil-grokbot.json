@@ -1,0 +1,315 @@
+{
+  "ticker": "BBY",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:48:20Z",
+  "collected_at": "2026-12-02T11:48:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Best Buy\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 38,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 8,
+    "irrelevant_or_spam": 13,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEdOQTkwRDBVcXdlLVc0NnJWTUlVOWYyazZEcGd4NzVlamNBNTNjQjBSbTA0U3hEM1dGaG10dm5HbXl6NDhUSXIzZFlzMEx2ME82d0wzaUdHWGN0RDA1TXZBNFRrQ0NSYW41NTFnbHB4X0x0OUV3T1hVYTNxSGdLUXZSenlwRkE?oc=5",
+      "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
+      "snippet": "Barron's, 2026-11-30T18:39:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-11-30T18:39:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.823,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPek16VEJ0X29Db2tWUlRORlplVFAyQm40a3kzRmUyNkZSR1dINUF0XzVZT0FxMWh5THduOFZnczlTLUh5U05ldTZ1OE9KQjdqZF9fUEk3TGFRYzVMaUFFTUhfUXljV1pQQ0I4clA2VkJvV0g4T1JtazE0WW1SOEQyd3lXTlVPS2hIbE5raUJ1eGg?oc=5",
+      "title": "Best Buy stock rises 89% from May low amid stro...",
+      "snippet": "Pluang, 2026-11-30T17:52:16+00:00",
+      "publisher": "Pluang",
+      "published": "2026-11-30T17:52:16+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlNWb0tEWGdQWmkyNHU1QUE0SHVVOEszaktaWmVwRHg3OFFTMl9RdTNRcmxNSXkwUGxubmZHZ25maUhPY2MwaWEyNl9FTVZSdnItUnE5WnVYcDAxcnk5OTRlcmhxbWdhYzNSNXV5Z0I1d2R4VW1SSXJ0R2JPaHRNOWJHSGswbnpqbEk0c1RWVQ?oc=5",
+      "title": "Best Buy Stock Is Up 89% From Its Low. Time to Take Profits?",
+      "snippet": "Yahoo Finance, 2026-11-30T17:22:23+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T17:22:23+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemVHRm1pWXR6cmFtTkxua2N2bHNvUWhXbk5RTjdwd0N1WTRFMm5Xb1kxbGNxVm9sVlUtX3RLWEpsSzVwdVU2V1dDZGNuZWZYY0FsYlJLaVZGU01WWnk4WkZtc3d2alZrd0hBOTdXSXFWX1JmTWdxRUFEMURvdTVMdDNfYkM5Z0VtV2tudGx5SE83alMxUFl0UXlWWQ?oc=5",
+      "title": "Best Buy beats Q3 expectations as gaming boosts computer hardware sales",
+      "snippet": "Yahoo Finance, 2026-11-30T15:48:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T15:48:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.859,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHcyYXUwT0pNdUd6YjJILXJqZHAtaUFsNE1SdG16OFU5dlNiWWRyM1J2dkZHRHpwMlhLR3ZRVTRCb0N2Y1NaZl8tcExDXy01ZkJuTUlLRFZ5emV3OEJsTG9vTEdnMzEwdE5pWlEzM005eFlENXREVzN1TWwtRUxjUWUzdHZSTzNzUW1lN3ozdEZUYzV4WEdjRFJjQndmXzZ1T01tbFdNZ2czSVBadG5iX21kWXljdXh3aFdFY1ln?oc=5",
+      "title": "Best Buy's AI Glasses Demand Adds Momentum to Emerging Categories",
+      "snippet": "TradingView, 2026-11-30T15:09:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-11-30T15:09:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HNm4wVk5nTzJCTURGc3ZrSUExN3FkM1hZWFdXWGJ2Q1Z4Z0MzVjc0UTFRX3RPYzVLODZheFNTTUExU1I1cVYxaTQ3SFpIc0xuSXRMb0hLQklPVDlYWWFUbHJkSncxdWpqa3c?oc=5",
+      "title": "Cyber Monday PS5 and PS5 Pro deals: Check stock at Amazon, Walmart, Target, and Best Buy",
+      "snippet": "Mashable, 2026-11-30T07:02:06+00:00",
+      "publisher": "Mashable",
+      "published": "2026-11-30T07:02:06+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZ3RNeDdidEYwaEtYZzd6b01SRlROdmVCR3E5QUd1bm90Z3RaOVpnT2RtejNvT3pZTkptX0pVYTRrSUFMYmJTRzhOQ29obTcwTXlqREZpbTlKWl9DOV9zcC1OQVh4eEtBVDMtWFFCMGdWeDIxZkphVFAtZjNfWjQ3NGRxNzdHZ1lBRFFTSklzVVZCOG9maFppWmp5akhfTzVtSERxSkRtQ3BFZlc4LWFjdmJtZVJiUHZON2JsMERtcVBQdEhoOGRMNy1HNElHUkZDc01qTmk5OGZWU0pHMFNqRGZKSQ?oc=5",
+      "title": "Best Buy Co., Inc. (NYSE:BBY) Stock Has Average Price Target of $95.64 According to Analysts",
+      "snippet": "MarketBeat, 2026-11-29T07:46:46+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-11-29T07:46:46+00:00",
+      "published_date": "2026-11-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZdVl5aTRIdG5nd1hOcHByYTVub2ZsNGNoN2xxajk3RTd1S3B5TmlRUjNkVkg4NkY0Q1VzUzZ6Q0NZTGgzejZnZGk0S1l2OXdWUWdXTUh5dU8?oc=5",
+      "title": "Best Buy (NYSE:BBY) Share Price, Forecast & Analysis",
+      "snippet": "Stocks Down Under, 2026-11-28T08:00:00+00:00",
+      "publisher": "Stocks Down Under",
+      "published": "2026-11-28T08:00:00+00:00",
+      "published_date": "2026-11-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUdGYW9kUTFHLXk3R3gwLXlPZ2oyZlZzc0JkN0VOeFFnN3lsVEF5MG1ueS1fa1p4UXVfUGhQaVJTeURCUUpldHhMR1UwNXczSlJ4dGVkLWt3TEQ5Rm03cVB5RmR3LTE1UFpnNndFQUxNcjhweU9YdVRWcHNDa0NKTWVrUlYyN3BZZHJEcEhPbi1kMnBjcVBwblp3WGRqQ1poNWQ2MzkxNTBoLXVLV0lqbDAyel9SampRb2xzSDJRUGZ2eVpKTVY1OVR4OGhuNWw5OE9mVWtR?oc=5",
+      "title": "Best Buy Co. Inc. stock rises Friday, still underperforms market",
+      "snippet": "MarketWatch, 2026-11-27T22:05:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-11-27T22:05:00+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElmU3d5SW1UVnJ1RXllMGgzdVo1WjRWM1dsdHN0ZG02SlpHajhWX043dG1pdW5BaE5XbUZ1MG5iZ2tVLUxIUGZuWjY1QVUxWDVuM0NuT3dEeXlfb3RxS19iSDAzWkxGS2FZdnM3QjZIOWE0V0s5c1JBR3ZUcXJocHJjTG43ZUtyU2s1c1lB?oc=5",
+      "title": "$90K in Target, Macy\u2019s, Best Buy stocks yields $2,885 annually in dividends for steady passive income.",
+      "snippet": "Pluang, 2026-11-27T21:51:09+00:00",
+      "publisher": "Pluang",
+      "published": "2026-11-27T21:51:09+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BBY/history",
+      "title": "BBY daily price history (Yahoo Finance)",
+      "snippet": "close 102.75 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000764478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5731 Retail-Radio, Tv & Consumer Electronics Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000042/bby-20260801.htm",
+      "title": "SEC 10-Q filed 2026-09-04",
+      "published_date": "2026-09-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm",
+      "title": "SEC 10-K filed 2026-03-18",
+      "published_date": "2026-03-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-20261124.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-24",
+      "published_date": "2026-11-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000122520826009215/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3223565,
+      "volume_vs_avg_20d": 1.48,
+      "return_20d_pct": 7.42,
+      "return_5d_pct": 4.9,
+      "dividend_last": {
+        "ex_date": "2026-09-17",
+        "amount": 0.96
+      },
+      "dividends_ttm": 3.83,
+      "dividend_yield_ttm_pct": 3.73
+    },
+    "company": {
+      "sic": "5731",
+      "industry": "Retail-Radio, Tv & Consumer Electronics Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000764478.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 6,
+      "earnings_8k": {
+        "filing_date": "2026-11-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-20261124.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-09-04",
+        "report_date": "2026-08-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000042/bby-20260801.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-18",
+        "report_date": "2026-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 6573,
+      "value_bought": 0,
+      "value_sold": 682014,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/764478/000122520826009215/doc4.xml"
+      ],
+      "net_shares": -6573,
+      "net_value": -682014,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-08-01",
+        "latest_quarter": 9779000000,
+        "latest_quarter_filed": "2026-09-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 42201000000,
+        "ttm_end": "2026-08-01",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-08-01 - YTD 2025-08-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-08-01",
+        "latest_quarter": 315000000,
+        "latest_quarter_filed": "2026-09-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1272000000,
+        "ttm_end": "2026-08-01",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-08-01 - YTD 2025-08-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-08-01",
+        "latest_quarter": 1.49,
+        "latest_quarter_filed": "2026-09-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.03,
+        "ttm_end": "2026-08-01",
+        "ttm_basis": "FY 2026-01-31 + YTD 2026-08-01 - YTD 2025-08-02"
+      },
+      "shares_outstanding": {
+        "value": 209727698,
+        "as_of": "2026-09-02",
+        "filed": "2026-09-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2534000000,
+        "as_of": "2026-08-01",
+        "filed": "2026-09-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1158000000,
+        "as_of": "2026-08-01",
+        "filed": "2026-09-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 21549520970,
+      "pe_ttm": 17.04
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Computer & Electronics Retail",
+      "tier": "sp500"
+    }
+  }
+}

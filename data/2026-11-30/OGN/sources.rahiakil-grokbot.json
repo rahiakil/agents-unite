@@ -1,0 +1,186 @@
+{
+  "ticker": "OGN",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T12:03:29Z",
+  "collected_at": "2026-12-02T12:03:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Organon\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3VGlvWi1xeVBGa0VEUmFwYWVhYWpMc0c1VEhpb2ZSZUFBSXBldGE5N2N5WnVFMU5md3lrcHVoUHIwQVdXZ0l6QWxmM0U5VjU1Qlh2eXg3SC1TVU1QWEF2Mkl1S3RiaDJN?oc=5",
+      "title": "Lynette Holzbaur OGN insider trades and holdings",
+      "snippet": "Quantisnow, 2026-11-30T17:32:08+00:00",
+      "publisher": "Quantisnow",
+      "published": "2026-11-30T17:32:08+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/OGN/history",
+      "title": "OGN daily price history (Yahoo Finance)",
+      "snippet": "close 13.92 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001821825.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001821825.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821825/000182182526000004/ogn-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-30",
+      "published_date": "2026-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821825/000162828026011125/ogn-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926052165/tm2613165d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-04-30",
+      "published_date": "2026-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3089930,
+      "volume_vs_avg_20d": 1.44,
+      "return_20d_pct": 0.58,
+      "return_5d_pct": 0.22,
+      "dividend_last": {
+        "ex_date": "2026-11-09",
+        "amount": 0.02
+      },
+      "dividends_ttm": 0.08,
+      "dividend_yield_ttm_pct": 0.57
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001821825.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-10-30",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1821825/000182182526000004/ogn-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-04-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926052165/tm2613165d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1821825/000162828026011125/ogn-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001821825.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1574000000,
+        "latest_quarter_filed": "2026-10-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 6099000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 164000000,
+        "latest_quarter_filed": "2026-10-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 213000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.62,
+        "latest_quarter_filed": "2026-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.81,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 262621584,
+        "as_of": "2026-10-23",
+        "filed": "2026-10-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1455000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8485000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3655692449,
+      "pe_ttm": 17.19
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp600"
+    }
+  }
+}

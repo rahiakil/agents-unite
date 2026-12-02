@@ -1,0 +1,248 @@
+{
+  "ticker": "IP",
+  "date": "2024-02-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-21",
+  "news_cutoff": "2024-02-21T21:00:00Z",
+  "generated_at": "2026-12-02T22:22:52Z",
+  "collected_at": "2026-12-02T22:22:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"International Paper\" stock after:2024-02-17 before:2024-02-22",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IP/history",
+      "title": "IP daily price history (Yahoo Finance)",
+      "snippet": "close 34.73 on 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051434.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000051434.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2621 Paper Mills",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143423000053/ip-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143424000024/ip-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143424000007/ip-20240201.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-01",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004958/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004955/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004953/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004951/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004949/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004946/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004943/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000112760224004940/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4229965,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": -4.88,
+      "return_5d_pct": 0.35,
+      "dividend_last": {
+        "ex_date": "2024-02-21",
+        "amount": 0.463
+      },
+      "dividends_ttm": 1.852,
+      "dividend_yield_ttm_pct": 5.33
+    },
+    "company": {
+      "sic": "2621",
+      "industry": "Paper Mills",
+      "exchanges": [
+        "NYSE",
+        "OTC"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000051434.json"
+    },
+    "filings": {
+      "form4_30d": 22,
+      "form4_90d": 34,
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143424000024/ip-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143424000007/ip-20240201.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-27",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143423000053/ip-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004958/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004955/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004953/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004951/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004949/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004946/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004943/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/51434/000112760224004940/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051434.json",
+      "point_in_time": "facts filed on or before 2024-02-21",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 4601000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 18916000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -284000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 288000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -0.82,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 0.83,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 346353824,
+        "as_of": "2024-02-09",
+        "filed": "2024-02-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1113000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5455000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 12028868308,
+      "pe_ttm": 41.84
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "tier": "sp500"
+    }
+  }
+}

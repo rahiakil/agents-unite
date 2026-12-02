@@ -1,0 +1,177 @@
+{
+  "ticker": "PH",
+  "date": "2024-10-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-15",
+  "news_cutoff": "2024-10-15T20:00:00Z",
+  "generated_at": "2026-12-02T00:59:53Z",
+  "collected_at": "2026-12-02T00:59:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Parker Hannifin\" stock after:2024-10-11 before:2024-10-16",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PH/history",
+      "title": "PH daily price history (Yahoo Finance)",
+      "snippet": "close 638.02 on 2024-10-15",
+      "published_date": "2024-10-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076334.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000076334.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3490 Miscellaneous Fabricated Metal Products",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000020/ph-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-03",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000044/ph-20240630.htm",
+      "title": "SEC 10-K filed 2024-08-22",
+      "published_date": "2024-08-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000039/ph-20240808.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-08",
+      "published_date": "2024-08-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 534780,
+      "volume_vs_avg_20d": 1.18,
+      "return_20d_pct": 5.43,
+      "return_5d_pct": 1.7,
+      "dividend_last": {
+        "ex_date": "2024-08-28",
+        "amount": 1.63
+      },
+      "dividends_ttm": 6.22,
+      "dividend_yield_ttm_pct": 0.97
+    },
+    "company": {
+      "sic": "3490",
+      "industry": "Miscellaneous Fabricated Metal Products",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000076334.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 22,
+      "10-K": {
+        "filing_date": "2024-08-22",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000044/ph-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000039/ph-20240808.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-05-03",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000020/ph-20240331.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076334.json",
+      "point_in_time": "facts filed on or before 2024-10-15",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 5186815000,
+        "latest_quarter_filed": "2024-08-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 19929606000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 784963000,
+        "latest_quarter_filed": "2024-08-22",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 2844215000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 6.1,
+        "latest_quarter_filed": "2024-08-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 22.13,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 128595729,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 422027000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7157034000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-22",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 82046647017,
+      "pe_ttm": 28.83
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

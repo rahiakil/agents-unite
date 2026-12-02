@@ -1,0 +1,81 @@
+---
+ticker: ETN
+date: 2024-05-28
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.00
+lexicon_score: 0.00
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: true
+as_of: 2024-05-28
+news_cutoff: 2024-05-28T20:00:00Z
+generated_at: 2026-12-02T13:08:22Z
+collected_at: 2026-12-02T13:08:22Z
+---
+
+# Sentiment
+
+Sentiment score: 0.00 (preliminary, no dated news)
+
+Backfilled report generated 2026-12-02T13:08:22Z from sources published at or before the 2024-05-28 4:00 pm ET close. Not collected live.
+
+Preliminary report: no dated news found for this ticker in the 72 hours before the close, so the score is a 0.00 placeholder, not a reading. Price and filings below are real. A later run may update it.
+
+# Key Themes
+
+- No dated news found in the window.
+
+# Sources
+
+0 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-05-28 close. Price data from Yahoo Finance daily bars dated on or before 2024-05-28. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-05-28 (US close) |
+| Close | 337.36 |
+| Prev close | 340.89 |
+| Change % | -1.04% |
+| Volume | 1,772,300 |
+| 52w range | 175.29 to 345.19 |
+| 52w position | 95.4% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Industrials / Electrical Components & Equipment |
+| SEC industry (SIC) | 3590 Misc Industrial & Commercial Machinery & Equipment |
+| Volume vs 20d avg | 0.86x |
+| 5d return | +1.23% |
+| 20d return | +3.32% |
+| Market cap (close x shares) | 134.88B |
+| P/E (TTM diluted EPS) | 39.64 |
+| Revenue TTM | 23.66B (to 2024-03-31) |
+| Revenue latest quarter | 5.94B (to 2024-03-31, filed 2024-04-30) |
+| Net income TTM | 3.41B (to 2024-03-31) |
+| Net income latest quarter | 822.00M (to 2024-03-31, filed 2024-04-30) |
+| Diluted EPS TTM | 8.51 |
+| Shares outstanding | 399.80M (as of 2024-03-31) |
+| Cash | 473.00M (as of 2024-03-31) |
+| Long-term debt | 8.19B (as of 2024-03-31) |
+| Dividends TTM | 3.6000 (1.07% yield) |
+| Last dividend | 0.94 ex 2024-05-03 |
+| Last 10-Q | filed 2024-04-30 (period 2024-03-31) |
+| Last 10-K | filed 2024-02-29 (period 2023-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2024-04-30 |
+| Form 4 filings | 10 in 30d, 26 in 90d |
+
+# Notable Events
+
+- None identified

@@ -1,0 +1,247 @@
+{
+  "ticker": "AON",
+  "date": "2024-02-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-20",
+  "news_cutoff": "2024-02-20T21:00:00Z",
+  "generated_at": "2026-12-02T22:30:17Z",
+  "collected_at": "2026-12-02T22:30:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Aon\" stock after:2024-02-16 before:2024-02-21",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AON/history",
+      "title": "AON daily price history (Yahoo Finance)",
+      "snippet": "close 315.5 on 2024-02-20",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000315293.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6411 Insurance Agents, Brokers & Service",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828023035412/aon-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828024005392/aon-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828024002994/aon-20240202.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-02",
+      "published_date": "2024-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017368/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017366/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017364/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017362/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017360/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017357/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017283/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000095017024017273/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1247845,
+      "volume_vs_avg_20d": 1.11,
+      "return_20d_pct": 2.96,
+      "return_5d_pct": 1.76,
+      "dividend_last": {
+        "ex_date": "2024-01-31",
+        "amount": 0.615
+      },
+      "dividends_ttm": 2.46,
+      "dividend_yield_ttm_pct": 0.78
+    },
+    "company": {
+      "sic": "6411",
+      "industry": "Insurance Agents, Brokers & Service",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000315293.json"
+    },
+    "filings": {
+      "form4_30d": 19,
+      "form4_90d": 19,
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828024005392/aon-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828024002994/aon-20240202.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-27",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828023035412/aon-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 40914,
+      "value_bought": 0,
+      "value_sold": 12817167,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017368/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017366/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017364/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017362/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017360/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017357/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017283/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/315293/000095017024017273/ownership.xml"
+      ],
+      "net_shares": -40914,
+      "net_value": -12817167,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+      "point_in_time": "facts filed on or before 2024-02-20",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 3375000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 13376000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 507000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 2628000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 2.5,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 12.6,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 198297735,
+        "as_of": "2024-02-16",
+        "filed": "2024-02-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 778000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 9995000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 62562935392,
+      "pe_ttm": 25.04
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "tier": "sp500"
+    }
+  }
+}

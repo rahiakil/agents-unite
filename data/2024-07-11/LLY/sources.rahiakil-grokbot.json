@@ -1,0 +1,338 @@
+{
+  "ticker": "LLY",
+  "date": "2024-07-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-11",
+  "news_cutoff": "2024-07-11T20:00:00Z",
+  "generated_at": "2026-12-02T09:21:29Z",
+  "collected_at": "2026-12-02T09:21:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Eli Lilly\" stock after:2024-07-07 before:2024-07-12",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uZEJsR2cwbGd5VXZ6emFXTERfVzlzY3AxemM3OUFXMmNUa19ERGVyX1RPYkg3eHVwRUlIeGtWck8xeXR3QzBRX3FWREx4UFViRUE3RVVDdndJNEZVb2RQM3BGZw?oc=5",
+      "title": "Eli Lilly's latest deal added $200 million to a Harvard professor's billion-dollar fortune",
+      "snippet": "Quartz, 2024-07-09T16:19:51+00:00",
+      "publisher": "Quartz",
+      "published": "2024-07-09T16:19:51+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdjdFNUFibW41QXZEMUdDTVpYLWdTS281YUZlNEdaSHBTR3BRX0c2NThORFQ0R3hWYW9nSW40aXRhNVowc0JvZENEZEhpaVNUTjBOUUtlbHBiMXAxcGc1eXVRYUgzQjlkN2ozVGpnY0xfa1BrNWJQSFp3cG4za2hDSFlZOGh1Rnd2aWNmNHloTE1pT0Nfc2txR05ZaGNVOVNtMW16a2ZhMlF4WU16VHhLYmdtOW9CMjFKemlEal9XTlA0ZTBVOWdkWi00ck9pVmItNjBMS21XSU9PZFEzYmE0R2Vn?oc=5",
+      "title": "Novo Nordisk shares down after analysis finds Lilly drug leads to better weight loss",
+      "snippet": "Reuters, 2024-07-09T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFc3X1Z2WTNlcXZQWlV0ZlVpdkZlNUxDUTJjWXlmSWNMclZjSE82dUxyMmJMcEROaUEzMWhOc2htbTZPQnFFVHpQUnIxZVhZR2p6MUVmOXU0LWdpZW1tMzJsNW1mYUthcVFHZjg2QVRBZzlZRnZFa2pPWl9aU1IzYVZ6RnA4RUE0NS1FTTBqMkpFSnZaMmFjNzdUdnVKcVZvZThpSEptd2NqanZoUERKR0Q1Rll3VENr?oc=5",
+      "title": "Novo Nordisk Falls as Study Says Eli Lilly Weight-Loss Ingredient More Effective",
+      "snippet": "Investopedia, 2024-07-09T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.225,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWZabTlPSFhTWXBvZlJtR3VVeGdoMkdZSDFJUGNxRVU5Q3gwVmp4TlNKUmFhRlFfUEJCZVZQRnlzazNtSndRaTF5bGgtSWhxTnhjdWNONlozX292YTZaa1pIUVdnWVJsUEFyZl9SWXI4aEppYjh6ZEJkWFc0RHlGWktyWUVPR0JJT0ZQSUE1Nm5Odw?oc=5",
+      "title": "Lilly to buy Morphic in $3B bet on inflammation drug",
+      "snippet": "BioPharma Dive, 2024-07-08T07:00:00+00:00",
+      "publisher": "BioPharma Dive",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3Bxb0JZdnJsbEFGX29jT1JKeG9FWTM5ZXdzOVFQQlhCMnpnNC0wRjQxeHJpSEZoeVR1VXpMcVc0cjN3N0VERVJyRDhaN0ZMX2x1WVRtOUpQM2tqMEZEVm0yOWduQkowbllJLUdwaFVyOThFSzcweU92UzNtekhMSWpPN013UUtPTjNGNXFiNVVWZ2xjV2xieVNUZklfcUU4blpYUTFFaGZyMTIzQUVTclA1ejc5VFl5dDBrRE04NA?oc=5",
+      "title": "Lilly to Acquire Morphic to Improve Outcomes for Patients with Inflammatory Bowel Disease",
+      "snippet": "Eli Lilly, 2024-07-08T07:00:00+00:00",
+      "publisher": "Eli Lilly",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlZrNjYta0lxVzRuUEpVRkh4OTU2bWpWeUt3V1lnSncwcXhzeDFZNmM5NWRXTTBTa2ZKZ3NPcklSLWdzRTdqa1hZTVFySWVFTFB5dXRmTHpRNWpJZkg2bFNQNFRHTlhrUXVYU1pBd3AtSVRXSENmYlpmZTA0bzZ6dDRQeTVTTEZURmczY1h1dmV1STJoRGg3MVZMWDJFMVdYLW9tTkdUTU9fWlc5VXFNVHhB?oc=5",
+      "title": "Lilly to Acquire Morphic for $3.2B, Adding Phase II IBD Programs",
+      "snippet": "Genetic Engineering and Biotechnology News, 2024-07-08T07:00:00+00:00",
+      "publisher": "Genetic Engineering and Biotechnology News",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkRpSDhFTC14VFJhdm52U1dQLUpzbm15VVd6bkxtcllENTAyVWJYdTFIYno1TkdTSHJpWW56TUdoVm52SkdMMkg0M1FZbjdCbDZsVlhYTmp3Qm1LVloxLWU5QXpvakFacFFabHV1TjJtUkMxMWlpZzhWc1dITXVVZUt4VWRLbGxvLXBkSHJPZ1d4eWp2RzVXRUdFeHNsaDJQM2p5eEFuaGdpclhWLWw4dA?oc=5",
+      "title": "Lilly inks $3.2B Morphic buyout to snag oral rival to Takeda's IBD blockbuster",
+      "snippet": "Fierce Biotech, 2024-07-08T07:00:00+00:00",
+      "publisher": "Fierce Biotech",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPejF0LXhla3ZERUwybzZ0SzZPZVpJQThtZFlIcGp1ZERzSTJkS3ZPQzhfQXhPR1BzaWFuUDBDbjNtb2xoVDNjTFhNWTZFdC1xRVVwdGhTVFJlNHM1QVdzZ0w2QlJxNWh6V01TSkhtbVVJTGxoVTVmQ2RSYUl1eDJxZ0lR?oc=5",
+      "title": "If You Invested $1000 in Eli Lilly a Decade Ago, This is How Much It'd Be Worth Now",
+      "snippet": "Yahoo Finance, 2024-07-08T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGQ3eEhoU2NlY2lQMUY1YmJQRWctME9nU2xvVFhnc0xxeExkR2tXRm12dnVrUHZyWGFlUVlJRW1MdFR5d0JxbGE5MV9JNVN6TkQwZlFyVzd2a2Q5c2MtbjdfRGlsQnZtSUJZSVJRU2NESHRBazFJWnlPQ2g3N3ZRcS1vTWFQTTFqNkZUNlJMb29kSzVkY2ZFZDZUdFRLbTVDamRDZ0VMa1dQbk9iYTdCdU5ra9IBuwFBVV95cUxQZGpqcnFwN2pPVUc1em1QRWRIT1hwdG9LbDY4dEsxcVc5WWFjNXNRWmIwX0RRUGVOdllfbjRFZzlDSnJzVi1GMDRWNEJqTjZsSWhwUmFoVTZZMGVFWFl3d2NZSVFGUWRFa2pSNGZXbk1nMEt4TGhmZlRJZ004OGFmMW52emg0U0hqeVNMT3JOT1pzNTNDdl9zRnlEM1JHQ1lRVXk3LWRzNEtKUWVPNFhLX0M5QkxzMUVsTWN3?oc=5",
+      "title": "Eli Lilly buys Waltham biotech company for $3.2 billion",
+      "snippet": "NBC Boston, 2024-07-08T07:00:00+00:00",
+      "publisher": "NBC Boston",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanA0azJrYS1USE1UbW1RWndZNWowWnZLdkxuZmRLUnNuY2hEbEY0VjJYN3hpX2l3ZWhfQmtkV3N5Z0Q2SFMtWHNiVk9pRFdyUlA3ajJPV0ZBX3VrOXV6V190amJodFN6dVNsYlBLMTdpTUZuWEFDYzBxOEY4ZjAzOW5uelVaTkhtSndZZi1za2tWR3ZXT1FDaFEzNFYyRU1MMkxqcHk2OVRtQW92TXVhRW9STFZGWUo4emdJUlNpdw?oc=5",
+      "title": "Eli Lilly Buys Morphic For $3.2 Billion",
+      "snippet": "Forbes, 2024-07-08T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000164/lly-20240705.htm",
+      "title": "SEC 8-K filed 2024-07-10",
+      "snippet": "items 5.02",
+      "published_date": "2024-07-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LLY/history",
+      "title": "LLY daily price history (Yahoo Finance)",
+      "snippet": "close 934.14 on 2024-07-11",
+      "published_date": "2024-07-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000059478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000118/lly-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000116/lly-20240430.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000141588924019484/form4-07112024_040702.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000141588924019420/form4-07092024_040702.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000141588924019328/form4-07082024_040701.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2828165,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 7.89,
+      "return_5d_pct": 4.01,
+      "dividend_last": {
+        "ex_date": "2024-05-15",
+        "amount": 1.3
+      },
+      "dividends_ttm": 4.86,
+      "dividend_yield_ttm_pct": 0.52
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000059478.json"
+    },
+    "filings": {
+      "form4_30d": 17,
+      "form4_90d": 41,
+      "10-Q": {
+        "filing_date": "2024-04-30",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000118/lly-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000116/lly-20240430.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 24,
+      "shares_bought": 0,
+      "shares_sold": 355962,
+      "value_bought": 0,
+      "value_sold": 331266545,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/59478/000141588924019484/form4-07112024_040702.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000141588924019420/form4-07092024_040702.xml",
+        "https://www.sec.gov/Archives/edgar/data/59478/000141588924019328/form4-07082024_040701.xml"
+      ],
+      "net_shares": -355962,
+      "net_value": -331266545,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "point_in_time": "facts filed on or before 2024-07-11",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 8768000000,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 35932100000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 2242900000,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 6138400000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 2.49,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.82,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 950405386,
+        "as_of": "2024-04-25",
+        "filed": "2024-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2460200000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-30",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 24559900000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 887811687278,
+      "pe_ttm": 136.97
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

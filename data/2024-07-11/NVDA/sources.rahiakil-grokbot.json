@@ -1,0 +1,340 @@
+{
+  "ticker": "NVDA",
+  "date": "2024-07-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-11",
+  "news_cutoff": "2024-07-11T20:00:00Z",
+  "generated_at": "2026-12-02T09:21:29Z",
+  "collected_at": "2026-12-02T09:21:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nvidia\" stock after:2024-07-07 before:2024-07-12",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmZxU25CcEJsSGcwQWd6Tl94clUwcG1sSlAycV9ocnBQTkdkLWt3YVJoSndOTUNHWE9PWFdVVDZYNFpCTkFjNTZlYWl5SllUeTFnalotREFNaFJabzdaWlktYWRCZndpejJWS180VGljX0NCSzZTMm1QZW1xUjNZQzc4QVNQT2d4bGRBN2JWakdJajJ5UF9J?oc=5",
+      "title": "Nvidia Recently Completed a 10-for-1 Stock Split, and These 2 \"Magnificent Seven\" Members Look Ready to Follow in Its Footsteps",
+      "snippet": "The Motley Fool, 2024-07-10T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2024-07-10T07:00:00+00:00",
+      "published_date": "2024-07-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSW85REt6b1VsZTdpa0FYbFVtNC01NkxKREtPVHZKQ2VBMWlfRTIzeGxsNmNvenBWT1BnMXZnR3V1b2tDYUVUOTBhTDdFQ0hfenU4NjdIZkw2Ylkwa3AwLTBCU290bEJjaFcySmx6YTdMdXpPWXZjNUJpRXIyQThVdnNxWEViUUJPM0huSm1vaFBDUTBX?oc=5",
+      "title": "Nvidia Is Buying Shares of These 5 AI Companies. Should You Do the Same?",
+      "snippet": "The Motley Fool, 2024-07-10T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2024-07-10T07:00:00+00:00",
+      "published_date": "2024-07-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdi10V2RYYVBnMklLa2xpd1dDa1RWU3lDYVdaSXlWOUJYM3dUcU9KZnZxQkhEZnEwZEJCbG1LM1VuZi1GZ2JoSWVaNUpMVEkteWZWdmJEaE9ycmhpb0VzN05laEwtMFRYTE5DZ2JsNXlGeENJcmNRXzhCOWtBWUhpalVjRlh1ZGROZjNCdw?oc=5",
+      "title": "Insiders are selling Nvidia stock! Should I?",
+      "snippet": "The Twelfth Magpie, 2024-07-10T07:00:00+00:00",
+      "publisher": "The Twelfth Magpie",
+      "published": "2024-07-10T07:00:00+00:00",
+      "published_date": "2024-07-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDJDbWF2VURCdVNtYmNrcld6X3hGWWJLTTRVWjZoMDdLV1V6ZjNkWEdVUVJyYTB0S0I3T2pTdGtWLWpSbGt2enUtZlZ5WXdPY2dHejM4Q0dOUW9GVVYweUlfUUlxb1l2NUZwVFFIb3Bxakt5VmtkOHFULUxCSFliWUtn?oc=5",
+      "title": "Can Nvidia Sustain Its AI-Fueled Surge as Stock Price Nears Record High?",
+      "snippet": "Investopedia, 2024-07-10T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-07-10T07:00:00+00:00",
+      "published_date": "2024-07-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnpxcUl4dFBrSWQ2WEpzbkoxZTJ3TWpBRHJzZWpGWUVnTnhMcU5WckpXV2NTOVlIRlRybmtWSGllR1pGTXVnU2U2SGdTTHcxYlo4alB2MmNkYmtEOVJ4Y2FFV2l5ajFtUWVJajJCTzJJaWdQamJLNWt4MnVhVmFlU045MkVVT2tuVHV5cUo4V0FSU2h3c0VHT0RsRzczMVc3d3ZRSGZabw?oc=5",
+      "title": "[November.2024]Nvidia's Earnings Review and Future Outlook: Four Key Factors to Watch",
+      "snippet": "Moomoo, 2024-07-09T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTltdE51dlExaDB3RHU5b3ZDbnhrYlRUNHU0WllLcWdScXE3MnlORHZWYlk5bmpobl93bXVPM3pkcHdTZ0NfbjVLUGpwTmozbE5nNFYyYnYwUWlxQ1JiSzNzcVBEOC1Qbl9EU1AzWjd1TWdTYkxWY1pqRXNwWWhfRQ?oc=5",
+      "title": "Nvidia Stock Gains After Another Analyst Raises Price Target. How High It Could Go.",
+      "snippet": "Barron's, 2024-07-09T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGZSeC02X3NfUnFwcktTTEFCaUdHZTA1NkZ2LU5PTzBHc1pjUzFLM0lHYTFKeV9JTFBENG9WcGFIVTFIczJubk5xdjE3eFNicFVVelhSakdmTmYyeFRlVmVlQUdWOHREZmI2bjNCVUVhdVkzeGVqcXY1c19pUjFSM2JSNWMtTEt4OE13LWx5S1FZemVBOUdiZkJUOC1TcmM?oc=5",
+      "title": "NVIDIA Earnings: Key Insights for Singapore Investors",
+      "snippet": "Moomoo, 2024-07-09T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTE96YmFwMzhSV2pCTlh5a1d3cEM3OFI1aGx6aS1tNW04c2p3TFpHS1NYX2d5VnRSck5LMERiVjZSdVNObkVJVVFLRzE2QS1kZnBaNHRwaS1SbkduV2dORXZOeTdpdWYyUldtQjRXZWZtQlI3T0F4alhVS2U4dC1QZXY2N2xwLURrUENuU2FpeDh2SHYtZ0E?oc=5",
+      "title": "NVIDIA 10-for-1 Stock Split: What Does It Mean for Investors?(0610-0614)",
+      "snippet": "Moomoo, 2024-07-09T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHY1MFcwOGZoZ0VWWTluUnZnRFRIdHM2OTJHc2w0cmI5RDJIZm5YSzBOek1JWS1iM0pucmNlWWlqVEdhZHJjNjBaTlpNYlNlenEtNzdvTUplc0NqM3hrckx1bGF5UjVJWXltazBlS29kUlRZQTNTT0xNNW41Mll3RmF4QmNiWXR5bjdmUF91RE03OXZLTUNCNDJzTmJBTzFweFU0WUln?oc=5",
+      "title": "NVDA or NVDL? Choosing Between Stocks and 2x Leveraged Single-Stock ETFs",
+      "snippet": "Moomoo, 2024-07-09T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2024-07-09T07:00:00+00:00",
+      "published_date": "2024-07-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYlRzVnVmdzlpQ1U0aHVKMWY0UzNLQnc5WUhBMjNYYzNXcXhjem1lamR2R19YeEszZVN1VkNvclVqVEYxeWw0ZzhORUVXd2o3WnJ2d1NmaDVGUXdyVEQ0QjREdEhUT0dXZEE3NVdaUW9Qem0xX2h2Vm03UzZSeUlsNmE2ZVB4XzRuOW8wem9DaHZEYWU3ZWEtWQ?oc=5",
+      "title": "Nvidia (NASDAQ:NVDA) Rallies amid Upgrades from UBS, Wolfe Research",
+      "snippet": "TipRanks, 2024-07-08T07:00:00+00:00",
+      "publisher": "TipRanks",
+      "published": "2024-07-08T07:00:00+00:00",
+      "published_date": "2024-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVDA/history",
+      "title": "NVDA daily price history (Yahoo Finance)",
+      "snippet": "close 127.4 on 2024-07-11",
+      "published_date": "2024-07-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+      "title": "SEC 10-Q filed 2024-05-29",
+      "published_date": "2024-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-22",
+      "published_date": "2024-05-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000215/wk-form4_1720729708.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000214/wk-form4_1720729640.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000211/wk-form4_1720556648.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000209/wk-form4_1720210803.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 318437515,
+      "volume_vs_avg_20d": 1.18,
+      "return_20d_pct": 5.37,
+      "return_5d_pct": -0.69,
+      "dividend_last": {
+        "ex_date": "2024-06-11",
+        "amount": 0.01
+      },
+      "dividends_ttm": 0.022,
+      "dividend_yield_ttm_pct": 0.02,
+      "split_last": {
+        "date": "2024-06-10",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "filings": {
+      "form4_30d": 31,
+      "form4_90d": 45,
+      "10-Q": {
+        "filing_date": "2024-05-29",
+        "report_date": "2024-04-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-22",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2024-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 32,
+      "shares_bought": 0,
+      "shares_sold": 1505000,
+      "value_bought": 0,
+      "value_sold": 196132814,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000215/wk-form4_1720729708.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000214/wk-form4_1720729640.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000211/wk-form4_1720556648.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000209/wk-form4_1720210803.xml"
+      ],
+      "net_shares": -1505000,
+      "net_value": -196132814,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "point_in_time": "facts filed on or before 2024-07-11",
+      "revenue": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 26044000000,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 79774000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 14881000000,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 42598000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 6.04,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.26,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "shares_outstanding": {
+        "value": 2460000000,
+        "as_of": "2024-05-24",
+        "filed": "2024-05-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7587000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8460000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 313404000000,
+      "pe_ttm": 7.38
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

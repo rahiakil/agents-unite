@@ -1,0 +1,209 @@
+{
+  "ticker": "TDG",
+  "date": "2024-09-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-24",
+  "news_cutoff": "2024-09-24T20:00:00Z",
+  "generated_at": "2026-12-02T03:06:28Z",
+  "collected_at": "2026-12-02T03:06:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"TransDigm\" stock after:2024-09-20 before:2024-09-25",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TDG/history",
+      "title": "TDG daily price history (Yahoo Finance)",
+      "snippet": "close 1420.9 on 2024-09-24",
+      "published_date": "2024-09-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001260221.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3728 Aircraft Parts & Auxiliary Equipment, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000069/tdg-20240629.htm",
+      "title": "SEC 10-Q filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022123000081/tdg-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-09",
+      "published_date": "2023-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000066/tdg-20240806.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107854/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107852/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107849/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 177140,
+      "volume_vs_avg_20d": 1.7,
+      "return_20d_pct": 9.11,
+      "return_5d_pct": 3.3,
+      "dividend_last": {
+        "ex_date": "2023-11-17",
+        "amount": 35.0
+      },
+      "dividends_ttm": 35.0,
+      "dividend_yield_ttm_pct": 2.46
+    },
+    "company": {
+      "sic": "3728",
+      "industry": "Aircraft Parts & Auxiliary Equipment, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001260221.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2024-08-06",
+        "report_date": "2024-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000069/tdg-20240629.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000066/tdg-20240806.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-09",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022123000081/tdg-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 23,
+      "shares_bought": 0,
+      "shares_sold": 8472,
+      "value_bought": 0,
+      "value_sold": 11659458,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107854/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107852/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1260221/000095017024107849/ownership.xml"
+      ],
+      "net_shares": -8472,
+      "net_value": -11659458,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json",
+      "point_in_time": "facts filed on or before 2024-09-24",
+      "revenue": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 2046000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 7606000000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 461000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1662000000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 7.96,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 27.04,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "shares_outstanding": {
+        "value": 56111393,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3360000000,
+        "as_of": "2024-06-29",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 21364000000,
+        "as_of": "2024-06-29",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 79728678314,
+      "pe_ttm": 52.55
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

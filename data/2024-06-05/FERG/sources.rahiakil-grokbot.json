@@ -1,0 +1,100 @@
+{
+  "ticker": "FERG",
+  "date": "2024-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-05",
+  "news_cutoff": "2024-06-05T20:00:00Z",
+  "generated_at": "2026-12-02T12:25:10Z",
+  "collected_at": "2026-12-02T12:25:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ferguson Enterprises\" stock after:2024-06-01 before:2024-06-06",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDZLU241Z1VSSWlIWlFKb1o3LXJSaUhlTWNnNUYwajNfUjRWeDY0SV9hSHA1Sk9rbk9FUmFiMEJnYlZXM1FFSWRiTjBVekd1ZlVFOVZONUg1dVJURGIzTWpOZ1VUTjkwMGpXU2cyNlNleWthdVRDUnhRaDVuVWpHNUdIOHdNQzM2M3F2OXgzaVZPRnBmT0c0SklVX3EyVjRYVE9jZHo5clM2NVBFYnZtTjdB?oc=5",
+      "title": "Ferguson Enterprises Appoints Rekha Agrawal and Richard Beckwitt to Board",
+      "snippet": "citybiz, 2024-06-03T07:00:00+00:00",
+      "publisher": "citybiz",
+      "published": "2024-06-03T07:00:00+00:00",
+      "published_date": "2024-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FERG/history",
+      "title": "FERG daily price history (Yahoo Finance)",
+      "snippet": "close 201.54 on 2024-06-05",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002011641.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5070 Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1101020,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": -7.96,
+      "return_5d_pct": -0.98,
+      "dividend_last": {
+        "ex_date": "2024-03-14",
+        "amount": 0.79
+      },
+      "dividends_ttm": 3.08,
+      "dividend_yield_ttm_pct": 1.53
+    },
+    "company": {
+      "sic": "5070",
+      "industry": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002011641.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
+      "point_in_time": "facts filed on or before 2024-06-05"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Trading Companies & Distributors",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "ticker": "UBER",
+  "date": "2024-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-05",
+  "news_cutoff": "2024-06-05T20:00:00Z",
+  "generated_at": "2026-12-02T12:25:10Z",
+  "collected_at": "2026-12-02T12:25:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Uber\" stock after:2024-06-01 before:2024-06-06",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeDRHZ3NnWk9Zbmt1MTFFMU5ycERkcGU3VGFKbjRMUHpGN2ZuV2FzeVVsYTRVWHNneDdIRk9UOWUxZFNhYWo1QXZBa2lJeWlvT0JmQ3NiRER1TEJCLUtGVGJvUmU0cTg4QW9UUEJhamhJcWU1aWZHZ0t2LVUwWEkxelkwZEUtYmw5a2p4Z05RWVg4eTNfUm9qb3JUU01QRm5aR0o3NG01TUE3YW44YWxJNENyZUhSalc3a09GekdqT3RlN0kyamE1NDdiSU5mZ2JtUEV6dFRwdEpLb3puUnFoaEpOdUtsdXUxaXVnMmh1ZVM1M1V6Z21QSGtQVHJQV3BBcUg5czBtSGkyanVUb2Rj?oc=5",
+      "title": "Albertsons Companies and Uber Partner Together to Deliver Surplus Food to Neighbors in Need",
+      "snippet": "Albertsons Companies, 2024-06-04T07:00:00+00:00",
+      "publisher": "Albertsons Companies",
+      "published": "2024-06-04T07:00:00+00:00",
+      "published_date": "2024-06-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UBER/history",
+      "title": "UBER daily price history (Yahoo Finance)",
+      "snippet": "close 65.82 on 2024-06-05",
+      "published_date": "2024-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000020/uber-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-08",
+      "published_date": "2024-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/uber-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000017/uber-20240508.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-08",
+      "published_date": "2024-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 21013105,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": -6.55,
+      "return_5d_pct": 1.37
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001543151.json"
+    },
+    "filings": {
+      "form4_30d": 18,
+      "form4_90d": 32,
+      "10-Q": {
+        "filing_date": "2024-05-08",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000020/uber-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000017/uber-20240508.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-15",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/uber-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "point_in_time": "facts filed on or before 2024-06-05",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 10131000000,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:Revenues",
+        "ttm": 38589000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": -654000000,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1390000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": -0.31,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.7,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2089520408,
+        "as_of": "2024-05-06",
+        "filed": "2024-05-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7984000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9457000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-08",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 137532233255,
+      "pe_ttm": 94.03
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

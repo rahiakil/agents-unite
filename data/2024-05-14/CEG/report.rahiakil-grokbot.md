@@ -1,0 +1,83 @@
+---
+ticker: CEG
+date: 2024-05-14
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.05
+lexicon_score: 0.05
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2024-05-14
+news_cutoff: 2024-05-14T20:00:00Z
+generated_at: 2026-12-02T14:19:02Z
+collected_at: 2026-12-02T14:19:02Z
+---
+
+# Sentiment
+
+Sentiment score: 0.05 (neutral, lexicon)
+
+Backfilled report generated 2026-12-02T14:19:02Z from sources published at or before the 2024-05-14 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.05 over 2 headline(s) from the 72 hours before the close; 1 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- I've been recommending Constellation Energy practically the whole way, says Jim Cramer (CNBC, 2024-05-13)
+- Constellation Energy’s earnings skyrocket as investors eye AI (American Nuclear Society -- ANS, 2024-05-13)
+
+# Sources
+
+2 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-05-14 close (American Nuclear Society -- ANS, CNBC). Price data from Yahoo Finance daily bars dated on or before 2024-05-14. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-05-14 (US close) |
+| Close | 217.74 |
+| Prev close | 213.59 |
+| Change % | +1.94% |
+| Volume | 1,951,000 |
+| 52w range | 78.33 to 220.52 |
+| 52w position | 98.0% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Utilities / Electric Utilities |
+| SEC industry (SIC) | 4911 Electric Services |
+| Volume vs 20d avg | 0.71x |
+| 5d return | +8.57% |
+| 20d return | +16.66% |
+| Market cap (close x shares) | 68.64B |
+| P/E (TTM diluted EPS) | 28.95 |
+| Revenue TTM | 23.51B (to 2024-03-31) |
+| Revenue latest quarter | 6.16B (to 2024-03-31, filed 2024-05-09) |
+| Net income TTM | 2.36B (to 2024-03-31) |
+| Net income latest quarter | 883.00M (to 2024-03-31, filed 2024-05-09) |
+| Diluted EPS TTM | 7.52 |
+| Shares outstanding | 315.23M (as of 2024-04-30) |
+| Cash | 645.00M (as of 2024-03-31) |
+| Long-term debt | 8.35B (as of 2024-03-31) |
+| Dividends TTM | 0.9170 (0.42% yield) |
+| Last dividend | 0.353 ex 2024-03-07 |
+| Last 10-Q | filed 2024-05-09 (period 2024-03-31) |
+| Last 10-K | filed 2024-02-27 (period 2023-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2024-05-09 |
+| Form 4 filings | 1 in 30d, 11 in 90d |
+| Insider open-market trades (7d) | 1 buys, 1 sells, net 0 shares |
+
+# Notable Events
+
+- earnings: Constellation Energy’s earnings skyrocket as investors eye AI

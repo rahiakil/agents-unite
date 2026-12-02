@@ -1,0 +1,174 @@
+{
+  "ticker": "LHX",
+  "date": "2024-05-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-21",
+  "news_cutoff": "2024-05-21T20:00:00Z",
+  "generated_at": "2026-12-02T13:39:23Z",
+  "collected_at": "2026-12-02T13:39:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"L3Harris\" stock after:2024-05-17 before:2024-05-22",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LHX/history",
+      "title": "LHX daily price history (Yahoo Finance)",
+      "snippet": "close 225.25 on 2024-05-21",
+      "published_date": "2024-05-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000202058.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3812 Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000103/hrs-20240329.htm",
+      "title": "SEC 10-Q filed 2024-04-26",
+      "published_date": "2024-04-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000029/hrs-20231229.htm",
+      "title": "SEC 10-K filed 2024-02-20",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000102/hrs-20240425.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 914045,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 8.46,
+      "return_5d_pct": 1.86,
+      "dividend_last": {
+        "ex_date": "2024-03-07",
+        "amount": 1.16
+      },
+      "dividends_ttm": 4.58,
+      "dividend_yield_ttm_pct": 2.03
+    },
+    "company": {
+      "sic": "3812",
+      "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0102",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000202058.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 31,
+      "10-Q": {
+        "filing_date": "2024-04-26",
+        "report_date": "2024-03-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000103/hrs-20240329.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000102/hrs-20240425.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-20",
+        "report_date": "2023-12-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000029/hrs-20231229.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+      "point_in_time": "facts filed on or before 2024-05-21",
+      "revenue": {
+        "latest_quarter_end": "2024-03-29",
+        "latest_quarter": 5211000000,
+        "latest_quarter_filed": "2024-04-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 20159000000,
+        "ttm_end": "2024-03-29",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-03-29 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-29",
+        "latest_quarter": 285000000,
+        "latest_quarter_filed": "2024-04-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1144000000,
+        "ttm_end": "2024-03-29",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-03-29 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-29",
+        "latest_quarter": 1.49,
+        "latest_quarter_filed": "2024-04-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.19,
+        "ttm_end": "2024-03-29",
+        "ttm_basis": "FY 2023-12-29 + YTD 2024-03-29 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 189680354,
+        "as_of": "2024-04-19",
+        "filed": "2024-04-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 477000000,
+        "as_of": "2024-03-29",
+        "filed": "2024-04-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11140000000,
+        "as_of": "2024-03-29",
+        "filed": "2024-04-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 42725499738,
+      "pe_ttm": 36.39
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

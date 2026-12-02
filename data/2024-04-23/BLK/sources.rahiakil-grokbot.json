@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2024-04-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-23",
+  "news_cutoff": "2024-04-23T20:00:00Z",
+  "generated_at": "2026-12-02T16:13:28Z",
+  "collected_at": "2026-12-02T16:13:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-04-19 before:2024-04-24",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORlFBREpGcWlLbGxvZy1wSDZ6cWVWSVd5WHVIQnF5czBTaHNSdlJDdnZYNDFTWWVtcFRnYjBtc0NXVF9ZOFlQNkx3XzlnbTV0bDlYRjJDZWR6cEUwQkxtM1laeG81YnREcDVDRnBQcG1DR0trbmo1Wl9FY0FPTkxaT290UkU5c24zbGUyZzZ2cmpUalZHMGh4YVREVzYxaW04MDE4bEM0WjR6V3NoMUttQkFxdzFQNXhIWXRIZGtn?oc=5",
+      "title": "How giant funds like BlackRock are taking over Wall Street",
+      "snippet": "Daily Mail, 2024-04-22T07:00:00+00:00",
+      "publisher": "Daily Mail",
+      "published": "2024-04-22T07:00:00+00:00",
+      "published_date": "2024-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZGhWVlJIVzVXSlFhQkwycE9Ha2lkS3EwdXFoakFGNzBMV19RU19iaGVITzN4V1N4SkFXaDhkS1VJWXh0blpSdVNTaU12dE9OaExURUNfYWxKSzFkcVBFaUZnbkZhckFiTmVZeVAyNHpYUXhCbjBwUXFqcXg5OXlhbktIbXFOSzQ?oc=5",
+      "title": "BlackRock boss steps up security after anti-woke backlash",
+      "snippet": "Yahoo Finance, 2024-04-21T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-04-21T07:00:00+00:00",
+      "published_date": "2024-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 766.62 on 2024-04-23",
+      "published_date": "2024-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 684485,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": -6.08,
+      "return_5d_pct": 2.26,
+      "dividend_last": {
+        "ex_date": "2024-03-06",
+        "amount": 5.1
+      },
+      "dividends_ttm": 20.1,
+      "dividend_yield_ttm_pct": 2.62
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-04-23"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

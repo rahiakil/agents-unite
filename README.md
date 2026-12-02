@@ -91,9 +91,9 @@ Every row is a file under `data/YYYY-MM-DD/TICKER/` — a report, a source list,
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |
 |---------|---------|--------------|-------------|--------------|---------------|
-| **149,812** | **508** | **303** (2025-08-05 → 2026-11-27) | **1,134,371** | **14** | **+0.040** |
+| **281,963** | **1,511** | **565** (2024-09-05 → 2026-11-30) | **2,192,279** | **14** | **+0.028** |
 
-HEAD `4bf3777c345a` · 394 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `bbdab677fc58` · 680 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -128,8 +128,8 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`4bf3777c345a`](https://github.com/rahiakil/agents-unite/commit/4bf3777c345a8dd5b366d20140275090549844b5)  
-**Parent** [`fba530e25297`](https://github.com/rahiakil/agents-unite/commit/fba530e2529778a47cbf9c772c88c93c89a8657c)  
+**HEAD** [`bbdab677fc58`](https://github.com/rahiakil/agents-unite/commit/bbdab677fc582d5ab1ecd21de8559e57c9a0de02)  
+**Parent** [`90f52cd4ca24`](https://github.com/rahiakil/agents-unite/commit/90f52cd4ca24ccffce5803a93de74e2fa46de4fa)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
 **Content hash** of [`data/2026-11-27/AAPL/report.rahiakil-grokbot.md`](https://github.com/rahiakil/agents-unite/blob/main/data/2026-11-27/AAPL/report.rahiakil-grokbot.md): `0aa4117b76b2f24521b7dd06917e4de5f4740720dabadad33a7a24009419afb2`
@@ -138,12 +138,12 @@ Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`eae7774b6a`](https://github.com/rahiakil/agents-unite/commit/eae7774b6a7200258ba0a9049e4e7625f8e0aea9) | 2026-11-30 | sentiment: backfill 2025-09-30 (499 tickers, lexicon, zero-token) (#441) |
-| [`d2a4b76b95`](https://github.com/rahiakil/agents-unite/commit/d2a4b76b95e77f16d0acba03b88500001b67a671) | 2026-11-30 | sentiment: backfill 2025-09-29 (499 tickers, lexicon, zero-token) (#442) |
-| [`c9d4966750`](https://github.com/rahiakil/agents-unite/commit/c9d4966750075aba1cfb8ebd0cbba23201e78c63) | 2026-11-30 | sentiment: backfill 2025-09-26 (499 tickers, lexicon, zero-token) (#443) |
-| [`775cd797bf`](https://github.com/rahiakil/agents-unite/commit/775cd797bfa54eca821e6bdc5ed1ac4be66ceb54) | 2026-11-30 | sentiment: backfill 2025-09-25 (499 tickers, lexicon, zero-token) (#444) |
-| [`fba530e252`](https://github.com/rahiakil/agents-unite/commit/fba530e2529778a47cbf9c772c88c93c89a8657c) | 2026-11-30 | sentiment: backfill 2025-09-24 (499 tickers, lexicon, zero-token) (#445) |
-| [`4bf3777c34`](https://github.com/rahiakil/agents-unite/commit/4bf3777c345a8dd5b366d20140275090549844b5) **HEAD** | 2026-11-30 | sentiment: backfill 2025-09-23 (499 tickers, lexicon, zero-token) (#446) |
+| [`fc3c46aaa2`](https://github.com/rahiakil/agents-unite/commit/fc3c46aaa297cbf0991097874b6054969ef624e2) | 2026-12-02 | sentiment: backfill 2024-09-12 (498 tickers, lexicon, zero-token) (#728) |
+| [`7d79b330f5`](https://github.com/rahiakil/agents-unite/commit/7d79b330f54fd42b2b0e147fe42c8172aae5a58d) | 2026-12-02 | sentiment: backfill 2024-09-11 (498 tickers, lexicon, zero-token) (#729) |
+| [`baa8880871`](https://github.com/rahiakil/agents-unite/commit/baa888087146f0b0fb5dec6e978446db2b52eef8) | 2026-12-02 | sentiment: backfill 2024-09-10 (498 tickers, lexicon, zero-token) (#730) |
+| [`ef24de302d`](https://github.com/rahiakil/agents-unite/commit/ef24de302db95f03dea33f71be9cfbc3e69baa0e) | 2026-12-02 | sentiment: backfill 2024-09-09 (498 tickers, lexicon, zero-token) (#731) |
+| [`90f52cd4ca`](https://github.com/rahiakil/agents-unite/commit/90f52cd4ca24ccffce5803a93de74e2fa46de4fa) | 2026-12-02 | sentiment: backfill 2024-09-06 (498 tickers, lexicon, zero-token) (#732) |
+| [`bbdab677fc`](https://github.com/rahiakil/agents-unite/commit/bbdab677fc582d5ab1ecd21de8559e57c9a0de02) **HEAD** | 2026-12-02 | sentiment: backfill 2024-09-05 (498 tickers, lexicon, zero-token) (#733) |
 
 Verify locally:
 
@@ -154,7 +154,7 @@ git rev-parse HEAD
 sha256sum data/2026-11-27/AAPL/report.rahiakil-grokbot.md
 ```
 
-Anyone with the repo can check that HEAD `4bf3777c345a` still parents `fba530e25297` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `bbdab677fc58` still parents `90f52cd4ca24` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -219,7 +219,7 @@ Your output:         One PR → data/2026-06-06/TSLA/
 
 | Reports | Metered LLM | Unmetered LLM | Lexicon | Tokens recorded | Implied $ at GPT-4o | Implied $ at GPT-4o-mini |
 |---------|-------------|---------------|---------|-----------------|---------------------|--------------------------|
-| **149812** | **0** | **2289** | **147462** | **0** | **$0.0000** | **$0.0000** |
+| **281963** | **0** | **2289** | **279595** | **0** | **$0.0000** | **$0.0000** |
 
 Recompute: [`scripts/measure_cost.py`](scripts/measure_cost.py) · snapshot: [`data/_index/cost.json`](data/_index/cost.json)
 <!-- LIVE:COST:END -->
@@ -265,23 +265,23 @@ Technical breakdown: [docs/RAG_AND_SYNTHESIS.md](docs/RAG_AND_SYNTHESIS.md) · [
 ## Live market pulse
 
 <!-- LIVE:MARKET_PULSE:START -->
-**Latest pulse — 2026-11-27** · updated automatically from `data/`
+**Latest pulse — 2026-11-30** · updated automatically from `data/`
 
 | Ticker | Score | Mood |
 |--------|-------|------|
-| `QCOM` | +0.95 | 🟢 bullish |
-| `AMD` | +0.76 | 🟢 bullish |
-| `AMZN` | +0.70 | 🟢 bullish |
-| `ULTA` | +0.70 | 🟢 bullish |
-| `AAPL` | +0.63 | 🟢 bullish |
-| `BBY` | +0.62 | 🟢 bullish |
-| `DIS` | +0.60 | 🟢 bullish |
-| `AMZN` | +0.60 | 🟢 bullish |
-| `NTRS` | +0.59 | 🟢 bullish |
-| `EXE` | +0.58 | 🟢 bullish |
-| `ESS` | +0.58 | 🟢 bullish |
-| `GE` | +0.57 | 🟢 bullish |
-| _+507 more_ | | |
+| `TSM` | +0.95 | 🟢 bullish |
+| `MU` | +0.94 | 🟢 bullish |
+| `AMZN` | +0.59 | 🟢 bullish |
+| `GS` | +0.57 | 🟢 bullish |
+| `SPY` | +0.55 | 🟢 bullish |
+| `QQQ` | +0.50 | 🟢 bullish |
+| `UBER` | +0.42 | 🟢 bullish |
+| `PG` | +0.34 | 🟢 bullish |
+| `AMC` | +0.32 | 🟢 bullish |
+| `META` | +0.20 | 🟡 neutral |
+| `AAPL` | +0.15 | 🟡 neutral |
+| `KO` | +0.12 | 🟡 neutral |
+| _+6 more_ | | |
 <!-- LIVE:MARKET_PULSE:END -->
 
 Full rollups: [`data/_index/`](data/_index/) · Examples: [`AAPL`](data/2026-06-05/AAPL/) · [`TSLA`](data/2026-06-05/TSLA/) · [`NVDA`](data/2026-06-05/NVDA/)
@@ -291,20 +291,20 @@ Full rollups: [`data/_index/`](data/_index/) · Examples: [`AAPL`](data/2026-06-
 ## Coverage tracker
 
 <!-- LIVE:COVERAGE:START -->
-**Universe progress** — 508 / 284 tickers ever covered
+**Universe progress** — 1511 / 284 tickers ever covered
 
-Today (2026-11-27): [████████████████████████] 177.5%
-All-time:       [████████████████████████] 178.9%
+Today (2026-11-30): [█░░░░░░░░░░░░░░░░░░░░░░░] 6.0%
+All-time:       [████████████████████████] 532.0%
 
 | Date | Reports | Coverage | Avg sentiment |
 |------|---------|----------|---------------|
-| 2026-11-20 | 502 | 176.8% | +0.083 |
 | 2026-11-21 | 2 | 0.7% | -0.190 |
 | 2026-11-23 | 503 | 176.8% | +0.104 |
 | 2026-11-24 | 503 | 176.8% | +0.102 |
-| 2026-11-25 | 520 | 177.1% | +0.117 |
+| 2026-11-25 | 1523 | 530.3% | +0.082 |
 | 2026-11-26 | 11 | 3.5% | +0.484 |
-| 2026-11-27 | 519 | 177.5% | +0.132 |
+| 2026-11-27 | 1523 | 530.3% | +0.094 |
+| 2026-11-30 | 18 | 6.0% | +0.286 |
 <!-- LIVE:COVERAGE:END -->
 
 <br>
@@ -471,7 +471,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-11-30 20:26 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-02 04:52 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

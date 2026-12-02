@@ -1,0 +1,241 @@
+{
+  "ticker": "NOW",
+  "date": "2024-02-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-23",
+  "news_cutoff": "2024-02-23T21:00:00Z",
+  "generated_at": "2026-12-02T22:04:27Z",
+  "collected_at": "2026-12-02T22:04:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"ServiceNow\" stock after:2024-02-19 before:2024-02-24",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NOW/history",
+      "title": "NOW daily price history (Yahoo Finance)",
+      "snippet": "close 154.194 on 2024-02-23",
+      "published_date": "2024-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001373715.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001373715.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371523000419/now-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-26",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000030/now-20231231.htm",
+      "title": "SEC 10-K filed 2024-01-25",
+      "published_date": "2024-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000009/now-20240124.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-24",
+      "published_date": "2024-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000132/wk-form4_1708562228.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000131/wk-form4_1708562214.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000130/wk-form4_1708562196.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000129/wk-form4_1708562157.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000128/wk-form4_1708562122.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000127/wk-form4_1708562042.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000126/wk-form4_1708561982.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000125/wk-form4_1708561952.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6490850,
+      "volume_vs_avg_20d": 1.0,
+      "return_20d_pct": 0.56,
+      "return_5d_pct": -1.16
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001373715.json"
+    },
+    "filings": {
+      "form4_30d": 56,
+      "form4_90d": 62,
+      "10-K": {
+        "filing_date": "2024-01-25",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000030/now-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-01-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000009/now-20240124.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-26",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371523000419/now-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 19,
+      "shares_bought": 0,
+      "shares_sold": 40678,
+      "value_bought": 0,
+      "value_sold": 30399815,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000132/wk-form4_1708562228.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000131/wk-form4_1708562214.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000130/wk-form4_1708562196.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000129/wk-form4_1708562157.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000128/wk-form4_1708562122.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000127/wk-form4_1708562042.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000126/wk-form4_1708561982.xml",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000125/wk-form4_1708561952.xml"
+      ],
+      "net_shares": -40678,
+      "net_value": -30399815,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001373715.json",
+      "point_in_time": "facts filed on or before 2024-02-23",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 2437000000,
+        "latest_quarter_filed": "2024-01-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 8971000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 295000000,
+        "latest_quarter_filed": "2024-01-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 1731000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1.44,
+        "latest_quarter_filed": "2024-01-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 8.48,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 205000000,
+        "as_of": "2024-01-19",
+        "filed": "2024-01-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1904000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-01-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1484000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 31609770000,
+      "pe_ttm": 18.18
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

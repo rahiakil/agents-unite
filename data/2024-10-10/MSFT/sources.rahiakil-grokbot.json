@@ -1,0 +1,273 @@
+{
+  "ticker": "MSFT",
+  "date": "2024-10-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-10",
+  "news_cutoff": "2024-10-10T20:00:00Z",
+  "generated_at": "2026-12-02T01:22:02Z",
+  "collected_at": "2026-12-02T01:22:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Microsoft\" stock after:2024-10-06 before:2024-10-11",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16VHlhU3NkWUM5Z0tocUctbDc5MGdGY3RldmloenRGNGZFVXQzZFpfS0pxcmpiXzNYLWY5UzlBU2ZYZ3djRDFGdy1uUFJ3Y25POGxIb1M0R2NOSTA0QVdpYTRsZGE2aXJ4c0t6N19lR1ZfTUkzNUx6ZGNTYlFPNzg?oc=5",
+      "title": "Nvidia's stock surge sent its market cap past Microsoft's and close to a record high",
+      "snippet": "Quartz, 2024-10-09T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-10-09T07:00:00+00:00",
+      "published_date": "2024-10-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0Y0Q1FaNlFCclBxZ2FPOXhwU3BFOENmVlpUVEM0YjVUeHJvM1BhalZiOW9ZbllkWUdPeV9QUU5WRUxmUWhCaWtQNWN5ek1TeVBmYUZMQmd3TmNoMVlGcWJSb2M2LVFVRjl6MHJoWEpPdDlfbHp0ei1RVU1BdDBLUHR2N0UyeXhWdndQb0Zxb2dVS2pjWHBYOURRdmNIZWl1OWFiUHhDN0txeGVKM08yQ2IzTklZb3ZzRnc?oc=5",
+      "title": "OpenAI has been an asset for Microsoft. Now it could mean risk for the stock.",
+      "snippet": "MarketWatch, 2024-10-08T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2024-10-08T07:00:00+00:00",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQl9lV3JQODVIV3RZWS1udGtiNHpoOW9LenZ0THhSU2JUTXVVT1RDMnJNYm4yUzdUR3hWX0d3UjV0MFZuM1JkMHo0UTR4RWdOanA4di05OFdDXzRXcm9nVGZIVDdKLVYySXBYR2wwYVJ6MFQwRWw5TlpvZkJMenRZeXk5OE1nOXpGb1lnWE45QmxtOXNmVzBCZE5rbktmclVmeGQ4UWZDdVlxdw?oc=5",
+      "title": "Microsoft's Stock Has One Fewer 'Buy' Rating on Wall Street Today",
+      "snippet": "Investopedia, 2024-10-08T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-10-08T07:00:00+00:00",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVpMTEdoLUVtSDZsSnJVWHhWV0ctdzU3MGpVQUZtVVBrRmxFaGxkeE56ek9LckVvaE1CUlYtV21JeDl1VXpBT2tDZnBxbW43MllpU2JkaVNFamU4VTM5cHB0SmVhUmpBRjlDVlVNR3RUcXEtNXM4aUxBRWVPb2R4MVdKbHVlZ3U4RjFPZXhtN0ZBVEZkYm5lYkRTaw?oc=5",
+      "title": "Microsoft may have a growing AI problem on its hands",
+      "snippet": "TheStreet, 2024-10-08T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2024-10-08T07:00:00+00:00",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSHFPbFhfZlNIVzM2YUZNVVUzMDlpeWdHMnRON3RaLXY4UUNQVENzR1BMYml0WFBmbTZ5ZmdQa0RRYjNNU2pxMWZKalAzbWRDbWZPTTItaXVCZ2Y4RnplaUVlN3RySXpvWkNoM01FWjhzc3lPQ1J5T0JRdGlfTjR2QU5qTFZ3Yy1lcUVYekI4U0pqeC0zNVI0S0MtSkNUdnpLZUt0eXUydVBnZWRqb0diQkJTc0xoZUJmV1J3cEtrVGJLc0hYaE5MTF9ITmNGeXhaQUJTZlBHX0ZzR2luMzRHMzNsdw?oc=5",
+      "title": "Market Cap Movements of Major Tech Stocks: Nvidia, Apple, Microsoft rise while Tencent and Alibaba drop",
+      "snippet": "Business Upturn, 2024-10-08T07:00:00+00:00",
+      "publisher": "Business Upturn",
+      "published": "2024-10-08T07:00:00+00:00",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNEFMY2t2RTl6U3ZETEpzb3BrMkZXTDl4T3ptQ1pXLVE4eXVxaDlvakt4N2tjaGFkRExVZS1SRjJHMGZqd3FmUFpMSmNGOXIwZldMZG1vcVg1V0FCM0M1OFcwOFBVeWNfOWJCZzFlaVFxOXBzOWdUX0Y2VlhSem42dWZnanJvVEZtMTZsX0FMTlZPd1RoMC1MZkdQakc2aUdVeEJjLWhUamVmU0txcXN2TVBVc0ZJMlBVdzFJdGd6VVdxbFQxSV9sWS1wVktGc0pWbnRheFRmOA?oc=5",
+      "title": "Nvidia Stock Climbs To 6-Week High - Passes Microsoft As 2nd-Largest Company",
+      "snippet": "Forbes, 2024-10-07T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEoyQ2E4WHlIVDUxS0pNeFdHTHN2UkFlc2toTHE1eUNzZExJajhaME82VkdEcDhBWTd6MUtLemtzQzlVM3FmLWNxTmJ2S2t2Y3VQd2dWTndZZU5KbEQxdk1fOGN0NDBvSUNhWHZhTW0tRnlSZG5qMWNpVWFrYlNaN21DcDhwNjVYWlJJTENhVy1IRnA4RUptaVpDZC1fUnN6eUZoVjV3X3Y?oc=5",
+      "title": "Nvidia Overtakes Microsoft as World's Second-Largest Company by Market Cap",
+      "snippet": "Investopedia, 2024-10-07T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbG9FU3hOd3BZLWlLZ2FtLVFKV25yN0UtRURsQ25xa2tMM2VwRWpaSDBPVFlwdF91cEQ3aVhkVmg5TEN0dUVKZ25ZVHlkY1ZOc1BIZ01vNDFMWHNKbnpWWk1ZMjlpVFhMQTh1LVRpRXFlbFZadmZ3anJHTUtVdFlwTUN5NFRPdw?oc=5",
+      "title": "Microsoft (MSFT) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "snippet": "Yahoo Finance, 2024-10-07T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSFT/history",
+      "title": "MSFT daily price history (Yahoo Finance)",
+      "snippet": "close 415.84 on 2024-10-10",
+      "published_date": "2024-10-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048288/msft-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "title": "SEC 10-K filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087835/msft-20240730.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18857105,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": -2.61,
+      "return_5d_pct": -0.17,
+      "dividend_last": {
+        "ex_date": "2024-08-15",
+        "amount": 0.75
+      },
+      "dividends_ttm": 3.0,
+      "dividend_yield_ttm_pct": 0.72
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019.json"
+    },
+    "filings": {
+      "form4_30d": 17,
+      "form4_90d": 40,
+      "10-K": {
+        "filing_date": "2024-07-30",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087835/msft-20240730.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-04-25",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048288/msft-20240331.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "point_in_time": "facts filed on or before 2024-10-10",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 64727000000,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 245122000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 22036000000,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 88136000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2.96,
+        "latest_quarter_filed": "2024-07-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-06-30 minus 9M to 2024-03-31",
+        "ttm": 11.86,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY ended 2024-06-30"
+      },
+      "shares_outstanding": {
+        "value": 7433038381,
+        "as_of": "2024-07-25",
+        "filed": "2024-07-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 18315000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-07-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 42688000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-07-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3090954680355,
+      "pe_ttm": 35.06
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

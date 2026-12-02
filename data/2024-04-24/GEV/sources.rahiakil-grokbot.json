@@ -1,0 +1,105 @@
+{
+  "ticker": "GEV",
+  "date": "2024-04-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-24",
+  "news_cutoff": "2024-04-24T20:00:00Z",
+  "generated_at": "2026-12-02T16:06:31Z",
+  "collected_at": "2026-12-02T16:06:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"GE Vernova\" stock after:2024-04-20 before:2024-04-25",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamdaZ0RneHhrWXBDVlBBaVFDQlc2V01yX1dhdmxTR1BDWUF6c0R5eDhxYUFJaXV1OURIS2lDOEJucFhCREtteEV5VmRVVk01TS1FZHpBOXQ3ZTBQS2tUQTJlbHVHQktPTGtrdGtGdUIxZzc1bWRIdHdodkpNX3JuZzJKV2FQNU1wVndYRWx2SUV5Zkk5?oc=5",
+      "title": "New York nixes 3 offshore wind projects, notes GE Vernova move to abandon 18-MW turbine",
+      "snippet": "Utility Dive, 2024-04-22T07:00:00+00:00",
+      "publisher": "Utility Dive",
+      "published": "2024-04-22T07:00:00+00:00",
+      "published_date": "2024-04-22",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYWHNfM2xsWnI1U1l2ZWdLMVdwalV6bE9XbE1xa2I1Tm9LNGhGc1E3QWJWck8tbUp5NFdaUVp1bjlXS2t1RDBqWWtNbXpyOGM3ekZfaS1obUVBZkk?oc=5",
+      "title": "GE Vernova Inc. (GEV) stock major holders",
+      "snippet": "Yahoo Finance Australia, 2024-04-22T04:41:19+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2024-04-22T04:41:19+00:00",
+      "published_date": "2024-04-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEV/history",
+      "title": "GEV daily price history (Yahoo Finance)",
+      "snippet": "close 146.18 on 2024-04-24",
+      "published_date": "2024-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001996810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3600 Electronic & Other Electrical Equipment (No Computer Equip)",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7201116,
+      "volume_vs_avg_20d": 0.65,
+      "return_5d_pct": 8.48
+    },
+    "company": {
+      "sic": "3600",
+      "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001996810.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 12
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "point_in_time": "facts filed on or before 2024-04-24"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Heavy Electrical Equipment",
+      "tier": "sp500"
+    }
+  }
+}

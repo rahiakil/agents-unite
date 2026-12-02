@@ -1,0 +1,234 @@
+{
+  "ticker": "HII",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:48:20Z",
+  "collected_at": "2026-12-02T11:48:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Huntington Ingalls Industries\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDTklJSEdDWnhPSjNkSGZZTUtQRW1JZnphRVJCRGljb1hDQlIxc08yS19USlZYMXQ2aGNrNktnVG15M1dxQWNkei1GVVZyYWFKWXBIbmJjRjNxTGVf?oc=5",
+      "title": "Huntington Ingalls Industries Inc (HI4.HA) Interactive Stock Chart - Yahoo Finance",
+      "snippet": "Yahoo! Finance Canada, 2026-11-30T20:47:39+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-11-30T20:47:39+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmNlTkhxeElRZ3UxWnNpb3AwWEVVQnlfRzVsMmdrbEVGOXFNUXBLX25Fc0lOTlRkSVNsUTYzWXp4T29NS2pUWG9ZTC0zeXhuWC12Y3JwdVM0UnV4RmFDRVFJWTNDckFpX1hGbUxUZExvb0hidWZ2eWd0ZXhaZkZXR1g4dTVvLXU1dmVRSg?oc=5",
+      "title": "Huntington Ingalls Industries, (HII) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-11-30T20:32:45+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T20:32:45+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThBNWlWcW1wbmlhSkFHc2U5Y0lzY1JJMllmcVNwMWxMUUxGRk1NNFdtaW5HcnZ6SkVia0ljcVRNXzJDd0hwT2FWWFRGdWdhdDQxems3eWN5MTdxZTRJVTJZUnM2Y0dVaWlDZUd4WDNtd2JwYzczbWZGRHBHYVpPRTM1R2twQVdPUTdtbEpwODVheHVZMVJlcDhGY192bWxDbXVSVmI4ZHFDbUM2OW92MDZadw?oc=5",
+      "title": "Huntington Ingalls: A Low-Hanging Fruit For Long-Term Dividend Growth Investors (HII)",
+      "snippet": "Seeking Alpha, 2026-11-30T16:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-11-30T16:00:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjFEdmtjZGstbEg2c00wa3pLSHNITVI1OGJYTXh6em0xUTdNd1Fvc1o2eUo1VkdnLUJOc1FobkFtdnp5MGtITXRzbVRBclFLUFh1SFJ1dlFmYk5obUZmeUUybWJfTmFTWUpVNUpVUE9UN2lGTHZqM25zbFFPeFdwclB4ZC1aT1FFY0t4dXl1ejREZlp2WUpTOGo2VHlGcWc?oc=5",
+      "title": "Is UK Drone Submarine Order Altering The Investment Case For HII Stock?",
+      "snippet": "Yahoo Finance, 2026-11-28T08:08:50+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-28T08:08:50+00:00",
+      "published_date": "2026-11-28",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM0JTQTVBcnlXMWJ2bGtyWDZsU2VwR2lXTGFtYkZxYjBCbzVzWUZLMEpMZ0I0MWNqWDRZWGkyU0lVdXc5SExfU0NiQWo3UzZEZU8zeWxSblJRdUtHS3VpaE01RWNoUVMwTFNLaWpqWUhYLWFIQ1ZXNnRYYldGeDgxVmdpLXpHdUR0OS04N0p4LWYyd2VaTFpGNF9YcVpYd0ZBRTluSUpaUFIwU1l4eUxzcm80SVdYaHE2Z0Q2TlZhNW5XejVUUUZ4Q184MmtKc2xzQm44cXp6TDI3RlVIazdxQ25nUDcydmtCNTRxb1BBTklBWER3UEE?oc=5",
+      "title": "Huntington Ingalls Industries Inc. stock outperforms competitors on strong trading day",
+      "snippet": "MarketWatch, 2026-11-27T22:14:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-11-27T22:14:00+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HII/history",
+      "title": "HII daily price history (Yahoo Finance)",
+      "snippet": "close 304.39 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001501585.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3730 Ship & Boat Building & Repairing",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000056/hii-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-05",
+      "published_date": "2026-02-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000054/hii-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 453205,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -3.94,
+      "return_5d_pct": 8.58,
+      "dividend_last": {
+        "ex_date": "2026-11-27",
+        "amount": 1.41
+      },
+      "dividends_ttm": 5.55,
+      "dividend_yield_ttm_pct": 1.82
+    },
+    "company": {
+      "sic": "3730",
+      "industry": "Ship & Boat Building & Repairing",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001501585.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000056/hii-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000054/hii-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-05",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3537000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 13530000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 217000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 733000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 5.49,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 18.61,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 39406060,
+        "as_of": "2026-10-23",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 387000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2704000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 11994810603,
+      "pe_ttm": 16.36
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

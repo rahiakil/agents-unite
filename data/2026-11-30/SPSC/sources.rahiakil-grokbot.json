@@ -1,0 +1,174 @@
+{
+  "ticker": "SPSC",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:48:20Z",
+  "collected_at": "2026-12-02T11:48:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"SPS Commerce\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2ZFTlIzZnVOOGJGc2l5cEtSZ0N5UnFJUUU1SU5CTzZqTmlZTDEycGRTeTk0cVBMMzF4bnlIdkE4ckdpRG84Nml5WElDNUpSbTJOXzNEbU5neHhjdnFQSkRPZHJYX0VBN09XR09LRUtfbmRSek4ybkJPaEJQeHpMVHVCSQ?oc=5",
+      "title": "SGI Small Cap Core Fund's SPS Commerce Inc(SPSC) Holding History",
+      "snippet": "GuruFocus, 2026-11-30T19:38:47+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-11-30T19:38:47+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SPSC/history",
+      "title": "SPSC daily price history (Yahoo Finance)",
+      "snippet": "close 78.43 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001092699.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001092699.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000075/spsc-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000012/spsc-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000074/spsc-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 452130,
+      "volume_vs_avg_20d": 1.11,
+      "return_20d_pct": -5.49,
+      "return_5d_pct": 2.02
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001092699.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000075/spsc-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000074/spsc-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1092699/000109269926000012/spsc-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001092699.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 197647000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 780235000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 30683000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 83117000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.85,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.24,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 35440926,
+        "as_of": "2026-10-22",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 153818000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "market_cap": 2779631826,
+      "pe_ttm": 35.01
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp600"
+    }
+  }
+}

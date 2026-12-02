@@ -1,0 +1,315 @@
+{
+  "ticker": "BLK",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:48:20Z",
+  "collected_at": "2026-12-02T11:48:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc25fZG9nbXJjRXgxbG1YMkExMDhCS0lJU3pWckJwcWF1LXJfREZweHdJV2pzaHZ5ZS1jWWRMQk1obVdyWGtmQ3l0cVJFRzdlM3JoRmRGWXFBNkxyTG1uV2xSck9zZXd4Tk1aUE52eW5pelVCU0xTNWduTDd1VzR5UXlJVlFDeWRObVd4QjNtQjdfb2xnTUVuTUhBYzFnUnAxdWZIdXdvQXhmT2VaUkdsTUg3QnlWNUtwbkFV?oc=5",
+      "title": "BlackRock Smaller Companies Trust Announces Treasury Share Purchase",
+      "snippet": "TipRanks, 2026-11-30T18:16:57+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-11-30T18:16:57+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTjd2aFg3RXpfNUxGM0lKblh1WDk3TFFnYUFSbnVkb3ExR0pZUl9VT0hRTXFpZDNCV2NrT1JkYVk2QnpEV2J6SlJyelk2WXdUbTZoZ0RGRldKNXNvWGgtVGItbGROOGtqbmc3bW5jWmdsNW5MTnZFZ3F3NG5PeUVjeEpnb1ZrbExGNFIwZzItNHA1TEFKQ1pNS2xoUWQwTkh5NjBZbEM2X1Z4TlhOQzVBamh4Nk9VY3lJX0FZOWdIYlF5TlR0TV9TalZJbWp4RXlHVGk4aXJJNUt0QUNnRHN4ZkpxZzhOa2ZkZlFpbFFoNURSVmxUajRpdGtFVlB3eWdEMk8zWUNaNEM3REE?oc=5",
+      "title": "How Blackrock Esg Capital Allocation Term Trust Shs Ben Int (ECAT) Affects Rotational Strategy Timing",
+      "snippet": "Stock Traders Daily, 2026-11-30T17:04:02+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-11-30T17:04:02+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT09DU2x4WnhscWlxTlNjRVRBeEdpVkgwTHJFRjdLb0FiSF83RktudXVPYVozRE9HWmtuN1B6eXluYTNFQ1hpTTZJZ2pMSFZ2THRNTmRlUHpHUVFmcjR2cDM3ak0zeVI3TlIwUUFwRVNVVWJMRUtnN01Yc2ZZU1U1bE1OZThCMmRfMHBuVTE0VVhiS2hzTUlWSzdadmI3alUyYzA5akxhUnFCM3F6aWdKaFdpUjJ2WEtSdzRrWkRWdWxRc0doRTlMU1FpX0FJZ2ticE5tSFNDTnVSQmViWDRMVGJQNmdhbFdaZzg0?oc=5",
+      "title": "REG - BlackRock Group Ashtead Tech Hldgs - Form 8.3 - Ashtead Technology Holdings plc",
+      "snippet": "TradingView, 2026-11-30T15:29:02+00:00",
+      "publisher": "TradingView",
+      "published": "2026-11-30T15:29:02+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQTZ1eUs4TWpSM1lST25ramYtM0F0di1kbjdGMy1mdlhWbThQLWpsRmFnSVVablAzRl9rZVV2Ynk4V1JZbldaMlhNVGQwZk0xSDVjcExDMGJlNzNUSlBGWjlEQWtUaElPemhIMmtnck9rY1M1SWR4YW9iVkxSX3NadmxlT0hvZXFqUFdDQUMzSFp0QjZ2blI3S2VSLUZlQW9aVnBiVXlSbm9iUHRkNVpWa1ZrWG1vTloxWlRjdEdXb2thWGw0bzFRdjVsWEs5OWlwcGxKVC1Eb3hKcldKRHRYdXY0cmJIUnZDajR4MlM5YUtrak1iNGV1R09IRzNEZHRRMzl6VTdUbUlSSDRVUF96QkF3M0Q?oc=5",
+      "title": "Bitcoin Just Fell Below $60,000. BlackRock's Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT's Did",
+      "snippet": "24/7 Wall St., 2026-11-30T14:13:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-11-30T14:13:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDNoZ0dKMnkta1FmRnUtLXJQaTRTaEViY3RSRUI0RjlWcDRtalo3d21vcUs2Wjk2VFBMMWVwT0NPT2ZXVXM4LWQ2U0NGX3d0MWoxak9KWVdfMUI1Ml8xS2tTYTNnNURKekVoazhsMWtkSlpMRkdqUVpMZmxPXzhRRnFjRi0xcjU1Mk9yLTZzejRfZG9QZFdRTlFvSDVRd0RfN1hpYUo5QU4wSTZCV3ZSTnZEQ0hUUkMxQjhz?oc=5",
+      "title": "BlackRock's HPS fund is expected to enable about $7 billion in loan-backed securities",
+      "snippet": "Stock Titan, 2026-11-30T13:00:00+00:00",
+      "publisher": "Stock Titan",
+      "published": "2026-11-30T13:00:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVmxOd1ZzTFhBblFyc3JEUXhLcWRfMXlDMDByUjJyN1Z3bGZ1WDNwSmpmX2Y2cV9iaXVoVHVnMVJPQVhvUU1lMmh4b2s0SlM1UXZ2Zkc4Uk1PLTBWemhOSUZvcy15ZE5makhhM2Z4Z3BuaERZbklNYWlzY3FyZE13R2xPX0Vpd3ZxYWhpMVA2dG5aOXlGYU5sV0N3b3hDOW9OUkFhVFVkT05oZ2l6dWowd3R3bkhmMFVUNXdhaDg3a1FJS3VoQ0ZjRm5fZmpsMnNxc0lKWFhn?oc=5",
+      "title": "BlackRock Discloses Change of Substantial Shareholding in Genesis Minerals Covering 18 - 25 November",
+      "snippet": "Kalkine, 2026-11-29T23:15:03+00:00",
+      "publisher": "Kalkine",
+      "published": "2026-11-29T23:15:03+00:00",
+      "published_date": "2026-11-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHQ0cktGejhFQ3NQbGxEYTNCOVZic2lvY3V2NnQyOTI1d3J1cXNXcy1PbU92WHExV3BCYVRxR3ROUVliRlJ1ZC0wOUhpNktBNV9CYnE5Ml9KQjFOZGJtMjk5SWlxRlFoMllkbFNnMDljcmZDOVNnWVAyamNjR1l1aUtyd2xodG1aSF91WEN0d3hpVXlKanBNZ1FROHdGSVQzZkFOQ1pKcHFUUmxkT04xVFpDRzVqbmvSAbwBQVVfeXFMTnJIZjhZMFMwemdodmk1S05RakZ4d0JlbkplS2x2R0JqQU9lYURmeHM2S2NSR2wzOGpWaTJmVDR3N3RoZ0oxSC0yYlZJZ2szREU4Qm42WnYwUDI3WllpS1FueGFrOU1WQXRKeWx3TmRQS2xyNTBKdGdqMXpFcnY0UTZ2X0prQVE0bVc5andmaThORFlxNUdtVEZEajRIMm11b0d2Mjc3REtpclJWWmxoT05hTURwNXZ6Q29pSFk?oc=5",
+      "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+      "snippet": "Livemint, 2026-11-29T21:50:36+00:00",
+      "publisher": "Livemint",
+      "published": "2026-11-29T21:50:36+00:00",
+      "published_date": "2026-11-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMlpTSHppMW11dUVqcGtkVTVDOVZpdjFXT0l5eHhsOHJlenlwVk9qdlk5dTlSQ3U5UmkzRjM1U0J2ZmlaeXd6LTExN0FyVXJTSWNCb0F0M0xLNFNPR1M3dHpjLVNIbVRzcW44VXV5U3BXQ3VmOTl6NXhzS2VsQ2QwSF9wcllybDJXM0t3Sno4YmJMUQ?oc=5",
+      "title": "BlackRock Sees Rising Demand for JGBs",
+      "snippet": "Briefs Finance, 2026-11-29T19:00:00+00:00",
+      "publisher": "Briefs Finance",
+      "published": "2026-11-29T19:00:00+00:00",
+      "published_date": "2026-11-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWMxbjVOLThtR1ozR2pjbzZYMUYydThWNE9ad2ptVVRNMnpJNEhmSDhRdFZTUmxCNHBpenlCY0w1d3FWWkFHZUVJVDZwdEJlMW16Y3gyVms0dnBlcUR0ZGk2S3RGSURiQ25FX0doWUNPTkx5NlFHNmRVTlZURlRHRWNCck00N1k0cVMyOElnb1hPTWRqUEtnU01DdjF5VnRfLW1EOUlR?oc=5",
+      "title": "BlackRock (BLK) Surpasses Market Returns: Some Facts Worth Knowing",
+      "snippet": "Yahoo Finance, 2026-11-27T22:15:02+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-27T22:15:02+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeEhJbjJyRzdvQUI2YmxuQm11ZmZuOHFmWnYxeHRMNDY1X2ttc21YQTlpNTBINk1ZWHhOdTRsVUp2SWpWTkdVZjBBTEM5dUFHclZLNzZVRm8zTFhZR05MbHlwUU1HZnl1QXlUcUdJa1N5eTlMOUhJbXEybkR2ZWJ4LWxLdEM1WXF4Sk8ycE5LRXBPZ0wydnZxQmZaQkg3RUVYZWt6dFJ6dm0wZw?oc=5",
+      "title": "BlackRock HQ in New York City",
+      "snippet": "The TRADE, 2026-11-27T08:00:00+00:00",
+      "publisher": "The TRADE",
+      "published": "2026-11-27T08:00:00+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 1163.8 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-25",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-20261014.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-14",
+      "published_date": "2026-10-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003986/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 669150,
+      "volume_vs_avg_20d": 1.27,
+      "return_20d_pct": 1.42,
+      "return_5d_pct": 5.63,
+      "dividend_last": {
+        "ex_date": "2026-09-08",
+        "amount": 5.73
+      },
+      "dividends_ttm": 22.4,
+      "dividend_yield_ttm_pct": 1.92
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-14",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-20261014.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-25",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003986/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 7752000000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 28542000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1920000000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 7134000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 10.72,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 44.56,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 154606029,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 12899000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12740000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 179930496550,
+      "pe_ttm": 26.12
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

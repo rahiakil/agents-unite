@@ -1,0 +1,186 @@
+{
+  "ticker": "OSW",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T12:03:29Z",
+  "collected_at": "2026-12-02T12:03:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"OneSpaWorld\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmJ4QnJyU1I5T2x4OHc2bGJaX1EzUjZTNzEwMDBwdXdSdlY1aVVkWFJia19DbG5yanZySk0zSnVmbWI5Y19Sek1MbXBQQllWa1ZCUFQ1ajhYcEFpeGIwdjRBLWlZM3VtR184QmRaYUFGVi1nWnVudXJCTVJRbTN0RTVtNExNSG9qRzFjaVhWb09pT2EzYWFZbTBDNXE2bE5SX1R6NkNFdnY5UGMtU3dSZDdSVk80THlHcTdGd21lbTdIUQ?oc=5",
+      "title": "OneSpaWorld (NASDAQ:OSW) Stock Rating Lowered by Wall Street Zen",
+      "snippet": "MarketBeat, 2026-11-29T06:10:16+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-11-29T06:10:16+00:00",
+      "published_date": "2026-11-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/OSW/history",
+      "title": "OSW daily price history (Yahoo Finance)",
+      "snippet": "close 32.02 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001758488.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001758488.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7997 Services-Membership Sports & Recreation Clubs",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526437886/osw-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526062456/osw-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-23",
+      "published_date": "2026-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526435063/osw-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 950595,
+      "volume_vs_avg_20d": 1.77,
+      "return_20d_pct": 5.96,
+      "return_5d_pct": 6.2,
+      "dividend_last": {
+        "ex_date": "2026-11-18",
+        "amount": 0.063
+      },
+      "dividends_ttm": 0.213,
+      "dividend_yield_ttm_pct": 0.67
+    },
+    "company": {
+      "sic": "7997",
+      "industry": "Services-Membership Sports & Recreation Clubs",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "C5",
+      "source_url": "https://data.sec.gov/submissions/CIK0001758488.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526437886/osw-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526435063/osw-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-23",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1758488/000119312526062456/osw-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001758488.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 276532000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 1027536000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 28241000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 84848000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.28,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.83,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 100104908,
+        "as_of": "2026-10-26",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 32142000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 70522000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3205359154,
+      "pe_ttm": 38.58
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Leisure Facilities",
+      "tier": "sp600"
+    }
+  }
+}

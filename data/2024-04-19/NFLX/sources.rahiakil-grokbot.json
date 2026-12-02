@@ -1,0 +1,288 @@
+{
+  "ticker": "NFLX",
+  "date": "2024-04-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-19",
+  "news_cutoff": "2024-04-19T20:00:00Z",
+  "generated_at": "2026-12-02T16:28:00Z",
+  "collected_at": "2026-12-02T16:28:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2024-04-15 before:2024-04-20",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oZURqc2g5UkRWbWF6TnpLNjVjUG9YWWFOMm1Wbk9hYXdqMUNHaktCcEtjS2laaDBGdXdGOE8yUE5SSllVZFppNEdkUGdMcVNyQWI4dUx2anJFR2R6Ym1vSGNyaFpzQndJenZUbUpyYThxYi1JMVFlQm5fVjg?oc=5",
+      "title": "What You Need To Know Ahead of Netflix's Earnings Report",
+      "snippet": "Investopedia, 2024-04-18T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZWFLc2NYRkU4a2VBNlpVeVBVSnVjWmlGUmwyX2R4SHZFcl83YUNBTlYydHEzemkxcF9TX2tkZlV0ZWFHMzNpWjZMZFVfNEJfVWI1UldpZ0k5YXBDekhQQkJ1RTV6RUZGcTdrYklDb1BRMGptampVcGFKd3R3WGg1dm1wQjNMdnVCb2lfbjZtOGJhTlZ5bXYtS2w4cDQ4MXBtbndOaHMxVVNrY0JrUGZPSEdmNDZUdG5K?oc=5",
+      "title": "Report: Netflix pipeline leads to consecutive quarters of share growth",
+      "snippet": "Advanced Television, 2024-04-18T07:00:00+00:00",
+      "publisher": "Advanced Television",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.586,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONy03OGFNOTVTcmtFeWt0VU5VTlFzOEdKc19TeEpVWXJUWFBqemFQbWlSdFpjQmItdFp0S05aMTJWLWtmWG1YSW8tYXQxa3VhTGNJWXRBdmRHOWxkY3FZWnFmTDFGbFhPa1E0T2RHcG5WTFAzdUVsN1I1cFZWNW0xV2JhM0R5aE9kQ3M2alYxeUpNMUNudVNJbDBVNWZXVlFfRmt6NzJ4YTRtUFE?oc=5",
+      "title": "Netflix to stop reporting subscriber tally as streaming wars cool",
+      "snippet": "Reuters, 2024-04-18T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3h6azZGUXdVQ1lzUUQ2cmxyNUk4MTBuTHA3YTR6N0ZmN1lWemZDWkdTWHNOa3FnOFI0cFJ0cWN3dWdNUnNNSzlrSHV5cmgxd05aZFlnQ1M4NnZHcVpXNFdLdU91V2ZEbm41YzdDbTdETnBmVi1VQlBsRngzdVhEa3VIZEVtUTJJWm1UbmIyYUFLMkdURk1rVW50Q0djZEFCdFhtaDE0ZFVEaHhKVDNTU0ZSZw?oc=5",
+      "title": "Netflix is going to stop telling the world how many subscribers it has. Why?",
+      "snippet": "Business Insider, 2024-04-18T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNXy1aTmhUc1JOcTlwdWFLcHJQX3pjQXRxX0xpYTFrTllWMXNxVHdNektmVzMwYUpWQ1lpNks5dVJ3aU56SnNJR0xKWlNXLWlnWUNZazl6OWpyVkNVQjFYczRqcHVVRkEtUml1aHFaLXlrTmdoLWkxX0lRQTItWVRFMHFzcVNoRHZTTTMxdzVTNnR3WndyLUw4LXd2SVlzVm1Y?oc=5",
+      "title": "Netflix Shares First Peek at Long-Awaited \u2018One Hundred Years of Solitude\u2019 | Next TV | Broadcasting+Cable",
+      "snippet": "Nexttv, 2024-04-18T07:00:00+00:00",
+      "publisher": "Nexttv",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2d2WWZVMTJ3T3FiSzFTN2RqM1FHSUZGNG1MYUN2RW5FOG40d0w2ZWlmblE1ZFZ2QnZGbjBhVDVtNFU5ZGg1c193ZGlKZ1B5UUVBYVczZ0NLcnc0WGgxQ0FkcW03by05LWRHZ1hyZzFqeGpVcERHdnpmVzRQM3A4dEV6ZHFVMlU0aHpfdGVheF83ZEZMQTJ3R2M2M1d1SlRkYjZRczhYSmVlcGZENDM4NFl1bk9QbE4t?oc=5",
+      "title": "Netflix Earnings: Record Profits As Subscriber Growth Tops Estimates",
+      "snippet": "Forbes, 2024-04-18T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.848,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWi0wY3A2TTdXM09haTJjVkpWeVdQeFRWUG9Zam0wTVdGbmMwUUY3RlpQRkM5dGdHMExONGtja0JObTJ3UGgzWXNMQUE1QXJKMzBZV1Z4cElOazRPRTZ3M0g4UWY2THBNUGdGTHRfcFJ2YjBNSGxoVmRjWGZ3U1VOeTR6R184aUFMMXlobVlyajNHdDRueDNZNksxakpyQ1R0Yzl6NUpIUTlRVExKYjgwcQ?oc=5",
+      "title": "Netflix\u2019s password crackdown has stirred up a wave of subscription revenue that still has a lot of room to run",
+      "snippet": "Fortune, 2024-04-17T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2024-04-17T07:00:00+00:00",
+      "published_date": "2024-04-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdUdPMmxLTmlRRWN2dlRnTWlTcVNnZ3h0TG1xNmNLVkhlNmNGTFpwWENuSTI3MDRNVkduUFJublJLMzBSTzBhcDhPMXJ0TWJYcFZoOEptOXB3Y2RLTVZwSVpJLUFndDJybGw2SWZQdE9acmJBVndCZ2NPbDhqeU93NXBrMm1ZNTBGLXhKaHBSWnhISW5iT09mX09weE80a1VFOGdja1BKNFotZF92c21zVFNGdw?oc=5",
+      "title": "Netflix Q1 2023 Preview: Can It Create Another Miracle After the Earnings Release?",
+      "snippet": "Moomoo, 2024-04-17T07:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2024-04-17T07:00:00+00:00",
+      "published_date": "2024-04-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QNWhMaGVTeTZuRkpDYnk3YnBTYmNxUHNSVTdEdS03eEs1TzNhVXduWi1MV0lKQkNPaUlyQzZ1cFhFanN5cGRvRHA4MXJTeWdKbmYya3Z3Z1lxaWpVZzk0VEpkUHpPUjJCRkVLRUFNaw?oc=5",
+      "title": "Netflix Shares \u2018Thelma the Unicorn\u2019 Trailer",
+      "snippet": "Animation World Network, 2024-04-16T07:00:00+00:00",
+      "publisher": "Animation World Network",
+      "published": "2024-04-16T07:00:00+00:00",
+      "published_date": "2024-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000127/nflx-20240412.htm",
+      "title": "SEC 8-K filed 2024-04-18",
+      "snippet": "items 2.02,8.01,9.01",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 55.504 on 2024-04-19",
+      "published_date": "2024-04-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000273/nflx-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-20",
+      "published_date": "2023-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm",
+      "title": "SEC 10-K filed 2024-01-26",
+      "published_date": "2024-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000127/nflx-20240412.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-18",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 30105150,
+      "volume_vs_avg_20d": 5.46,
+      "return_20d_pct": -10.87,
+      "return_5d_pct": -10.88
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 52,
+      "earnings_8k": {
+        "filing_date": "2024-04-18",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000127/nflx-20240412.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-26",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-20",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000273/nflx-20230930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2024-04-19",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 8832825000,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 33723297000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 937838000,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 5407990000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 2.17,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 12.25,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 432759584,
+        "as_of": "2023-12-31",
+        "filed": "2024-01-26",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7118515000,
+        "as_of": "2023-12-31",
+        "filed": "2024-01-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14143417000,
+        "as_of": "2023-12-31",
+        "filed": "2024-01-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 24019887950,
+      "pe_ttm": 4.53
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

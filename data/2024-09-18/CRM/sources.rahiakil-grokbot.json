@@ -1,0 +1,300 @@
+{
+  "ticker": "CRM",
+  "date": "2024-09-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-18",
+  "news_cutoff": "2024-09-18T20:00:00Z",
+  "generated_at": "2026-12-02T03:36:00Z",
+  "collected_at": "2026-12-02T03:36:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Salesforce\" stock after:2024-09-14 before:2024-09-19",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmkwNHczNk1ac0ZZeVRUZkxvS3RteHAzRnJlZ1hCRzlwSEZRdy12T19yS3dQOFdBWkFKR0pRdFFqcTBYTHFialprOGdWbHdhZUh3WDNXaFpobDExNEp3dnJxZXJkUFk0bmp6dmZGVnNLd2s3WTNuWmxIYVFtSTlRSGdPMWM3YkFMZGxLcg?oc=5",
+      "title": "Salesforce\u2019s New AI Strategy Acknowledges That AI Will Take Jobs",
+      "snippet": "Yahoo Finance, 2024-09-17T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkMwdS1zTkJJMktIZWZ6SUVvaWN3VVJ1T2UyZi1QcjhCcDUxZjZHWGxPUTJqb1RibFItSzhsQmxnNXg2OTdDNUZXUE10bktMZzdlbllrbFpfNXRQRjE5WlZBQ0dnZDJuX2hTVDhpb01taW1UcUxWa2F0dTcybElIRVZJRVJSUXhMNlB6NGR3TQ?oc=5",
+      "title": "Salesforce and NVIDIA Forge Strategic Collaboration to Advance AI Agent Innovation",
+      "snippet": "Salesforce, 2024-09-17T07:00:00+00:00",
+      "publisher": "Salesforce",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmNVSUowY1BCRUVGbS1pa1lpV1N2LUJUcUx2bmxQaUZCaG1Cb3ZPZnl1SmhJdXhNai16cy1QN1B0Q0YtR0xYYWR6b25xeHN4THVhOUFBeGNKTEZyR1VzMFA2TmNBV0RiemFMZkE5M0NILWR4NDE5LUl4N01BQ1RJbWtGS1doNXNTNEhpVWw1YkpERzRrWlhBTjdSMA?oc=5",
+      "title": "Salesforce Expands Partnership with Saks Fifth Avenue",
+      "snippet": "Salesforce, 2024-09-17T07:00:00+00:00",
+      "publisher": "Salesforce",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTGx3NWs1cWhIM1poN21rRHo1M0VkdHNFRXIwcGtLWWZHcjgtWDZyR2lmc1lKV0p3WEF5dU1aN0ppcWFjLTVRemlmd0ZIRU5FTGEwMllscVJ2dWV0SlFsc29VUWkzaHhxb3JJTGpxUzk4eklYUXI5cTNUaUEwQV8xb1c0cF8?oc=5",
+      "title": "Is SF giving Salesforce a tax break on its $110M naming rights?",
+      "snippet": "The San Francisco Standard, 2024-09-17T07:00:00+00:00",
+      "publisher": "The San Francisco Standard",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekZDYjZfUXVmS0poZTl1LTBnTUZXbnFYYldDdHFrNEhNazB3dm1ZUVBCWks3SU5Mcl81blp0SkJYTXVDUlNUbTZabk9ZcnBVX2dPUWFmeVRoczVicm9hbjNiRUF2aEhHS1JJbzZ3ZVR1TU5GU25rNTk5a0twZFB0QVl0MUlsbk5jbDhNRjNpaXptRllJeHdkLTZKZmw4UEZlaFkxVno1MDVBNFpLZ3EteENuMkZFTDVHQ014anFMWldKbXA4cW16Z3J3?oc=5",
+      "title": "Sprout Social launches new Salesforce integration using Agentforce to assist service reps",
+      "snippet": "Sprout Social, 2024-09-16T07:00:00+00:00",
+      "publisher": "Sprout Social",
+      "published": "2024-09-16T07:00:00+00:00",
+      "published_date": "2024-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVNUDA2YnpRVkxTVFE5Ml9LOVlFTVRaRGhIWElWcE5FNlBOZzBSLXlNLTFrLWZybHlzek1WbXlNcTBZOEFnRG5pRmQyMVYtM2thM3AwVzg5UVh6T19Pdk9wS1V1bng2bjF3b1hPY0Y4RlFMaHdEQ0lsM0NIZldZc1Z4WGxzYVpQX2xsSXlRaHBrQWZfZjI4eTM5c2Y4MjRYRUdWWm1GeVRmMWZSTFo00gG0AUFVX3lxTE41WGNPTy05SW5ycDVZeDRTNnA1OU5qSXhlUnlQektQc214RUxnYjFWamNTcWJKbHpTT1pTR0NoMUVwZXZUaXFlMm9EdEhIV1FYSVlaMTc3SzFDZHlzUXJ5ZnR2OGVJWFpFQWNhRXNsUk95RTZ1c184MFlhNk9GZHlKTVNkUkxrVTdKUlB2MGlMLTBLd0t5aFY1ZmZPQWRzcFZTWEJCdDhsVjBta2NWRm55bV80ag?oc=5",
+      "title": "Salesforce launches next-gen CommerceCloud for unified commerce",
+      "snippet": "Digital Commerce 360, 2024-09-16T07:00:00+00:00",
+      "publisher": "Digital Commerce 360",
+      "published": "2024-09-16T07:00:00+00:00",
+      "published_date": "2024-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CNS02ZU4wa1ZFNVNac3hOOUhIQmFCMjlvQlEwT3QtYXlzLV9QaW92VVNwWTlZUjJIS3hkQ1p1UHNQVldnZ2V0OGZmaVlPdnhNbnZ0alZtTVZlY2ZyRDh6SVJvRW12NVhSMGI4SXJrUF9GVWZlZ2ZJUW9n?oc=5",
+      "title": "Salesforce Delivers Next Generation Commerce Cloud with a Unified Platform, AI Agents, and More",
+      "snippet": "Salesforce, 2024-09-16T07:00:00+00:00",
+      "publisher": "Salesforce",
+      "published": "2024-09-16T07:00:00+00:00",
+      "published_date": "2024-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRM/history",
+      "title": "CRM daily price history (Yahoo Finance)",
+      "snippet": "close 252.43 on 2024-09-18",
+      "published_date": "2024-09-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001108524.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000022/crm-20240731.htm",
+      "title": "SEC 10-Q filed 2024-08-29",
+      "published_date": "2024-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000005/crm-20240131.htm",
+      "title": "SEC 10-K filed 2024-03-06",
+      "published_date": "2024-03-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/crm-20240828.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-28",
+      "published_date": "2024-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000112760224024155/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023854/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023849/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023783/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6014645,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -3.59,
+      "return_5d_pct": 1.15,
+      "dividend_last": {
+        "ex_date": "2024-09-18",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.2,
+      "dividend_yield_ttm_pct": 0.48
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001108524.json"
+    },
+    "filings": {
+      "form4_30d": 19,
+      "form4_90d": 48,
+      "10-Q": {
+        "filing_date": "2024-08-29",
+        "report_date": "2024-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000022/crm-20240731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-28",
+        "items": "2.02,5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/crm-20240828.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-03-06",
+        "report_date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000005/crm-20240131.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 11,
+      "shares_bought": 0,
+      "shares_sold": 11556,
+      "value_bought": 0,
+      "value_sold": 2893118,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000112760224024155/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023854/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023849/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000112760224023783/form4.xml"
+      ],
+      "net_shares": -11556,
+      "net_value": -2893118,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json",
+      "point_in_time": "facts filed on or before 2024-09-18",
+      "revenue": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 9325000000,
+        "latest_quarter_filed": "2024-08-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 36465000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 1429000000,
+        "latest_quarter_filed": "2024-08-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5632000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 1.48,
+        "latest_quarter_filed": "2024-08-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.81,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "shares_outstanding": {
+        "value": 956000000,
+        "as_of": "2024-08-23",
+        "filed": "2024-08-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7682000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8430000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 241323080000,
+      "pe_ttm": 43.45
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

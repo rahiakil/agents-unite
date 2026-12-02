@@ -1,0 +1,359 @@
+{
+  "ticker": "INTC",
+  "date": "2024-08-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-08-05",
+  "news_cutoff": "2024-08-05T20:00:00Z",
+  "generated_at": "2026-12-02T07:18:00Z",
+  "collected_at": "2026-12-02T07:18:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intel\" stock after:2024-08-01 before:2024-08-06",
+  "news_stats": {
+    "raw": 26,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 4,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamMwZDFFMGdhQ2tfcWV1MkF1S0pVeVlWSWNkanVDLWg4ZDN5UmFIQVc0ak4tTDVLWWFFWUZJVWdMcEd0T0ozSWFYS0lOTjV3SDhVVzVvRUp6Z1NrMjVXb250ZHVyVjV6enhWdkFJRUdBQ0huS1R4Zzlla0h4LWU2V3FzTUp5TEV1V3lOS2xFYnVJQ3RmU2YybW92ZFI1UTI5a1M4ekVKN1gzV3c?oc=5",
+      "title": "Why Intel is suspending its dividend - as stock heads for worst drop since 2000",
+      "snippet": "MarketWatch, 2024-08-02T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.765,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01Vmc3SG41R292MzdlVGw2Q3daTmgtS0ZqUTRWN3FXQ2JmUGs4SFRMUUxwdnB0aXRyc2lvUW4yNjNFTHdyNTRIX0FHMVJIZ0RUZVJqRktwazZxU0lfajhGVWR1LXpKSGRfZ1BMc0hNT2o?oc=5",
+      "title": "Intel's stock plunges as company cuts 15% of workforce, struggling to fund chipmaking business",
+      "snippet": "CBC, 2024-08-02T07:00:00+00:00",
+      "publisher": "CBC",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.823,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMndySFN2NGdkbDBEN085Y2hZakZpaHBkQzRXOTk1RmpMTlp6cWhhQnAzbmE3d2kwQ003YWJ0cFlnWWlNQWk0bUxQQ2xZR191S3BHSjJESVhrYlFqeVB5a3Z1S1poQ3ZxZjBLRFRKY3VsUGI1UkNVdXdxTVFydFNIZVIybEpDdE5nTDYxdklSN2o3U0hORk55cDdiUE1IaFQ2c09qQXhCeE95dUhmX2xjb0NLVFNBN0Z5NGhBQTVVR214QQ?oc=5",
+      "title": "Intel's stock drops 30% overnight - company sheds $39 billion in market cap",
+      "snippet": "Tom's Hardware, 2024-08-02T07:00:00+00:00",
+      "publisher": "Tom's Hardware",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlh0UXp3YWN6M21DbmVWSndoWTU5RTViaXBPM1dMMkFxRnpreEFFQ1BaZGtvTkJ4UmRKejlDUEVwd0NiWEFyRHFjMWhMMUtMemsyUFpMZXZlWWFPbGY4QmFUdGJuNE5qdG1kZDI2UC12ZTBPM3NwRlVLc282OVpjb0Y3MjVkWko4Rlkyc2xWTF9HOGFZQUpzUHJGWE1kZGpXakZxdGR3?oc=5",
+      "title": "Intel woes continue as stock crashes by 28% after slew of company setbacks",
+      "snippet": "PC Guide, 2024-08-02T07:00:00+00:00",
+      "publisher": "PC Guide",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2pxQmhsQWI5MWpJdERJYjVsRjU0dnZqZEg0ZXR5dHJHcVA4MGE1WmVQeWtYaVZ2TF9aWkJOcGxwUFRXclh1NGQtR1MyZUFjdEtHUmZHcUJFWW5EQTFQV1k4WDNXWnVjc05kcUkwLWpSRnVVMGZGcC1yQVI5X3hXdXQxcGtVV0VQRV80bWVrNkVPRWFmNFpDVWtXMFE?oc=5",
+      "title": "Intel was once a Silicon Valley leader. How did it fall so far?",
+      "snippet": "Vox, 2024-08-02T07:00:00+00:00",
+      "publisher": "Vox",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGVJVEdJMUJVTFROek83ejN2akQyM0xnR3dNcFhpeF9TVWhrVjk2eFZ5VFQ3TnVLWUlfUnY0eDBoMEE4c3Z5TWhoWHQxQUc2NHluM2U3T1BoVnVRVmVzcTRuNnZuTkJRSUJaSDJGR3YzWGU5VDl1ZHZqUWtsY2NzWVZkNXpmc1JOS3hoOTdmd3NJTVJFSTNFVmtWZUdvd0ZlZVh2bHhJSEV0RjQyOFVBUWI0eVBPVDZkbGVRTUZpQUdwVUhINUE?oc=5",
+      "title": "Intel suffers one of its worst days in 40 years as stock plunges 26%, loses $30M in market value after earnings miss",
+      "snippet": "New York Post, 2024-08-02T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.931,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGd0OU1BM2Y0VVdoYzg2aEVGWUVxdGZCcHNQckJCT08tTi13bWNQdFZHT1dabE53X1lSZFJ4UXpIdy1SZVdCYXdGcVpiWUROd2pJVEljZW9Zd2VzenlIbTdjTUd4aW55TE5Yc0p5Q1pzYnNINEpEaENhWUJ5dHpqVlZ5blM3Tm5qMENCRThjX1I?oc=5",
+      "title": "Intel stock on pace for worst day since 1974",
+      "snippet": "CNBC, 2024-08-02T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzBpNjY2MzlEMG9rYU1xdzlNcWIxSDRIMDk4ZHhxNkZEcHdwMVU0cXJOTndWWi1LaGlmNF9wRWpfMlBPelJ5RUgtdEx0dFJBM3MzR3VuZ3BaczN1OU51cVpyRDZzZFEtdERIS2hqNTB6cFhNNEZ6VVp3T21jUDlQUWFUdTBGa29aOHQtcVlLZmRKN29aWlkxd0VuWWZKcTRmY2dUV2NKMnNKWHZZZlkzRQ?oc=5",
+      "title": "Intel shares slump 26% as turnaround struggle deepens",
+      "snippet": "Reuters, 2024-08-02T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWnVJeXpFa2Z0LVZ3cWl2azdZTXFRQ1lnZ2lmV25JRXN4X2FyTFI3dkk1Y2paNXdFcDcxeTlqZ2xfM2hleDJvTHVTR0paaUpQX2NPYkdTcnJYZUt1Yk81RzJLRFBHZkY3aWlkUXBPcGluN3hEbmlXWURWdEJ6SWh1c1kwZEJuZ0hmN2VxSXg2T2g1ZC1XTk44YTNHaWdrRWhobjZ1cmc2blFTaW1VQnNsNlh4aHlsZXRjR0JjbW92RU9oXzRNZHdUcW1mYmh5S28?oc=5",
+      "title": "Intel plunges 30%, most since 1982, after announcing layoffs and weak guidance",
+      "snippet": "markets.businessinsider.com, 2024-08-02T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.832,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnV4WGNaMHcwaVBYWXJzaHlvNTBKXy05amZXTlEweUNDR1FSTzhncDFIZks3LV9FZHpyd1FxVG1XWDVrZjVtdExia0dZUFNJd3dyek5sVFVGa0s0VDlDRHc0d3pRb1ZidElob3c4X0pTb0dRT2c1TjFaUGR5cGRWaUFBR09FOEJFU2QwekdybDZuY2thMHhtVzdDY2FiNEt1dzRtZEtXRWswQdIBrwFBVV95cUxQUFdrWHVxdzU4UmNDR2VvOEdZOXZacFBJT1ZmQUZqclNmc3M4ZDZSaVpiVGZlVmxJT0laVmJQeWFoRkx1NVBvNnVwSGM0anRZMkFmZDNScHFzejJTUTBaSUNac2N0T3p5OGVDNS04WVhwYzVrdDc4Qm42UFZSQjlyc2hlWFlZWmJIcHFtcmJHazJPRi1ZajFHZm0wajUycmRscFpueHRheGxxR0NSUWdn?oc=5",
+      "title": "Intel has worst day on Wall Street in 50 years, falls to lowest price in over a decade",
+      "snippet": "CNBC, 2024-08-02T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-08-02T07:00:00+00:00",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.848,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000124/intc-20240629.htm",
+      "title": "SEC 10-Q filed 2024-08-02",
+      "snippet": "10-Q",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTC/history",
+      "title": "INTC daily price history (Yahoo Finance)",
+      "snippet": "close 20.11 on 2024-08-05",
+      "published_date": "2024-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-08-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000124/intc-20240629.htm",
+      "title": "SEC 10-Q filed 2024-08-02",
+      "published_date": "2024-08-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm",
+      "title": "SEC 10-K filed 2024-01-26",
+      "published_date": "2024-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/intc-20240801.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-01",
+      "published_date": "2024-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021508/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021504/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021499/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021384/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021382/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760224021380/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 72904785,
+      "volume_vs_avg_20d": 2.02,
+      "return_20d_pct": -40.84,
+      "return_5d_pct": -34.77,
+      "dividend_last": {
+        "ex_date": "2024-05-06",
+        "amount": 0.125
+      },
+      "dividends_ttm": 0.375,
+      "dividend_yield_ttm_pct": 1.86
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000050863.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 36,
+      "10-Q": {
+        "filing_date": "2024-08-02",
+        "report_date": "2024-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000124/intc-20240629.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/intc-20240801.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-26",
+        "report_date": "2023-12-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021508/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021504/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021499/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021384/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021382/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760224021380/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "point_in_time": "facts filed on or before 2024-08-05",
+      "revenue": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 12833000000,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 55121000000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": -1654000000,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 879000000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": -0.38,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.24,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "shares_outstanding": {
+        "value": 4276000000,
+        "as_of": "2024-07-26",
+        "filed": "2024-08-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11287000000,
+        "as_of": "2024-06-29",
+        "filed": "2024-08-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48334000000,
+        "as_of": "2024-06-29",
+        "filed": "2024-08-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 85990360000,
+      "pe_ttm": 83.79
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

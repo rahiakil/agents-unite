@@ -1,0 +1,180 @@
+{
+  "ticker": "ALNY",
+  "date": "2026-12-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-01",
+  "news_cutoff": "2026-12-01T21:00:00Z",
+  "generated_at": "2026-12-02T23:02:40Z",
+  "collected_at": "2026-12-02T23:02:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alnylam Pharmaceuticals\" stock after:2026-11-27 before:2026-12-02",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVDZ1NGJIN3BwTGpmZ1hlMjRWSGZsZ1EzOHZXTWdoY0hTdktJUThId3JuZGl1bXhCcmRpbV8xSTVtMVFnS3JqNE9MRkxBNE92VWhUT2ljT2dfUGw2OHBEVXc1QkF0dG1DcTNJZzlKemxtX19xbld5Y3dHbTRULVNVbGtKXzNhZ2wxTU9UZ3l0d0RmRG9hQ2VRMHhBdjU4ME5mbENqQllNdVB6M3lTWUszTDFndjlxMmlXMlQxeEk0emJFR2w0X1NFckFJcDdYQndHNno4ZnVwaGMwVklJYVhsbWhfLVVpVlF3MlZra9IB8gFBVV95cUxQaTFic0FYY01LandFMUJXTTJlZmNVdU9YRFgxalFqM1RkcVRsX1JJS2VEazJiVXAtVEJ0bjJfdm16MV9ZM29VZnprWVU2Vk5lWG85Z3ZHQVlUeUlNT3ZVbnZZYTJISnppU0hDS3FzaE92M2tBV2VzNFJmUXg5bHhRTVpfSk42WmJLbk0xdENERktyeVkyTWFrRS01d1ZzOXRwZHNUU0lYcW1rVTZnN1UzQ2VhdWNTZWNwb0ZiZFVJMFhhRS00TjB5UVllc08zaVlaZTFKekw4SVJsT0JtcUxrZDF5Q2hCU2VCVnB0ckhua1Z3Zw?oc=5",
+      "title": "Alnylam Pharmaceuticals (ALNY) Wins FDA Approval For Livsayis, Is A 43% Undervaluation Justified?",
+      "snippet": "Simply Wall St, 2026-11-30T07:09:33+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-11-30T07:09:33+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.848,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ALNY/history",
+      "title": "ALNY daily price history (Yahoo Finance)",
+      "snippet": "close 164.53 on 2026-12-01",
+      "published_date": "2026-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001178670.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001178670.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/alny-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2912255,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 4.13,
+      "return_5d_pct": 5.48
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001178670.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000076/alny-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1178670/000162828026007497/alny-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001178670.json",
+      "point_in_time": "facts filed on or before 2026-12-01",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1458086000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5013242000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2167335000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2649363000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 16.19,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 19.86,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 133937576,
+        "as_of": "2026-10-23",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1755817000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 677723000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-28",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 22036749379,
+      "pe_ttm": 8.28
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "ndx"
+    }
+  }
+}

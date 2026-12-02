@@ -1,0 +1,294 @@
+{
+  "ticker": "AXP",
+  "date": "2026-12-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-01",
+  "news_cutoff": "2026-12-01T21:00:00Z",
+  "generated_at": "2026-12-02T23:02:40Z",
+  "collected_at": "2026-12-02T23:02:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"American Express\" stock after:2026-11-27 before:2026-12-02",
+  "news_stats": {
+    "raw": 30,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 9,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PSEJ6cVBnMHFieTZGUjNaQV95SWxSOWJRaGNrRGdMcjM2WEJ5b21NcjJBMDg4TVc4MTlFMVNZMVRuRTJsUGpkcHYxdXNzRzA?oc=5",
+      "title": "AXP Stock Quote Price and Forecast",
+      "snippet": "CNN, 2026-12-01T17:41:02+00:00",
+      "publisher": "CNN",
+      "published": "2026-12-01T17:41:02+00:00",
+      "published_date": "2026-12-01",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlVHUmpVMmJCbEEzaGNvSVNURlROa3pCTnZrOW1iamRxWC1BRjNwdDJpQzhrQW9FMWp5U3BwY0hwSXVGeGplQmdTbHJVNDNYWk4zMDZSY2NqNGZIdXJINm52aFo5d210VVRqcjlScmdDcWYtLXlNOXh6Z1BxRE1JTl92MEhWZVZWMG1EeExDSUVKcTJBa0JIRWZTMVlUSTl6QWdLMnFB?oc=5",
+      "title": "What American Express Shares Strong Holiday Spending Means For Shareholders",
+      "snippet": "Yahoo Finance, 2026-12-01T14:12:39+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-01T14:12:39+00:00",
+      "published_date": "2026-12-01",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNVNCTHlnNUYwSlpKMEEycmdhZlJGSzdRN1FCSlFKc1RUQll5Zm9KSzhna2NnaVhIdkFOaGNvRWJsT0xibk5wRjZjMFl0d1VBRTF1YXM5S0VUQV9XbnMyN0hLbEQ3bktmcnZTZlV6ekZoU0xHS1B5Y0JOOTd3SVZGZThVNFlZSlpDU3dhNkxPeTAzWmpIdG5UdWtMSDdDRkdYYTRDVVd2T3FvNWpscHo3ZUJsYVh3M21PVWd4ZnFqVzVycEU?oc=5",
+      "title": "American Express stock: Jess Ling takes over as marketing chief",
+      "snippet": "ad-hoc-news.de, 2026-11-30T14:46:48+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-11-30T14:46:48+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHBoLVpvZnJ4Q1NlYUtnOThvMmt3OTVWRms5Wjc1cE1jdXdLSWx0SHVERGlMVTMtSS1ORGdOc1o5bC1PSlNjUkJXX2lwTjNZclB4aFVvVTBYc2s1UmFHS1UwVEtkU3ljV3hkQ19lS09zeDlSTEEzQmRjV1RGMVJoZ2xfdnJGLTNUc0NwdkprUFZ4UGQzWVVDTjN3ZjVkQjQwTklsd0I4UEJvVnc?oc=5",
+      "title": "Is American Express Stock Underperforming the Dow?",
+      "snippet": "Yahoo Finance, 2026-11-30T13:25:48+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T13:25:48+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGs2Rl9xelIzWXFpQkxuSlE5bUNJbThZTTBfU1lldTVVcFFhZzNfbjBvcEtHM2ZyTjYyOWQ4T2dDLV9FTmlTay1aWUM1QjBpTC1sek5nRlF2WDJkenVZNWZSTl9sLS1yZS1PRlJQMWZqZHluQlk5RzQwQVE2d25HQTVXeGRJZW9qWi1GR1RObUVCRENpY2pjV0l2Mks5SDlGdGQ2M3FpWHhIbE83NVE?oc=5",
+      "title": "American Express (NYSE:AXP) Stock: Holiday Spending Keeps Card Stocks in Focus",
+      "snippet": "kalkine.com, 2026-11-30T13:21:00+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-11-30T13:21:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdTU3cVdlbkNtSW1tcWp0bFN4M1l0anN4UVhKdHhDS0xobmtQUUJZM1FFRzU2WWUwRW41dU9vU2hjWGpBVmNyWUhhOHp3QlVYSWRyZjNGNTJCdWJRVjZNbVZHR3JkekVRcnlUV0ptWnhhTXRlcE1PWVFmVGE5dG12RS10QnR5d0xBTGhQM1ZBZXpXVUkzRW85ZUVxcGVDUE1rS1k4dUhlWlJ2bHY1My1wRFJteWxtTm00OWJNYlk4cS0xejJxMXh3ak14M19hd0lHQS1BdHE3SDdUd2M?oc=5",
+      "title": "American Express (NYSE:AXP) Stock Gets Price Target Trim from Rothschild & Co Redburn",
+      "snippet": "MarketBeat, 2026-11-30T13:09:42+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-11-30T13:09:42+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbktadkJNZ09hMnFfSFRNUEdBRTd3MlBMVXdkOXE3NmNVT2lvekNBYTY2UU55MlZhV0ZKcTBTd2V5c3Ftc3E5b2M0UWRFMXZSeFNVSWxtencwMzNtWjRrQ2ltM1Q5YVNSc0RCTkxLdnViVlB5cjdMRUhrODc4cmpIYU1ITHAxN3ZjVXpod3E5UHp6em5haTBQMzdWdnYwUjV4?oc=5",
+      "title": "The Zacks Analyst Blog Highlights Visa, Mastercard and American Express",
+      "snippet": "Yahoo Finance, 2026-11-30T10:41:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T10:41:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45WU4tbmQtZ1VQUy1tLXJKTDM3dXFZWkJKVzFDdjYyLVJIZDdkOWczeDRxdEszMWJiTmZfX2FyamVDb0cwUlBv?oc=5",
+      "title": "American Express Company Stock Price Forecast. Should You Buy AXP?",
+      "snippet": "StockInvest.us, 2026-11-30T08:00:00+00:00",
+      "publisher": "StockInvest.us",
+      "published": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QRkUxUjJuMXpYeW9ZLVpSeHI5Z2NkSEZHSHV2bGFNQlJYdGlHX3VQdEI2UU5xTHMwM3NUWV9walc1cXJnMHJxUUF6RG02OWppRHhjRjY3QTZYbWJsSUhnOEZn?oc=5",
+      "title": "American Express (AXP) Stock Forecast and Price Target 2026 $AXP",
+      "snippet": "MarketBeat, 2026-11-30T08:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-11-30T08:00:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN3R6VmNUb3BWVFJLTlNfZW1YTzBHZjJudGpMTzRiOHhpQ3FMaGVwSTNVdGlTWkw1Y0xFcDNaQThCbHE2aldzcW0xQVRmQzBmQU9BTkFnVGFzYVF2eXBSVm1XY2d2Zl92NGNvY1Y0OF9fT3Y3ZVZOWDYtVXppMnNzeWdHaWxoNVZVQjF4OElqVDA0bG44OTU1VTBIa0dib2k4d3RWT0lNQkowVmhKRjlQT2R4NFRCUQ?oc=5",
+      "title": "American Express stock gains 0.55% to EUR 291.60 premarket",
+      "snippet": "ad-hoc-news.de, 2026-11-30T07:30:47+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-11-30T07:30:47+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXP/history",
+      "title": "AXP daily price history (Yahoo Finance)",
+      "snippet": "close 314.51 on 2026-12-01",
+      "published_date": "2026-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-23",
+      "published_date": "2026-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/axp-20261023.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-23",
+      "published_date": "2026-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2871355,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -4.11,
+      "return_5d_pct": 2.48,
+      "dividend_last": {
+        "ex_date": "2026-10-09",
+        "amount": 0.95
+      },
+      "dividends_ttm": 3.67,
+      "dividend_yield_ttm_pct": 1.17
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2026-10-23",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-23",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/axp-20261023.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "point_in_time": "facts filed on or before 2026-12-01",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 6858000000,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 26711000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3649000000,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12166000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 5.43,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.78,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 670552018,
+        "as_of": "2026-10-15",
+        "filed": "2026-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 43203000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 58538000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-23",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 210895315181,
+      "pe_ttm": 17.69
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

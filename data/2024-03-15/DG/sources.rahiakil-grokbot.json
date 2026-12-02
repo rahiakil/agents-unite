@@ -1,0 +1,373 @@
+{
+  "ticker": "DG",
+  "date": "2024-03-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-15",
+  "news_cutoff": "2024-03-15T20:00:00Z",
+  "generated_at": "2026-12-02T20:08:20Z",
+  "collected_at": "2026-12-02T20:08:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar General\" stock after:2024-03-11 before:2024-03-16",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGJIYm1BVEdaRTZqS3hzRkNxMjFicHRXLVRDSS1uRXhZdmdhZWFPTUFVLWdlREl2enFsZEtYUl92akxkTWJkWjFZME02cnpjbXY1Vzd2QmtiYWc3Q0VkRXZvODEtWWt6NjRialQtQi11U1V0YUxtYzBPM3RPRS0xbkdXQjZ0dzhPTFc4U3A0bTl6LXZvT056TlVZZUJFY3AyWEdvX3RQSmZiQ1NJN3RyNQ?oc=5",
+      "title": "News | Dollar General Says It\u2019s on Track To Open Roughly 800 Stores This Year",
+      "snippet": "CoStar, 2024-03-14T07:00:00+00:00",
+      "publisher": "CoStar",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMFZQMUw1RVBIbXlmclNscFFjeVVZbTRvbk9yc1VBQUNKRDRwSnl3SGY4blltZHpMRER2VjZQd0dQUlU2cnhSdmVuZTBjMHlyc0c0blNzUFgxUGsweDhwZFBGRmhGTzk4VnYzMTRzZGZNZnhrVW9V?oc=5",
+      "title": "Dollar General will remove self-checkout from 300 stores to prevent shoplifting | CNN Business",
+      "snippet": "CNN, 2024-03-14T07:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPampBeEpwb2pxdXZnbkg2R25nY1hnaXlqXzh0LWlPTzJXMWVhSUNOT2ZHNWtCWEJETDRQOGZIM0VNOHlrYU96ZVFjWlV5UVc5Qk1MTGhicjB3dERydDdOcURBUzh0aHlzc3BsRG5XUTR0SnJoaktuY1cyckZKZThUbGowUmJkVFhyNGFzMHFacGhlQjBa?oc=5",
+      "title": "Dollar General plans 800 stores this year as rival Dollar Tree pulls back",
+      "snippet": "Retail Dive, 2024-03-14T07:00:00+00:00",
+      "publisher": "Retail Dive",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGhjSWRqZE0tYVF2SksycXhhRVUtdFlwRGFCVDZDQ2ZzSVZNYTlsSGNwM0R1Tm5wQTlhekwyd1RJN3BXamlkT0x5WFVHMGRtOGgyNWNnVHBuVHlOdkRfLWpwTVFJWkFTNVJlWVJTTUZ3eEUyUEI2bUw4QWk5MWNVVTNHOGNPeWR4M0t0TGhNeWFVTGdTM3BzWEd2R1VkaG54czB6SElEbzE5eTA?oc=5",
+      "title": "Dollar General is taking checkout back out of your hands because of theft",
+      "snippet": "Business Insider, 2024-03-14T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXF2cG5qMXRMVnRQenA3LWZTQXNHODVHNllPYVJSdVFNOHdSa2xHUzdZUGlxdmNpdG1veGRjUVZoQUJfdXBueU5RWGFkTFBEOC1YbV9jekhkMTlFYzdWZmJYakFEU2I3X0dSeGFVaTdmaXBYa3lPM2tkTzNucmpSdVpUcnlhZw?oc=5",
+      "title": "Dollar General is opening more stores while rival Family Dollar is closing 1,000",
+      "snippet": "Quartz, 2024-03-14T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWZNb2JtLTdERGVpclBfNFRsdTYybVMwY1BMLXJhdmNmdDJBTUlBTGtEQTlETG9QSFk2bzNNNUctT212XzlkSWxyY1FVcEhRenY0TDdoN2E5NURlM0RwaWVzbUxWZGRFOHVxdVJTcEhuRFM5WHJ2N0JTQU1nNVJPRUZXenpsV3RWMmE4VEZ5MTFRbkQtTlB6dnZ0TUJLZzN3SUpkaUppbzlfbFUzSE5RcjRuRGlZNzU4bC1tbUh0MUlTQQ?oc=5",
+      "title": "Dollar General flags margin hit as consumers shift to essentials",
+      "snippet": "Reuters, 2024-03-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORTBmTVF6NVF4ZnFuSjlpdlB0WHV6Y25ZSExjaHdFV283engyQ29GMFF3VnN0RF9kV1hJYmJwa1ZHc1BEczAwcjctQU1QOWg4R0JocFduQWR1TF8yS3ptQWVDdURYdXdPX3Q0R3VVanVRYjE1dU1QcDFYX2xDV01uYXZKTQ?oc=5",
+      "title": "Dollar General Stock Turns Lower on Weak Outlook",
+      "snippet": "Barron's, 2024-03-14T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWNyckV4VlViUUZ1N1RESnpxbzBrQ19zOU5UR1lNZElNbnVhX1FMVDZuMHJnM3FzcGNYZGNwUno2VllIS3RZMEVxZGV3YnZKcDRSdmszS1VVdEY1VENKOHdTamJzSVNsOXVWeXd1RnJ6WDJWa0tESFBNUnhJWkZoTlhZRW5PdlZkeGFV?oc=5",
+      "title": "Dollar General Makes 3 Changes to Self-Checkout Strategy",
+      "snippet": "Progressive Grocer, 2024-03-14T07:00:00+00:00",
+      "publisher": "Progressive Grocer",
+      "published": "2024-03-14T07:00:00+00:00",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUlkbVp5cjMtbk9KcG5Uc25hQXRhQXFYV2dkaTVxWDFDNUUtb3VpZlk4VFJkMll5c0dRTDliSUYyUEs1TklfdDNydnZEQjB2NVZZUzhrc09TdS1fckRyNUlNT3VNT3dvLWJfQlRPN0RNRndUY0R1UFN3TGtJWGVRNHZadlYzeG5JbXlWYlBKalQ4U2wwd3lxbjNvZGxfUzU3U3JJcE9kbG5xV1RWcjlHOU9iTnRPQ20xQVJuVw?oc=5",
+      "title": "Dollar General employees at Wisconsin store make statement by walking out: 'We quit!'",
+      "snippet": "USA Today, 2024-03-13T07:00:00+00:00",
+      "publisher": "USA Today",
+      "published": "2024-03-13T07:00:00+00:00",
+      "published_date": "2024-03-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWt6b3NHRDIwTmF0SXBqQTUyQnJzZjFOUGlWSlBYV1JOUkNIaERyb3M1Nmd6Z2U1YVNuSEx4NzdwLWFySG45cld1bXdiUFQyUVFFWmptemo0MlY2R3g5bzZTeE9USnJUMzJweFN1bERUdHNHMkdLSTlrbm44bVBvQS1fcFhOdFU?oc=5",
+      "title": "Why Earnings Season Could Be Great for Dollar General (DG)",
+      "snippet": "Yahoo Finance Singapore, 2024-03-12T07:00:00+00:00",
+      "publisher": "Yahoo Finance Singapore",
+      "published": "2024-03-12T07:00:00+00:00",
+      "published_date": "2024-03-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465924034202/tm247873d1_8k.htm",
+      "title": "SEC 8-K filed 2024-03-14",
+      "snippet": "items 2.02,7.01,9.01",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DG/history",
+      "title": "DG daily price history (Yahoo Finance)",
+      "snippet": "close 151.95 on 2024-03-15",
+      "published_date": "2024-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000029534.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023019576/dg-20231103x10q.htm",
+      "title": "SEC 10-Q filed 2023-12-07",
+      "published_date": "2023-12-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023004574/dg-20230203x10k.htm",
+      "title": "SEC 10-K filed 2023-03-24",
+      "published_date": "2023-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465924034202/tm247873d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-03-14",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006413/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006411/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006409/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006407/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006405/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006403/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006401/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324006399/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2879695,
+      "volume_vs_avg_20d": 1.44,
+      "return_20d_pct": 12.52,
+      "return_5d_pct": -3.41,
+      "dividend_last": {
+        "ex_date": "2024-01-08",
+        "amount": 0.59
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 1.55
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000029534.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 11,
+      "earnings_8k": {
+        "filing_date": "2024-03-14",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465924034202/tm247873d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-12-07",
+        "report_date": "2023-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023019576/dg-20231103x10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-03-24",
+        "report_date": "2023-02-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023004574/dg-20230203x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006413/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006411/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006409/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006407/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006405/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006403/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006401/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324006399/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "point_in_time": "facts filed on or before 2024-03-15",
+      "revenue": {
+        "latest_quarter_end": "2023-11-03",
+        "latest_quarter": 9694082000,
+        "latest_quarter_filed": "2023-12-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 39036002000,
+        "ttm_end": "2023-11-03",
+        "ttm_basis": "FY 2023-02-03 + YTD 2023-11-03 - YTD 2022-10-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-11-03",
+        "latest_quarter": 276246000,
+        "latest_quarter_filed": "2023-12-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1918596000,
+        "ttm_end": "2023-11-03",
+        "ttm_basis": "FY 2023-02-03 + YTD 2023-11-03 - YTD 2022-10-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-11-03",
+        "latest_quarter": 1.26,
+        "latest_quarter_filed": "2023-12-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.71,
+        "ttm_end": "2023-11-03",
+        "ttm_basis": "FY 2023-02-03 + YTD 2023-11-03 - YTD 2022-10-28"
+      },
+      "shares_outstanding": {
+        "value": 219497254,
+        "as_of": "2023-11-30",
+        "filed": "2023-12-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 365447000,
+        "as_of": "2023-11-03",
+        "filed": "2023-12-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6440845000,
+        "as_of": "2023-11-03",
+        "filed": "2023-12-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 33352607745,
+      "pe_ttm": 17.45
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

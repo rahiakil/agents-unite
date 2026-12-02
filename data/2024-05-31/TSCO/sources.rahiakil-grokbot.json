@@ -1,0 +1,174 @@
+{
+  "ticker": "TSCO",
+  "date": "2024-05-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-31",
+  "news_cutoff": "2024-05-31T20:00:00Z",
+  "generated_at": "2026-12-02T12:45:45Z",
+  "collected_at": "2026-12-02T12:45:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Tractor Supply\" stock after:2024-05-27 before:2024-06-01",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSCO/history",
+      "title": "TSCO daily price history (Yahoo Finance)",
+      "snippet": "close 57.058 on 2024-05-31",
+      "published_date": "2024-05-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000916365.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000916365.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5200 Retail-Building Materials, Hardware, Garden Supply",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000059/tsco-20240330.htm",
+      "title": "SEC 10-Q filed 2024-05-09",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000046/tsco-20231230.htm",
+      "title": "SEC 10-K filed 2024-02-23",
+      "published_date": "2024-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000054/tsco-20240425.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4831175,
+      "volume_vs_avg_20d": 1.37,
+      "return_20d_pct": 6.97,
+      "return_5d_pct": 0.72,
+      "dividend_last": {
+        "ex_date": "2024-05-24",
+        "amount": 0.22
+      },
+      "dividends_ttm": 0.852,
+      "dividend_yield_ttm_pct": 1.49
+    },
+    "company": {
+      "sic": "5200",
+      "industry": "Retail-Building Materials, Hardware, Garden Supply",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1228",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000916365.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2024-05-09",
+        "report_date": "2024-03-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000059/tsco-20240330.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000054/tsco-20240425.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-23",
+        "report_date": "2023-12-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636524000046/tsco-20231230.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000916365.json",
+      "point_in_time": "facts filed on or before 2024-05-31",
+      "revenue": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 3394834000,
+        "latest_quarter_filed": "2024-05-09",
+        "concept": "us-gaap:Revenues",
+        "ttm": 14651350000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 198167000,
+        "latest_quarter_filed": "2024-05-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1122305000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 1.84,
+        "latest_quarter_filed": "2024-05-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.33,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "shares_outstanding": {
+        "value": 107810395,
+        "as_of": "2024-04-27",
+        "filed": "2024-05-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 264085000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1729715000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 6151445518,
+      "pe_ttm": 5.52
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Other Specialty Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "ticker": "META",
+  "date": "2024-04-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-12",
+  "news_cutoff": "2024-04-12T20:00:00Z",
+  "generated_at": "2026-12-02T17:06:09Z",
+  "collected_at": "2026-12-02T17:06:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Meta Platforms\" stock after:2024-04-08 before:2024-04-13",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wOHIxNFZ0ajJLZDJoQTY4NndTZ2NpbmxRQzlYOFJDOG5uc0p6TFlOb2xOVEkxcGJpcFRrLUFiWWlST2xnUmxQaFRwSWFaWC1DaHV5eE1jVmxEY0Y1QXBNVDhvYmRDeThQdjR4NjlrU1JGVzZsQkxLXzBFanZuajjSAYQBQVVfeXFMTUdCWGhOTW5vbDJOYnc3UE4weDhFSXp1MXU2YlJwVHZhb25iMHhrYWRURzRlY2pKWmVzdmVHa3MzNHFkNGFzV0N5eEdSaW9TN2pjRDZpQm1fY2pqNG1kdHNaUHVfZ2loVm9DanppSzRvd2dERmJTSUZfRXpHdlJGNWw2ZkRB?oc=5",
+      "title": "Meta debuts new generation of AI chip",
+      "snippet": "CNBC, 2024-04-10T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-04-10T07:00:00+00:00",
+      "published_date": "2024-04-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjUtbkw5ZWFRcjd1enZvdk5tQTNMaFAtS2hqQ2lIV2RPU0dxanNKb21fWUlES1FIY3RfMklCWWxpOVpPNmdJQ1psa2I1Zm8zYVZHOGVJblBmRjFNM3M4X0JkYUMxTUhiSjlvMEx0Z25ieHMtbk5VNGMyS1Z6QWRMOE1GNTNLXzU4UHJmN0NRSFBJYTVFa2RiS2xOS3NJb2c?oc=5",
+      "title": "Meta Unveils Its Latest AI Chip - Here's What You Need To Know",
+      "snippet": "Investopedia, 2024-04-10T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-04-10T07:00:00+00:00",
+      "published_date": "2024-04-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/META/history",
+      "title": "META daily price history (Yahoo Finance)",
+      "snippet": "close 511.9 on 2024-04-12",
+      "published_date": "2024-04-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13142195,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": 4.08,
+      "return_5d_pct": -2.93,
+      "dividend_last": {
+        "ex_date": "2024-02-21",
+        "amount": 0.5
+      },
+      "dividends_ttm": 0.5,
+      "dividend_yield_ttm_pct": 0.1
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326801.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "point_in_time": "facts filed on or before 2024-04-12",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 40111000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 134902000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 14017000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 39098000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 5.46,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 15.19,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "cash": {
+        "value": 42827000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 18385000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 33.7
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

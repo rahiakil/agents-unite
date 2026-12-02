@@ -1,0 +1,81 @@
+---
+ticker: MRVL
+date: 2024-03-14
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.00
+lexicon_score: 0.00
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2024-03-14
+news_cutoff: 2024-03-14T20:00:00Z
+generated_at: 2026-12-02T20:15:47Z
+collected_at: 2026-12-02T20:15:47Z
+---
+
+# Sentiment
+
+Sentiment score: 0.00 (neutral, lexicon)
+
+Backfilled report generated 2026-12-02T20:15:47Z from sources published at or before the 2024-03-14 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.00 over 1 headline(s) from the 72 hours before the close; 0 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Decoding Marvell Technology Inc (MRVL): A Strategic SWOT Insight (Yahoo Finance, 2024-03-13)
+
+# Sources
+
+1 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-03-14 close (Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2024-03-14. 1 SEC EDGAR filing(s) dated 2024-03-13 to 2024-03-13. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-03-14 (US close) |
+| Close | 66.08 |
+| Prev close | 67.63 |
+| Change % | -2.29% |
+| Volume | 21,934,700 |
+| 52w range | 36.90 to 85.76 |
+| 52w position | 59.7% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Semiconductors |
+| SEC industry (SIC) | 3674 Semiconductors & Related Devices |
+| Volume vs 20d avg | 1.36x |
+| 5d return | -22.34% |
+| 20d return | -4.18% |
+| Market cap (close x shares) | 57.23B |
+| P/E (TTM diluted EPS) | n/a (EPS <= 0) |
+| Revenue TTM | 5.51B (to 2024-02-03) |
+| Revenue latest quarter | 1.43B (to 2024-02-03, filed 2024-03-13) |
+| Net income TTM | -933.40M (to 2024-02-03) |
+| Net income latest quarter | -392.70M (to 2024-02-03, filed 2024-03-13) |
+| Diluted EPS TTM | -1.08 |
+| Shares outstanding | 866.00M (as of 2024-03-06) |
+| Cash | 948.20M (as of 2024-02-03) |
+| Long-term debt | 4.06B (as of 2024-02-03) |
+| Dividends TTM | 0.2400 (0.36% yield) |
+| Last dividend | 0.06 ex 2024-01-04 |
+| Last 10-Q | filed 2023-12-01 (period 2023-10-28) |
+| Last 10-K | filed 2024-03-13 (period 2024-02-03) |
+| Last earnings 8-K (item 2.02) | filed 2024-03-07 |
+| Form 4 filings | 3 in 30d, 17 in 90d |
+
+# Notable Events
+
+- SEC filing: 10-K filed 2024-03-13

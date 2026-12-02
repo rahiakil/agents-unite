@@ -1,0 +1,207 @@
+{
+  "ticker": "EVRG",
+  "date": "2024-04-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-08",
+  "news_cutoff": "2024-04-08T20:00:00Z",
+  "generated_at": "2026-12-02T17:35:14Z",
+  "collected_at": "2026-12-02T17:35:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Evergy\" stock after:2024-04-04 before:2024-04-09",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1711269/000119312524088500/d780883d8k.htm",
+      "title": "SEC 8-K filed 2024-04-05",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2024-04-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EVRG/history",
+      "title": "EVRG daily price history (Yahoo Finance)",
+      "snippet": "close 52.78 on 2024-04-08",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001711269.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001711269.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4931 Electric & Other Services Combined",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126923000041/evrg-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-07",
+      "published_date": "2023-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126924000007/evrg-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-29",
+      "published_date": "2024-02-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1711269/000119312524051758/d763552d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-29",
+      "published_date": "2024-02-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1711269/000112760224012281/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2272020,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": 2.37,
+      "return_5d_pct": 0.08,
+      "dividend_last": {
+        "ex_date": "2024-03-08",
+        "amount": 0.643
+      },
+      "dividends_ttm": 2.512,
+      "dividend_yield_ttm_pct": 4.76
+    },
+    "company": {
+      "sic": "4931",
+      "industry": "Electric & Other Services Combined",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001711269.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 10,
+      "earnings_8k": {
+        "filing_date": "2024-02-29",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1711269/000119312524051758/d763552d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-29",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126924000007/evrg-20231231.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-07",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126923000041/evrg-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1711269/000112760224012281/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001711269.json",
+      "point_in_time": "facts filed on or before 2024-04-08",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1187900000,
+        "latest_quarter_filed": "2024-02-29",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 5508200000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 61100000,
+        "latest_quarter_filed": "2024-02-29",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 743600000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 0.25,
+        "latest_quarter_filed": "2024-02-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 3.18,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 229730266,
+        "as_of": "2024-02-21",
+        "filed": "2024-02-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 27700000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11053300000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 12125163439,
+      "pe_ttm": 16.6
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

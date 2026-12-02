@@ -1,0 +1,203 @@
+{
+  "ticker": "WAT",
+  "date": "2024-10-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-08",
+  "news_cutoff": "2024-10-08T20:00:00Z",
+  "generated_at": "2026-12-02T01:35:48Z",
+  "collected_at": "2026-12-02T01:35:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Waters Corp\" stock after:2024-10-04 before:2024-10-09",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WAT/history",
+      "title": "WAT daily price history (Yahoo Finance)",
+      "snippet": "close 358.91 on 2024-10-08",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000697.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001000697.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3826 Laboratory Analytical Instruments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524189466/d826830d10q.htm",
+      "title": "SEC 10-Q filed 2024-07-31",
+      "published_date": "2024-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524047491/d691142d10k.htm",
+      "title": "SEC 10-K filed 2024-02-27",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524189455/d860217d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-31",
+      "published_date": "2024-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024822/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024821/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024820/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 400405,
+      "volume_vs_avg_20d": 1.3,
+      "return_20d_pct": 9.37,
+      "return_5d_pct": 0.16
+    },
+    "company": {
+      "sic": "3826",
+      "industry": "Laboratory Analytical Instruments",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001000697.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2024-07-31",
+        "report_date": "2024-06-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524189466/d826830d10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524189455/d860217d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-27",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312524047491/d691142d10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024822/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024821/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1000697/000112760224024820/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000697.json",
+      "point_in_time": "facts filed on or before 2024-10-08",
+      "revenue": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 708529000,
+        "latest_quarter_filed": "2024-07-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2876534000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 142737000,
+        "latest_quarter_filed": "2024-07-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 595690000,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-29",
+        "latest_quarter": 2.41,
+        "latest_quarter_filed": "2024-07-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.03,
+        "ttm_end": "2024-06-29",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-29 - YTD 2023-07-01"
+      },
+      "shares_outstanding": {
+        "value": 59361927,
+        "as_of": "2024-07-26",
+        "filed": "2024-07-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 326427000,
+        "as_of": "2024-06-29",
+        "filed": "2024-07-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2006009000,
+        "as_of": "2024-06-29",
+        "filed": "2024-07-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 21305589220,
+      "pe_ttm": 35.78
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

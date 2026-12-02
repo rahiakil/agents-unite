@@ -1,0 +1,239 @@
+{
+  "ticker": "GDDY",
+  "date": "2024-06-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-17",
+  "news_cutoff": "2024-06-17T20:00:00Z",
+  "generated_at": "2026-12-02T11:21:26Z",
+  "collected_at": "2026-12-02T11:21:26Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"GoDaddy\" stock after:2024-06-13 before:2024-06-18",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GDDY/history",
+      "title": "GDDY daily price history (Yahoo Finance)",
+      "snippet": "close 138.04 on 2024-06-17",
+      "published_date": "2024-06-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001609711.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001609711.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7373 Services-Computer Integrated Systems Design",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000072/gddy-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-03",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000022/gddy-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-29",
+      "published_date": "2024-02-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000070/gddy-20240502.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000114/wk-form4_1718064741.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000112/wk-form4_1718063252.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000111/wk-form4_1718063240.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000110/wk-form4_1718063230.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000109/wk-form4_1718063219.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000108/wk-form4_1718063207.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000107/wk-form4_1718063195.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000106/wk-form4_1718063184.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1312250,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": 1.72,
+      "return_5d_pct": -2.82
+    },
+    "company": {
+      "sic": "7373",
+      "industry": "Services-Computer Integrated Systems Design",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001609711.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2024-05-03",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000072/gddy-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000070/gddy-20240502.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-29",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000022/gddy-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 8600,
+      "value_bought": 0,
+      "value_sold": 1197382,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000114/wk-form4_1718064741.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000112/wk-form4_1718063252.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000111/wk-form4_1718063240.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000110/wk-form4_1718063230.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000109/wk-form4_1718063219.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000108/wk-form4_1718063207.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000107/wk-form4_1718063195.xml",
+        "https://www.sec.gov/Archives/edgar/data/1609711/000160971124000106/wk-form4_1718063184.xml"
+      ],
+      "net_shares": -8600,
+      "net_value": -1197382,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001609711.json",
+      "point_in_time": "facts filed on or before 2024-06-17",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1108500000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 4326600000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 401500000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1729700000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2016-12-31",
+        "latest_quarter": -0.02,
+        "latest_quarter_filed": "2017-02-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.21,
+        "ttm_end": "2016-12-31",
+        "ttm_basis": "FY ended 2016-12-31"
+      },
+      "shares_outstanding": {
+        "value": 140940862,
+        "as_of": "2024-04-26",
+        "filed": "2024-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 664000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3794800000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 19455476590,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Internet Services & Infrastructure",
+      "tier": "sp500"
+    }
+  }
+}

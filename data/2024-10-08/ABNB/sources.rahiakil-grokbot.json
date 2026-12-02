@@ -1,0 +1,253 @@
+{
+  "ticker": "ABNB",
+  "date": "2024-10-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-08",
+  "news_cutoff": "2024-10-08T20:00:00Z",
+  "generated_at": "2026-12-02T01:35:48Z",
+  "collected_at": "2026-12-02T01:35:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Airbnb\" stock after:2024-10-04 before:2024-10-09",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdEp1c253Umc5MWFTVHBFSDhLaXBsM054bjFENlZUdFBPSGZzNVo5NEJHOXg2NlZPamtsMHBBQmJ5dHNsRVJIV2U5dUZwUXljTUthcUtNUzRQQTdxdWZjSjN5bkhKVndrcWt1N05XOEhFNXhtN1hEQ1dpTi00N3hlZGNfbUIzMk13RlJCOFZTWQ?oc=5",
+      "title": "\u2018Poltergeist\u2019 Home Sold & Will Become an Airbnb",
+      "snippet": "Remind Magazine, 2024-10-07T07:00:00+00:00",
+      "publisher": "Remind Magazine",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlZadmZnTDlqMHlmMGtOdm9HeHpGanE2ZFBxM19SVWhERnYwQ013Y1RnOENvN3Y1QkhpaWwxUWNWbFlnREFudzgzbVVkcWdfZU0yZHI2SGNvOHNISVQycWFLbGdKTjY4QlZPWk5abFRMQ212M0lFdENnbThiR2t1NUpLNUpzUUl6MlNJYnYzaGgtam04RU44S0k4eVVMa3hKTDRFTUVxTUhOZnkzZjNvVg?oc=5",
+      "title": "NYC's Airbnb crackdown has sparked an underground market for home shares",
+      "snippet": "New York Post, 2024-10-07T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkJXLVB3RTRvWks1UkIxLXNERm5RZWxxMVlIMVJPeDVzT1BpZmwwZnk2LWFaeFJJRkxKUVRTdTB4WWFuN01OTUYyRG54RTFSdDlHS0cwcnVPV3F5UllsQ1BlWmx4U19aOWM1SFVoTFAwUHBaLXNtUlNibnAxRUdYR08xR2NHLWVnSGNfd2ZOeXI3LU11cENxVUluNGk?oc=5",
+      "title": "I got duped by an Airbnb listing - I was shocked when I saw what was under the sheets",
+      "snippet": "New York Post, 2024-10-07T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGdZdzBBOW1yc2dVaTZwYWZtRU9tZVU3SDBiRXYtUUd5OVp5VmRRS0RYQVFjN3JQbFZ3UFkyeGRjU3VjLUZScWdkOHhCOW4ySGdDMmltTG1Mc1RhZ04taEc2aG51bm5paEI5QVgxNWZQTU1aT0hEXzRTR0pVdUZoZGFmMm5wcmdTcmNWeE0xMkM3cU81ODJ0aw?oc=5",
+      "title": "Airbnb \u2018a small factor in high Cape Town rentals\u2019",
+      "snippet": "Moneyweb, 2024-10-07T07:00:00+00:00",
+      "publisher": "Moneyweb",
+      "published": "2024-10-07T07:00:00+00:00",
+      "published_date": "2024-10-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanFJdEpRUWc3eWxjdzBabTRJOHJ6VDBSSHBXTERqdHZwT2JCVjBpMWE5dHV1MHdERWZjMGhuLXB6QlhrQkM5TVZ3UFVKanFFVmVjZy1GSlM3cm80RmM5VUpsTzI0RTNUWG40THdwR2g0Z2JaWG81dDg2NzdSV2JHTzVPejg0b1ZpN081VWZubzZrMzgtbGl2dE1RTG1RX2FIWXFZVUxPVDRZQQ?oc=5",
+      "title": "Poltergeist house will become Airbnb to replicate original film set",
+      "snippet": "Daily Mail, 2024-10-06T07:00:00+00:00",
+      "publisher": "Daily Mail",
+      "published": "2024-10-06T07:00:00+00:00",
+      "published_date": "2024-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABNB/history",
+      "title": "ABNB daily price history (Yahoo Finance)",
+      "snippet": "close 132.5 on 2024-10-08",
+      "published_date": "2024-10-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001559720.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7340 Services-To Dwellings & Other Buildings",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000024/abnb-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/abnb-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524194849/d831385d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024113523/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024112545/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024112537/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017024111506/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4146250,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": 15.1,
+      "return_5d_pct": 5.6
+    },
+    "company": {
+      "sic": "7340",
+      "industry": "Services-To Dwellings & Other Buildings",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001559720.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 28,
+      "10-Q": {
+        "filing_date": "2024-08-06",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000024/abnb-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312524194849/d831385d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972024000006/abnb-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 7,
+      "shares_bought": 0,
+      "shares_sold": 126492,
+      "value_bought": 0,
+      "value_sold": 16075795,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024113523/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024112545/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024112537/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017024111506/ownership.xml"
+      ],
+      "net_shares": -126492,
+      "net_value": -16075795,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "point_in_time": "facts filed on or before 2024-10-08",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2748000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10505000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 555000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4844000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "cash": {
+        "value": 18190000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1993000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

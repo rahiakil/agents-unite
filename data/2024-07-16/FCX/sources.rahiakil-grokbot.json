@@ -1,0 +1,182 @@
+{
+  "ticker": "FCX",
+  "date": "2024-07-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-16",
+  "news_cutoff": "2024-07-16T20:00:00Z",
+  "generated_at": "2026-12-02T08:58:54Z",
+  "collected_at": "2026-12-02T08:58:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Freeport\" stock after:2024-07-12 before:2024-07-17",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSEY0Yi04bVhGS1RCMGxVZEpEeFY2Mk55bTJTdm9Vc1V3b1QxSHVjNi1xdGZRbXNFOEtsWmpuYU1jUUVYN2JDbjZmQ3E4SE01WS1KSWE5bnF4VGxEaWxOZ1lCbTZoUkFHYUx6dmRDZC1mLXMzc2xOZFRqMC1wQjRWMzZOanpHcEJHQ044b1lsSVJOVVgyUUF6Zk9hWTRfaFVxU0g1S1BNNjJWb3BGNE84NjhZYw?oc=5",
+      "title": "Freeport LNG in Texas to restart one train this week after Hurricane Beryl",
+      "snippet": "Reuters, 2024-07-15T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-07-15T07:00:00+00:00",
+      "published_date": "2024-07-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FCX/history",
+      "title": "FCX daily price history (Yahoo Finance)",
+      "snippet": "close 50.07 on 2024-07-16",
+      "published_date": "2024-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831259.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1000 Metal Mining",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000019/fcx-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-08",
+      "published_date": "2024-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000011/fcx-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000026/fcx-20240702.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-02",
+      "published_date": "2024-07-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9844975,
+      "volume_vs_avg_20d": 1.12,
+      "return_20d_pct": 4.07,
+      "return_5d_pct": -1.44,
+      "dividend_last": {
+        "ex_date": "2024-07-15",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.6,
+      "dividend_yield_ttm_pct": 1.2
+    },
+    "company": {
+      "sic": "1000",
+      "industry": "Metal Mining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831259.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 20,
+      "earnings_8k": {
+        "filing_date": "2024-07-02",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000026/fcx-20240702.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-05-08",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000019/fcx-20240331.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000011/fcx-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
+      "point_in_time": "facts filed on or before 2024-07-16",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 6321000000,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:Revenues",
+        "ttm": 23787000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 473000000,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1658000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.33,
+        "latest_quarter_filed": "2024-05-08",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 1436489977,
+        "as_of": "2024-04-30",
+        "filed": "2024-05-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6340000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8656000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-08",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 71925053148
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Copper",
+      "tier": "sp500"
+    }
+  }
+}

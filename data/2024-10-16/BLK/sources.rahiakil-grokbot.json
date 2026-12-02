@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2024-10-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-16",
+  "news_cutoff": "2024-10-16T20:00:00Z",
+  "generated_at": "2026-12-02T00:53:16Z",
+  "collected_at": "2026-12-02T00:53:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-10-12 before:2024-10-17",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2NPN3NZallRQ1hRTEh0X1BGeU02N2pOMU5uR0NZVUFMeVNDSTFrVFl1T3ZwMWNyVjZKT3l3c3RrQ2lSZ3Bwd2xyVzNGcHlfYzQ5UXdHdzdzeEhLTFNCYWVFZjFHemxTNHI0MEV4Qk4yWVhHTWM2SEEtOS16aGEwU1BrbXhBYWk1MldTN1dGYkVBSjVTUFFKWXc2aEFnXzQ5Sm5acDRHX2RKSmNzc09HZFBFN3E?oc=5",
+      "title": "BlackRock, Fidelity snap up Hyundai India shares in record $3.3 bln IPO",
+      "snippet": "Reuters, 2024-10-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-10-14T07:00:00+00:00",
+      "published_date": "2024-10-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 1015.75 on 2024-10-16",
+      "published_date": "2024-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 555165,
+      "volume_vs_avg_20d": 0.99,
+      "return_20d_pct": 10.08,
+      "return_5d_pct": 6.26,
+      "dividend_last": {
+        "ex_date": "2024-09-09",
+        "amount": 5.1
+      },
+      "dividends_ttm": 20.3,
+      "dividend_yield_ttm_pct": 2.0
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-10-16"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

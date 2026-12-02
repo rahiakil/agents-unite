@@ -1,0 +1,173 @@
+{
+  "ticker": "ACGL",
+  "date": "2024-10-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-10-25",
+  "news_cutoff": "2024-10-25T20:00:00Z",
+  "generated_at": "2026-12-02T00:05:40Z",
+  "collected_at": "2026-12-02T00:05:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Arch Capital\" stock after:2024-10-21 before:2024-10-26",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000126/acgl-20241024.htm",
+      "title": "SEC 8-K filed 2024-10-24",
+      "snippet": "items 7.01",
+      "published_date": "2024-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ACGL/history",
+      "title": "ACGL daily price history (Yahoo Finance)",
+      "snippet": "close 105.3 on 2024-10-25",
+      "published_date": "2024-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000947484.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-10-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000947484.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000105/acgl-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000020/acgl-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-23",
+      "published_date": "2024-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000091/acgl-20240730.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-30",
+      "published_date": "2024-07-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1858145,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -7.15,
+      "return_5d_pct": -2.98
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0000947484.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2024-08-06",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000105/acgl-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000091/acgl-20240730.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-23",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000020/acgl-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000947484.json",
+      "point_in_time": "facts filed on or before 2024-10-25",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 4229000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 15474000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1259000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5406000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 3.38,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.6,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 376057841,
+        "as_of": "2024-08-02",
+        "filed": "2024-08-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1627000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 39598890657,
+      "pe_ttm": 7.21
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

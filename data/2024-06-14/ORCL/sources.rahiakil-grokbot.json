@@ -1,0 +1,280 @@
+{
+  "ticker": "ORCL",
+  "date": "2024-06-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-14",
+  "news_cutoff": "2024-06-14T20:00:00Z",
+  "generated_at": "2026-12-02T11:30:14Z",
+  "collected_at": "2026-12-02T11:30:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Oracle\" stock after:2024-06-10 before:2024-06-15",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ3ZrUExwZ2I1TTh1azVONnprQnA2UXlaTGNHc1otdlZVbVJ0cng2WkhYdjQ4NlNSN0RJZkNZY3RYSWdxaUJTMVdjTGNxRjBjRG1Zckd2MXRBa1ZZZm9wWGx4Tm9nMHhoYnVnU3pzQlRhRDZQWW1OemsxRnRWLUFxZEpTNXdEd05pR0xyQmNuS2NoTGpvY0xtV01PeGNjUDVwc0RmQW9JSG9DUXA4a1o5VVN0WGp5Qk43ekc2QkFxMW1rV0xmbjFyRHM1WVRPdw?oc=5",
+      "title": "Saurabh Netravalkar Dismisses Virat Kohli For A Duck; Fans Urge Oracle To Give Him A Salary Hike",
+      "snippet": "Mashable India, 2024-06-13T07:00:00+00:00",
+      "publisher": "Mashable India",
+      "published": "2024-06-13T07:00:00+00:00",
+      "published_date": "2024-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLU04NGowcnpwY2FXVkF5aTg4OWk0R3RiWUh2NkZYdzQwSGpsUHJCSlJHY0NyaWduOGdMZ1VkenBqQWZBVDNidnJpdk90elY0MjgybWFJT3RZeEhBM3pBNERySTk4SzU0Z1RUaXNqdzI3QXdiQ20yZlJIYWVPYXBtdFpqQTBIT2dDck1qU1haM2RoSWlTcEU2enZEcVl5eHBuVTlDLTlfOG11aEhoTmpjV0dPOW9naGNqNWp6MVRvWnhqY0NJRURFZWVUVjZZN3BiYTF4ZV9DODJqOUNYeWtUSEJ5aTYxS2EyZVlSa2F1Qm1OR0duMVU2QWNIUHlaZXdtUFHSAYcCQVVfeXFMTWNETlJleGZabFJTSUZpTlBkQUdNTThtdTNYVDdKalRFZ3dpQWRwLUtuUnRJVU80a05ENmRTOG1jT0dzdTJKUFo4V0ZUamc3Y201WHZ1UGNWNjNtc1FiTXJxRjEtM1JfajZfZXZ0UmRSdmhhYWV2TnFHRnNmdE5qcTBLY1dUeXh0QXM0cUppaTFmSVY1YWhmSk9LMVFScUxXV1lHQzg5Y1k4Wk90cy0yOUVPb0lkRkZJb19IRlE3TVcxV3dYNUVGUzN1a2l1cnNBdHBMbXdfQjFUcTh2alNLSkxyb1I4bmtrR1p0ejJyc1ZKNXoxZWdUMHZtVXhubG1jbEZDb1M2Vk0?oc=5",
+      "title": "Oracle Financial Services Software stock rises 8% to record high after parent firm posts strong results",
+      "snippet": "Livemint, 2024-06-13T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2024-06-13T07:00:00+00:00",
+      "published_date": "2024-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDdUVkZJV3g0VjgyQkVDeTBhZmRvNU1LX3hiVFdIbFBBVENkMk1aWWNqQ2hxNW1Nd2ExUTVOc0VkSVpHVU1vZ1VvMUJUOEJzRG0zQy1oQ2pLbm9XRngzcG9UdFBkbDFfNUpaYnNCR0xjb0lmM0pfdEk2R3ppM2ktQk11WjZscG9BejM0cW1zNmtpNXJDSjV3cF8wbUhxNFFnSlkzc0Y2RFfSAa4BQVVfeXFMTjVFdzI4RS1fLVRmRTVHelFvbm4tOTFxRGRnM0RaeDZ1dlZXa3ZLQy0tZXJqSWlFNXVxVDBxSXZacmpRZGk3NktKZkRLSjhreWJETmM5LVh2S1hfNmNlNTRuYnc2cU5FWWVYVmZTYVc4bVlqcGFPZ3B0QjZDQ1lZZGpGOTNaMU1MMUlzSjJOdE9wcmFSRzlQeHBURVNjYWJ0NktaQm9pOEk0d0hBUVln?oc=5",
+      "title": "Larry Ellison is $15B richer after Oracle shares hit new all-time high",
+      "snippet": "Fox Business, 2024-06-13T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2024-06-13T07:00:00+00:00",
+      "published_date": "2024-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOelcxN3dkcWFUU3YtUkVMVlBsMFI2OUthOFZ6MERmTExGNEZmSUJZNnd1VTRlMjhLeEpxTVNBam5mNEpiaGJQQnVkaHBJSG9PRUVqY013aDhmNk41R2N4N1lqTW1oWmZ1b0hRU2k4bmdFaGF0WmlXaDA1Vm94M3NzcnpwSTdIc3V3VjRnTkZB?oc=5",
+      "title": "Watch Out for These Levels in Oracle's Stock Price",
+      "snippet": "Investopedia, 2024-06-12T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-06-12T07:00:00+00:00",
+      "published_date": "2024-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlJMSGdWREVOelo2T0dUckJFZ2xMZ2phXy1vZl84Vk9xdnk4S3ZyY0t1Rmpyd0RabUZBTlRiQk93enVfUEppNHAwT1J5aHZHMkt2MHFfdDZiSVRvcGRmQ0t2czRQTTJJbmlmb3ZsMUFpa3RTVUFySXFLZXNTMG02aDVBRlFFd1FpdGkyd09Lakw1VURYTERqVW01VWxwLUtiZzRWY05ud203bFlCa1IzdF9FUkREdGhzUENMX1F0NW1nS193blE?oc=5",
+      "title": "Oracle gains as cloud infrastructure business gets AI boost",
+      "snippet": "Reuters, 2024-06-12T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-06-12T07:00:00+00:00",
+      "published_date": "2024-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMjBONGlOcmphMWpiV05lSjMyeExfRWliVnVNVmswNzBKRGNGSHE2dk1UMmJjTDBOVEFEU0NqZ0RZWUtJZU9DWlU0aVFjRlNDLWllNlYxMTFnWHVwNWNyZU05YlFxSzdCaU9KT2EzV0I1azloNnk4S3Zfb3Nidkd4RHVmempmalRHVXdXS2RqaG93OUo4eXItbXFOeE5SVHJLazZxVjVn0gGrAUFVX3lxTE1OUU9ud01fM05XN2pkY095bl9zLWQxMkJVYlFRMjJfMmc2TzREUFpVZGltaXhySGZRdGtnZ0h6cVpSTjdrWEluX09yTFJxWVFBbUwyY21LVHRPbjlUWkRrdjN0MGJsUnEyeU9HS09tTW53eWVaT3hlTHNlMHVhTDZWcEpmM3M3dS1WRjlqRDd1ZHhVMDZBNDlCcnRodlMwSFcwNHQ0enY4OEh4TQ?oc=5",
+      "title": "Larry Ellison is $19 billion richer after Oracle shares rally the most since 2021",
+      "snippet": "CNBC, 2024-06-12T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-06-12T07:00:00+00:00",
+      "published_date": "2024-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.823,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVhkWkpBSU1mVmc5Y1o3QWY2d3dDSU03cVRsdWRNd0hubUxGZmhLQkxjMi00Q3FMSDVzNHFQeHFfam9IN3FRb29CMU1iQl9tNG4wM1pEc3ZrVDFsX3d6bFZGazRxenZQc2xIbUxJamVTZEhDU3dQTUtFRkg3ZXZNMmhBdlpxUzBZdDc5MnVDNndEWVZCUllvYjBvdXdkUGt6ckpaTXl2TFM0V3JYUS1QVm1QQ1Q1X0F6MGhsVENVcGUtTWFidGc?oc=5",
+      "title": "5th Richest: Larry Ellison\u2019s Net Worth Leaps $15 Billion As Oracle Stock Hits Record",
+      "snippet": "Forbes, 2024-06-12T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-06-12T07:00:00+00:00",
+      "published_date": "2024-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.758,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YmRuUzJQSWU0WFktMzliSjFKMHhXZF91YUw3VHlSa2NnbVB1bWZ0VXZlWVdzbS1TWVFOa1U3cTNLeUZGNGU0SDRwZW1GNFpYamgtaU5MZVBXUl82MDFGaVhPTnhxa2F4Qlp1WTlIMHZka21RaGZ3dUJTejHSAYIBQVVfeXFMTnlocS1iZE5hLVd2akFpcnBOczlHTnZrazZ3eVR5Q2VfRnhzOWF5WFhoa19RSkV5anNoX2JqNVh2a05Xdi1US0d6UW9FdUlMUmd4dVVTTTRaMVBDeUk0R3dGXy1aSXVQTlB6UW83aGJSWTExNENmS19sM2s3YTZybmJuUQ?oc=5",
+      "title": "Oracle shares jump on Google and OpenAI deals despite earnings miss",
+      "snippet": "CNBC, 2024-06-11T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-06-11T07:00:00+00:00",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.756,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024071916/orcl-20240611.htm",
+      "title": "SEC 8-K filed 2024-06-11",
+      "snippet": "items 2.02,8.01,9.01",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORCL/history",
+      "title": "ORCL daily price history (Yahoo Finance)",
+      "snippet": "close 138.13 on 2024-06-14",
+      "published_date": "2024-06-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024029904/orcl-20240229.htm",
+      "title": "SEC 10-Q filed 2024-03-12",
+      "published_date": "2024-03-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm",
+      "title": "SEC 10-K filed 2023-06-20",
+      "published_date": "2023-06-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024071916/orcl-20240611.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-06-11",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9986960,
+      "volume_vs_avg_20d": 1.13,
+      "return_20d_pct": 13.07,
+      "return_5d_pct": 9.7,
+      "dividend_last": {
+        "ex_date": "2024-04-09",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.6,
+      "dividend_yield_ttm_pct": 1.16
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001341439.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 19,
+      "earnings_8k": {
+        "filing_date": "2024-06-11",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024071916/orcl-20240611.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-03-12",
+        "report_date": "2024-02-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024029904/orcl-20240229.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-06-20",
+        "report_date": "2023-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "point_in_time": "facts filed on or before 2024-06-14",
+      "revenue": {
+        "latest_quarter_end": "2024-02-29",
+        "latest_quarter": 13280000000,
+        "latest_quarter_filed": "2024-03-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 52510000000,
+        "ttm_end": "2024-02-29",
+        "ttm_basis": "FY 2023-05-31 + YTD 2024-02-29 - YTD 2023-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-02-29",
+        "latest_quarter": 2401000000,
+        "latest_quarter_filed": "2024-03-12",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 10807000000,
+        "ttm_end": "2024-02-29",
+        "ttm_basis": "FY 2023-05-31 + YTD 2024-02-29 - YTD 2023-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-02-29",
+        "latest_quarter": 0.87,
+        "latest_quarter_filed": "2024-03-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.89,
+        "ttm_end": "2024-02-29",
+        "ttm_basis": "FY 2023-05-31 + YTD 2024-02-29 - YTD 2023-02-28"
+      },
+      "shares_outstanding": {
+        "value": 2748514000,
+        "as_of": "2024-03-07",
+        "filed": "2024-03-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9481000000,
+        "as_of": "2024-02-29",
+        "filed": "2024-03-12",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-05-31",
+        "filed": "2022-06-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 379652238820,
+      "pe_ttm": 35.51
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "ticker": "C",
+  "date": "2024-06-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-14",
+  "news_cutoff": "2024-06-14T20:00:00Z",
+  "generated_at": "2026-12-02T11:30:14Z",
+  "collected_at": "2026-12-02T11:30:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Citigroup\" stock after:2024-06-10 before:2024-06-15",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 3,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWnBxM0taWVlUV3B1STFlbVFQZ2RIUVEzbnVtdVZlYVh2WWNILVdtcS1CbUtvaWJoYUlKM3RhWWt0UERJOEdsUTZlRmpvMHphcXlKQlg4WGlmckhxa2hkcFA3WnhKVkxKd2RjN2M3SlZxc1dVSzRBRDlwWHlvdy1ZcVkzbVJ5UzNoM2pSUUVVZkttdlN0WEp3MktJQmp0ak9yMi1LTEJLcGNGV09tNTJsUWl6WDRmZm1RbUI5UENUUQ?oc=5",
+      "title": "Citi's new wealth boss Sieg reshuffles leadership, pledges higher returns",
+      "snippet": "Reuters, 2024-06-12T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-06-12T07:00:00+00:00",
+      "published_date": "2024-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ENTZpblFScmNuNkxNOUc5ekk2QWlPcGJnUUV3cGR3NmdKMDUzVWJISWo0VWYwSHV3X0VxUmRvWUx6YW1XTHZVV3MwYVVCNC1zRmR2dmF2dUV4S29LMF9OTHlLaVYxcTZKWW9qSDFWalZFbE1mYUQ5eDM1ZTZzUQ?oc=5",
+      "title": "Internal Citi Documents Cite Multiple Problems Inside $515 Billion Wealth Unit",
+      "snippet": "Barron's, 2024-06-11T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2024-06-11T07:00:00+00:00",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/C/history",
+      "title": "C daily price history (Yahoo Finance)",
+      "snippet": "close 59.33 on 2024-06-14",
+      "published_date": "2024-06-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831001.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10717490,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -7.5,
+      "return_5d_pct": -3.97,
+      "dividend_last": {
+        "ex_date": "2024-05-03",
+        "amount": 0.53
+      },
+      "dividends_ttm": 2.12,
+      "dividend_yield_ttm_pct": 3.57
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831001.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "point_in_time": "facts filed on or before 2024-06-14",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 36223000000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 140086000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3047000000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 6602000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1.59,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.45,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1907439613,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 272730000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 285495000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 113168392239,
+      "pe_ttm": 17.2
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

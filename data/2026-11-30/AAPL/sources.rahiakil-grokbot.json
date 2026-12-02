@@ -1,0 +1,325 @@
+{
+  "ticker": "AAPL",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:55:35Z",
+  "collected_at": "2026-12-02T11:55:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 30,
+    "irrelevant_or_spam": 27,
+    "dup": 4,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXJfTTVmSFRHMjZwclFRempyT2g4ak9sVzhBRVIySVd2aTdBRE5qTWJDbDRvdzQtVllMQ0ZXT1NIRGpHckE3N3ZYbk82V1EwVEt2ZmhtbGh2RkVNQjhVTlBkRVA3YktzRC10eFJZX2NtUEVyTldkbVh4dFJRZ0pqYXBJUHFaa3lsSGhyOEJSTmg?oc=5",
+      "title": "OpenAI lawsuit coincides as Apple stock price faces short-term support pressure",
+      "snippet": "Traders Union, 2026-11-30T16:23:33+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-11-30T16:23:33+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWFZTUlUckVQb3hXd0RLdG9xT1d0Wmtqdlh3akJOVW5sc0wyUXdTRlloR0JwS2VJdnItWWxadW5vYVFDUG5vN0JOb1pFMFBIaElfMVA2SEpKVWFKWGNaX3libnpmQXRfMl9xWHVoLU5VelBSSGpwTnVZNGMtRU8xcF9xUFhGUkJZR19PZkNpN0ZuemJNNm44?oc=5",
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
+      "snippet": "Investor's Business Daily, 2026-11-30T16:01:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-11-30T16:01:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS3VHMVNHZ3JJYkVOR0d5ZzBGdzVjM3VUeHJxTmtITWJ4QXFCN2pNX0V4TXUzdkJoaVpxb24zU0pCaXNtcDZ6RENzS3hNSHhoR1ZMWkJrTkV6Y3IxY0JrTE9pSE01b3NqbHd5ZGk3QnZiT2gxWHdGQkdtNGZGcW1BNmN3Z2lZcF9LWUtQSUtrV2g0Mlk?oc=5",
+      "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
+      "snippet": "TIKR.com, 2026-11-30T15:11:15+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-11-30T15:11:15+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eblk4T1pTNWZiajVxMDdxTVR0eWtnV052SFhlSkU0SEM4Rk1ScjlERDVISDY2TGV5SENXcW5aZ05ReEtYUWJhWm5NVnc2dEtpZ2NZa3dlWDd0MFZqb0gtbjI3VW1HZTNtWElid0hVZFJ0OGVDd2c?oc=5",
+      "title": "Apple's 32% Rally Crushes the Magnificent Seven as Services and iPhone Share Hit Records",
+      "snippet": "BigGo Finance, 2026-11-30T14:55:00+00:00",
+      "publisher": "BigGo Finance",
+      "published": "2026-11-30T14:55:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3hPQ1c2RGt4emV3VHlWaHlzWEZXOWFyRmR5UlVXOGRtSlVaQl9vQ1BrZTFMUHRnYTVyMTFfaS1QMERfMW5ab0NrX0RZME5VTDhIQ3pHZ3VtMTZ5WmJTb1ZiLUp6R0pLQ0VQc0kxLVhwZHR3STQtdzJNOXp1MXNPX2g1QkN6czRmeTRMVmtreW5tUWFVZFhZblMzcXBZVDBfYV9jemV5UllVNEM0eTkzcGln?oc=5",
+      "title": "Last chance: The best Apple Cyber Monday deals are back in stock",
+      "snippet": "USA Today, 2026-11-30T14:51:00+00:00",
+      "publisher": "USA Today",
+      "published": "2026-11-30T14:51:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVRiLVhrNW82d3NWQkZldTVvMmtUNk9DZ1FrNXhRV0Vmd0hnYVZjUmpHWmRiOVhOQ2tzWVhLZTFCa1pmWnQ1X0h4S3VMQnBLV0N1NEFrZnhXYWsySUdFZHkxQ2lFVkJKZjRlLWFteV9LOTV3V0w3eDJ6eU1kSHkzcnQ2WmRvWnhvOGVndG5CN1k?oc=5",
+      "title": "Apple stock forecast: Break above $360 could open the way to $380",
+      "snippet": "Traders Union, 2026-11-30T14:45:28+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-11-30T14:45:28+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlU3b2otcjNiNjJpOTVVRjVnYzJwUFo3Nl9xdnV1alpUeW1qWDJZa21YMzVZdDNCQkVBVTR3bWRJTDNuTHQxVGRibktxaU9QY044UXdXRTA2Qy0tdkRMTTNiTXBLRzh5SzNtSGp2Sy12RkJMZjZfMEowMXlEbFhTY3dYOG1XLTFKRUlGaWU1S2NDb00?oc=5",
+      "title": "Is Apple Stock Still a Buy After Its 32% Run?",
+      "snippet": "Yahoo Finance, 2026-11-30T14:17:01+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T14:17:01+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbW5HalJMZUE2bks2azZkNFZ1Y3diLUtLN1BuNjEyUXpBUmt6M1BSREdILWlSbWNjZ0FtQ1BDclBDa1h3X0YyVDkwR2ptWWhoMjRVSGxKaUhaVFlFdXRiVUFNV25ET2IxNzhLYlU4V1NVdkVFbDJZZW9lQ3BTUFVNNWc0NzhvLUs2cVNn?oc=5",
+      "title": "Apple shares weekly forecast: Overbought signals point to rising near-term risks",
+      "snippet": "Traders Union, 2026-11-30T14:02:27+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-11-30T14:02:27+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVVNaVnRRX1pCXzBfZmt3MEFSTzNIS3hEdlV4ZmNfZDRnYUJDREJXNWhxZ3B6ZzY2bVRyQkpvYUNYTzRFM0tFQ0U2bGNPc2dzSmhmNWJsQ3BtWmtJRm9yNzUyUnJKeHhXcWhVZXB6VVNjQloyb2dadmdJc2dCWGFLd0dqX3JjMVBHMnFQa1dkVzlZYzF6c1ZUYi1YMnU0TnB2c2dhYTlJalljSnZ6QW5GVm1tM3IySU5JeWdOZ0d6bHo5MzJnVDJoQVQ0ckctU0dENlFCZV91U3BvcHZlOEk2ckZYT0tOcG1FSDV5SDlB?oc=5",
+      "title": "Apple's (NASDAQ: AAPL) Supply Chain Grip Faces A Federal Test As OpenAI Strikes Back Over Jony Ive Hardware Push",
+      "snippet": "Foreign Policy Journal, 2026-11-30T13:25:00+00:00",
+      "publisher": "Foreign Policy Journal",
+      "published": "2026-11-30T13:25:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5",
+      "title": "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?",
+      "snippet": "Yahoo Finance, 2026-11-30T12:56:21+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T12:56:21+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 354.0 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "title": "SEC 10-Q filed 2026-07-31",
+      "published_date": "2026-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "title": "SEC 10-K filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-02",
+      "published_date": "2026-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 50549110,
+      "volume_vs_avg_20d": 1.23,
+      "return_20d_pct": 2.72,
+      "return_5d_pct": 3.34,
+      "dividend_last": {
+        "ex_date": "2026-11-12",
+        "amount": 0.27
+      },
+      "dividends_ttm": 1.07,
+      "dividend_yield_ttm_pct": 0.3
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 28,
+      "10-K": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-07-31",
+        "report_date": "2026-06-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 112398,
+      "value_bought": 0,
+      "value_sold": 39643649,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/form4.xml"
+      ],
+      "net_shares": -112398,
+      "net_value": -39643649,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 114477000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2026-09-26 minus 9M to 2026-06-27",
+        "ttm": 478834000000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY ended 2026-09-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 30711000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2026-09-26 minus 9M to 2026-06-27",
+        "ttm": 132175000000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY ended 2026-09-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 2.1,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2026-09-26 minus 9M to 2026-06-27",
+        "ttm": 9.01,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY ended 2026-09-26"
+      },
+      "shares_outstanding": {
+        "value": 14532182000,
+        "as_of": "2026-10-23",
+        "filed": "2026-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 36305000000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 68208000000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 5144392428000,
+      "pe_ttm": 39.29
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

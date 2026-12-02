@@ -1,0 +1,288 @@
+{
+  "ticker": "TSLA",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:55:35Z",
+  "collected_at": "2026-12-02T11:55:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 19,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 6,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rRU1rVXFXUTRUV1NMRFhrVG1WT2ZoX0V1RzNWSEpXdFlOamJpbWZGcXlEMGg0VWpCS05aWUhnYVFiT09DMFNsaWRwUW1rU3lfQWdzZ0Iwdl9pTzdxVVZNWHRidzBxWXZRSkplVlV4a1FoYW5oa3Q0N0JPVQ?oc=5",
+      "title": "Why Is Tesla (NASDAQ:TSLA) Stock Rising Today? SpaceX Merger Talks Gain Momentum",
+      "snippet": "Stocks Down Under, 2026-11-30T20:30:03+00:00",
+      "publisher": "Stocks Down Under",
+      "published": "2026-11-30T20:30:03+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWTRENDNMNTJ0aDlnTjRsdGdqZi03WEhPOG9mY25OV1hOMEJ1YnV6UXItTXVBcGxOaEk2NHZJckVVbWc1Q2dFbjd3OU5DaVRTV1ZfNk9Eb0JVbm0wT1NSMFFvS0VHN01FdEJ6cWgzMEo2b1F0M21EWFZpZzY1Rk1hT0ZSUWRKLXE2NlpuUk1naWs1Sm5JTzNPV3dRSTJXa1ptNFVqMjBEZVYyX2FhQlQ2SmZDMmV3VnpCOGRTSWFZM2hkOC1BV1lj?oc=5",
+      "title": "Tesla - SpaceX merger premium scenarios: what Tesla holders could gain",
+      "snippet": "Investing.com, 2026-11-30T20:27:47+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-11-30T20:27:47+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5reHpBTl82bUJKa2xCWVd3RG5NZU1kZkxIYlVGTE82by1rS0liN0puRDljVTFESENPdjlseVp5Y2lBanlZMk1qeUp4RE82aUZUSVFia3BlMEVDZ3dYM0FjX1ZJTDg3WnRKMzZMd2VMeG5xWHhB?oc=5",
+      "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+      "snippet": "CNBC, 2026-11-30T20:27:23+00:00",
+      "publisher": "CNBC",
+      "published": "2026-11-30T20:27:23+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY29BQTltbEtfQ0k2VV9fQlVTeTYzMWtIQ2RnSkc2NWJEa1ctdkx4MWtHTWVwbF9qclF4amMyRzlnTzhEUk41bUVpbk5DYldTV19JZ3ZlOUJ6Sk55WEExb0hZZ1FPbHVIbkVfNERLWnRNb2QyazItRGRYZ3BkaEE0eVpjUzhmcjdPaTlnb3FNQUVMR2lLbmpZ?oc=5",
+      "title": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
+      "snippet": "Yahoo Finance, 2026-11-30T20:09:59+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T20:09:59+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJpV3U1RzJndW9uLTM4dkxqd0JXWGNUc3g4Zlg1bnl5bmRnd3lmMVBwb2JTLVlNLWxXanpqMl8wdVhUOHhCaHRISDBNR0VQVlRuSmUyR3dmNkJsV1Z2NkhlRE5QSS1NZXhCcXZUNHRUMkx4STRqdm5yRUxTVUtBSE9jYVRCTkZoWEd5TkZpRGUwZmNoaW1maXFMSzNSeTdzcVZhYVpfdTc5cHd3NEdHT0tCajFQOG1UNUh5bjNTeHZaSEpEVXc?oc=5",
+      "title": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors By Investing.com",
+      "snippet": "Investing.com, 2026-11-30T18:57:51+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-11-30T18:57:51+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhpMUQ4TXBZM2cyeWJpdEw3WEhkT1F4YVgtOVJJcVZuZ0F5TkU3al9saUVVQ3hnUm4zOVpiTkJjNGhVQ1JROWtzbldOdmlSM3d0UjFzTXhsQ0YzQmJjakxfUThhbnZfbVdrOWh5UndMd293dTY5bHVpcVNZckJoaTlVN0x6eWs1eW5hZUtlRTFfM1pPYTI3YlVUb2pkMWc?oc=5",
+      "title": "SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy?",
+      "snippet": "Yahoo Finance, 2026-11-30T18:18:02+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-11-30T18:18:02+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Z1ByenoxSHNkU0ttV2pPanNMYldTYlhVNkVERG9YdERSYU1oaUNDRXFnS1ZIem9fd280YTJLbGRGcTFwWGlkSHhnblEzTm1fNHJNRGpia21RM2tEd2ZIUVJySFBGNU5yRjNKLUJJWlowRzJqUndpVDhlS0pRdw?oc=5",
+      "title": "Tesla and SpaceX Stocks Rise on Merger Chatter. Be Careful What You Wish For.",
+      "snippet": "Barron's, 2026-11-30T18:07:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-11-30T18:07:00+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmVqeGFSS0Q5VlRna28yc1VSanFxcmRaYWtqSExFQ3I5d0tDci0tenh2REtnY3M0aG9JNlF4aHdXYmlmanFfY1AycElyUlc5MHdUOXZMaWlTSXlsNHNRMkFXS25YVHNSSlhrZldITUNGSjRWNktRWEE3MXJmd0kxMklJZjZJYUNFZ005aE81WHpkbmVOckxRU1dzYmM3c3ZzbUNRaThEWUNLdl9FWnZsWERlaDU?oc=5",
+      "title": "Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
+      "snippet": "TradingView, 2026-11-30T17:53:53+00:00",
+      "publisher": "TradingView",
+      "published": "2026-11-30T17:53:53+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTJrV0kzTHBBcDdCVWdISndNWGtuQUJLeklHakNiQmxnQmpXelJaYUZfdTA1dFJwdDIyMzcxV1l1T3hwcmdSVEM0NFEwOXZ4eVJoOEtxN2h0VG1aOWNzRjVZOXdRY3Jpa2NlamlxcmY5dkZhNVRQXzR1RVVuNDh2T1d6bGtRVWpSaG9paGtmaHpCOEpVMnhxRXNHOWNEeS1yX3J5VA?oc=5",
+      "title": "Tesla shareholders would get SpaceX stock in a merger that's drawing closer",
+      "snippet": "Startup Fortune, 2026-11-30T17:52:59+00:00",
+      "publisher": "Startup Fortune",
+      "published": "2026-11-30T17:52:59+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjZEakFtUUt2TlI3bkNXaDZlRXRSalBRb0Rkem1yUGNPdDJ0RV9PQm5yNkdTdXBkdFppVDgxWmRIeE9LOV9VUVVUWC1ES1Fobk5wWnBlOTcwNHVXbHBKYkhPM041eU5kNGlSaFZzSGt3TnA5Si15T2FuaXBvNU5fbVNPd3loUnBuai11UXQwMF9LcUx4QkQtV2k5Z20yQUNuUGRoc0Q4Y2RNbVdFZnkw?oc=5",
+      "title": "An analyst recommended buying Tesla stock due to its likely merger with SpaceX",
+      "snippet": "Oninvest, 2026-11-30T17:23:31+00:00",
+      "publisher": "Oninvest",
+      "published": "2026-11-30T17:23:31+00:00",
+      "published_date": "2026-11-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 413.73 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-29",
+      "published_date": "2026-01-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-21",
+      "published_date": "2026-10-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 35758965,
+      "volume_vs_avg_20d": 1.3,
+      "return_20d_pct": 3.48,
+      "return_5d_pct": 19.64
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2026-10-22",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-29",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 28046000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 103570000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 787000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3281000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.24,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.0,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3952757946,
+        "as_of": "2026-10-15",
+        "filed": "2026-10-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17853000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 7956000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1635374544999,
+      "pe_ttm": 413.73
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

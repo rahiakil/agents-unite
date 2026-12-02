@@ -1,0 +1,186 @@
+{
+  "ticker": "HLT",
+  "date": "2026-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-11-30",
+  "news_cutoff": "2026-11-30T21:00:00Z",
+  "generated_at": "2026-12-02T11:55:35Z",
+  "collected_at": "2026-12-02T11:55:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Hilton Worldwide\" stock after:2026-11-26 before:2026-12-01",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 6,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmVXNnFMVG5jNm9XWFFHeFpvVWxXYjVhbktmN1NuQ2pQcXhYVVIxU1ZLcjRUYkNtc091SXhoNGVmaG9LMnoyM1BRRjRvdlo0ak94d0Y2eTZEb0dBX1FZU3NKbE44S2dIM0FzbUdKdi03V2FkdzZjcl96ekdYOExQTHcySFZNVEhPX0pZdllCLTllc05ISjd6MVhLVXF4Qm5yb1FuVmFIdnlXNldONHlzU1NtSkQxend6UWxYRkQ5a1FNcTVWeDVrcGtBOHg5QQ?oc=5",
+      "title": "Here's How Much $1000 Invested In Hilton Worldwide Holdings 5 Years Ago Would Be Worth Today",
+      "snippet": "Benzinga, 2026-11-27T23:15:13+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-11-27T23:15:13+00:00",
+      "published_date": "2026-11-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HLT/history",
+      "title": "HLT daily price history (Yahoo Finance)",
+      "snippet": "close 368.85 on 2026-11-30",
+      "published_date": "2026-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001585689.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7011 Hotels & Motels",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000054/hlt-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-27",
+      "published_date": "2026-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000049/hlt-20261027.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-27",
+      "published_date": "2026-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1748500,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": 3.34,
+      "return_5d_pct": 3.54,
+      "dividend_last": {
+        "ex_date": "2026-08-21",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.45,
+      "dividend_yield_ttm_pct": 0.12
+    },
+    "company": {
+      "sic": "7011",
+      "industry": "Hotels & Motels",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001585689.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2026-10-27",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000054/hlt-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000049/hlt-20261027.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json",
+      "point_in_time": "facts filed on or before 2026-11-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3325000000,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12690000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 536000000,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1700000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2.39,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.47,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 222504355,
+        "as_of": "2026-10-22",
+        "filed": "2026-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 830000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12731000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 82070731342,
+      "pe_ttm": 49.38
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

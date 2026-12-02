@@ -1,0 +1,184 @@
+{
+  "ticker": "DLTR",
+  "date": "2024-05-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-06",
+  "news_cutoff": "2024-05-06T20:00:00Z",
+  "generated_at": "2026-12-02T15:07:01Z",
+  "collected_at": "2026-12-02T15:07:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar Tree\" stock after:2024-05-02 before:2024-05-07",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 4,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HQjF5SndGTS1ubGd2VV9GeENITExxMlVwMlpVbGM3V05QYTYwc1o2UU5iNXlpSTFya055Y043Ti1yTGJNS0phSU9xVUtTU2g4eXVRcDRrdDFMLVVseUxqOA?oc=5",
+      "title": "'The box is full of them': Dollar Tree shopper warns of workers hiding items in the back after they refused to sell her in-stock items",
+      "snippet": "The Daily Dot, 2024-05-03T07:00:00+00:00",
+      "publisher": "The Daily Dot",
+      "published": "2024-05-03T07:00:00+00:00",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "lexicon_compound": -0.735,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DLTR/history",
+      "title": "DLTR daily price history (Yahoo Finance)",
+      "snippet": "close 120.18 on 2024-05-06",
+      "published_date": "2024-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000935703.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570323000063/dltr-20231028.htm",
+      "title": "SEC 10-Q filed 2023-11-29",
+      "published_date": "2023-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570324000011/dltr-20240203.htm",
+      "title": "SEC 10-K filed 2024-03-20",
+      "published_date": "2024-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570324000007/dltr-20240313.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-03-13",
+      "published_date": "2024-03-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2234420,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -6.27,
+      "return_5d_pct": 1.15
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000935703.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 23,
+      "10-K": {
+        "filing_date": "2024-03-20",
+        "report_date": "2024-02-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570324000011/dltr-20240203.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-03-13",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570324000007/dltr-20240313.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-29",
+        "report_date": "2023-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570323000063/dltr-20231028.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "point_in_time": "facts filed on or before 2024-05-06",
+      "revenue": {
+        "latest_quarter_end": "2024-02-03",
+        "latest_quarter": 8639900000,
+        "latest_quarter_filed": "2024-03-20",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-02-03 minus 9M to 2023-10-28",
+        "ttm": 30603800000,
+        "ttm_end": "2024-02-03",
+        "ttm_basis": "FY ended 2024-02-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-02-03",
+        "latest_quarter": -1709800000,
+        "latest_quarter_filed": "2024-03-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-02-03 minus 9M to 2023-10-28",
+        "ttm": -998400000,
+        "ttm_end": "2024-02-03",
+        "ttm_basis": "FY ended 2024-02-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-02-03",
+        "latest_quarter": -7.78,
+        "latest_quarter_filed": "2024-03-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-02-03 minus 9M to 2023-10-28",
+        "ttm": -4.55,
+        "ttm_end": "2024-02-03",
+        "ttm_basis": "FY ended 2024-02-03"
+      },
+      "shares_outstanding": {
+        "value": 217983018,
+        "as_of": "2024-03-18",
+        "filed": "2024-03-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 757200000,
+        "as_of": "2024-02-03",
+        "filed": "2024-03-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3426300000,
+        "as_of": "2024-02-03",
+        "filed": "2024-03-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 26197199103,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

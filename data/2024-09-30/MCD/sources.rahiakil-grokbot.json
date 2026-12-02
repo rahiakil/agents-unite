@@ -1,0 +1,264 @@
+{
+  "ticker": "MCD",
+  "date": "2024-09-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-30",
+  "news_cutoff": "2024-09-30T20:00:00Z",
+  "generated_at": "2026-12-02T02:38:39Z",
+  "collected_at": "2026-12-02T02:38:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2024-09-26 before:2024-10-01",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2RZS3ZNZUhwcjM4UnJkZF9xR0phZXlmNlBZY1RqUDh2bUNUT2ZpeVdKZkl4TzUxcUNuWGhvYl9XTHRzVG42dGVZYkRLWWRacWVUOVBHM3plejZ5dzVXNUtGWFZfMzRaS09xWkE4TUNyRUJlbUpKVHZGckZkSC0zZXRlX0dyTURKVkdnb1VNOA?oc=5",
+      "title": "International McDonald's Menu Items That Should Come to the US",
+      "snippet": "Business Insider, 2024-09-29T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2024-09-29T07:00:00+00:00",
+      "published_date": "2024-09-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTHFfZjZxX2F3eEhpUW9WS3FZZmZXbVdNUkh3VzRJNDdZT0F1MTAyTjZ5Y0JZQmFMRzlQdnBJQURLY0h4YXlGMlM4UjB0YnhQMkQyR1dpRTJfM29WREZ1ak5temR3T2w3eVc2N0oydWFGdlhKRUd2b3dodnFrT01Wek91QzNrMVVsMUFLWkRhNHd1c0pjOERrUE5tR0pWRGFucV82a3hhaEQ4ZEl3OE00MnBFUkFWR0pNQXR1Mnh1eWNYdHpIdkFoSW5lcFpPeVhyY2hSTGhoQ203c3BodlVEXy1fMnZlN09tNHc?oc=5",
+      "title": "Renovated Tucson McDonald's takes down large mascot inflatable after complaints",
+      "snippet": "KVOA, 2024-09-28T01:22:21+00:00",
+      "publisher": "KVOA",
+      "published": "2024-09-28T01:22:21+00:00",
+      "published_date": "2024-09-27",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3pKTzlfTW9SQnlOc0JoWkFQQmZmc3A2WTFub3Z5MUVxb2xFdklKcWN4dmthbjBQb2R3VHRhSXVUS2J6a3dqanREeXdfdXpfbC0zb1A4bGtjNGlzREFBcjBBaXllUm01N2ZZU1owaEMzSF9leGZfR0QyQURDS2d6TGZBcHhrYmNWanNENUFvMXdzVjluMkxJSnI4RFBwYVk3bE5qZHcwcTdqNng0YXBNYzNYSTZOZzJ6VHNBQi1jaU1EdWEt?oc=5",
+      "title": "Man who used to study at McDonald's shares his essay about the experience that got him into Harvard",
+      "snippet": "Scoop Upworthy, 2024-09-27T07:00:00+00:00",
+      "publisher": "Scoop Upworthy",
+      "published": "2024-09-27T07:00:00+00:00",
+      "published_date": "2024-09-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOMndzOUNkQXViSmE1WDE0N2JaX3Q0dl9DSlliX1hONzJrNGdRUUpXVlI1TlUyaktwRnVqbmRsODdISkExdWtFWDBSdUd0OGJtZjYxMHNBbGUtdDVXVGlvSFZxQnl5M2FqeG5CZUd4SGpjNUR4MURNWmhGd1cxc2l3RG1fMDJsWm5iSWF6NlJDdHhsMmliUkRRaGtDM0VNeFVqRHRIblNBdGZ5emNWUzBaWDBab1NYVks3NzdEYTBaWVFZejdoc2dUVXN0SElnMTl1cEszb0E3cmtLNmlJU1JRR29rSnhISFd5VHhCYWltOXdtTjMxdzZtQmNKNVdEb2xpSms1YmE5blVLcEN2cHVvMk4wcXcyQ1F5WTlSVnRDaElnblY5OXptZ1pmYV9iM0VxaWNvVjdNbEZUZGNBTXfSAcMCQVVfeXFMUFY4b1NVR1oxa3ZrNVBZb1B3MmVBWEJ3YllycXFiQm5CTjZDZGstRmNHUUdHUXBLWVdCX2lxcFVNa0ZmZnlLV01iNU1WT3FHeFBudS1GNEY4UHBoU3hmcmJ3X1F3QTVsekxsdllCS3NnRkFRU2Y4d2t6U2NfU0ZvU3RoSVMyME5sU3I5X29xS2J2VUxTMGtpdVlDb1BhN3B2UEFibFZrT1FvQzBkMWJsbmN3SjV6M3hjVEpIUDUyY2tHaUl2WUc4Z0hGbGtiV09XWlBFeUpwTTgtUHRadE0xYVRuU19HdjBEOWFvY1l3WHBTc0VoWG9Vcl9Ha3BwZGlYclctWFY0dTNPTVVfY0FsQzBtUkhpLVA0UW8wSlpoYnlxczBmbExIdVlyRWllUC1odTVXRDVQSVYtNHRGNE5zWjF6bW8?oc=5",
+      "title": "Elon Musk\u2019s wealth surpasses McDonald's and Pepsi, soars to $270 billion with a $100 billion surge since",
+      "snippet": "The Times of India, 2024-09-27T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2024-09-27T07:00:00+00:00",
+      "published_date": "2024-09-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.881,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 304.51 on 2024-09-30",
+      "published_date": "2024-09-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000123/mcd-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-08",
+      "published_date": "2024-08-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-22",
+      "published_date": "2024-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000119/mcd-20240729.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-29",
+      "published_date": "2024-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000140/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000139/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000132/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000131/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2753485,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": 5.49,
+      "return_5d_pct": 1.82,
+      "dividend_last": {
+        "ex_date": "2024-09-03",
+        "amount": 1.67
+      },
+      "dividends_ttm": 6.68,
+      "dividend_yield_ttm_pct": 2.19
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2024-08-08",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000123/mcd-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000119/mcd-20240729.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-22",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 34685,
+      "value_bought": 0,
+      "value_sold": 10450973,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/63908/000006390824000140/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000006390824000139/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000006390824000132/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000006390824000131/form4.xml"
+      ],
+      "net_shares": -34685,
+      "net_value": -10450973,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2024-09-30",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 6490000000,
+        "latest_quarter_filed": "2024-08-08",
+        "concept": "us-gaap:Revenues",
+        "ttm": 25757700000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2022000000,
+        "latest_quarter_filed": "2024-08-08",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 8306800000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2.81,
+        "latest_quarter_filed": "2024-08-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.49,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 717343247,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 792000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 38524000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-08",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 218438192144,
+      "pe_ttm": 26.5
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

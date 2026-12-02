@@ -1,0 +1,189 @@
+{
+  "ticker": "NVDA",
+  "date": "2024-05-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-13",
+  "news_cutoff": "2024-05-13T20:00:00Z",
+  "generated_at": "2026-12-02T14:26:05Z",
+  "collected_at": "2026-12-02T14:26:05Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nvidia\" stock after:2024-05-09 before:2024-05-14",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHdBbWZtX1ExeFN1Mkc4SDc4UXdrZWcwY1V0OGlhdmkyMU9ucjJ1RzJoUi05TFZnV2VJaUtKVmgydWttUVVrbWxhbTFQMVZfQkZGODB6SVp1WEsxNGZ0UlFWX0l6VTNjd3I1WFNzbld2dVF5QklkellSTDQwd0VXUE9oQlV2eWp5N1lQY3VNM3NCOHhqNVppUA?oc=5",
+      "title": "Should You Buy Nvidia Stock Before the AI Chipmaker Reports Earnings on May 22?",
+      "snippet": "The Motley Fool, 2024-05-10T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2024-05-10T07:00:00+00:00",
+      "published_date": "2024-05-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVDA/history",
+      "title": "NVDA daily price history (Yahoo Finance)",
+      "snippet": "close 90.399 on 2024-05-13",
+      "published_date": "2024-05-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm",
+      "title": "SEC 10-Q filed 2023-11-21",
+      "published_date": "2023-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000028/nvda-20240221.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 454776700,
+      "volume_vs_avg_20d": 0.64,
+      "return_20d_pct": 5.11,
+      "return_5d_pct": -1.89,
+      "dividend_last": {
+        "ex_date": "2024-03-05",
+        "amount": 0.004
+      },
+      "dividends_ttm": 0.016,
+      "dividend_yield_ttm_pct": 0.02
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2024-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000028/nvda-20240221.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-21",
+        "report_date": "2023-10-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "point_in_time": "facts filed on or before 2024-05-13",
+      "revenue": {
+        "latest_quarter_end": "2024-01-28",
+        "latest_quarter": 22103000000,
+        "latest_quarter_filed": "2024-02-21",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2024-01-28 minus 9M to 2023-10-29",
+        "ttm": 60922000000,
+        "ttm_end": "2024-01-28",
+        "ttm_basis": "FY ended 2024-01-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-01-28",
+        "latest_quarter": 12285000000,
+        "latest_quarter_filed": "2024-02-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2024-01-28 minus 9M to 2023-10-29",
+        "ttm": 29760000000,
+        "ttm_end": "2024-01-28",
+        "ttm_basis": "FY ended 2024-01-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-01-28",
+        "latest_quarter": 4.98,
+        "latest_quarter_filed": "2024-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-01-28 minus 9M to 2023-10-29",
+        "ttm": 12.05,
+        "ttm_end": "2024-01-28",
+        "ttm_basis": "FY ended 2024-01-28"
+      },
+      "shares_outstanding": {
+        "value": 2500000000,
+        "as_of": "2024-02-16",
+        "filed": "2024-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7280000000,
+        "as_of": "2024-01-28",
+        "filed": "2024-02-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8459000000,
+        "as_of": "2024-01-28",
+        "filed": "2024-02-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 225997500000,
+      "pe_ttm": 7.5
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

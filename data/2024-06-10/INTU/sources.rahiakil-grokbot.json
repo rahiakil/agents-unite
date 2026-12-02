@@ -1,0 +1,195 @@
+{
+  "ticker": "INTU",
+  "date": "2024-06-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-10",
+  "news_cutoff": "2024-06-10T20:00:00Z",
+  "generated_at": "2026-12-02T11:59:25Z",
+  "collected_at": "2026-12-02T11:59:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Intuit\" stock after:2024-06-06 before:2024-06-11",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTU/history",
+      "title": "INTU daily price history (Yahoo Finance)",
+      "snippet": "close 567.24 on 2024-06-10",
+      "published_date": "2024-06-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000896878.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000026/intu-20240430.htm",
+      "title": "SEC 10-Q filed 2024-05-23",
+      "published_date": "2024-05-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687823000034/intu-20230731.htm",
+      "title": "SEC 10-K filed 2023-09-01",
+      "published_date": "2023-09-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000024/intu-20240523.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-23",
+      "published_date": "2024-05-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000141588924015392/form4-06042024_080612.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1629390,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": -10.29,
+      "return_5d_pct": 0.0,
+      "dividend_last": {
+        "ex_date": "2024-04-09",
+        "amount": 0.9
+      },
+      "dividends_ttm": 3.48,
+      "dividend_yield_ttm_pct": 0.61
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0731",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000896878.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2024-05-23",
+        "report_date": "2024-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000026/intu-20240430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-23",
+        "items": "2.02,8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000024/intu-20240523.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-09-01",
+        "report_date": "2023-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687823000034/intu-20230731.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/896878/000141588924015392/form4-06042024_080612.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json",
+      "point_in_time": "facts filed on or before 2024-06-10",
+      "revenue": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 6737000000,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 15813000000,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2023-07-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 2389000000,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 3072000000,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2023-07-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-04-30",
+        "latest_quarter": 8.53,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.97,
+        "ttm_end": "2024-04-30",
+        "ttm_basis": "FY 2023-07-31 + YTD 2024-04-30 - YTD 2023-04-30"
+      },
+      "shares_outstanding": {
+        "value": 279547000,
+        "as_of": "2024-05-16",
+        "filed": "2024-05-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6481000000,
+        "as_of": "2024-04-30",
+        "filed": "2024-05-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5952000000,
+        "as_of": "2024-04-30",
+        "filed": "2024-05-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 158570240280,
+      "pe_ttm": 51.71
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

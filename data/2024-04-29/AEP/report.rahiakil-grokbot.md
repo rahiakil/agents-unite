@@ -1,0 +1,82 @@
+---
+ticker: AEP
+date: 2024-04-29
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.11
+lexicon_score: -0.11
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2024-04-29
+news_cutoff: 2024-04-29T20:00:00Z
+generated_at: 2026-12-02T15:44:00Z
+collected_at: 2026-12-02T15:44:00Z
+---
+
+# Sentiment
+
+Sentiment score: -0.11 (neutral, lexicon)
+
+Backfilled report generated 2026-12-02T15:44:00Z from sources published at or before the 2024-04-29 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.11 over 1 headline(s) from the 72 hours before the close; 0 read positive, 1 negative, 0 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- AEP aims to cut more jobs through voluntary severance program after January layoffs (The Columbus Dispatch, 2024-04-27)
+
+# Sources
+
+1 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-04-29 close (The Columbus Dispatch). Price data from Yahoo Finance daily bars dated on or before 2024-04-29. 1 SEC EDGAR filing(s) dated 2024-04-26 to 2024-04-26. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-04-29 (US close) |
+| Close | 86.67 |
+| Prev close | 85.26 |
+| Change % | +1.65% |
+| Volume | 2,853,600 |
+| 52w range | 69.38 to 93.56 |
+| 52w position | 71.5% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Utilities / Electric Utilities |
+| SEC industry (SIC) | 4911 Electric Services |
+| Volume vs 20d avg | 1.02x |
+| 5d return | +2.08% |
+| 20d return | +2.50% |
+| Market cap (close x shares) | 45.60B |
+| P/E (TTM diluted EPS) | 20.35 |
+| Revenue TTM | 18.98B (to 2023-12-31) |
+| Revenue latest quarter | 4.58B (to 2023-12-31, filed 2024-02-26) |
+| Net income TTM | 2.21B (to 2023-12-31) |
+| Net income latest quarter | 336.20M (to 2023-12-31, filed 2024-02-26) |
+| Diluted EPS TTM | 4.26 |
+| Shares outstanding | 526.18M (as of 2023-12-31) |
+| Cash | 379.00M (as of 2023-12-31) |
+| Long-term debt | 37.65B (as of 2023-12-31) |
+| Dividends TTM | 3.4200 (3.95% yield) |
+| Last dividend | 0.88 ex 2024-02-08 |
+| Last 10-Q | filed 2023-11-02 (period 2023-09-30) |
+| Last 10-K | filed 2024-02-26 (period 2023-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2024-02-26 |
+| Form 4 filings | 14 in 30d, 51 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- SEC filing: 8-K filed 2024-04-26 (items 5.02)

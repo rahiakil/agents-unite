@@ -1,0 +1,186 @@
+{
+  "ticker": "JNJ",
+  "date": "2024-03-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-26",
+  "news_cutoff": "2024-03-26T20:00:00Z",
+  "generated_at": "2026-12-02T19:04:21Z",
+  "collected_at": "2026-12-02T19:04:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Johnson & Johnson\" stock after:2024-03-22 before:2024-03-27",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOU5pcW83MmZjZ1JFQXNSNFNxZGNWcGZDd2FUUTBXb2FrZUI2SnZzOGlwSE9YeXFLcXNsRFRmTUF2Y255LTlVTzlyRHVWT1pqVVEzbjQwSUlyMFRxbjNZNGRGcFlYc2VIVDBiV1VHdDZFUElEcEU5X2tENFJUQXU5d0dNeHUxWWxiV3dOeFBxb28xQVp5VXZ5WFZSYXdyVnVFcmdXc0d1T0k?oc=5",
+      "title": "With Merck's key PAH approval on tap, Johnson & Johnson wins nod for combo tablet",
+      "snippet": "Fierce Pharma, 2024-03-25T07:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2024-03-25T07:00:00+00:00",
+      "published_date": "2024-03-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.758,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JNJ/history",
+      "title": "JNJ daily price history (Yahoo Finance)",
+      "snippet": "close 155.77 on 2024-03-26",
+      "published_date": "2024-03-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000200406.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000102/jnj-20231001.htm",
+      "title": "SEC 10-Q filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000004/jnj-20240123.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-23",
+      "published_date": "2024-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6994370,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -3.24,
+      "return_5d_pct": -0.28,
+      "dividend_last": {
+        "ex_date": "2024-02-16",
+        "amount": 1.19
+      },
+      "dividends_ttm": 4.76,
+      "dividend_yield_ttm_pct": 3.06
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0103",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000200406.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 51,
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/jnj-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-01-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000004/jnj-20240123.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-27",
+        "report_date": "2023-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000102/jnj-20231001.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "point_in_time": "facts filed on or before 2024-03-26",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 21395000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 85159000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 4049000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 35153000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1.68,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.88,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 2408767228,
+        "as_of": "2024-02-09",
+        "filed": "2024-02-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 21859000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 25881000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 375213671106,
+      "pe_ttm": 11.22
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

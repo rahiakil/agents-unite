@@ -1,0 +1,174 @@
+{
+  "ticker": "AJG",
+  "date": "2024-07-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-19",
+  "news_cutoff": "2024-07-19T20:00:00Z",
+  "generated_at": "2026-12-02T08:37:07Z",
+  "collected_at": "2026-12-02T08:37:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Arthur J. Gallagher\" stock after:2024-07-15 before:2024-07-20",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AJG/history",
+      "title": "AJG daily price history (Yahoo Finance)",
+      "snippet": "close 270.27 on 2024-07-19",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354190.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000354190.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6411 Insurance Agents, Brokers & Service",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000095017024050950/ajg-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-01",
+      "published_date": "2024-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000095017024013370/ajg-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-09",
+      "published_date": "2024-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000119312524113968/d828567d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 856465,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": 2.12,
+      "return_5d_pct": -0.29,
+      "dividend_last": {
+        "ex_date": "2024-06-07",
+        "amount": 0.6
+      },
+      "dividends_ttm": 2.3,
+      "dividend_yield_ttm_pct": 0.85
+    },
+    "company": {
+      "sic": "6411",
+      "industry": "Insurance Agents, Brokers & Service",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000354190.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2024-05-01",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/354190/000095017024050950/ajg-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354190/000119312524113968/d828567d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-09",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/354190/000095017024013370/ajg-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354190.json",
+      "point_in_time": "facts filed on or before 2024-07-19",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3256700000,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10622500000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 612700000,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1092100000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 2.8,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.02,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 218500000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-01",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1762600000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7989600000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 59053995000,
+      "pe_ttm": 53.84
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "tier": "sp500"
+    }
+  }
+}

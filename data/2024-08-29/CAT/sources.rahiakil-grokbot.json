@@ -1,0 +1,216 @@
+{
+  "ticker": "CAT",
+  "date": "2024-08-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-08-29",
+  "news_cutoff": "2024-08-29T20:00:00Z",
+  "generated_at": "2026-12-02T05:07:09Z",
+  "collected_at": "2026-12-02T05:07:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Caterpillar\" stock after:2024-08-25 before:2024-08-30",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CAT/history",
+      "title": "CAT daily price history (Yahoo Finance)",
+      "snippet": "close 351.64 on 2024-08-29",
+      "published_date": "2024-08-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-08-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000018230.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3531 Construction Machinery & Equip",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000045/cat-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-07",
+      "published_date": "2024-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000009/cat-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-16",
+      "published_date": "2024-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000042/cat-20240806.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465924093325/tm2422802-2_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465924093323/tm2422802-3_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465924093320/tm2422802-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465924092303/tm2422558-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2473420,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": 6.07,
+      "return_5d_pct": 2.71,
+      "dividend_last": {
+        "ex_date": "2024-07-22",
+        "amount": 1.41
+      },
+      "dividends_ttm": 5.31,
+      "dividend_yield_ttm_pct": 1.51
+    },
+    "company": {
+      "sic": "3531",
+      "industry": "Construction Machinery & Equip",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000018230.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2024-08-07",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000045/cat-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000042/cat-20240806.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-16",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000009/cat-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 2975,
+      "value_bought": 0,
+      "value_sold": 1018878,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/18230/000110465924093325/tm2422802-2_4seq1.xml",
+        "https://www.sec.gov/Archives/edgar/data/18230/000110465924093323/tm2422802-3_4seq1.xml",
+        "https://www.sec.gov/Archives/edgar/data/18230/000110465924093320/tm2422802-1_4seq1.xml",
+        "https://www.sec.gov/Archives/edgar/data/18230/000110465924092303/tm2422558-1_4seq1.xml"
+      ],
+      "net_shares": -2975,
+      "net_value": -1018878,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json",
+      "point_in_time": "facts filed on or before 2024-08-29",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 16689000000,
+        "latest_quarter_filed": "2024-08-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 66368000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2681000000,
+        "latest_quarter_filed": "2024-08-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 11007000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 5.5,
+        "latest_quarter_filed": "2024-08-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 22.06,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 484900000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-07",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4348000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 24472000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 170510236000,
+      "pe_ttm": 15.94
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "tier": "sp500"
+    }
+  }
+}

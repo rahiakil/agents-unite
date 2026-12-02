@@ -1,0 +1,195 @@
+{
+  "ticker": "AXP",
+  "date": "2024-07-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-16",
+  "news_cutoff": "2024-07-16T20:00:00Z",
+  "generated_at": "2026-12-02T08:58:54Z",
+  "collected_at": "2026-12-02T08:58:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"American Express\" stock after:2024-07-12 before:2024-07-17",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWRfSTY5djI1ODVIVUo3NVI0dFdOQ0J6X3packxVZUhCWFNlTUpEcDFNeUJVQ1pTenEtOGRtU09NSEViLTNkdFZGWFJpYURSNlBoSE5YTVE5bjJuSWlmTFFFSklkNXZwY2J0X1RTVFNXVkxYT2hfZTI2TUVxV0RDcFJBendtdVpLNkU0aG5tQ0RBeFlNLVMwQ2gwZmp3TF9HZHRCWTBqWXV0ZmxRTEl1dDYxWEUwM2FQVWZpTk9xWGNLZw?oc=5",
+      "title": "Amex\u2019s major $108 move targeting young Aussies sparks warning: \u2018Tread carefully\u2019",
+      "snippet": "Yahoo Finance Australia, 2024-07-15T07:00:00+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2024-07-15T07:00:00+00:00",
+      "published_date": "2024-07-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000049/axp-20240715.htm",
+      "title": "SEC 8-K filed 2024-07-15",
+      "snippet": "items 7.01",
+      "published_date": "2024-07-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXP/history",
+      "title": "AXP daily price history (Yahoo Finance)",
+      "snippet": "close 249.63 on 2024-07-16",
+      "published_date": "2024-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000031/axp-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-19",
+      "published_date": "2024-04-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/axp-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-09",
+      "published_date": "2024-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000029/axp-20240419.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-19",
+      "published_date": "2024-04-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2626245,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 11.04,
+      "return_5d_pct": 5.0,
+      "dividend_last": {
+        "ex_date": "2024-07-05",
+        "amount": 0.7
+      },
+      "dividends_ttm": 2.6,
+      "dividend_yield_ttm_pct": 1.04
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 33,
+      "10-Q": {
+        "filing_date": "2024-04-19",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000031/axp-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-19",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000029/axp-20240419.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-09",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/axp-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "point_in_time": "facts filed on or before 2024-07-16",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 5775000000,
+        "latest_quarter_filed": "2024-04-19",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 21342000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 2423000000,
+        "latest_quarter_filed": "2024-04-19",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8937000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3.34,
+        "latest_quarter_filed": "2024-04-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.16,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 719303053,
+        "as_of": "2024-04-15",
+        "filed": "2024-04-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 54213000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-19",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48826000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-19",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 179559621120,
+      "pe_ttm": 20.53
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

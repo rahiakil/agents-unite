@@ -1,0 +1,208 @@
+{
+  "ticker": "COIN",
+  "date": "2024-05-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-06",
+  "news_cutoff": "2024-05-06T20:00:00Z",
+  "generated_at": "2026-12-02T15:07:01Z",
+  "collected_at": "2026-12-02T15:07:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coinbase\" stock after:2024-05-02 before:2024-05-07",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSzBvRWxjTFB3WFZlNHIzVjhSN0hNajU0dkhWWjV3SUpTTmFUdTVEUjdTd1NURFNSYTdHX0xtRE1OTl9Ma0RqYXoxVFlURi1NSlFkd1VkOE9iYWhkQnRfV3lzRWtoZjc5aDFQX2tjRG9nVG4xeTI5U3NhZnhiUW53c1hCZ0xNQl8zOVNPQjhTVmI0Z9IBlwFBVV95cUxPODVWVUJmNV81Vm1hVTQ2eDh0MVg1ZC1HTjdRTi1XQ0ZSZm5qdktBNGlKRHNlQ0xKLW44S0kyX0puc0YzWktxaE4tYjY1NmlQbDRtWHdJZkZtSmNsYVAwWGFKamtsbnVSTFgtZE9fNERGTE9XT0t4ZExpZ3RRcE5ETWFzU0JBRjJnSXRWd3psejNBNUR5U3Vv?oc=5",
+      "title": "Bitcoin ETFs, Market Uptick, Drive Banner Q1 for Coinbase",
+      "snippet": "PaymentsJournal, 2024-05-03T07:00:00+00:00",
+      "publisher": "PaymentsJournal",
+      "published": "2024-05-03T07:00:00+00:00",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COIN/history",
+      "title": "COIN daily price history (Yahoo Finance)",
+      "snippet": "close 226.93 on 2024-05-06",
+      "published_date": "2024-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000087/coin-20240502.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000091/wk-form4_1714767214.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000090/wk-form4_1714688549.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000083/wk-form4_1714424318.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9421880,
+      "volume_vs_avg_20d": 1.03,
+      "return_20d_pct": -11.7,
+      "return_5d_pct": 4.02
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001679788.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 62,
+      "10-Q": {
+        "filing_date": "2024-05-02",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000089/coin-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000087/coin-20240502.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-15",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 44,
+      "shares_bought": 0,
+      "shares_sold": 35880,
+      "value_bought": 0,
+      "value_sold": 7614459,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000091/wk-form4_1714767214.xml",
+        "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000090/wk-form4_1714688549.xml",
+        "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000083/wk-form4_1714424318.xml"
+      ],
+      "net_shares": -35880,
+      "net_value": -7614459,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "point_in_time": "facts filed on or before 2024-05-06",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1637570000,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3973424000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1175479000,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1349127000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 4.84,
+        "latest_quarter_filed": "2024-05-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.58,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "cash": {
+        "value": 11747787000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4225014000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 40.67
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

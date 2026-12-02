@@ -1,0 +1,258 @@
+{
+  "ticker": "DG",
+  "date": "2024-04-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-16",
+  "news_cutoff": "2024-04-16T20:00:00Z",
+  "generated_at": "2026-12-02T16:50:53Z",
+  "collected_at": "2026-12-02T16:50:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar General\" stock after:2024-04-12 before:2024-04-17",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzdDTGpGb1ZwYzBnbzdVWjhidmpBYzhHQy1NMGxROHM0NGpxRkw5Unp4TEZpTjN6MFViZGxPMUctQ3pqbzhmNG94ZmkwZTlJUWxPT1BaYnNZbHJXb1o1ZFZ5ejlhMkdqNmNaUWVtU3prY0RnNmpmUnlyOXpzMTFIMFRvNEgzSTdCSGpqa2lJaGo?oc=5",
+      "title": "The Road Ahead: The hidden lesson in Dollar General\u2019s DGX stores",
+      "snippet": "C-Store Dive, 2024-04-15T07:00:00+00:00",
+      "publisher": "C-Store Dive",
+      "published": "2024-04-15T07:00:00+00:00",
+      "published_date": "2024-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZW9WLTA3ZkJvdUNEYzJMaDR4RjYtbGs5SGJkNXE2c19ka1FHOUJTUW9fb180R3JqVGRTalBiNkpRZHZPMldYVmJ4RTFGNVRlMEZtN2dtX2pUM0F2YUpoRTRlU2ZVYjh0YmR4R2VTSG9BVHFDckZVamZleDF3d2VocWJSaDZwMVAtYkh3Ti1oZw?oc=5",
+      "title": "Morning Smile: Plantersville gets a Dollar General",
+      "snippet": "WSFA, 2024-04-15T07:00:00+00:00",
+      "publisher": "WSFA",
+      "published": "2024-04-15T07:00:00+00:00",
+      "published_date": "2024-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3FfRl9seHJLRExkWHBhc2pGTFNwVWhROXk4eTFfTm1ZVDQyR01aYnpxWW8xY3I0cWRJYXlSM1dNTmRia1VQVGo2ODlETEJhWnZjaG5hV0Y2QmljRVExOGpYOWFZRUtWQ2kzRjJtQVFESVBaU1YxdjVJTldhakZFWWk2WnhHZ0hwZEVqc3pKcw?oc=5",
+      "title": "Montrose Dollar General shooting: Wanted man shot by deputy",
+      "snippet": "FOX 9 Minneapolis-St. Paul, 2024-04-15T07:00:00+00:00",
+      "publisher": "FOX 9 Minneapolis-St. Paul",
+      "published": "2024-04-15T07:00:00+00:00",
+      "published_date": "2024-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wZk83a3F1SnB1MzVHUDV6RjVYNGlyaVI3cHJWWUJWbGw0UGdPU19EaEZtazFtc204UTFYSS1aQ3hNZ0JXR3ZhNjRsUU1xajUxVHNnZVhINWh2VnZaMnBqdmJISnIySGFCSnBrMUxKYlpxeFpvX3c?oc=5",
+      "title": "Dollar General\u2019s $5 Glass Vase Is So Cute (You\u2019ll Want Like 5)",
+      "snippet": "Apartment Therapy, 2024-04-15T07:00:00+00:00",
+      "publisher": "Apartment Therapy",
+      "published": "2024-04-15T07:00:00+00:00",
+      "published_date": "2024-04-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.786,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2dJaTk0Mkx5UHFfVGNfMDYyVFo5RVM4SjZRZGduNHJldm1aeEYtV1NwczJjLTZQdm90Z3BUaXdzeHZJc3FINzh3Q1lQTHUtUkFRdEpKaGZPcmJBM2hrVWlhYzMwTjhZLXE2cUd1SjdUekw3b0xDN3NLWXpyU01NdGZqQTFkampIOHdaOWNUWGdPaW93eFZiZ3QxMTE1U1drSDVmd2dCaTZpcVpPQXE2aElmRExiNHhPYkRzZG8zTTdHN0dSTV90QXZybw?oc=5",
+      "title": "Dollar General opens new DG Market in Rice",
+      "snippet": "Corsicana Daily Sun, 2024-04-14T07:00:00+00:00",
+      "publisher": "Corsicana Daily Sun",
+      "published": "2024-04-14T07:00:00+00:00",
+      "published_date": "2024-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DG/history",
+      "title": "DG daily price history (Yahoo Finance)",
+      "snippet": "close 144.99 on 2024-04-16",
+      "published_date": "2024-04-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000029534.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023019576/dg-20231103x10q.htm",
+      "title": "SEC 10-Q filed 2023-12-07",
+      "published_date": "2023-12-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837024003813/dg-20240202x10k.htm",
+      "title": "SEC 10-K filed 2024-03-25",
+      "published_date": "2024-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465924034202/tm247873d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-03-14",
+      "published_date": "2024-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000106299324008323/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2092295,
+      "volume_vs_avg_20d": 1.02,
+      "return_20d_pct": -6.91,
+      "return_5d_pct": -5.48,
+      "dividend_last": {
+        "ex_date": "2024-04-08",
+        "amount": 0.59
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 1.63
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000029534.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 31,
+      "10-K": {
+        "filing_date": "2024-03-25",
+        "report_date": "2024-02-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837024003813/dg-20240202x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-03-14",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465924034202/tm247873d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-12-07",
+        "report_date": "2023-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837023019576/dg-20231103x10q.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 3009,
+      "value_bought": 0,
+      "value_sold": 468567,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/29534/000106299324008323/form4.xml"
+      ],
+      "net_shares": -3009,
+      "net_value": -468567,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "point_in_time": "facts filed on or before 2024-04-16",
+      "revenue": {
+        "latest_quarter_end": "2024-02-02",
+        "latest_quarter": 9858514000,
+        "latest_quarter_filed": "2024-03-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-02-02 minus 9M to 2023-11-03",
+        "ttm": 38691609000,
+        "ttm_end": "2024-02-02",
+        "ttm_basis": "FY ended 2024-02-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-02-02",
+        "latest_quarter": 401813000,
+        "latest_quarter_filed": "2024-03-25",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2024-02-02 minus 9M to 2023-11-03",
+        "ttm": 1661274000,
+        "ttm_end": "2024-02-02",
+        "ttm_basis": "FY ended 2024-02-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-02-02",
+        "latest_quarter": 1.83,
+        "latest_quarter_filed": "2024-03-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-02-02 minus 9M to 2023-11-03",
+        "ttm": 7.57,
+        "ttm_end": "2024-02-02",
+        "ttm_basis": "FY ended 2024-02-02"
+      },
+      "shares_outstanding": {
+        "value": 219671316,
+        "as_of": "2024-03-21",
+        "filed": "2024-03-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 537283000,
+        "as_of": "2024-02-02",
+        "filed": "2024-03-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6231539000,
+        "as_of": "2024-02-02",
+        "filed": "2024-03-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 31850144107,
+      "pe_ttm": 19.15
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "ticker": "EQT",
+  "date": "2024-06-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-28",
+  "news_cutoff": "2024-06-28T20:00:00Z",
+  "generated_at": "2026-12-02T10:20:39Z",
+  "collected_at": "2026-12-02T10:20:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"EQT\" stock after:2024-06-24 before:2024-06-29",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000110465924074758/tm2418151d1_8k.htm",
+      "title": "SEC 8-K filed 2024-06-25",
+      "snippet": "items 8.01",
+      "published_date": "2024-06-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EQT/history",
+      "title": "EQT daily price history (Yahoo Finance)",
+      "snippet": "close 36.98 on 2024-06-28",
+      "published_date": "2024-06-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033213.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000033213.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1311 Crude Petroleum & Natural Gas",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000021/eqt-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-24",
+      "published_date": "2024-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000008/eqt-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-14",
+      "published_date": "2024-02-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000018/eqt-20240423.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-23",
+      "published_date": "2024-04-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6956505,
+      "volume_vs_avg_20d": 1.41,
+      "return_20d_pct": -10.24,
+      "return_5d_pct": 0.03,
+      "dividend_last": {
+        "ex_date": "2024-05-07",
+        "amount": 0.158
+      },
+      "dividends_ttm": 0.624,
+      "dividend_yield_ttm_pct": 1.69
+    },
+    "company": {
+      "sic": "1311",
+      "industry": "Crude Petroleum & Natural Gas",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "PA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000033213.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2024-04-24",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000021/eqt-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000018/eqt-20240423.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-14",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321324000008/eqt-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033213.json",
+      "point_in_time": "facts filed on or before 2024-06-28",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1412268000,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 5660120000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 103063000,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 619062000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.24,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.43,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 441592000,
+        "as_of": "2024-04-19",
+        "filed": "2024-04-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 648048000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4897774000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 16330072160,
+      "pe_ttm": 25.86
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Exploration & Production",
+      "tier": "sp500"
+    }
+  }
+}

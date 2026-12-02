@@ -1,0 +1,255 @@
+{
+  "ticker": "SPGI",
+  "date": "2024-06-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-28",
+  "news_cutoff": "2024-06-28T20:00:00Z",
+  "generated_at": "2026-12-02T10:20:39Z",
+  "collected_at": "2026-12-02T10:20:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"S&P Global\" stock after:2024-06-24 before:2024-06-29",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOU10ZldxSElNc2FSeElNZE9iS1JpdVlZX25vQkdrSDhNQmNqTU1RZ3czRGRGejVlSWdXbzhYSl84SURiOE82a1F2X29iWUFuZ1ktRWJQdDFMZ2txUnF1OTI1OFNSbmpMcnVyQnNkM1ZUNHJ6eUg3N0JxU0RYUFFkSHktZHZWREJicUIw?oc=5",
+      "title": "S&P Global announces insider Martina Cheung as CEO",
+      "snippet": "Reuters, 2024-06-27T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-06-27T07:00:00+00:00",
+      "published_date": "2024-06-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWNkQjlJTVNYNGNZR2hYMVpoSzVqQ1QxMzBya1NscjZUeWVqeFpoWmhxYXlHOWZub2V2UzdYUXVMVkR6QXRxMm55R2wwVng3WlhTX3ZKbmpKZHZJZ25BVVM4a1I3bGl4d0syd3c2NGZYNUJpNkNYX1VXbGJPNTh0VmZKQzVSdw?oc=5",
+      "title": "S&P Global Ratings joins Project Guardian",
+      "snippet": "S&P Global, 2024-06-27T07:00:00+00:00",
+      "publisher": "S&P Global",
+      "published": "2024-06-27T07:00:00+00:00",
+      "published_date": "2024-06-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW5uOWF1ZDlhOFpYYzlhV2JiVE5jaUkxR09MTlNhYzR4eWJZeFJkQ3BTRVc4dVRkcUJ0OG0ySlJYem5icVFnNFNWU1ctU1lETDRqeWtJV0twMnNGakJUUG11Rnl0Mi1RQVVMZldzd1BWRWx2MklqRVM3NllhXzgyR3BJVFNYQQ?oc=5",
+      "title": "S&P Global Appoints Martina Cheung as CEO",
+      "snippet": "citybiz, 2024-06-27T07:00:00+00:00",
+      "publisher": "citybiz",
+      "published": "2024-06-27T07:00:00+00:00",
+      "published_date": "2024-06-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXZEaklyM3poUWNuWnRWbmhtakRCYzFNS2VVTWU0emphc1FrNTJOREdFQkFWQWgycnhWSk9SdkZvOE1SMEdreld0NU5tTkp6bDBINE50OUkwdFNqN3NYbUI4T2lnckhSRzZkdjMzU005blJpTkE1ZkVrZE14bTBXem5YakU1ejJzWmRhejdhOHJhcFctT0RqTQ?oc=5",
+      "title": "S&P Global Mobility: US auto sales advance again in June - Jun 26, 2024",
+      "snippet": "S&P Global, 2024-06-26T07:00:00+00:00",
+      "publisher": "S&P Global",
+      "published": "2024-06-26T07:00:00+00:00",
+      "published_date": "2024-06-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVFJJY0dOUVVxNjBiLVBfSVJ2OVBvaldYMVRRRmt0LUZjY2RLUXpvNTBNWmFJOWNtS1dFRktPX1MxSmZpakNCYXNZeHdYWUdwQVJHOFNBWDFoT2RkcElGWWtxZld6U2pfWW1EejMxdnA3UTJ6ZW5wY0x1bHZlSlhLSWFLLXRVZW9RLUhaN0hUY0ttZEJzbWVzRFJBSkxnbkpmdXlBN0c3WXRFZnBmWU1PT1hRZjk5TXNrOEhlX0VJa2txTllmVjFiS3BKT0dQLXV2Ml9USVFYYlFJSi1SMHBiTlRJRzVQWXY0cDRYYjVFRzdRLThweTVEZQ?oc=5",
+      "title": "Adani Ports and Special Economic Zone\u2019s outlook revised to \u2018Positive\u2019 by S&P Global, shares trade in green",
+      "snippet": "Upstox, 2024-06-26T07:00:00+00:00",
+      "publisher": "Upstox",
+      "published": "2024-06-26T07:00:00+00:00",
+      "published_date": "2024-06-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVRrRVN5Z0FydnlEbXNXa0VaYkR5VWxIZVpVemVwMVFXZHRxX0ZXY0FFMndVVzBSR2toSUI5S3c4UE8xVGdLMjFRX1huczh0REhBUXRrbVFiaklIbTU1OFoteVg4SmZpbWVLWDgwUGNvTm02Tk1YSy1QS19sS0tKT3dpbF9HdEo2YXRaaVVuREJyLUhSX2hGYUFMaFJDb0ZmaGR5bEY5cFF4OHVFQU8yVTYwV0JvWTA?oc=5",
+      "title": "S&P Global Declares Third Quarter Dividend",
+      "snippet": "S&P Global, 2024-06-25T07:00:00+00:00",
+      "publisher": "S&P Global",
+      "published": "2024-06-25T07:00:00+00:00",
+      "published_date": "2024-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000141/spgi-20240627.htm",
+      "title": "SEC 8-K filed 2024-06-27",
+      "snippet": "items 5.02,7.01,9.01",
+      "published_date": "2024-06-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SPGI/history",
+      "title": "SPGI daily price history (Yahoo Finance)",
+      "snippet": "close 421.9489 on 2024-06-28",
+      "published_date": "2024-06-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000064040.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7320 Services-Consumer Credit Reporting, Collection Agencies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000125/spgi-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000071/spgi-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-09",
+      "published_date": "2024-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000121/spgi-20240425.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1082368,
+      "volume_vs_avg_20d": 2.96,
+      "return_20d_pct": 5.79,
+      "return_5d_pct": 1.54,
+      "dividend_last": {
+        "ex_date": "2024-05-29",
+        "amount": 0.8609
+      },
+      "dividends_ttm": 3.4248,
+      "dividend_yield_ttm_pct": 0.81
+    },
+    "company": {
+      "sic": "7320",
+      "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000064040.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2024-04-25",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000125/spgi-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000121/spgi-20240425.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-09",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000071/spgi-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json",
+      "point_in_time": "facts filed on or before 2024-06-28",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3491000000,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12828000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1068000000,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3101000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3.16,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.94,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 312900000,
+        "as_of": "2024-04-19",
+        "filed": "2024-04-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1544000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11404000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 132027810810,
+      "pe_ttm": 47.2
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

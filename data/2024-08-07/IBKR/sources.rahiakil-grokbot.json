@@ -1,0 +1,201 @@
+{
+  "ticker": "IBKR",
+  "date": "2024-08-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-08-07",
+  "news_cutoff": "2024-08-07T20:00:00Z",
+  "generated_at": "2026-12-02T07:01:48Z",
+  "collected_at": "2026-12-02T07:01:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Interactive Brokers\" stock after:2024-08-03 before:2024-08-08",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DMERURUF5ejFabUMxNWEzUmVDNkliU2Vyby1Qd205OXIzN0o5SFpyZnltd3kySXhmTUpLak15RElIclkzMEZLMW9ZWEtxVXJrVE94aFdnVWNobklwRU04UEdjNnhQZHpQQVpSMjZJbXNrc2JQQ3FTY1ln?oc=5",
+      "title": "Interactive Brokers vs Charles Schwab: Which Is Right for You?",
+      "snippet": "Benzinga, 2024-08-05T07:00:00+00:00",
+      "publisher": "Benzinga",
+      "published": "2024-08-05T07:00:00+00:00",
+      "published_date": "2024-08-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0MUhPMUlNcFVKazUyZjFRLUNueFVCcVdsRFdsWUExUG5pR0NpcUtFYmVEMF9BSFlZR3VnNXlOSzRjbnd2aEpjd3hjejVXa0RpQzhXMnVHRWdIb3FsOGFqalRFWU9NZDNjQ1ZHTGpjYw?oc=5",
+      "title": "Election Contributions - IBKR | Interactive Brokers Group Inc - Ordinary Shares - Class A",
+      "snippet": "Quiver Quantitative, 2024-08-05T05:40:03+00:00",
+      "publisher": "Quiver Quantitative",
+      "published": "2024-08-05T05:40:03+00:00",
+      "published_date": "2024-08-05",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000124/ibkr-20240630x10q.htm",
+      "title": "SEC 10-Q filed 2024-08-05",
+      "snippet": "10-Q",
+      "published_date": "2024-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IBKR/history",
+      "title": "IBKR daily price history (Yahoo Finance)",
+      "snippet": "close 28.1925 on 2024-08-07",
+      "published_date": "2024-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001381197.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-08-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001381197.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000124/ibkr-20240630x10q.htm",
+      "title": "SEC 10-Q filed 2024-08-05",
+      "published_date": "2024-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000083/ibkr-20231231x10k.htm",
+      "title": "SEC 10-K filed 2024-02-27",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000110/ibkr_8k-20240630.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-16",
+      "published_date": "2024-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4816760,
+      "volume_vs_avg_20d": 1.33,
+      "return_20d_pct": -9.65,
+      "return_5d_pct": -5.45,
+      "dividend_last": {
+        "ex_date": "2024-05-31",
+        "amount": 0.0625
+      },
+      "dividends_ttm": 0.1375,
+      "dividend_yield_ttm_pct": 0.49
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001381197.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2024-08-05",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000124/ibkr-20240630x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000110/ibkr_8k-20240630.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-27",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119724000083/ibkr-20231231x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001381197.json",
+      "point_in_time": "facts filed on or before 2024-08-07",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1230000000,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 4717000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 179000000,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 681000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1.67,
+        "latest_quarter_filed": "2024-08-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.37,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 63985335,
+        "as_of": "2015-12-31",
+        "filed": "2016-02-29",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 35288000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 1803906557,
+      "pe_ttm": 4.43
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

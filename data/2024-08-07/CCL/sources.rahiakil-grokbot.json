@@ -1,0 +1,180 @@
+{
+  "ticker": "CCL",
+  "date": "2024-08-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-08-07",
+  "news_cutoff": "2024-08-07T20:00:00Z",
+  "generated_at": "2026-12-02T07:01:48Z",
+  "collected_at": "2026-12-02T07:01:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Carnival\" stock after:2024-08-03 before:2024-08-08",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jN1RybFNTZmI0MkVucjFoYzV0aWg4V0ZnZ2YwSkd5U2hyRDlJdW1Kbmx3SGV6dGR1Wko1S0Z0QWd4bXNZdkFsTl9WNU1BckYzNERz?oc=5",
+      "title": "Carnival Corp Ltd (CCL:US): Stock Price, Quote and News",
+      "snippet": "BNN Bloomberg, 2024-08-06T23:30:33+00:00",
+      "publisher": "BNN Bloomberg",
+      "published": "2024-08-06T23:30:33+00:00",
+      "published_date": "2024-08-06",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CCL/history",
+      "title": "CCL daily price history (Yahoo Finance)",
+      "snippet": "close 14.01 on 2024-08-07",
+      "published_date": "2024-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-08-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000815097.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000057/ccl-20240531.htm",
+      "title": "SEC 10-Q filed 2024-06-27",
+      "published_date": "2024-06-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000011/ccl-20231130.htm",
+      "title": "SEC 10-K filed 2024-01-26",
+      "published_date": "2024-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000052/ccl-20240625.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-06-25",
+      "published_date": "2024-06-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 28276580,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": -21.03,
+      "return_5d_pct": -15.91
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1130",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0000815097.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0,
+      "10-Q": {
+        "filing_date": "2024-06-27",
+        "report_date": "2024-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000057/ccl-20240531.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-06-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000052/ccl-20240625.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-26",
+        "report_date": "2023-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509724000011/ccl-20231130.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "point_in_time": "facts filed on or before 2024-08-07",
+      "revenue": {
+        "latest_quarter_end": "2024-05-31",
+        "latest_quarter": 5781000000,
+        "latest_quarter_filed": "2024-06-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 23437000000,
+        "ttm_end": "2024-05-31",
+        "ttm_basis": "FY 2023-11-30 + YTD 2024-05-31 - YTD 2023-05-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-05-31",
+        "latest_quarter": 92000000,
+        "latest_quarter_filed": "2024-06-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 903000000,
+        "ttm_end": "2024-05-31",
+        "ttm_basis": "FY 2023-11-30 + YTD 2024-05-31 - YTD 2023-05-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-05-31",
+        "latest_quarter": 0.07,
+        "latest_quarter_filed": "2024-06-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.71,
+        "ttm_end": "2024-05-31",
+        "ttm_basis": "FY 2023-11-30 + YTD 2024-05-31 - YTD 2023-05-31"
+      },
+      "shares_outstanding": {
+        "value": 1122454762,
+        "as_of": "2024-06-20",
+        "filed": "2024-06-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1669000000,
+        "as_of": "2024-05-31",
+        "filed": "2024-06-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 27154000000,
+        "as_of": "2024-05-31",
+        "filed": "2024-06-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 15725591216,
+      "pe_ttm": 19.73
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

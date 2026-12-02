@@ -1,0 +1,255 @@
+{
+  "ticker": "NSC",
+  "date": "2024-05-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-10",
+  "news_cutoff": "2024-05-10T20:00:00Z",
+  "generated_at": "2026-12-02T14:33:47Z",
+  "collected_at": "2026-12-02T14:33:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Norfolk Southern\" stock after:2024-05-06 before:2024-05-11",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQm5vNUZHTm1BeXlvOGZHVTVOVEEyWXcxUnFKUy1EUVdZMUVYbkxoUjFNcFJfUUoxLXlJdHNKWHdfeWJjb0wtOHBFNjdtS2FWQ0ZER1BVYlQ3Y0RpNkhEYjNlSFJhdWljYk1PR01hbDNDcy1POWpHTy1OQ0Q2QWI2X19JeTZoMmxNSzNXMTBmMUVVSEpCaDFxUjA3MXc?oc=5",
+      "title": "Norfolk Southern management fends off board takeover by Ancora",
+      "snippet": "FreightWaves, 2024-05-09T07:00:00+00:00",
+      "publisher": "FreightWaves",
+      "published": "2024-05-09T07:00:00+00:00",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDNzUEQ5dlFEQVlfZTRnUDNpYjVFNldIQmJSLVRXXzM2NzBqZTFCeldoV18yeFktS1FEWnN2VnBWN25SSnV4MEs4eUt5VU00WWpQSWdzOHo3YWo2S25HN2tRb3hUR2pJdUQ2Skk4TlVJMnNvYVBPcnd2d3BvRC1GRDF5VFNLWmxyQUlUMXpHa3pjNmllS3dSS1hLbFpsZ9IBowFBVV95cUxQajN3a1VCNDhMdGVLOEd6SmZVR0w3YXpmWGpHY2l1VW5XOTN5UEVyV09KTG90QkdHWEV5RU9JQWE2MWk4aFZNd0VsN1N5dWV6VDZOQ2I3bFQ4YVh2ZTJPbUh4TWc2aXVWOWRVU3pvMldIVm5wUEY2clR6Rk11dFhZODdzUThKTHdKWjV5YjNnMkpyeER3VUVhTUJwSTF4SHZzLV80?oc=5",
+      "title": "Norfolk Southern activist Ancora wins three board seats but falls short of ousting CEO",
+      "snippet": "CNBC, 2024-05-09T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-05-09T07:00:00+00:00",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODdmbUVoRzdDM2lUNGs4dVFnYVB3NlpQTEJZX3BkREJGSi16VHR1emZxVjFGckRwdzZYRC0yX3pqNldCWWgtcVNmWUVyTzRFbUE0WnhYbU5PTFhxT2NZMHJWb0FnRFlyX0lXZ1FpenBzQkpzZUdrTzltRGdKLUdDRXl5SncxV18xR2l2YS1aVEt2cC14RUE?oc=5",
+      "title": "Norfolk Southern Investors Reject Plan to Oust Its Management (Published 2024)",
+      "snippet": "The New York Times, 2024-05-09T07:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2024-05-09T07:00:00+00:00",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ09TNXMxa1hPTWphWmpjZUVQSVhLR3FDY1JLbVk5alJfVXhlNF9neG9sQVFKQVlrcWFpT2dqeGhCNHR6dm1SWVlnMnBrMjE2eGU5eWFLMzhkTFBnb281M2JSTlFmV0lRc2kzQ2drU3UxX0hQTU1KeVExYmEyNDFtTWxpVE9fbFhpS2xkSl90OXBwRFpGa3V4c2dNY1M5WWtlcVRkWVRTWlhnSWs0UmIzNjFDZEJLWEdPR3RGaGwxMHZRZ2fSAdcBQVVfeXFMUE0wOFoxbmdNTFpmMGowTTlVMXNudy1MVEItR3Uxb0NLQmN2amY4a0tVRzV4TU9jT3BRNkZUQ19ibzFPbkNLcWE1a0FnM1pOb3Z5all4TXRmdEYzWGpOVWxpVU1Qd0hIOUhBbFJZVEF0VFhaTlByVTVBSW9NdUNiRkZPX2pudTVYaU15WEhkaHpJYU5lczBWbXZlaElBeFVfZ2w3OHU4YWxTejlMM1R3N2p1MmF2Q2JWbXRKMlN4LU5VV2dHU0xpbGw1T3o1dzNqLTBMbzV4NTA?oc=5",
+      "title": "Cleveland investor wins 3 seats on Norfolk Southern\u2019s board; Kasich not one of them",
+      "snippet": "Cleveland.com, 2024-05-09T07:00:00+00:00",
+      "publisher": "Cleveland.com",
+      "published": "2024-05-09T07:00:00+00:00",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEVyN2U0NjRTSWM0WlVXMmw3TXJOTFdxYmdxRlAxY282T1dpLWxmM1UwV25LNXMzVS1RWkFwSzVVdTdfc1R5QnVUZ1FuV2VPOGJDbTE1V1VRaC11bW54bWhFMDFtMVQtUlJlNUNiN1FHNzBSSFQ1WlFsUFNTTEp2bmNjTlZMVTFZMmRHTVE1Z3pMSnB5NVhmWXlCOGJYdE5LSHFGQ1VoOUU5dXVVcjlDUTBKTzNlR09MVVBtOWkxclBJbVdXM0JYcGNMbWl0TGdTSVE?oc=5",
+      "title": "Activist investor wins 3 Norfolk Southern board seats but won\u2019t have control to fire CEO",
+      "snippet": "North Shore News, 2024-05-09T07:00:00+00:00",
+      "publisher": "North Shore News",
+      "published": "2024-05-09T07:00:00+00:00",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.19,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRTNGcVl2T3lERE1zd21tbXFjbklsdmkwbDhMa3dqVF93eTdCYmpTMmJYVHRQc3hGWkMyX0d1bHpUOUdQWF9vckUxMGtVSUdlNDBaU0Z1M0p5RlV2QnhPWGhENTRrajdlb1QxN1FHSTk2Q3RlenNRSHVFNFl1UzZDc1ZuQlR1ZnUwWl9B?oc=5",
+      "title": "Activist Investor Seeks to Force Out Norfolk Southern\u2019s Management (Published 2024)",
+      "snippet": "The New York Times, 2024-05-08T07:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2024-05-08T07:00:00+00:00",
+      "published_date": "2024-05-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000119312524135078/d802898d8k.htm",
+      "title": "SEC 8-K filed 2024-05-09",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2024-05-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NSC/history",
+      "title": "NSC daily price history (Yahoo Finance)",
+      "snippet": "close 230.29 on 2024-05-10",
+      "published_date": "2024-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000702165.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4011 Railroads, Line-Haul Operating",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000070216524000009/nsc-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-24",
+      "published_date": "2024-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/nsc-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-05",
+      "published_date": "2024-02-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000155278124000243/e24203_nsc-8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-24",
+      "published_date": "2024-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1588975,
+      "volume_vs_avg_20d": 1.25,
+      "return_20d_pct": -6.29,
+      "return_5d_pct": -2.23,
+      "dividend_last": {
+        "ex_date": "2024-05-02",
+        "amount": 1.35
+      },
+      "dividends_ttm": 5.4,
+      "dividend_yield_ttm_pct": 2.34
+    },
+    "company": {
+      "sic": "4011",
+      "industry": "Railroads, Line-Haul Operating",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000702165.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2024-04-24",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000070216524000009/nsc-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-24",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000155278124000243/e24203_nsc-8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-05",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/nsc-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+      "point_in_time": "facts filed on or before 2024-05-10",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 3004000000,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12028000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 52000000,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1411000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.23,
+        "latest_quarter_filed": "2024-04-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.23,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 225914028,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-24",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 652000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 17179000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-24",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 52025741508,
+      "pe_ttm": 36.96
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "tier": "sp500"
+    }
+  }
+}

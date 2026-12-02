@@ -1,0 +1,195 @@
+{
+  "ticker": "CMI",
+  "date": "2024-09-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-17",
+  "news_cutoff": "2024-09-17T20:00:00Z",
+  "generated_at": "2026-12-02T03:42:19Z",
+  "collected_at": "2026-12-02T03:42:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Cummins\" stock after:2024-09-13 before:2024-09-18",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CMI/history",
+      "title": "CMI daily price history (Yahoo Finance)",
+      "snippet": "close 301.59 on 2024-09-17",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000026172.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3510 Engines & Turbines",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000037/cmi-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-01",
+      "published_date": "2024-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000012/cmi-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-12",
+      "published_date": "2024-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000033/cmi-20240801.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-01",
+      "published_date": "2024-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000122520824008665/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 616120,
+      "volume_vs_avg_20d": 1.2,
+      "return_20d_pct": 0.09,
+      "return_5d_pct": 2.16,
+      "dividend_last": {
+        "ex_date": "2024-08-23",
+        "amount": 1.82
+      },
+      "dividends_ttm": 6.86,
+      "dividend_yield_ttm_pct": 2.27
+    },
+    "company": {
+      "sic": "3510",
+      "industry": "Engines & Turbines",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000026172.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2024-08-01",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000037/cmi-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000033/cmi-20240801.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-12",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617224000012/cmi-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/26172/000122520824008665/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json",
+      "point_in_time": "facts filed on or before 2024-09-17",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 8796000000,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 34173000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 726000000,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1944000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 5.3,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.06,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 137047646,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1590000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5426000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 41332199557,
+      "pe_ttm": 21.45
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "tier": "sp500"
+    }
+  }
+}

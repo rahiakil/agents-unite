@@ -1,0 +1,222 @@
+{
+  "ticker": "UBER",
+  "date": "2024-09-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-18",
+  "news_cutoff": "2024-09-18T20:00:00Z",
+  "generated_at": "2026-12-02T03:36:00Z",
+  "collected_at": "2026-12-02T03:36:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Uber\" stock after:2024-09-14 before:2024-09-19",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWJpVGppRU5jd25SRjc3MFVUQk1nd3BKN0VzSDBlV293NzVHTmt0Zy1vTEVDNXRVd1c2eEF4MWcydkd3Qk93U1JWZlhHa2lTLVNfVEpEdERiYkxOV0R4VjlMLWtmNEh1bFRZdlcwQnV5eklOd3MwMUF5R1owejRuR0pIZWUza0FT?oc=5",
+      "title": "The ranks of the uber-wealthy are booming: here's how many are in Canada",
+      "snippet": "Yahoo! Finance Canada, 2024-09-17T07:00:00+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UBER/history",
+      "title": "UBER daily price history (Yahoo Finance)",
+      "snippet": "close 73.5 on 2024-09-18",
+      "published_date": "2024-09-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000027/uber-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/uber-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000024/uber-20240806.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-06",
+      "published_date": "2024-08-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006876/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006875/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006874/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006873/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12522985,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": 0.26,
+      "return_5d_pct": 4.84
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001543151.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2024-08-06",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000027/uber-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000024/uber-20240806.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-15",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/uber-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 40000,
+      "value_bought": 0,
+      "value_sold": 2880044,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006876/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006875/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006874/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218024006873/primarydocument.xml"
+      ],
+      "net_shares": -40000,
+      "net_value": -2880044,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "point_in_time": "facts filed on or before 2024-09-18",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 10700000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 40059000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1015000000,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2011000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 0.49,
+        "latest_quarter_filed": "2024-08-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.98,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 2100937229,
+        "as_of": "2024-08-02",
+        "filed": "2024-08-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7881000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9454000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 154418886332,
+      "pe_ttm": 75.0
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

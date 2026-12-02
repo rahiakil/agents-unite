@@ -1,0 +1,112 @@
+{
+  "ticker": "XOM",
+  "date": "2024-05-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-02",
+  "news_cutoff": "2024-05-02T20:00:00Z",
+  "generated_at": "2026-12-02T15:22:08Z",
+  "collected_at": "2026-12-02T15:22:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2024-04-28 before:2024-05-03",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaHR5b2VndWx5bG9qNGpTVWpYWWRvTlM5NGo2RHM2Q2RnNHVHbVZQYXlsZ0ROQUtGM2JpX2tieU9pN3hNQW1hbVpreDlDckhpN2pGemx2c2NUZXpiczFuTjMzN1VFMXJZYy16UEJjN0J1WVhyMjljRjQ4WV9oOGhMS2VVU000ejBDdkc3NWZIdlZNZ2FpVHp2YnBvY3FOd3pWTzdQZ2RKMGFRTk5NcDduUEdDcEpmQdIBuwFBVV95cUxPamVjeUZVZTQ3eFpwUkZ3a05LZ2h3YXR3dWdSaDBMRjVRM1ZrMlZCLUFwWndTZzBNc3ZJdUh6TUtZVGFybjEzN3dxVXduNFgxQjZQWjhRcElydnYyTTk0NXl5dU9yNnhHSDV6REgtNWNGeFJ2ZHd3U193MkswUHV3MEdHcTh0OHJXQ2pYY2JaSmRqUXRVYi1USHFSSzNJZXNIRE9zcEJDNjVna3lad29ONFlRN2Zsd3lvMktV?oc=5",
+      "title": "Exxon Mobil reaches agreement with FTC, poised to close $60 billion Pioneer deal",
+      "snippet": "CNBC, 2024-05-01T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-05-01T07:00:00+00:00",
+      "published_date": "2024-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGVtMVNTWlpqTlNsSFl3TDZDWmdDMWNVZWxkUWhBMVl6YldRNXFQT1p4V1kxSWhsa1B6QlNhRE1TSlBPT2VEYmdweDZrbTNXQ043YnZ6MHRqSnhQQXVQZHRaNWYyWDJ1bEgwRk1CRDVLTVEyTVlXNzNmLUttTDZDY04ySzhUbFlmaG1J?oc=5",
+      "title": "Earnings Miss: Exxon Mobil Corporation Missed EPS By 6.5% And Analysts Are Revising Their Forecasts",
+      "snippet": "Yahoo Finance, 2024-05-01T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-05-01T07:00:00+00:00",
+      "published_date": "2024-05-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.718,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 116.24 on 2024-05-02",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18163635,
+      "volume_vs_avg_20d": 1.4,
+      "return_20d_pct": -2.91,
+      "return_5d_pct": -4.2,
+      "dividend_last": {
+        "ex_date": "2024-02-13",
+        "amount": 0.95
+      },
+      "dividends_ttm": 3.72,
+      "dividend_yield_ttm_pct": 3.2
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2024-05-02"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "ticker": "PLTR",
+  "date": "2024-07-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-24",
+  "news_cutoff": "2024-07-24T20:00:00Z",
+  "generated_at": "2026-12-02T08:15:39Z",
+  "collected_at": "2026-12-02T08:15:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Palantir\" stock after:2024-07-20 before:2024-07-25",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWZ2c1Z0bVk2U3AzWGF1NHUxSnpNRExCdDdYMFJEOFpSODN4aGtkZTRYeVFSRTdmb01JQmlwcm5mTnFYS3ItdjJ5NDQzTjdvdWp5WmhuM0xsaFBUUUllWmh1QmtldHZoN1l1NUsyRE9SSE9FNGFEWDRzTjljbzUzZU1TVHJYM3NOV2c?oc=5",
+      "title": "Palantir's Peter Thiel Gave Employees $1,000 Monthly For Living Near Office, Book Says. Here's Why",
+      "snippet": "Yahoo Finance, 2024-07-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-07-23T07:00:00+00:00",
+      "published_date": "2024-07-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PLTR/history",
+      "title": "PLTR daily price history (Yahoo Finance)",
+      "snippet": "close 26.6 on 2024-07-24",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001321655.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000071/pltr-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-07",
+      "published_date": "2024-05-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-20",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000069/pltr-20240506.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-06",
+      "published_date": "2024-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000123/wk-form4_1721865984.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000122/wk-form4_1721693115.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000121/wk-form4_1721434136.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000120/wk-form4_1721261327.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 42905960,
+      "volume_vs_avg_20d": 1.14,
+      "return_20d_pct": 8.31,
+      "return_5d_pct": -5.74
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001321655.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 32,
+      "10-Q": {
+        "filing_date": "2024-05-07",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000071/pltr-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000069/pltr-20240506.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-20",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 7,
+      "shares_bought": 0,
+      "shares_sold": 163352,
+      "value_bought": 0,
+      "value_sold": 2865566,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000123/wk-form4_1721865984.xml",
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000122/wk-form4_1721693115.xml",
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000121/wk-form4_1721434136.xml",
+        "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000120/wk-form4_1721261327.xml"
+      ],
+      "net_shares": -163352,
+      "net_value": -2865566,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "point_in_time": "facts filed on or before 2024-07-24",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 634338000,
+        "latest_quarter_filed": "2024-05-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2334164000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 106071000,
+        "latest_quarter_filed": "2024-05-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 304295000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.05,
+        "latest_quarter_filed": "2024-05-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.14,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2226963000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-07",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 539665000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 59237215800,
+      "pe_ttm": 190.0
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

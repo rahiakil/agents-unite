@@ -1,0 +1,340 @@
+{
+  "ticker": "NVDA",
+  "date": "2024-06-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-20",
+  "news_cutoff": "2024-06-20T20:00:00Z",
+  "generated_at": "2026-12-02T11:05:59Z",
+  "collected_at": "2026-12-02T11:05:59Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nvidia\" stock after:2024-06-16 before:2024-06-21",
+  "news_stats": {
+    "raw": 69,
+    "no_date": 0,
+    "after_cutoff": 28,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZVBiWTNZakhOaW12aFduZ29lUjZ4TjdhS3ZLcEVOWWhlSHlwRk1qSlktcTZoOFZGWGxPb2w0VlF5NGNVY0w2LW9EdmpPMlJvYmp5LWVNc2xoelpGOHY0YTBvLURUcVZHUm9KQ3gxZTlGNEFvREE?oc=5",
+      "title": "Partner With NVIDIA: No. 1 Small-Cap AI Stock",
+      "snippet": "Banyan Hill Publishing, 2024-06-19T07:00:00+00:00",
+      "publisher": "Banyan Hill Publishing",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1p0N0gyWlREU2Rtc1VDVFRDQVpaZW45SzRERXBQLWR5OERnY0dsTGJQVFU4V2xseTZnd1VCeFZFQjhmLUxISzNqekFTTWJMY09lc0ZJaTRqYmxPdUFEQmYyZUpwNkZIeEg2dmpQM0U3OWlnQVVCZDk0emp3Qng1dWYxekVVYV9KeGZtZWdlNXB4YVhKUFRzWm0ySk5sQmdoR25sbFR3?oc=5",
+      "title": "Nvidia\u2019s Ascent to Most Valuable Company Has Echoes of Dot-Com Boom",
+      "snippet": "WSJ, 2024-06-19T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV0JqaTIwZmItaEREV2NKbkhDcWM2SEo1bnRyVHQzeE1BU2lmT1p3N2FuaE8xV21LOGRjWnBJblJPWjJDdWtPRE9vQzNTX0YzbTR6d1JRZ2FMNy1mZm40dDRCbVg4TWNKeWd1am0yTDFZT0Vnakl3cXRRWHBpbmFwLWpGY29OVXhIOTg0bWFQWjRxek1EUjlsY01FRTdIX21FdHhEczY1NWhJS0JMZFpMOGZJTlpLVnFYV2Noc3hmaXh2NlJRNVJKYl84by1LT2w3U3lEb3RyOHdCWHI0eHdJSjVvSHE3UdIB6wFBVV95cUxORG5EMVQ4TUVteThnZnpxZnJKZGItME1fLWVrTmRWbnNQSThMTkcyNVNKekVCbzBmT0ZZSEJ0Z3JXdkRZN0R6amdUa1VJVDNkUkxoQm1sWEtVQ1BYMy1sTEM4emNwOHh3VE1HOVEtVnRDaVpNZWRBUmJVYWZaR21BR3RvdmdmNXQ3eWxBS0VDOGVOVW5PNEdObTdUekF0MWcwc0F3U0ZKYXY4NFBiclNBTDZIUU05UW9Xc2Q0amhKZFZBOTBYM2dwbVd3U1podHJ0amMxODF6YTVKUEtNRnliZXd3WHkyWXdNVHNZ?oc=5",
+      "title": "Nvidia\u2019s 591,078% rally to most valuable stock came in waves",
+      "snippet": "The Times of India, 2024-06-19T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.75,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2lURG5taC1ndzdzQVR0S0pRclhJdkZDVi1FakJZSXlkZzhVVzBlYzVLRXZTa2NBbmFHbzhlaXdoS3FhaXBETWhxOUFtQUtsX1R1UTVDUUE0UmozRjBDdUZ5MXM5RG1iaktIaW4xS3JzZTFVYXllYWxGUUNldVg3YWI2MURhRG8tSXo4M0JscUFLSC1xUkRNQTB1dFFhNkgxdVVuNnRmMTh5X1U5NFZlSFRpQzVmRHoySXc4UXhRaENTRldlQ0xNMA?oc=5",
+      "title": "Nvidia's Jensen Huang Net Worth Surges by $4 Billion, Now World's 11th Richest",
+      "snippet": "CEO Insights Asia, 2024-06-19T07:00:00+00:00",
+      "publisher": "CEO Insights Asia",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.832,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2Z09WM0sxM001em9qc3ZKRkQ5ejRJQ3ZPMHBsVHVyMHZwdXBNMDVIeC1RVUZ4Yk1oUGR2dnd3eWp3eXFzeHpWdlA1OVR2Y2JtR0ZfMUg5OUsxZE9kVWdj?oc=5",
+      "title": "Nvidia stock price prediction",
+      "snippet": "Finbold, 2024-06-19T07:00:00+00:00",
+      "publisher": "Finbold",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXl4SnNubzBfb3FBZFp4SmsyX2c4OHFQc0dkVDBDellXcV9uVTc1M0tEb1FUX1hvRllKTmx1dkl0ZnRpUi00WHpoM3VPeXc1alRia2dtMXBfUE42SW0zOUlla2tkbmh0cE5falJrZmFjUFNFNGJHUzQ5WDJncXB4d1k2cWxGQzVIVzhkdEFR?oc=5",
+      "title": "Nvidia is world\u2019s most valuable company on stock market",
+      "snippet": "Borneo Bulletin, 2024-06-19T07:00:00+00:00",
+      "publisher": "Borneo Bulletin",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52S2ZSTVUyQTQxVzUxN1hvbHYydnhkUTkybHY2OVBIUmNwVDBLZlA4eWNBX3JPbWVsXzF4ZlhnbnJjWmxFaU1XX1lkLVNHZWJxRjNwZ2ZyekRyeTFvRlNublFMZWFCb2NPX19xVnlwTmp2Zw?oc=5",
+      "title": "Nvidia becomes world's most valuable company ahead of Microsoft",
+      "snippet": "Pocket-lint, 2024-06-19T07:00:00+00:00",
+      "publisher": "Pocket-lint",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObVM0RUZhNUpGYnozc0M4S3plMzAwOHRCZUVFZ3R1Z2toTHphYmFDanFmajNKdVRpZk9PNkVvMUNYX0xGdnJaNGR3UEpCdk5nNHQxLVZJVzJkeGdhT080NHc1STI4cG52WERpTjhXY0ZiQjRPZDBoNVpKZ3RKeUsxVjFFQTE2Z3pMdjZFOUZoRkhWbzdra01iU0VDWXZkaWxEdG9LSW12NDlnUmNmdHJRdEs1VWJ4eHg4ZXJFOE4wZHk1dGVaQzBtbnZaMlAxQk80T19Bc2phTms?oc=5",
+      "title": "Nvidia becomes the biggest stock on Wall Street \ud83d\udcc8The Cisco and dot-com history repeat?",
+      "snippet": "XTB.com, 2024-06-19T07:00:00+00:00",
+      "publisher": "XTB.com",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RZXNsekN2WHJ0WFFqbEZmbC1xR1JwaWplSTZORmxPcTF2TFRQNTJpZHAwUzVNOGU4M0JKOC1aRGRXUnJzelMwUUx5T2I3V1RLVkNxUWlEOXU5UQ?oc=5",
+      "title": "Nvidia beats Microsoft to become world's most valuable company",
+      "snippet": "BBC, 2024-06-19T07:00:00+00:00",
+      "publisher": "BBC",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.75,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXUxUmpuVFZyQzUwQ1VLOHRvUUJvVC1mbFItN2x0b2J3dEJSZ3g0ZTBkSlIzVHNCbHB5OFlQdGRXYktCRUZMb2dNR1Flb2JnRGk3REM5SkFDZGROS1h6RWxfMzd4OTh0b2NOanktYVRpaHpZNDhCVWh4QTRFSW5paEsyUU02aVJUYThkdGwzbERsc0VRUWY0NF9wZFR2LVRzU1NoNw?oc=5",
+      "title": "Nvidia Overtakes Microsoft as World's Most Valuable Company",
+      "snippet": "AI Business, 2024-06-19T07:00:00+00:00",
+      "publisher": "AI Business",
+      "published": "2024-06-19T07:00:00+00:00",
+      "published_date": "2024-06-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.526,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NVDA/history",
+      "title": "NVDA daily price history (Yahoo Finance)",
+      "snippet": "close 130.78 on 2024-06-20",
+      "published_date": "2024-06-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+      "title": "SEC 10-Q filed 2024-05-29",
+      "published_date": "2024-05-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+      "title": "SEC 10-K filed 2024-02-21",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-22",
+      "published_date": "2024-05-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000157/wk-form4_1718915110.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000155/wk-form4_1718914977.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000153/wk-form4_1718658038.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000151/wk-form4_1718315527.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 444289185,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 37.11,
+      "return_5d_pct": 4.46,
+      "dividend_last": {
+        "ex_date": "2024-06-11",
+        "amount": 0.01
+      },
+      "dividends_ttm": 0.022,
+      "dividend_yield_ttm_pct": 0.02,
+      "split_last": {
+        "date": "2024-06-10",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "filings": {
+      "form4_30d": 18,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2024-05-29",
+        "report_date": "2024-04-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-22",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-21",
+        "report_date": "2024-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 22,
+      "shares_bought": 0,
+      "shares_sold": 950000,
+      "value_bought": 0,
+      "value_sold": 121423658,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000157/wk-form4_1718915110.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000155/wk-form4_1718914977.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000153/wk-form4_1718658038.xml",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000151/wk-form4_1718315527.xml"
+      ],
+      "net_shares": -950000,
+      "net_value": -121423658,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "point_in_time": "facts filed on or before 2024-06-20",
+      "revenue": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 26044000000,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 79774000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 14881000000,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 42598000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 6.04,
+        "latest_quarter_filed": "2024-05-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.26,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2024-01-28 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "shares_outstanding": {
+        "value": 2460000000,
+        "as_of": "2024-05-24",
+        "filed": "2024-05-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7587000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8460000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 321718800000,
+      "pe_ttm": 7.58
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

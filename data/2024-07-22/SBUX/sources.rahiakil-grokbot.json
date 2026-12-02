@@ -1,0 +1,258 @@
+{
+  "ticker": "SBUX",
+  "date": "2024-07-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-22",
+  "news_cutoff": "2024-07-22T20:00:00Z",
+  "generated_at": "2026-12-02T08:29:35Z",
+  "collected_at": "2026-12-02T08:29:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Starbucks\" stock after:2024-07-18 before:2024-07-23",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjhrZkJzSVd6OVpmUzY0UnRwcWt1NDA0Q2V0dlYwRGFOX0pkQklrdUZaRWMtQUJMYWM2dTU5RTg4aGZtMmVOWEhjeGRJQVliUldyRDdpWVcxQjNhY0hiU05XOTZlbU9tQTFxMkhDdlJPUXZrbVFPaDcwWGVJNmE5TS1rTHNOdmJOSDZIeFJvUE1FdXdzQmc?oc=5",
+      "title": "Starbucks Hit By Aggressive Investor",
+      "snippet": "24/7 Wall St., 2024-07-20T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2024-07-20T07:00:00+00:00",
+      "published_date": "2024-07-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkp2ZHJlNzBZdTZHLTg3c1Z4MGg1elY1WVNfejljVjJ0bVFHb3pUT0ZLQjBPOG5wbkRDbGhYX1ZtUXVMaG1NYnlqV0Yxa25OQ1EwMHVUM2xiQmIxSzc2NDN6XzRQMnNsSW5TS29rbWFGQjhPYmJoRWQ1YlJNS2tLNFJVWHJ3M1p5OEU3YzBya2ItTmFpc0ZxUWFRZWZCR19BMkNVN2VvZGfSAa4BQVVfeXFMTlNNeFQ2Nm1ZQ1FxbnRrTnhpZk1aUm5pSU9yY3BOd1pPUU9xcHZmaVFSazRBMVl4TGdaNjV3Y2pUakYwM0c1S1hac251V1dNbmRxZ2VnYlg5eEhIckxFRzh4RGowMldkMC1QeWstMnNrZjdGX3llV20wS3VsQ1VqaWhrbTFVWWlDUlQ3RkdtcmtYRkJ4TjVWbHA3WUVzaF80VkVlWnJJTXRybUU4YVJR?oc=5",
+      "title": "Starbucks shares update on mobile ordering, system issues due to CrowdStrike outage",
+      "snippet": "ABC News - Breaking News, Latest News and Videos, 2024-07-19T07:00:00+00:00",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcEdJYmQ4TGhQV3hEVTBqTkRDQTc5Q2NDai05Z3dHV2xWTWxIdTI1NFNnWkV2MkU5QVMxS0IxNFdXY25zT0FQZFNPaEdoRUVYVXRQc05rTmpPLVNHMVY5Q1hKVTRFcnBHdFJGY1pDNGZJeUwyS3ZROXJ1dGVHQ2VVU0FlNWxfWlFqcHc3VmR0dmtyTFB3d2lxN3ZiVnRiMUxyX2JHNDFjQjhUU3JkTGhvdVVQdWRrc185eFgzM1VzdE1QX2ZSbGc?oc=5",
+      "title": "Starbucks shares jump after activist investor reportedly builds big stake",
+      "snippet": "New York Post, 2024-07-19T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGhtelNDYUwwVExYeGVfMXQ5MkJ4c0FhTGF6dzBTMERhZWVqN28wSUNMX3YwSk9aZmdkZGZPaTdPX1V4TEhhRFY2TXBUd1BtWUJ2V0xCQUxLNmM1c05iMnhndTVES1BkamNCeUpiOG5abFlTZzAzSGNjY3JPZXI5Q01ETWFyTERhbUZtNEh5VzZCVnNvTUtIYXNya20tS3ZQRE5sUF8ybEUtNFh2dXluVWQtc1J5dUU?oc=5",
+      "title": "Starbucks online ordering hit by global technology outage",
+      "snippet": "Bergen Record, 2024-07-19T07:00:00+00:00",
+      "publisher": "Bergen Record",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeGNsck9YSU9vdGJDakkxTUk1d1A5bDZET3pTN1dfZmlYdGJ6bDFqSWlMclNadlVrS1JQamYwMUJvTlBKQm1NVzFUNV9FY0h5RXVILXVOQndzQUJDeHZyQ0M4ZjV3UVhCVFlxZ1hRQmpVbHQycng1RDdobHE5bnpuYXUxNkR1Nlg5VDJkQ25mQ0R2WXVqNGR0TWlEeFpuQWNnbjVWNzVlclVxdHoxeEhXRnhMdktIZXJFY0x4VzJSal9CUzBQdVNSMFh3?oc=5",
+      "title": "Activist investor Elliott builds sizeable stake in Starbucks, say sources",
+      "snippet": "Reuters, 2024-07-19T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGt2b0Z5RGExcEpsdzFVOUQtUjdHVXNSVXk3QUc3X095TWdyUlJXZUdZdVlOXzU1R1N0QmJOQUdLOHpfTWZ4VVN4WUFFektDVUtPdGJaSW14Q05ac3ZoRWVwT243X3VpeC15M3BDMldTZ0lNVmFEaDdRTkc5TzE3SUdEZjBoMUpxdThremlHRTRHdl9kSHdwcVdaMWVSTkt5T1lPcklB?oc=5",
+      "title": "Activist Elliott reportedly takes sizable stake in Starbucks",
+      "snippet": "CNBC, 2024-07-19T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DX3BDcmZqcWZNZFM4SEUzUnpOS3pNU0RRaUNCWFplT0wyRERHN0dGbzBkekcxR3pnWm9jV1BJRVp3TTVESnB4SEp1SW9oazN0T256NUFjdG5TNlR0YW9BMVFNTDlqOVNHaWpuRU5xTVU0dlXSAXhBVV95cUxQVEhZRmw5YkdWMEZkRm1obDEtbEMzcWN2aUM1dTJQWTlNanNmSFZLU09rR0dTNGE0dHpnQTBXZ2JQVTBtT25ZRXJnMmY1ZmktbmFvQUpZY3RTeDNDSHpDdFN1V2F6eFJTYWxrSkxzNVJHdEt3VzRoWGM?oc=5",
+      "title": "Activist Elliott reportedly has a significant stake in Starbucks, in talks with management",
+      "snippet": "CNBC, 2024-07-19T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-07-19T07:00:00+00:00",
+      "published_date": "2024-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SBUX/history",
+      "title": "SBUX daily price history (Yahoo Finance)",
+      "snippet": "close 76.55 on 2024-07-22",
+      "published_date": "2024-07-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000829224.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5810 Retail-Eating & Drinking Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922424000024/sbux-20240331.htm",
+      "title": "SEC 10-Q filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922423000058/sbux-20231001.htm",
+      "title": "SEC 10-K filed 2023-11-17",
+      "published_date": "2023-11-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922424000023/sbux-20240430.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12361355,
+      "volume_vs_avg_20d": 1.53,
+      "return_20d_pct": -4.2,
+      "return_5d_pct": 5.22,
+      "dividend_last": {
+        "ex_date": "2024-05-16",
+        "amount": 0.57
+      },
+      "dividends_ttm": 2.24,
+      "dividend_yield_ttm_pct": 2.93
+    },
+    "company": {
+      "sic": "5810",
+      "industry": "Retail-Eating & Drinking Places",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0928",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000829224.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2024-04-30",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922424000024/sbux-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922424000023/sbux-20240430.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-17",
+        "report_date": "2023-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922423000058/sbux-20231001.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000829224.json",
+      "point_in_time": "facts filed on or before 2024-07-22",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 8563000000,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 36530100000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-10-01 + YTD 2024-03-31 - YTD 2023-04-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 772500000,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 4158000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-10-01 + YTD 2024-03-31 - YTD 2023-04-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2024-04-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.64,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-10-01 + YTD 2024-03-31 - YTD 2023-04-02"
+      },
+      "shares_outstanding": {
+        "value": 1132700000,
+        "as_of": "2024-04-24",
+        "filed": "2024-04-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2764100000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 15547500000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 86708185000,
+      "pe_ttm": 21.03
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

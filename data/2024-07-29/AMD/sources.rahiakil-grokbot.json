@@ -1,0 +1,180 @@
+{
+  "ticker": "AMD",
+  "date": "2024-07-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-07-29",
+  "news_cutoff": "2024-07-29T20:00:00Z",
+  "generated_at": "2026-12-02T07:53:25Z",
+  "collected_at": "2026-12-02T07:53:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AMD\" stock after:2024-07-25 before:2024-07-30",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tZWR4blpkWDd5VV94YmFxcko0NUd1amFMd1RXNGlDdlpSOGNYcFRRTDBHWFROelJzVzlKVHgwdWNaWGV3VlRHbm9pNzBOZmI3UW50RVZSNWFra1lxSV9pdUNQQ1NLMVFrQUhnWnNBamg0UEQyMkx0SWJhaDY?oc=5",
+      "title": "If You Invested $1000 In AMD Stock 20 Years Ago, How Much Would You Have Now?",
+      "snippet": "Yahoo Finance, 2024-07-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-07-26T07:00:00+00:00",
+      "published_date": "2024-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMD/history",
+      "title": "AMD daily price history (Yahoo Finance)",
+      "snippet": "close 139.75 on 2024-07-29",
+      "published_date": "2024-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-07-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm",
+      "title": "SEC 10-Q filed 2024-05-01",
+      "published_date": "2024-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+      "title": "SEC 10-K filed 2024-01-31",
+      "published_date": "2024-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/amd-20240430.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 53452330,
+      "volume_vs_avg_20d": 0.89,
+      "return_20d_pct": -13.85,
+      "return_5d_pct": -10.34
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000002488.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 25,
+      "10-Q": {
+        "filing_date": "2024-05-01",
+        "report_date": "2024-03-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-30",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/amd-20240430.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-01-31",
+        "report_date": "2023-12-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "point_in_time": "facts filed on or before 2024-07-29",
+      "revenue": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 5473000000,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 22800000000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 123000000,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1116000000,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-30",
+        "latest_quarter": 0.08,
+        "latest_quarter_filed": "2024-05-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.7,
+        "ttm_end": "2024-03-30",
+        "ttm_basis": "FY 2023-12-30 + YTD 2024-03-30 - YTD 2023-04-01"
+      },
+      "shares_outstanding": {
+        "value": 1616313871,
+        "as_of": "2024-04-25",
+        "filed": "2024-05-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4190000000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1718000000,
+        "as_of": "2024-03-30",
+        "filed": "2024-05-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 225879863472,
+      "pe_ttm": 199.64
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

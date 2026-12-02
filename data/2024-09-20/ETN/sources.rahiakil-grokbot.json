@@ -1,0 +1,186 @@
+{
+  "ticker": "ETN",
+  "date": "2024-09-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-20",
+  "news_cutoff": "2024-09-20T20:00:00Z",
+  "generated_at": "2026-12-02T03:20:07Z",
+  "collected_at": "2026-12-02T03:20:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Eaton\" stock after:2024-09-16 before:2024-09-21",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUU9wZDZLX1h5MEhzMEFOS1F4VHJFaHM0YUNhLW1kajV6bFdIa19XRUY5V1gwSF9VU1dfcC11dmdidVFOWlgyUlNTaWU2Zk1SeWh2Wm9DTkhtQVhzYml4ajFYUkxYb0NmQWxtaENZOTNRd3djYVVkM05TX0FfMGpTTjlnMA?oc=5",
+      "title": "Cathy F. Crimmins Obituary (2024) - Sullivan, MO - Eaton Funeral Home & Cremation Center - Main Chapel",
+      "snippet": "Legacy, 2024-09-18T07:00:00+00:00",
+      "publisher": "Legacy",
+      "published": "2024-09-18T07:00:00+00:00",
+      "published_date": "2024-09-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ETN/history",
+      "title": "ETN daily price history (Yahoo Finance)",
+      "snippet": "close 330.6 on 2024-09-20",
+      "published_date": "2024-09-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001551182.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3590 Misc Industrial & Commercial Machinery & Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000035/etn-20240630.htm",
+      "title": "SEC 10-Q filed 2024-08-01",
+      "published_date": "2024-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000006/etn-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-29",
+      "published_date": "2024-02-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000033/etn-20240801.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-01",
+      "published_date": "2024-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2181010,
+      "volume_vs_avg_20d": 1.67,
+      "return_20d_pct": 11.06,
+      "return_5d_pct": 8.11,
+      "dividend_last": {
+        "ex_date": "2024-08-05",
+        "amount": 0.94
+      },
+      "dividends_ttm": 3.68,
+      "dividend_yield_ttm_pct": 1.11
+    },
+    "company": {
+      "sic": "3590",
+      "industry": "Misc Industrial & Commercial Machinery & Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001551182.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2024-08-01",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000035/etn-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000033/etn-20240801.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-29",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000006/etn-20231231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+      "point_in_time": "facts filed on or before 2024-09-20",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 6350000000,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 24140000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 994000000,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3655000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2.49,
+        "latest_quarter_filed": "2024-08-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.13,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 398100000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 540000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8555000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 131611860000,
+      "pe_ttm": 36.21
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

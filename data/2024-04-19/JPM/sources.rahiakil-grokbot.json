@@ -1,0 +1,206 @@
+{
+  "ticker": "JPM",
+  "date": "2024-04-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-19",
+  "news_cutoff": "2024-04-19T20:00:00Z",
+  "generated_at": "2026-12-02T16:28:00Z",
+  "collected_at": "2026-12-02T16:28:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2024-04-15 before:2024-04-20",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2t6WllNWEZaSHY2cVhXY1hILXoyMFRWVVRhTFczajJwRFpIRkQ4cHlkem1JbU5VSXdRZC1uV2pabG9za2MtUXM2MFNIN0xxWk1pVjdJUXk3cnNJaXJDUmwwaEVtUzlCcmZaWHJaRkk3ZmNRdGM3VlE3dnhqMkRKaE5tUDl1ZGdfQXFRU2RmTzhTZlZpOXp3SA?oc=5",
+      "title": "JPMorgan's Jamie Dimon confronted Microsoft's Bill Gates about 'banks are dinosaurs' comment",
+      "snippet": "Fortune, 2024-04-18T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2024-04-18T07:00:00+00:00",
+      "published_date": "2024-04-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjhKUUZOR2FfTkxBcmZxWXFOaWZoeHB4cUFZc1M3NG9ITld5M1I5X1BQZVhrMjdpcG82eHV2YzM1N2VhNGJWb3c3WkZ4cDR2LWFVOUdNVV9femV4cnUtQ0htUFZ0aEJJMWdWN3FtOVpfY1dhTi1EdWdvNG8yNnF4Vk12eWFqWm9TRXlHX1FZcmdBNjQ?oc=5",
+      "title": "Watch Jamie Dimon: What Was Growing Up Like for the JPMorgan CEO?",
+      "snippet": "Bloomberg, 2024-04-17T07:00:00+00:00",
+      "publisher": "Bloomberg",
+      "published": "2024-04-17T07:00:00+00:00",
+      "published_date": "2024-04-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yaDJvSGk3SmVSc2RQekxpS1AtY3BUeHFicGNxQXpHN3FMN2dLcV9tWl9OWFNmTHdHamp5ZFpEcy1EUUZZQmlzdG9PYmhiVVFDT2tsWUNzUk0zdFRGMUF6QXItaUpkZlNGT21kMTZWUGdmaVhvZV9WNTR3?oc=5",
+      "title": "JPMorgan Chase beats earnings expectations but the stock falls on interest income outlook",
+      "snippet": "Quartz, 2024-04-17T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-04-17T07:00:00+00:00",
+      "published_date": "2024-04-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.412,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTlpUzdZV2s5aHdjLXQ4REZFSVlFRmtyVDR5d2ZyeVJDeHYtaE9jdzRnRUo5UkVYOUdBVFZFXzhjZ0VHSjZ4eWR3eUFuZGFJNXN1bEZOaXZrMHpKb0szMzVqV2E3aVNZVVp4Uk1mcFM5X1h5YzhPNEpjbnp6NXRrYnMxWnV5Z3c?oc=5",
+      "title": "Jamie Dimon made $183 million selling JPMorgan stock. Here's how much others have made",
+      "snippet": "Quartz, 2024-04-16T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-04-16T07:00:00+00:00",
+      "published_date": "2024-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0dCalhvazNpNEZaR2tvYWdDLVFsSDV2Z3V3YzlSSC1jRkN4eUVNU0FIbDVDUmJpYW4tR0ptcEU5am43RURXSHREVGdJVi1wX2w3bTN3dmt5VkZVSEZfWEg1MlVHcWphNlRqb0NLc0FaTUsySGF4dHBDU3RxQ0ZfVVZFekZtbkJMVnlGWEI4T0NEcXJscnp2OHc4bnEwamljSmRVdFVWSXZMWlNnSVpV?oc=5",
+      "title": "Jamie Dimon Made $183 Million From Selling JPMorgan Stock",
+      "snippet": "Business Insider, 2024-04-16T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2024-04-16T07:00:00+00:00",
+      "published_date": "2024-04-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 185.8 on 2024-04-19",
+      "published_date": "2024-04-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10259925,
+      "volume_vs_avg_20d": 1.31,
+      "return_20d_pct": -6.66,
+      "return_5d_pct": 1.65,
+      "dividend_last": {
+        "ex_date": "2024-04-04",
+        "amount": 1.15
+      },
+      "dividends_ttm": 4.25,
+      "dividend_yield_ttm_pct": 2.29
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2024-04-19",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 38574000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 158104000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 8871000000,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 47760000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 3.05,
+        "latest_quarter_filed": "2024-02-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 16.25,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 2880371498,
+        "as_of": "2024-01-31",
+        "filed": "2024-02-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 624151000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 535173024328,
+      "pe_ttm": 11.43
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "ticker": "SOLV",
+  "date": "2024-04-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-19",
+  "news_cutoff": "2024-04-19T20:00:00Z",
+  "generated_at": "2026-12-02T16:28:00Z",
+  "collected_at": "2026-12-02T16:28:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Solventum\" stock after:2024-04-15 before:2024-04-20",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1964738/000196473824000010/solv-20240412.htm",
+      "title": "SEC 8-K filed 2024-04-16",
+      "snippet": "items 5.02",
+      "published_date": "2024-04-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SOLV/history",
+      "title": "SOLV daily price history (Yahoo Finance)",
+      "snippet": "close 62.2 on 2024-04-19",
+      "published_date": "2024-04-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001964738.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3841 Surgical & Medical Instruments & Apparatus",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3709912,
+      "volume_vs_avg_20d": 0.4,
+      "return_5d_pct": -0.88
+    },
+    "company": {
+      "sic": "3841",
+      "industry": "Surgical & Medical Instruments & Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001964738.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 2
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json",
+      "point_in_time": "facts filed on or before 2024-04-19"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Technology",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2024-05-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-05-03",
+  "news_cutoff": "2024-05-03T20:00:00Z",
+  "generated_at": "2026-12-02T15:14:23Z",
+  "collected_at": "2026-12-02T15:14:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2024-04-29 before:2024-05-04",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 5,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGdqSG5BbWtTS3RlbWxyRVFwamM5eUdoMThYaUYybG1VMWJhdUdBZDhVN0dGSm11X2xYQXFhb0lTckxvajAyTGNqT1BObjZzalBTM2ViYlBaVlROYko2al91cjlZNXZMZ0MwRGRtdW5XLS1NdzczM2V6V185ak9OYUxvNVhRZ2hJRmhnVQ?oc=5",
+      "title": "Paramount Shareholder Asks for Court Order to Obtain Documents Tied to Skydance Merger Talks",
+      "snippet": "TheWrap, 2024-05-02T07:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2024-05-02T07:00:00+00:00",
+      "published_date": "2024-05-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 12.89 on 2024-05-03",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-05-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 24882775,
+      "volume_vs_avg_20d": 2.69,
+      "return_20d_pct": 7.69,
+      "return_5d_pct": 8.23,
+      "dividend_last": {
+        "ex_date": "2024-03-14",
+        "amount": 0.05
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 1.55
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2024-05-03"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

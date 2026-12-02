@@ -1,0 +1,205 @@
+{
+  "ticker": "HII",
+  "date": "2024-02-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-12",
+  "news_cutoff": "2024-02-12T21:00:00Z",
+  "generated_at": "2026-12-02T23:11:37Z",
+  "collected_at": "2026-12-02T23:11:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Huntington Ingalls Industries\" stock after:2024-02-08 before:2024-02-13",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HII/history",
+      "title": "HII daily price history (Yahoo Finance)",
+      "snippet": "close 275.74 on 2024-02-12",
+      "published_date": "2024-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001501585.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3730 Ship & Boat Building & Repairing",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158523000033/hii-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000007/hii-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-01",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000005/hii-20240201.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-01",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000095017024013861/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000095017024011827/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 317855,
+      "volume_vs_avg_20d": 0.5,
+      "return_20d_pct": 8.27,
+      "return_5d_pct": 3.69,
+      "dividend_last": {
+        "ex_date": "2023-11-22",
+        "amount": 1.3
+      },
+      "dividends_ttm": 5.02,
+      "dividend_yield_ttm_pct": 1.82
+    },
+    "company": {
+      "sic": "3730",
+      "industry": "Ship & Boat Building & Repairing",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001501585.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 28,
+      "10-K": {
+        "filing_date": "2024-02-01",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000007/hii-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158524000005/hii-20240201.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-02",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158523000033/hii-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 3076,
+      "value_bought": 0,
+      "value_sold": 829876,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1501585/000095017024013861/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1501585/000095017024011827/ownership.xml"
+      ],
+      "net_shares": -3076,
+      "net_value": -829876,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json",
+      "point_in_time": "facts filed on or before 2024-02-12",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 3177000000,
+        "latest_quarter_filed": "2024-02-01",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 11454000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 274000000,
+        "latest_quarter_filed": "2024-02-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 681000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 6.89,
+        "latest_quarter_filed": "2024-02-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 17.07,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 39590687,
+        "as_of": "2024-01-26",
+        "filed": "2024-02-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 430000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2214000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-01",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 10916736033,
+      "pe_ttm": 16.15
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "ticker": "GE",
+  "date": "2024-03-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-04",
+  "news_cutoff": "2024-03-04T21:00:00Z",
+  "generated_at": "2026-12-02T21:20:28Z",
+  "collected_at": "2026-12-02T21:20:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"GE Aerospace\" stock after:2024-02-29 before:2024-03-05",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GE/history",
+      "title": "GE daily price history (Yahoo Finance)",
+      "snippet": "close 128.4996 on 2024-03-04",
+      "published_date": "2024-03-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000040545.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3600 Electronic & Other Electrical Equipment (No Computer Equip)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054523000238/ge-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-24",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-02",
+      "published_date": "2024-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000024/ge-20240123.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-23",
+      "published_date": "2024-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000036/wk-form4_1709069265.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7124057,
+      "volume_vs_avg_20d": 1.18,
+      "return_20d_pct": 17.92,
+      "return_5d_pct": 4.03,
+      "dividend_last": {
+        "ex_date": "2023-12-27",
+        "amount": 0.0638
+      },
+      "dividends_ttm": 0.2554,
+      "dividend_yield_ttm_pct": 0.2,
+      "split_last": {
+        "date": "2023-01-04",
+        "ratio": "1281:1000"
+      }
+    },
+    "company": {
+      "sic": "3600",
+      "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000040545.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 15,
+      "10-K": {
+        "filing_date": "2024-02-02",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-01-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000024/ge-20240123.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-24",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054523000238/ge-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/40545/000004054524000036/wk-form4_1709069265.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
+      "point_in_time": "facts filed on or before 2024-03-04",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 19423000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 67954000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1591000000,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 9186000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1.46,
+        "latest_quarter_filed": "2024-02-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.44,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1088334304,
+        "as_of": "2024-01-15",
+        "filed": "2024-02-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16967000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 19711000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-02",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 139850522730,
+      "pe_ttm": 15.23
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

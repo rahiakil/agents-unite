@@ -1,0 +1,160 @@
+{
+  "ticker": "GEV",
+  "date": "2024-09-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-09",
+  "news_cutoff": "2024-09-09T20:00:00Z",
+  "generated_at": "2026-12-02T04:22:48Z",
+  "collected_at": "2026-12-02T04:22:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"GE Vernova\" stock after:2024-09-05 before:2024-09-10",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEV/history",
+      "title": "GEV daily price history (Yahoo Finance)",
+      "snippet": "close 201.81 on 2024-09-09",
+      "published_date": "2024-09-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001996810.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3600 Electronic & Other Electrical Equipment (No Computer Equip)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000067/gev-20240630.htm",
+      "title": "SEC 10-Q filed 2024-07-24",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000065/gev-20240724.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-24",
+      "published_date": "2024-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000075/wk-form4_1725585965.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2660610,
+      "volume_vs_avg_20d": 0.62,
+      "return_20d_pct": 12.67,
+      "return_5d_pct": 0.4
+    },
+    "company": {
+      "sic": "3600",
+      "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001996810.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2024-07-24",
+        "report_date": "2024-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000067/gev-20240630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000065/gev-20240724.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1996810/000199681024000075/wk-form4_1725585965.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json",
+      "point_in_time": "facts filed on or before 2024-09-09",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 8204000000,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 1280000000,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:ProfitLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 4.72,
+        "latest_quarter_filed": "2024-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 274802034,
+        "as_of": "2024-07-17",
+        "filed": "2024-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5779000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-07-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 55457798482
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Heavy Electrical Equipment",
+      "tier": "sp500"
+    }
+  }
+}

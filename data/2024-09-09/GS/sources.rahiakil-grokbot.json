@@ -1,0 +1,175 @@
+{
+  "ticker": "GS",
+  "date": "2024-09-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-09",
+  "news_cutoff": "2024-09-09T20:00:00Z",
+  "generated_at": "2026-12-02T04:22:48Z",
+  "collected_at": "2026-12-02T04:22:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goldman Sachs\" stock after:2024-09-05 before:2024-09-10",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 3,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRlFjQXJCV1FOdUhrVFlyTnRocjRKMl9hQ2VQUnJmUEVEVmtaRHl1ZzNzS0h1M1kyeDFnM2pWMExHNlRfcTJEX1dlcks1WDh3cUI0emlZaGNYdjRfYmk3SVMzX0JPbXRKc1hNbHFqWW5tb05Mdm02MHJtdmxDaXVnOVJ4VmF1VVN2R3A3ODJyVVFBOUdOZDdhWHk2Y0hYVWNON3BYbGs3RGNOdVNZUTZGbEZMQkNKUERoUWNHNHVSTTlMUVRxYTBweGd30gHXAUFVX3lxTE11ak9Ra04yc0Y2OW9yeERnVjFIakxZVm44YzVkN0VhaWR3V01tdVlxT21Iekp0aDQyZ2V3Vlo0dFNoOEdQOG03YW9UUmQ3NFNFVC1kZzhaZmd6RklsVDd6QWZqUk95dkZ2dHdBWDUzTmUxRklhX29LdXIzWGpJZHZXMW1PZWNkaUw0ZnNGVVNFN0Fpc1pzMG5TTi1xRGRreFZ0b28xRVJkNjF5U3JudElqbUdtQ3hxbmFFc2ZqQm4xWlEzVFhXR1ZnSGxfQ2ptTU5RYS1VZHJR?oc=5",
+      "title": "Vodafone Idea's stock plummets 14 per cent after Goldman Sachs' bleak forecast",
+      "snippet": "The New Indian Express, 2024-09-06T07:00:00+00:00",
+      "publisher": "The New Indian Express",
+      "published": "2024-09-06T07:00:00+00:00",
+      "published_date": "2024-09-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbXZTWnZOTmpacEN6VE9rZDF6NkoxZkFmN3dwWjZYd3U4X0xLWUVpQkRlMnM3eE9NbUFneHNqZUExaThvMWktQ1pyeF9jT0I2WXRUeWVPZDlfcS1neVBHSnhJcGRadDFobnktQmZNSEtTNTNJYTViTWh4SDMtQWhteEs2OWNyY0dBWXFhMkhPbGQyaF9xQkRna2JkRDRyblNfeXhvMENSVWhzX1k0cm9DRzVDckhnUHdaSlpWTTNtUWgtRHFSbUxBMk4wV0tKWHNFTGV6b3hHNNIB3AFBVV95cUxPcHRJNXdDMHRVREh4TXNjaksyUWRhSTgzS1pTbzBqaGpEa2pVN0dZSDRCNUh3R1BPODZYZ0Z1YWVtZEVubTdCa2h5ZmxWRzJtQ3AxQmRucUJqbGNRNTFWOWhlekNBWmt4cmpQVFJFMTJvck5MX0d4d3c5MDU5U3pqQVRpOGdpZzRyLVhSN1ZqRWpYSk8yaWl1c0lNeml3S3FCWVA5RExWcEJiM21HcU9mRkFpYTFtbk1YRlN3TC1FZk1SRlhXYmZEcHJuSU8xTVRIN3ZjVm9rNnR6VkFX?oc=5",
+      "title": "VIL's capital-raise unlikely to plug market share erosion: Goldman Sachs",
+      "snippet": "Business Standard, 2024-09-06T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2024-09-06T07:00:00+00:00",
+      "published_date": "2024-09-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRnkyTE00aUVheUF3dVEwb21veGxBUXBWLVBlQ0VtY1M3elliYUpESTI1ZDVsOVRNLTRIQUFhYjZneWh3NVdwUDNPN2twLTRlTkJON0V4bE1TVkt0WEpPMVZocVgxN3dLTDZNdURfeklKUjE3VE8tWHY2YTVVTUtQNFdEMURST0J6VmlNNzFtdndZb1BIZWdVVHJ1Z3N2NFZ5M3BxWUhsLVUzM2pFY0hPR0dGa0hpZms3UDZ4dTdmQXRyMzBwSlloNGhXR3UxLTNETkt30gHYAUFVX3lxTE1CdDdidWF5aFFGVG9KZTJNaFBSUWZ4RHk2MUQwLXpUeWdCZnp1ck1rcG12cWJiSHdJMW1SZHBaYzlmc3lzajJiX181dS1OQ0R4aFpva3BIT2tLYklYN1dBVGxySHlRM2RBWU1SMDlNNlY4aGE3WlU1NGwxU2tldU1QaFZicC05YmpRSHJhd281dzJqLU93TDNwbmt6cWlEeW1XUWl6VmYtN3JyQXRZX1lrUXZzNm1YTTR0OVVHVnVJTUhJV2NVQmlyd3pUWEdQWEMwaVNNZmZ6ZQ?oc=5",
+      "title": "SBI Card shares surge 5% to hit 11-month high over Goldman Sachs upgrade",
+      "snippet": "Moneycontrol.com, 2024-09-06T07:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2024-09-06T07:00:00+00:00",
+      "published_date": "2024-09-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.836,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GS/history",
+      "title": "GS daily price history (Yahoo Finance)",
+      "snippet": "close 488.57 on 2024-09-09",
+      "published_date": "2024-09-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1553810,
+      "volume_vs_avg_20d": 1.1,
+      "return_20d_pct": -0.34,
+      "return_5d_pct": -4.25,
+      "dividend_last": {
+        "ex_date": "2024-08-30",
+        "amount": 3.0
+      },
+      "dividends_ttm": 11.25,
+      "dividend_yield_ttm_pct": 2.3
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000886982.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "point_in_time": "facts filed on or before 2024-09-09",
+      "revenue": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 20440000000,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 76736000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 2891000000,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 10571000000,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-30",
+        "latest_quarter": 8.73,
+        "latest_quarter_filed": "2024-08-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 31.49,
+        "ttm_end": "2024-06-30",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-06-30 - YTD 2023-06-30"
+      },
+      "shares_outstanding": {
+        "value": 315799555,
+        "as_of": "2024-07-19",
+        "filed": "2024-08-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 206326000000,
+        "as_of": "2024-06-30",
+        "filed": "2024-08-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 228723000000,
+        "as_of": "2019-09-30",
+        "filed": "2019-11-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 154290188586,
+      "pe_ttm": 15.52
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

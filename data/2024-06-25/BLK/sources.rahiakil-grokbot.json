@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2024-06-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-25",
+  "news_cutoff": "2024-06-25T20:00:00Z",
+  "generated_at": "2026-12-02T10:43:43Z",
+  "collected_at": "2026-12-02T10:43:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-06-21 before:2024-06-26",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaDdNXzNZYXB1RDZrTVJFdzhSYVBXRVV4NDZacEVWeEFXSVlkeURrWUN4R096R3B4ZnJLY2NxM3hFZ0xYS2ZmVDRtMGRMWU5rVEpPRlZMUF91WHZRMUw5aGRuMEQ4Ym56RG90RWZMU1ZUdUNvVHVlWEU3dWFYTldHbS1zalpMU3VYYmd5ZThnRmpXT05IV0ZFX1h4SDlsNndES2c?oc=5",
+      "title": "BlackRock Commentary: Sticking with U.S. tech surge",
+      "snippet": "MeDirect Bank Malta, 2024-06-25T14:21:16+00:00",
+      "publisher": "MeDirect Bank Malta",
+      "published": "2024-06-25T14:21:16+00:00",
+      "published_date": "2024-06-25",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEpUZlNHZFNMY0J5SU1HRG9SXzVUYzlmb1h4V2dFUGM1ZGZwWnhURTdhcGd6U2pQQVBrbG0zTkMxRDY4WFRnQ0dSYVo1TEFhS2VNWVB4bERldXJYYnhyVFBkWGpOQWNJa3RlSjk5LVpKQjFZTzliZEk3TW9ob2JSTFhLUDZwOGJVOGc?oc=5",
+      "title": "BlackRock's (BLK) Expansion Efforts & AUM Aid Amid Cost Woes",
+      "snippet": "Yahoo Finance, 2024-06-24T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-06-24T07:00:00+00:00",
+      "published_date": "2024-06-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 794.39 on 2024-06-25",
+      "published_date": "2024-06-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 611720,
+      "volume_vs_avg_20d": 0.64,
+      "return_20d_pct": 1.6,
+      "return_5d_pct": 1.7,
+      "dividend_last": {
+        "ex_date": "2024-06-07",
+        "amount": 5.1
+      },
+      "dividends_ttm": 20.2,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-06-25"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

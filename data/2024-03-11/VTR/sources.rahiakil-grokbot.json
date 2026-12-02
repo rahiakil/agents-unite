@@ -1,0 +1,199 @@
+{
+  "ticker": "VTR",
+  "date": "2024-03-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-03-11",
+  "news_cutoff": "2024-03-11T20:00:00Z",
+  "generated_at": "2026-12-02T20:40:18Z",
+  "collected_at": "2026-12-02T20:40:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ventas\" stock after:2024-03-07 before:2024-03-12",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/VTR/history",
+      "title": "VTR daily price history (Yahoo Finance)",
+      "snippet": "close 44.53 on 2024-03-11",
+      "published_date": "2024-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740260.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-03-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000740260.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026023000188/vtr-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026024000067/vtr-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/740260/000115752324000251/a53896557.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026024000079/wk-form4_1709763147.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2891240,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": -2.2,
+      "return_5d_pct": 0.98,
+      "dividend_last": {
+        "ex_date": "2023-12-29",
+        "amount": 0.45
+      },
+      "dividends_ttm": 1.8,
+      "dividend_yield_ttm_pct": 4.04
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000740260.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 38,
+      "10-K": {
+        "filing_date": "2024-02-15",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026024000067/vtr-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/740260/000115752324000251/a53896557.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/740260/000074026023000188/vtr-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/740260/000074026024000079/wk-form4_1709763147.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740260.json",
+      "point_in_time": "facts filed on or before 2024-03-11",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1601000,
+        "latest_quarter_filed": "2024-02-15",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 22952000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -90819000,
+        "latest_quarter_filed": "2024-02-15",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": -40973000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -0.22,
+        "latest_quarter_filed": "2024-02-15",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": -0.1,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 402461579,
+        "as_of": "2024-02-07",
+        "filed": "2024-02-15",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 563462000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-15",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 13490896000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-15",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 17921614113,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Health Care REITs",
+      "tier": "sp500"
+    }
+  }
+}

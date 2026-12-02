@@ -1,0 +1,290 @@
+{
+  "ticker": "WMT",
+  "date": "2024-02-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-22",
+  "news_cutoff": "2024-02-22T21:00:00Z",
+  "generated_at": "2026-12-02T22:15:41Z",
+  "collected_at": "2026-12-02T22:15:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2024-02-18 before:2024-02-23",
+  "news_stats": {
+    "raw": 34,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XTkp0T0xKY0V0QWlPMTNkMTJMRlJfQkoxUlltNXJaeDEzMlRNX1ViZ0tXQnZjUWtMZHFLSEtSSTVWR1ZZUnhvY0RJRmh6N2o3NzRpQVUtT0o1VjAtMHlPTjlVV2tLclZ4Y1lfZWVR?oc=5",
+      "title": "\ud83d\udcfa Walmart\u2019s $2.3B TV",
+      "snippet": "Sherwood News, 2024-02-21T08:00:00+00:00",
+      "publisher": "Sherwood News",
+      "published": "2024-02-21T08:00:00+00:00",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNllCVV9lUGgwM0NodmhJckRadkV6dDUzb1paakVSMnFUNUxVN2x4dWFvcS0tOGN3bmZNcm56dC0xdVcxaHZxX0I4WjZOSUlhSVpHYWNvTlI4d005RWdvSmFTN0FYRVdVTDdpWVpobW9nczZfZFl2VTZMdzMzRjFodFpuWGppc01sR054SnphWXgwNlNkS29LTnlhV0hoNWRsOV9vbUJ5X01MLS1ydzcxbG1HS3dXV1pFaGl3?oc=5",
+      "title": "Walmart\u2019s Earnings Call Is A Delight For Supply Chain Professionals",
+      "snippet": "Forbes, 2024-02-21T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-02-21T08:00:00+00:00",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajM0cHNyVElFNndhWDlZOFRGaU1PSDJveFNlMVI2aWVDNmdxM0xQNlZ5cGlja0FIdWZYVGRLdzI5YzVqbTR0eFZwUXZXOG9NbDRrZ0Zyb0VHd2V4aUJ1bG5VZDZVS3Nlbko0V3dZRjlldFRwWVk3d2ZyU2xqcl9rYW1xbkNKYUd3U3VwMldISjRrX2UxMWdJVEp1bzM?oc=5",
+      "title": "Walmart to Acquire Vizio for $2.3B; Here\u2019s Why This Deal is Significant",
+      "snippet": "Strata-gee.com, 2024-02-21T08:00:00+00:00",
+      "publisher": "Strata-gee.com",
+      "published": "2024-02-21T08:00:00+00:00",
+      "published_date": "2024-02-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnZZbXdhLWd3Z1pqWEtyS1ZGZENIZGw1Y2ptVnY3ZDFRV3BxbHM2N2cwcEJtVW9pc2RORHRKaFNDbmpwejhWQzhvUlNNNHVfanJHZnF4eThHSzlEYWMyLWtKR1U2OWJNdWEyWTNNMWFwXzNQa01pb2pNVlNUV0hRMTJYM3ZMU1lzblNwaHg5ZkdraVhhV0JwVE1mMEdpVkphZGRGdFgwMjhJQ2xGalo4RjhOLXBYblVy?oc=5",
+      "title": "Walmart\u2019s Sales Growth Highlights Consumers\u2019 Ongoing Strength",
+      "snippet": "Bloomberg.com, 2024-02-20T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.7,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSENVN2taQU9UZEYyT2FIbkY2MVRQcVJ5aVRqR3RpWkhLZFkxSDJUNG5HbUI4bHFIX1RSSXlJWUZEQy0yZXE4YWkxa2stNDQ5QmxQQ2tpYWRPZ1p1cFlYWDFmYm9RYklBOHkwNFhOMFlaYTVmUERDZWtTaUVtRjVxTEU1Z0l2NGR6OFZDeTN4SUZ6b2ZVUzFkWS0yWmFrQzlDeXJaLXJjUzdibEJmYXA2eWpMQzI5VGdtQ0hHOUJma0FMLURCNURjUmFXUjdBRE5yMkNWMGpaNVlVSE5lWHJacUNQRXg?oc=5",
+      "title": "Walmart's viral Avia sneakers are finally back in stock and only $20: 'Amazingly comfortable'",
+      "snippet": "Yahoo, 2024-02-20T08:00:00+00:00",
+      "publisher": "Yahoo",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.556,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QTTVhbDZjNmVXSTdZQ1lqbmxQX1dlbHdublZLY0V3MFZEc2NfV0NOaWoyNVJLN1RfNUFCMm9yVjNKNDNUVHB5RjZGQ3ZQNFMzb0lTU2RFZ2VvNDVSTWNCMjN1V1N2MDllOHRxejQxQ2NnSVk?oc=5",
+      "title": "Walmart to buy TV maker Vizio for $2.3 billion to expand advertising",
+      "snippet": "The Washington Post, 2024-02-20T08:00:00+00:00",
+      "publisher": "The Washington Post",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHBETmtWRDlZZ05Fc010bkNpcG9KcGpRblpiQ0R5YUxOTV9lQ2kzRzg3ZEs1T3hfdG1xYlRZanFBTlNSc1duckJwdjA3SkIwdjBIZzVtZURNZGdYR0o4YXZyd25VRmR1Nk5kdG4yUThnMjlNa0RQT0dMTWNEZEpFSllTUXpNazByZDFVNdIBkgFBVV95cUxNWnJ3Q1dEckNrcENCcWdiUW83QlRTV1ZNbHVobkhSZUE1SHpqc2xHU2FqREFkSm4xWktoSDU3ZmV2X09qZW95SXB5VEdLSzJ1Z0cwMW13MVRZRDh2MG1TMUg2blg5cjcyVngxN3Ezb19UMzBpRUdqb243MVU0SWhnTVFjSGtjaHNlWk1yMGg1QmZzQQ?oc=5",
+      "title": "Walmart to buy TV maker Vizio for $2.3 billion in move to grow its ad business",
+      "snippet": "CNBC, 2024-02-20T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQdTVBbXNYLU1IWWVublhBVEQ1dzlreWNzVGhSck9qQnI1aHBhY3dyaEV5M2c3RlFzVElsNHF6VWNSREFYd3B4eVpnSE9wcC15WXNTZWFxcXpSekNCNU9hbU5ST2xqcW5vSjZtazdKZ3FycmcxYWNldWhn?oc=5",
+      "title": "Walmart to Buy TV Maker Vizio for $2.3 Billion",
+      "snippet": "TheWrap, 2024-02-20T08:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdFlFcGotVFQ5VDAxdVhTMEl5SVNNWkRZNkpubkFDYjlTakZNVFZzenJOOWFCYnh1YTFIUXFRd2pJa0ZjRmtlYkYxU3l2dVlZY2xjVzM0RzVTSVJQSngtNGdnSEhqZG5pWUNfNGNha3JUYk9ndFNsNlh0cw?oc=5",
+      "title": "Walmart stock just hit an all-time high and the retail giant is buying its own TV company",
+      "snippet": "Quartz, 2024-02-20T08:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU0FYYlA3Ui1fRnpYUXFmbFJFU2w1SUlsdlViMks1OEZOaFFxRlZoVXdhaW9XeEFHRjJhMy04WUVsTWNtSUlEV3cxSzY4S25SMEI2ZE9CWWJzM2hVSVBiM0U3MTIyVmFMRDdUVEFMS3VjNVNNWklmdkJpdFJTeHc1aDFwU29vZXlCanhCQ1cwWmc5R3U4NTNTc1lsLVIxMWltVGxJQk5aYWRJNVNPVk1udEFjcGdFQjREeDVyQldpTmdjYjBFdlRGOENJUmNLRzJRelE?oc=5",
+      "title": "Walmart says thrifty shoppers boosted holiday sales. Retail giant to buy TV maker Vizio",
+      "snippet": "Los Angeles Times, 2024-02-20T08:00:00+00:00",
+      "publisher": "Los Angeles Times",
+      "published": "2024-02-20T08:00:00+00:00",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/wmt-20240220.htm",
+      "title": "SEC 8-K filed 2024-02-20",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 58.47 on 2024-02-22",
+      "published_date": "2024-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000132/wmt-20231031.htm",
+      "title": "SEC 10-Q filed 2023-11-30",
+      "published_date": "2023-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/wmt-20240220.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-20",
+      "published_date": "2024-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 21989505,
+      "volume_vs_avg_20d": 1.34,
+      "return_20d_pct": 9.29,
+      "return_5d_pct": 4.04,
+      "dividend_last": {
+        "ex_date": "2023-12-07",
+        "amount": 0.19
+      },
+      "dividends_ttm": 0.76,
+      "dividend_yield_ttm_pct": 1.3
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 76,
+      "earnings_8k": {
+        "filing_date": "2024-02-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/wmt-20240220.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-30",
+        "report_date": "2023-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000132/wmt-20231031.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2024-02-22",
+      "revenue": {
+        "latest_quarter_end": "2023-10-31",
+        "latest_quarter": 160804000000,
+        "latest_quarter_filed": "2023-11-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 638785000000,
+        "ttm_end": "2023-10-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-10-31 - YTD 2022-10-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-10-31",
+        "latest_quarter": 643000000,
+        "latest_quarter_filed": "2023-11-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 16401000000,
+        "ttm_end": "2023-10-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-10-31 - YTD 2022-10-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-10-31",
+        "latest_quarter": 0.17,
+        "latest_quarter_filed": "2023-11-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.03,
+        "ttm_end": "2023-10-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-10-31 - YTD 2022-10-31"
+      },
+      "shares_outstanding": {
+        "value": 2692233703,
+        "as_of": "2023-11-28",
+        "filed": "2023-11-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 12295000000,
+        "as_of": "2023-10-31",
+        "filed": "2023-11-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36342000000,
+        "as_of": "2023-10-31",
+        "filed": "2023-11-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 157414904614,
+      "pe_ttm": 9.7
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

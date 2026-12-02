@@ -1,0 +1,273 @@
+{
+  "ticker": "LUV",
+  "date": "2024-04-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-09",
+  "news_cutoff": "2024-04-09T20:00:00Z",
+  "generated_at": "2026-12-02T17:27:50Z",
+  "collected_at": "2026-12-02T17:27:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Southwest Airlines\" stock after:2024-04-05 before:2024-04-10",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 3,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uNk1zemhYX2lQQ1dFM1FJWWNzZS1rYVNQM2tKS2pDLXFFUzdfYUFwOGlXTlFObnVOeWR2WnpnbHNBdkh3d3ZGN19pV1pwSUdGbXdnVVZLcHR4dXZKTF9lNC1xTi1Qek9zQVpR?oc=5",
+      "title": "Where Is Southwest Airlines Based?",
+      "snippet": "Simple Flying, 2024-04-08T07:00:00+00:00",
+      "publisher": "Simple Flying",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlBEcllBbFVyTFZXT1QwNjBlT0V0emxWMUpfMTNrMlBDVUpMWHdaZDF5blk0LTJ3cVdoMXpVQjNsdU12cDdkUXBOd2lKVWpTVWN0aExWQWE4RnpJS0ZSZkhyX3JOeEpHYnRpMEZKam9tVm81endpRHZUTTRTZDd4TFNxRV9pY0NpVnc4cXFuNkZ6TlRLc29IcVIzQzdwSmVpdG1rU1dRUlc5X3JGNE1YR2pOTWtJc0E1QXJUWtIBxAFBVV95cUxQenVPOXNoLV85U0F6VWtZMWNxZHk5VGtwUlAyblFtTVVnZ1BTYk5xRWcwX19KUmpucEwyd2drYUlGTDFoRmpuc0s5c2NxdlF2MjlpOElpSnZhUXFQcDc1VU1CY1Z1b1g4RE5RQVNLQmFNSVY3RXhrN3VYU0JaTGl0MkhHV0xQTTc5ck5SUVBrTkZ2X2E0WklCXzh4U21XM3B3clpySndla2xrUWZGS3kyU0xlNjY1a0g2ZGVIWnA0UEcyMUk0?oc=5",
+      "title": "Video Shows Engine Of Southwest Airlines Boeing 737 Ripping Apart During Takeoff",
+      "snippet": "NDTV, 2024-04-08T07:00:00+00:00",
+      "publisher": "NDTV",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMER6MVRwYU9Gc0JJUWZBSVk5QWhtaUdPLUc5dEZGdTZBRXFhMFI5bWI3aEpibHBaZVFfaHU3RWthM1VCQjBvZC1xTlFtS29KTDkyNU1vV214TTVTQXBSS1VoQTF1dzFnRmpBb0ctLWVrSDg?oc=5",
+      "title": "Southwest Airlines' CIO on plans for its $1.7B technology investment",
+      "snippet": "PhocusWire, 2024-04-08T07:00:00+00:00",
+      "publisher": "PhocusWire",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbTJwTHFsd3BFNTV3eF8xQlJNS3VaUklKUV93aGtYeVRXNm9FeEdMQjUwcnQxb2JUUEdMZnR4aXYxVDdFMmMzaG1UUjA2eDdMUGlMcXFPR2NRdVhQNE1LRFhlN2tMNlJhQXl3LUMwNEtvTVVKRWZWWUtzbng5MmJiRHg1d050cmdqM3ZfN1EwSUVIcTI2TnpQUEdudFZqWUR3NjQwNEwxampPdlBUQ3VKNlZMMkRpbDNnblV6NFpPSVFoRy1NT05OR281WDlmM1pzTWpwOUpxdlp6Nm1IbGZ2eXZHZlNHUTFfN1JOM2o2RVRlZXRoVjFQcFhPUjFqNWE2NTNXN25NZnF3Y1Z2TERjUjk2Z1NoemtQSVN4eGREb1BySGN5cWNxRWZmNEc5c1BTV00zdWVVZ0N3QQ?oc=5",
+      "title": "Southwest Airlines Boeing 737 engine cover flys off plane during takeoff",
+      "snippet": "KFOX, 2024-04-08T07:00:00+00:00",
+      "publisher": "KFOX",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnUzRlJzUF90U0dYWGJCd0NaUVdaUGNleGg2dFlaVEZicFc0QWFlaVVCdVZDb3pGODVYM0MwTWZGd3F0VzNsU3UzaFBQc3Z2Y2xrWi1iRVNORUd4UEpnLXdHc2JaUENlODVraEFHZC1pNWdIcDNMQ1F6V0RQdWhUTzA1cFVySGxUZFJuNjhTQVVYSXAtR0YyRjEwQ3lqUDI0V2ZudHdmWnFJWHhzOV9FQVJuQQ?oc=5",
+      "title": "FAA to Probe Loss of Engine Cover on Southwest Airlines Boeing Jet",
+      "snippet": "WSJ, 2024-04-08T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.586,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa19kbVpkYTBZbWV6MUdhY1F1Y3l2WHFmV2VkVVl1X3p1S2tuTDBqLWlSQV9xUVZRejRMSUp6WTZFS3cwdWhOMHNhQk8tTXFDQ2JBYTVlMU45UFlZU1lYemh1NUVyY2E0VThSQ01oODgxUkdKa2tkMl8tZzJKZklGeDhTenpNd0htcVZRLXBNbkxBb3dDU3hQeWduMDJsaE9H?oc=5",
+      "title": "Engine cover of Southwest Airlines plane comes off during takeoff",
+      "snippet": "NBC News, 2024-04-08T07:00:00+00:00",
+      "publisher": "NBC News",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGZoQXJqczY2WEhrbDE3YXRNcmxudlNGdWpsZjNDWDNtY3ZJQWlqanI1WURxQmsydHNJZ0dGTlpCUHBqZDRXeElFNW9GZHM3MTIyQnNmMkdpQWtEd3pLY1dWUU9zb1FxcEpmTzFXSWFEZGJwWXo5eDdyZGdKV2hGY1JHYmFLWkFEdUhkQnIyMTBpeC14SE9kMVA0c2tjc1JPWWgyLVZmenFRdlk?oc=5",
+      "title": "Boeing jets still under scrutiny as regulators launch probe into Southwest Airlines incident",
+      "snippet": "The Business Journals, 2024-04-08T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2024-04-08T07:00:00+00:00",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUdPQlZzaHU3VUx2d0prVTc1NldjUGh3aWtCS20yNUU4WjFTM0lhX3g1V0JfazJNWG9OeWNqcEVXdDRDTS1tS1V5Uk9vUFV0ajBtRkNIdjVZTTA3bW4zMlNQZWh6WVZTOWVwa2JlN3lZTWh3cFRKd0c3aVNKSTY0ZHZSUG1jdVdtSV9fZjZMNFhnWUtoMUZMZXl3a1RSTGs?oc=5",
+      "title": "Boeing 737 engine cover on a Southwest Airlines plane rips off, forcing the flight to return to Denver",
+      "snippet": "Fortune, 2024-04-07T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2024-04-07T07:00:00+00:00",
+      "published_date": "2024-04-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LUV/history",
+      "title": "LUV daily price history (Yahoo Finance)",
+      "snippet": "close 29.05 on 2024-04-09",
+      "published_date": "2024-04-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000092380.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238023000049/luv-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-30",
+      "published_date": "2023-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238024000027/luv-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-06",
+      "published_date": "2024-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238024000026/luv-20240206.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-06",
+      "published_date": "2024-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10104830,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": -14.0,
+      "return_5d_pct": 2.54,
+      "dividend_last": {
+        "ex_date": "2024-03-05",
+        "amount": 0.18
+      },
+      "dividends_ttm": 0.72,
+      "dividend_yield_ttm_pct": 2.48
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0000092380.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 16,
+      "10-K": {
+        "filing_date": "2024-02-06",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238024000027/luv-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238024000026/luv-20240206.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-30",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238023000049/luv-20230930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+      "point_in_time": "facts filed on or before 2024-04-09",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 6823000000,
+        "latest_quarter_filed": "2024-02-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 26091000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -248000000,
+        "latest_quarter_filed": "2024-02-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 484000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": -0.42,
+        "latest_quarter_filed": "2024-02-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 0.78,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 596664523,
+        "as_of": "2024-02-02",
+        "filed": "2024-02-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9288000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7978000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 17333104393,
+      "pe_ttm": 37.24
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

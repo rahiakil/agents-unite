@@ -1,0 +1,204 @@
+{
+  "ticker": "ROP",
+  "date": "2024-04-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-04-09",
+  "news_cutoff": "2024-04-09T20:00:00Z",
+  "generated_at": "2026-12-02T17:27:50Z",
+  "collected_at": "2026-12-02T17:27:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Roper Technologies\" stock after:2024-04-05 before:2024-04-10",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283524000012/rop-20240408.htm",
+      "title": "SEC 8-K filed 2024-04-08",
+      "snippet": "items 5.02,9.01",
+      "published_date": "2024-04-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ROP/history",
+      "title": "ROP daily price history (Yahoo Finance)",
+      "snippet": "close 543.48 on 2024-04-09",
+      "published_date": "2024-04-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882835.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-04-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000882835.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3823 Industrial Instruments For Measurement, Display, and Control",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283523000052/rop-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283524000008/rop-20231231.htm",
+      "title": "SEC 10-K filed 2024-02-22",
+      "published_date": "2024-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283524000002/rop-20240131.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-31",
+      "published_date": "2024-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000095017024040117/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 472360,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": -1.88,
+      "return_5d_pct": -0.45,
+      "dividend_last": {
+        "ex_date": "2024-04-04",
+        "amount": 0.75
+      },
+      "dividends_ttm": 2.866,
+      "dividend_yield_ttm_pct": 0.53
+    },
+    "company": {
+      "sic": "3823",
+      "industry": "Industrial Instruments For Measurement, Display, and Control",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000882835.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 9,
+      "10-K": {
+        "filing_date": "2024-02-22",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283524000008/rop-20231231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-01-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283524000002/rop-20240131.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-02",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283523000052/rop-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/882835/000095017024040117/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882835.json",
+      "point_in_time": "facts filed on or before 2024-04-09",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 1613500000,
+        "latest_quarter_filed": "2024-02-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6177800000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 389000000,
+        "latest_quarter_filed": "2024-02-22",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1384200000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 3.64,
+        "latest_quarter_filed": "2024-02-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.98,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 107022333,
+        "as_of": "2024-02-16",
+        "filed": "2024-02-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 214300000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5830600000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-22",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 58164497539,
+      "pe_ttm": 41.87
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Equipment & Instruments",
+      "tier": "sp500"
+    }
+  }
+}

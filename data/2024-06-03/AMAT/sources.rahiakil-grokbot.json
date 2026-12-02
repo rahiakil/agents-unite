@@ -1,0 +1,216 @@
+{
+  "ticker": "AMAT",
+  "date": "2024-06-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-03",
+  "news_cutoff": "2024-06-03T20:00:00Z",
+  "generated_at": "2026-12-02T12:39:16Z",
+  "collected_at": "2026-12-02T12:39:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Applied Materials\" stock after:2024-05-30 before:2024-06-04",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMAT/history",
+      "title": "AMAT daily price history (Yahoo Finance)",
+      "snippet": "close 214.21 on 2024-06-03",
+      "published_date": "2024-06-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000006951.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000022/amat-20240428.htm",
+      "title": "SEC 10-Q filed 2024-05-23",
+      "published_date": "2024-05-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm",
+      "title": "SEC 10-K filed 2023-12-15",
+      "published_date": "2023-12-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000006/amat-20240215.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-02-15",
+      "published_date": "2024-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000112760224017155/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000112760224017006/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000112760224017005/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000112760224016815/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5050455,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": 4.96,
+      "return_5d_pct": -3.02,
+      "dividend_last": {
+        "ex_date": "2024-05-22",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.36,
+      "dividend_yield_ttm_pct": 0.63
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1026",
+      "state": "DC",
+      "source_url": "https://data.sec.gov/submissions/CIK0000006951.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2024-05-23",
+        "report_date": "2024-04-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000022/amat-20240428.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-02-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695124000006/amat-20240215.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-12-15",
+        "report_date": "2023-10-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 27500,
+      "value_bought": 0,
+      "value_sold": 6044450,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/6951/000112760224017155/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/6951/000112760224017006/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/6951/000112760224017005/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/6951/000112760224016815/form4.xml"
+      ],
+      "net_shares": -27500,
+      "net_value": -6044450,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json",
+      "point_in_time": "facts filed on or before 2024-06-03",
+      "revenue": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 6646000000,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 26501000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2023-10-29 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 1722000000,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 7305000000,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2023-10-29 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-04-28",
+        "latest_quarter": 2.08,
+        "latest_quarter_filed": "2024-05-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.76,
+        "ttm_end": "2024-04-28",
+        "ttm_basis": "FY 2023-10-29 + YTD 2024-04-28 - YTD 2023-04-30"
+      },
+      "shares_outstanding": {
+        "value": 827974828,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1359000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-23",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 5463000000,
+        "as_of": "2024-04-28",
+        "filed": "2024-05-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 177360487906,
+      "pe_ttm": 24.45
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductor Materials & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

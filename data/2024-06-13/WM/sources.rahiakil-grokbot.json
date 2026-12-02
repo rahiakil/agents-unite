@@ -1,0 +1,207 @@
+{
+  "ticker": "WM",
+  "date": "2024-06-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-13",
+  "news_cutoff": "2024-06-13T20:00:00Z",
+  "generated_at": "2026-12-02T11:37:56Z",
+  "collected_at": "2026-12-02T11:37:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Waste Management\" stock after:2024-06-09 before:2024-06-14",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXeDE0X05OdjJfTXZ4bFlOeEZ1XzE4eXU2dEFwVEtrUURObEdra1Z2eTcxRW1uOGNnZW52UVd5bkRsY2h0U2tzNGtEdm9SWm81ZU5rekN5MXVJeG5mcWhlSmZKSQ?oc=5",
+      "title": "How Israel\u2019s largest investment house shifted focus to waste management",
+      "snippet": "Ynetnews, 2024-06-11T07:00:00+00:00",
+      "publisher": "Ynetnews",
+      "published": "2024-06-11T07:00:00+00:00",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WM/history",
+      "title": "WM daily price history (Yahoo Finance)",
+      "snippet": "close 201.22 on 2024-06-13",
+      "published_date": "2024-06-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000823768.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4953 Refuse Systems",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837024005734/wm-20240331x10q.htm",
+      "title": "SEC 10-Q filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837024001049/wm-20231231x10k.htm",
+      "title": "SEC 10-K filed 2024-02-13",
+      "published_date": "2024-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465924051322/tm2412128d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-04-25",
+      "published_date": "2024-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000122520824006736/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2044335,
+      "volume_vs_avg_20d": 0.58,
+      "return_20d_pct": -3.72,
+      "return_5d_pct": -0.63,
+      "dividend_last": {
+        "ex_date": "2024-06-07",
+        "amount": 0.75
+      },
+      "dividends_ttm": 2.9,
+      "dividend_yield_ttm_pct": 1.44
+    },
+    "company": {
+      "sic": "4953",
+      "industry": "Refuse Systems",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000823768.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2024-04-25",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837024005734/wm-20240331x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465924051322/tm2412128d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-02-13",
+        "report_date": "2023-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837024001049/wm-20231231x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 4208,
+      "value_bought": 0,
+      "value_sold": 859631,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/823768/000122520824006736/doc4.xml"
+      ],
+      "net_shares": -4208,
+      "net_value": -859631,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json",
+      "point_in_time": "facts filed on or before 2024-06-13",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 5159000000,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 20693000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 707000000,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 2451000000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 1.76,
+        "latest_quarter_filed": "2024-04-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.14,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-12-31 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 401083098,
+        "as_of": "2024-04-22",
+        "filed": "2024-04-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 425000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 15762000000,
+        "as_of": "2024-03-31",
+        "filed": "2024-04-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 80705940980,
+      "pe_ttm": 32.77
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Environmental & Facilities Services",
+      "tier": "sp500"
+    }
+  }
+}

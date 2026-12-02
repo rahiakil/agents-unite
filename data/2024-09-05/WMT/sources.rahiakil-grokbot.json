@@ -1,0 +1,299 @@
+{
+  "ticker": "WMT",
+  "date": "2024-09-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-05",
+  "news_cutoff": "2024-09-05T20:00:00Z",
+  "generated_at": "2026-12-02T04:38:16Z",
+  "collected_at": "2026-12-02T04:38:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2024-09-01 before:2024-09-06",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc09RbFlwS1VxajJjelJWRy1BZXZ6Y3RLZkQyb3dUc0xpdmFPTF8wajZzLTN1aG04TGw0OTFaUDBhaXNSdkhpNjUyd0dGSDBIQmJNaEY2SkozUVFUdEF6blV5aVNRaUM4OXBGb1ExSUxkTzhJc0ZUOThoVmpJblJKWlh3?oc=5",
+      "title": "Woman shares terrifying experience after being attacked, nearly kidnapped at Orlando Walmart",
+      "snippet": "WESH, 2024-09-04T07:00:00+00:00",
+      "publisher": "WESH",
+      "published": "2024-09-04T07:00:00+00:00",
+      "published_date": "2024-09-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.67,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0bHp2Vmk2VXpSRm5FNjlEdzNYV1hmUzQ0eEo0N1BRekFpaU5qTExQcTZ0M3hUQWxPRzN6ZmQ3NVF0NmNaWkstU2lrWjluS2l2ck0wY1N3UWt2dmtYYzBMWVhXNTFQTE5nZm84NUx2aU1nRklRcGZMMmM3bUVVdw?oc=5",
+      "title": "Walmart Inc. (WMT): An Under The Radar AI Stock You Should Pay Attention To",
+      "snippet": "Yahoo Finance, 2024-09-04T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-09-04T07:00:00+00:00",
+      "published_date": "2024-09-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHY2VmxOeWdobU9sMFlkbW5ESFlsU1ZrU1piM3lnQ3VOY08xNEZaRlNiUHNKS2Q3ZFl2Vy14bVR3VjMxOVlpekE1bndENXRheU4yVlJpMU9lWjRDVXBWLWEteXNxQXlBVXlIUERKXzdENFlsbTc2eC1vWldMQW9UYmx0YnZLdUtmSGYzVlAwVjNINXFWRjFXVEdoTEFDMEZSWHA0QjBnckE4Q05xMGc?oc=5",
+      "title": "The Supply Side: Walmart leads in online grocery with 37% of U.S. market share",
+      "snippet": "Talk Business & Politics, 2024-09-04T07:00:00+00:00",
+      "publisher": "Talk Business & Politics",
+      "published": "2024-09-04T07:00:00+00:00",
+      "published_date": "2024-09-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEgtMm0xZmJFdDVWZm1KTmF2d2xXUEVwaXg2eDJfd3dwVW1NMld0QVRnRVl3Sm41dE1RRVV3Y1BMSXdiVnhvd1NvaUZDMVU4S2FReV9tUU05eVNYTS1PREIwUXJXUEp0WHRsRFl3RDV6M1E5anhmQUE5anExQm5VMVlYLU45UQ?oc=5",
+      "title": "Dollar Tree stock drops 10% because shoppers are going to Walmart and Target instead",
+      "snippet": "Quartz, 2024-09-04T07:00:00+00:00",
+      "publisher": "Quartz",
+      "published": "2024-09-04T07:00:00+00:00",
+      "published_date": "2024-09-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaE9LYTZDTkQtODFEbFg5clhVUDExSHJMbWYybVVUZG8zWk5zLWlza3E3S1F3MWQyWXlLeW9kRndlZDVoMG1EWjBndVc4bVRiZHc5d0E5YkR4ZGRGVHdxQXRtVWhxTFE1VTVYUHp1ZGJkbnFFMlEtT2MwM0VXbWdLTHloWk9yeERyZkVqa2phRm5IRi1oVXR3dU1uMWVQN1pBZG1pSmY5QXpqb3M0MGc?oc=5",
+      "title": "Walmart Inc.'s (NYSE:WMT) Stock On An Uptrend: Could Fundamentals Be Driving The Momentum?",
+      "snippet": "Yahoo Finance, 2024-09-03T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2024-09-03T07:00:00+00:00",
+      "published_date": "2024-09-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01VzRhTmkzZG1ZRDJGdUh2ODRwWVZpZjBQMDE1azAzTEtHTUk4TENXUlA0SXN1cENKMmFIVmZncFlzUzVGRl9VNkJ4U3BjX09RSlZ0dmx6ZEVaRUJZQThselJvbzNTR1RmS05KZk9VNldEQlVmbmJhUFVrNA?oc=5",
+      "title": "Walmart Has The Astro Bot DualSense Back In Stock",
+      "snippet": "TheGamer, 2024-09-03T07:00:00+00:00",
+      "publisher": "TheGamer",
+      "published": "2024-09-03T07:00:00+00:00",
+      "published_date": "2024-09-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 76.96 on 2024-09-05",
+      "published_date": "2024-09-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm",
+      "title": "SEC 10-Q filed 2024-08-30",
+      "published_date": "2024-08-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+      "title": "SEC 10-K filed 2024-03-15",
+      "published_date": "2024-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-15",
+      "published_date": "2024-08-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023599/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023598/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023597/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023568/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023169/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 17998375,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 15.02,
+      "return_5d_pct": 1.16,
+      "dividend_last": {
+        "ex_date": "2024-08-16",
+        "amount": 0.208
+      },
+      "dividends_ttm": 0.814,
+      "dividend_yield_ttm_pct": 1.06,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 55,
+      "10-Q": {
+        "filing_date": "2024-08-30",
+        "report_date": "2024-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-03-15",
+        "report_date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 16,
+      "shares_bought": 0,
+      "shares_sold": 27491301,
+      "value_bought": 0,
+      "value_sold": 2121680156,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023599/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023598/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023597/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023568/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023169/form4.xml"
+      ],
+      "net_shares": -27491301,
+      "net_value": -2121680156,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2024-09-05",
+      "revenue": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 169335000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 665035000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 4711000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 16339000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 0.56,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.93,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "shares_outstanding": {
+        "value": 8038251174,
+        "as_of": "2024-08-28",
+        "filed": "2024-08-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8879000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35364000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 618623810351,
+      "pe_ttm": 39.88
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

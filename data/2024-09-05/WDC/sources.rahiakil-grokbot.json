@@ -1,0 +1,207 @@
+{
+  "ticker": "WDC",
+  "date": "2024-09-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-05",
+  "news_cutoff": "2024-09-05T20:00:00Z",
+  "generated_at": "2026-12-02T04:38:16Z",
+  "collected_at": "2026-12-02T04:38:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Western Digital\" stock after:2024-09-01 before:2024-09-06",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WDC/history",
+      "title": "WDC daily price history (Yahoo Finance)",
+      "snippet": "close 47.3243 on 2024-09-05",
+      "published_date": "2024-09-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106040.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000106040.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3572 Computer Storage Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000022/wdc-20240329.htm",
+      "title": "SEC 10-Q filed 2024-04-30",
+      "published_date": "2024-04-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000031/wdc-20240628.htm",
+      "title": "SEC 10-K filed 2024-08-20",
+      "published_date": "2024-08-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000026/wdc-20240731.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-07-31",
+      "published_date": "2024-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682424000085/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682424000084/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000126682424000069/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6542090,
+      "volume_vs_avg_20d": 0.47,
+      "return_20d_pct": 11.31,
+      "return_5d_pct": 0.29
+    },
+    "company": {
+      "sic": "3572",
+      "industry": "Computer Storage Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0703",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000106040.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 17,
+      "10-K": {
+        "filing_date": "2024-08-20",
+        "report_date": "2024-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000031/wdc-20240628.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-07-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000026/wdc-20240731.htm"
+      },
+      "10-Q": {
+        "filing_date": "2024-04-30",
+        "report_date": "2024-03-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604024000022/wdc-20240329.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 2484,
+      "value_bought": 0,
+      "value_sold": 154337,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/106040/000126682424000085/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/106040/000126682424000084/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/106040/000126682424000069/edgardoc.xml"
+      ],
+      "net_shares": -2484,
+      "net_value": -154337,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106040.json",
+      "point_in_time": "facts filed on or before 2024-09-05",
+      "revenue": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 3764000000,
+        "latest_quarter_filed": "2024-08-20",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2024-06-28 minus 9M to 2024-03-29",
+        "ttm": 13003000000,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY ended 2024-06-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 29000000,
+        "latest_quarter_filed": "2024-08-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2024-06-28 minus 9M to 2024-03-29",
+        "ttm": -852000000,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY ended 2024-06-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-06-28",
+        "latest_quarter": 0.11,
+        "latest_quarter_filed": "2024-08-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2024-06-28 minus 9M to 2024-03-29",
+        "ttm": -2.61,
+        "ttm_end": "2024-06-28",
+        "ttm_basis": "FY ended 2024-06-28"
+      },
+      "shares_outstanding": {
+        "value": 343451583,
+        "as_of": "2024-08-07",
+        "filed": "2024-08-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1879000000,
+        "as_of": "2024-06-28",
+        "filed": "2024-08-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5684000000,
+        "as_of": "2024-06-28",
+        "filed": "2024-08-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 16253605749,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

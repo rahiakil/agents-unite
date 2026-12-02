@@ -1,0 +1,189 @@
+{
+  "ticker": "PTC",
+  "date": "2024-06-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-06-11",
+  "news_cutoff": "2024-06-11T20:00:00Z",
+  "generated_at": "2026-12-02T11:52:19Z",
+  "collected_at": "2026-12-02T11:52:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"PTC\" stock after:2024-06-07 before:2024-06-12",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PTC/history",
+      "title": "PTC daily price history (Yahoo Finance)",
+      "snippet": "close 174.5 on 2024-06-11",
+      "published_date": "2024-06-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000857005.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-06-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000857005.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/857005/000095017024052860/ptc-20240331.htm",
+      "title": "SEC 10-Q filed 2024-05-03",
+      "published_date": "2024-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/857005/000095012323011049/ptc-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-20",
+      "published_date": "2023-11-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/857005/000095017024051256/ptc-20240501.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-05-01",
+      "published_date": "2024-05-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/857005/000165495424007339/section16.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 727190,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": -2.58,
+      "return_5d_pct": 1.77
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "MA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000857005.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2024-05-03",
+        "report_date": "2024-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/857005/000095017024052860/ptc-20240331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-05-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/857005/000095017024051256/ptc-20240501.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-20",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/857005/000095012323011049/ptc-20230930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 5,
+      "shares_bought": 0,
+      "shares_sold": 1254,
+      "value_bought": 0,
+      "value_sold": 217507,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/857005/000165495424007339/section16.xml"
+      ],
+      "net_shares": -1254,
+      "net_value": -217507,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000857005.json",
+      "point_in_time": "facts filed on or before 2024-06-11",
+      "revenue": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 603072000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2242248000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 114445000,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 287833000,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-03-31",
+        "latest_quarter": 0.96,
+        "latest_quarter_filed": "2024-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.42,
+        "ttm_end": "2024-03-31",
+        "ttm_basis": "FY 2023-09-30 + YTD 2024-03-31 - YTD 2023-03-31"
+      },
+      "shares_outstanding": {
+        "value": 119744260,
+        "as_of": "2024-05-01",
+        "filed": "2024-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 249474000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1491064000,
+        "as_of": "2024-03-31",
+        "filed": "2024-05-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 20895373370,
+      "pe_ttm": 72.11
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

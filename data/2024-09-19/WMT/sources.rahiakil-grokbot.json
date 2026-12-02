@@ -1,0 +1,332 @@
+{
+  "ticker": "WMT",
+  "date": "2024-09-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-19",
+  "news_cutoff": "2024-09-19T20:00:00Z",
+  "generated_at": "2026-12-02T03:27:23Z",
+  "collected_at": "2026-12-02T03:27:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2024-09-15 before:2024-09-20",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OT1E5RWdCeVAyVmVhbFN6UUZCdm54ZzBkZEVmenBoQXJPdUdVVlFsWWp4c25uU1R4X0Z6ZnFxTTJYWjkzeGRyUTZQUWctX1RrUDNmRm9mLU00dVBhNjhBX0hzUXIwRF90alZfLWJoYVltOXM?oc=5",
+      "title": "This Best-Selling BHG x Walmart Chair Is So Comfy, Shoppers Sleep in It - and It\u2019s on Sale",
+      "snippet": "Better Homes & Gardens, 2024-09-18T07:00:00+00:00",
+      "publisher": "Better Homes & Gardens",
+      "published": "2024-09-18T07:00:00+00:00",
+      "published_date": "2024-09-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnFJRHJXQmE3eFczT251UFltN1BSMXlvckQ2X1JMYWN2V3FqNU9QTVJJblRJZFc1bjZVVEhxd3FJQXFRc19RaHlMU3h3dS1ReDhoMDliQUp2SnRyTmFQRFNXTlpmTW5qQmhOS0dZMW8yTjVpb0NLczZ2ZktVZGNWeEVjeEZYWm5XSi1vaXRXTnlwMmJaUWJtaHJaZVNrdHo4cDVv?oc=5",
+      "title": "Walmart-Owned Sam\u2019s Club Raises Hourly Wage for 100,000 Workers",
+      "snippet": "Investopedia, 2024-09-17T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcko2NU9Fb2J0SHNuX2FIN2MwU0RmRF9CSm5BVXREYlAwUU5PX3N5bWFpTENmd1VvZFBiUW9MM1J1QUowYUlEb1gtRTZremhoaUVwUC1vRWFEWTRfWHJic2JYOFBXQUNqTndGNUhTQm9BeW1BM0hubHl1MDVGckJWalAybTVuaEh1SDNnVXJYX2o3enhnVXM5UlNQb0ZmUQ?oc=5",
+      "title": "Walmart quietly tests self-checkout feature that can curb theft",
+      "snippet": "TheStreet, 2024-09-17T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWZnTS1icjkwbFdqRExveElHQlN4d1pkZ3pzZ1BWYjJGOFMyWlRLQjRJZkF0YXk4d3BEQXFkRXhoRVk0YjlvR3pmYVdyMlQwUXUxWXBjbVljSXRYQ0N2YU1ISUE0T3NqSWJHWXlZM2ZtekpsUEEySGN4SmRsd1BlbE9yWQ?oc=5",
+      "title": "PS5 Pro Disc Drive Available at GameStop, Walmart: Sold Out Everywhere Else",
+      "snippet": "Cosmic Book News, 2024-09-17T07:00:00+00:00",
+      "publisher": "Cosmic Book News",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1phaXc2dUp5OWNLYldwTFZ3RWNydnY0YUJld3B1cDdReUhQR1NHZTd4Um5fSDlMSk9mOW9VR29TNWVXMllBdVpEeEkxWjFMUUpTYzdZV1ROZGxuR2RJVkhpZEdHay16eVJRX0pmODI2bU9uY09TSXZpY0hRLVVKeHNSb0F3SXRpaDI4ZUdtM0w2UUluS2YzQzRLcm1XQjVHNmQ5MXRyTExJRnlZbE9HSVJHb09jUlFu?oc=5",
+      "title": "2 Walmart heirs, Jim and Rob Walton, top $100 billion wealth for the first time",
+      "snippet": "Crain Currency, 2024-09-17T07:00:00+00:00",
+      "publisher": "Crain Currency",
+      "published": "2024-09-17T07:00:00+00:00",
+      "published_date": "2024-09-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd215N2M4RV84RzBQX2R0Nll3YlZBOVc1Ny1uTVMzSk1sNTNEQXRURTROZkpVRXFEclN2SmlETlZodnB1VVJLOFpIR2xLZ3ZIWWxGRGtwZjRPbFRlYUZXLXNrQkRiekFqYWdFOFdyemJhbm1Ob2xrUTJpRVNxZHpHSXZhaG5fWjZvUEs4cTdKamRhb25rMVg1XzdVYVIxVUpzMElqUUk0ZVpkOTc5eWd0TUNLbk1ZSWw1NUlocdIB0AFBVV95cUxQUVJLbHJNX1pqYjRBSHJJZG5PZ2I5Rkk4OEJwdEVneUdUSnZ4MF9CT3ktWi1PTTVXZ2xTQnRWZHVsa01nYkxsZTBqeVg1c1diYnNBcWJ2WV9KYVpkUk1YSjNaN2FPN0NqRXJiNm5HeEVvdi1heEdKOHp2Qk5DdjVfV2p0OWszcEFFcUd4R2R0cW95QWlxT0pxcUhiZlBXaXlxOTZlZkFaR2g0dTdvQWtxbUZhNl9VYjBqWC01NjRCU09pUUY3WGFldWpYTXpQNV8z?oc=5",
+      "title": "Huntsville City Councilman Devyn Keith shares Walmart surveillance footage in \u2018honesty hour\u2019",
+      "snippet": "WAFF, 2024-09-16T07:00:00+00:00",
+      "publisher": "WAFF",
+      "published": "2024-09-16T07:00:00+00:00",
+      "published_date": "2024-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBRmZRcjQyTXUyNkRkNUI2bmpvcHRwUlRsWU5IZWg2VmlCazJVUVoybGtPSVJoYm1vZ2h1MUg2bjdicGtiMEpfV1FsUzR0ZWxNRlYwOFlibElDQzYtNW15N3V5azlEZS1RVjVZZXk3TQ?oc=5",
+      "title": "'This gives me the ick': Viewers divided after Walmart shopper shares how she samples every product before buying them",
+      "snippet": "The Daily Dot, 2024-09-16T07:00:00+00:00",
+      "publisher": "The Daily Dot",
+      "published": "2024-09-16T07:00:00+00:00",
+      "published_date": "2024-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 78.04 on 2024-09-19",
+      "published_date": "2024-09-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm",
+      "title": "SEC 10-Q filed 2024-08-30",
+      "published_date": "2024-08-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+      "title": "SEC 10-K filed 2024-03-15",
+      "published_date": "2024-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-15",
+      "published_date": "2024-08-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224024263/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224024262/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224024261/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224024146/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023942/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023941/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023939/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000112760224023850/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15889200,
+      "volume_vs_avg_20d": 1.35,
+      "return_20d_pct": 3.72,
+      "return_5d_pct": -2.03,
+      "dividend_last": {
+        "ex_date": "2024-08-16",
+        "amount": 0.208
+      },
+      "dividends_ttm": 0.814,
+      "dividend_yield_ttm_pct": 1.04,
+      "split_last": {
+        "date": "2024-02-26",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 18,
+      "form4_90d": 44,
+      "10-Q": {
+        "filing_date": "2024-08-30",
+        "report_date": "2024-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000141/wmt-20240731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-03-15",
+        "report_date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 19,
+      "shares_bought": 0,
+      "shares_sold": 9294911,
+      "value_bought": 0,
+      "value_sold": 735753604,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224024263/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224024262/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224024261/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224024146/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023942/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023941/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023939/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/104169/000112760224023850/form4.xml"
+      ],
+      "net_shares": -9294911,
+      "net_value": -735753604,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2024-09-19",
+      "revenue": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 169335000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 665035000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 4711000000,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 16339000000,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-31",
+        "latest_quarter": 0.56,
+        "latest_quarter_filed": "2024-08-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.93,
+        "ttm_end": "2024-07-31",
+        "ttm_basis": "FY 2024-01-31 + YTD 2024-07-31 - YTD 2023-07-31"
+      },
+      "shares_outstanding": {
+        "value": 8038251174,
+        "as_of": "2024-08-28",
+        "filed": "2024-08-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8879000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35364000000,
+        "as_of": "2024-07-31",
+        "filed": "2024-08-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 627305121619,
+      "pe_ttm": 40.44
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

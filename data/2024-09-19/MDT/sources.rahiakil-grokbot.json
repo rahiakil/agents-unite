@@ -1,0 +1,186 @@
+{
+  "ticker": "MDT",
+  "date": "2024-09-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-19",
+  "news_cutoff": "2024-09-19T20:00:00Z",
+  "generated_at": "2026-12-02T03:27:23Z",
+  "collected_at": "2026-12-02T03:27:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Medtronic\" stock after:2024-09-15 before:2024-09-20",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZERvWkxYWUI1bkthUmhqZnQ5RktpVEhncE95Z2JoLTRuN2FZTXFmYTRVc2VoMzNPS201ZEd4VkxjZmVXamR0RG51RURGTGRIVzNha0hFdGtOWHZQTDhvRUZyNTEySk9VTk92cHllZ2RITXlzTnY5N3dyZ2hSazk5SUI0ZV9YTllQc2M5aHU5T3VDMnI0d3ZHSi1LTlQ1OElkeXlRQUh5OA?oc=5",
+      "title": "Kuehne+Nagel and Medtronic open healthcare fulfilment centre in Canada",
+      "snippet": "Kuehne+Nagel, 2024-09-18T07:00:00+00:00",
+      "publisher": "Kuehne+Nagel",
+      "published": "2024-09-18T07:00:00+00:00",
+      "published_date": "2024-09-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MDT/history",
+      "title": "MDT daily price history (Yahoo Finance)",
+      "snippet": "close 89.47 on 2024-09-19",
+      "published_date": "2024-09-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001613103.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001613103.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3845 Electromedical & Electrotherapeutic Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000147/mdt-20240726.htm",
+      "title": "SEC 10-Q filed 2024-08-27",
+      "published_date": "2024-08-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000072/mdt-20240426.htm",
+      "title": "SEC 10-K filed 2024-06-20",
+      "published_date": "2024-06-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000140/mdt-20240820.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-08-20",
+      "published_date": "2024-08-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6524445,
+      "volume_vs_avg_20d": 1.44,
+      "return_20d_pct": 2.2,
+      "return_5d_pct": -0.59,
+      "dividend_last": {
+        "ex_date": "2024-06-28",
+        "amount": 0.7
+      },
+      "dividends_ttm": 2.77,
+      "dividend_yield_ttm_pct": 3.1
+    },
+    "company": {
+      "sic": "3845",
+      "industry": "Electromedical & Electrotherapeutic Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0424",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001613103.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2024-08-27",
+        "report_date": "2024-07-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000147/mdt-20240726.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-08-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000140/mdt-20240820.htm"
+      },
+      "10-K": {
+        "filing_date": "2024-06-20",
+        "report_date": "2024-04-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310324000072/mdt-20240426.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001613103.json",
+      "point_in_time": "facts filed on or before 2024-09-19",
+      "revenue": {
+        "latest_quarter_end": "2024-07-26",
+        "latest_quarter": 7915000000,
+        "latest_quarter_filed": "2024-08-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 32577000000,
+        "ttm_end": "2024-07-26",
+        "ttm_basis": "FY 2024-04-26 + YTD 2024-07-26 - YTD 2023-07-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2024-07-26",
+        "latest_quarter": 1049000000,
+        "latest_quarter_filed": "2024-08-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3957000000,
+        "ttm_end": "2024-07-26",
+        "ttm_basis": "FY 2024-04-26 + YTD 2024-07-26 - YTD 2023-07-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2024-07-26",
+        "latest_quarter": 0.81,
+        "latest_quarter_filed": "2024-08-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.99,
+        "ttm_end": "2024-07-26",
+        "ttm_basis": "FY 2024-04-26 + YTD 2024-07-26 - YTD 2023-07-28"
+      },
+      "shares_outstanding": {
+        "value": 1282490493,
+        "as_of": "2024-08-22",
+        "filed": "2024-08-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1311000000,
+        "as_of": "2024-07-26",
+        "filed": "2024-08-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 26312000000,
+        "as_of": "2024-07-26",
+        "filed": "2024-08-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 114744424409,
+      "pe_ttm": 29.92
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "ticker": "TEL",
+  "date": "2024-02-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-14",
+  "news_cutoff": "2024-02-14T21:00:00Z",
+  "generated_at": "2026-12-02T22:52:39Z",
+  "collected_at": "2026-12-02T22:52:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"TE Connectivity\" stock after:2024-02-10 before:2024-02-15",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TEL/history",
+      "title": "TEL daily price history (Yahoo Finance)",
+      "snippet": "close 142.8 on 2024-02-14",
+      "published_date": "2024-02-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001385157.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001385157.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5065 Wholesale-Electronic Parts & Equipment, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837024000581/tel-20231229x10q.htm",
+      "title": "SEC 10-Q filed 2024-01-26",
+      "published_date": "2024-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837023018833/tel-20230929x10k.htm",
+      "title": "SEC 10-K filed 2023-11-13",
+      "published_date": "2023-11-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837024000444/tel-20240124x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-24",
+      "published_date": "2024-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2461275,
+      "volume_vs_avg_20d": 1.13,
+      "return_20d_pct": 10.59,
+      "return_5d_pct": 0.57,
+      "dividend_last": {
+        "ex_date": "2023-11-16",
+        "amount": 0.59
+      },
+      "dividends_ttm": 2.33,
+      "dividend_yield_ttm_pct": 1.63
+    },
+    "company": {
+      "sic": "5065",
+      "industry": "Wholesale-Electronic Parts & Equipment, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001385157.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 31,
+      "10-Q": {
+        "filing_date": "2024-01-26",
+        "report_date": "2023-12-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837024000581/tel-20231229x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2024-01-24",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837024000444/tel-20240124x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-11-13",
+        "report_date": "2023-09-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385157/000155837023018833/tel-20230929x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001385157.json",
+      "point_in_time": "facts filed on or before 2024-02-14",
+      "revenue": {
+        "latest_quarter_end": "2023-12-29",
+        "latest_quarter": 3831000000,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 16024000000,
+        "ttm_end": "2023-12-29",
+        "ttm_basis": "FY 2023-09-29 + YTD 2023-12-29 - YTD 2022-12-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-29",
+        "latest_quarter": 1803000000,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3316000000,
+        "ttm_end": "2023-12-29",
+        "ttm_basis": "FY 2023-09-29 + YTD 2023-12-29 - YTD 2022-12-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-29",
+        "latest_quarter": 5.8,
+        "latest_quarter_filed": "2024-01-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.61,
+        "ttm_end": "2023-12-29",
+        "ttm_basis": "FY 2023-09-29 + YTD 2023-12-29 - YTD 2022-12-30"
+      },
+      "shares_outstanding": {
+        "value": 308798987,
+        "as_of": "2024-01-19",
+        "filed": "2024-01-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1170000000,
+        "as_of": "2023-12-29",
+        "filed": "2024-01-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3585000000,
+        "as_of": "2023-12-29",
+        "filed": "2024-01-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44096495344,
+      "pe_ttm": 13.46
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Manufacturing Services",
+      "tier": "sp500"
+    }
+  }
+}

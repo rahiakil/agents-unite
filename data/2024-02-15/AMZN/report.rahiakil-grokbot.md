@@ -1,0 +1,85 @@
+---
+ticker: AMZN
+date: 2024-02-15
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.38
+lexicon_score: 0.38
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2024-02-15
+news_cutoff: 2024-02-15T21:00:00Z
+generated_at: 2026-12-02T22:45:36Z
+collected_at: 2026-12-02T22:45:36Z
+---
+
+# Sentiment
+
+Sentiment score: 0.38 (bullish, lexicon)
+
+Backfilled report generated 2026-12-02T22:45:36Z from sources published at or before the 2024-02-15 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.38 over 10 headline(s) from the 72 hours before the close; 9 read positive, 1 negative, 0 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Nvidia Overtakes Alphabet, One Day After Eclipsing Amazon (Bloomberg, 2024-02-14)
+- Jeff Bezos sells £3.2bn of Amazon shares in less than a week (This is Money, 2024-02-14)
+- Jeff Bezos sells billions of pounds worth of Amazon stock (Sky News, 2024-02-14)
+- In just four trading days Jeff Bezos has sold Amazon stock worth $4 billion. The world's third-richest man saved a whopping $288 million in taxes for this transaction alone. (Luxurylaunches, 2024-02-14)
+- Amazon founder Jeff Bezos sells shares worth over $4bn (BBC, 2024-02-14)
+- Amazon founder Jeff Bezos sells shares worth over $4 billion (RNZ, 2024-02-14)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2024-02-15 close (BBC, Bloomberg, Forbes, Luxurylaunches, RNZ, Reuters, Sky News, This is Money). Price data from Yahoo Finance daily bars dated on or before 2024-02-15. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2024-02-15 (US close) |
+| Close | 169.80 |
+| Prev close | 170.98 |
+| Change % | -0.69% |
+| Volume | 49,855,200 |
+| 52w range | 88.12 to 175.39 |
+| 52w position | 93.6% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Consumer Discretionary / Broadline Retail |
+| SEC industry (SIC) | 5961 Retail-Catalog & Mail-Order Houses |
+| Volume vs 20d avg | 0.96x |
+| 5d return | -0.02% |
+| 20d return | +10.62% |
+| Market cap (close x shares) | 1.76T |
+| P/E (TTM diluted EPS) | 57.56 |
+| Revenue TTM | 574.78B (to 2023-12-31) |
+| Revenue latest quarter | 169.96B (to 2023-12-31, filed 2024-02-02) |
+| Net income TTM | 30.43B (to 2023-12-31) |
+| Net income latest quarter | 10.62B (to 2023-12-31, filed 2024-02-02) |
+| Diluted EPS TTM | 2.95 |
+| Shares outstanding | 10.39B (as of 2024-01-24) |
+| Cash | 73.89B (as of 2023-12-31) |
+| Long-term debt | 58.31B (as of 2023-12-31) |
+| Last 10-Q | filed 2023-10-27 (period 2023-09-30) |
+| Last 10-K | filed 2024-02-02 (period 2023-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2024-02-01 |
+| Form 4 filings | 8 in 30d, 28 in 90d |
+| Insider open-market trades (7d) | 0 buys, 27 sells, net -36,039,727 shares |
+
+# Notable Events
+
+- None identified

@@ -1,0 +1,166 @@
+{
+  "ticker": "BAC",
+  "date": "2024-02-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-28",
+  "news_cutoff": "2024-02-28T21:00:00Z",
+  "generated_at": "2026-12-02T21:42:08Z",
+  "collected_at": "2026-12-02T21:42:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Bank of America\" stock after:2024-02-24 before:2024-02-29",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNODN0RGhaTGlSZEVPYm1FYTUxam5hTDBmbm1TbzUtTTRyZWhuWmExdnVxaEEycEo5WEtpdnFWX0FhWlJEaXhibTU3Uk9mbVBzbXlEek43dklOMzlOcmE1aGJyZTdyM1QxdG9nek5WY1NNcWVZTWZUZVRTSUFhMlp0ZlFQb2Zvc2QyYWZGS2Jvc01ZZXFSVmVKSw?oc=5",
+      "title": "Bank of America Is Great. Here's Why You Shouldn't Buy It.",
+      "snippet": "The Motley Fool, 2024-02-27T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2024-02-27T08:00:00+00:00",
+      "published_date": "2024-02-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BAC/history",
+      "title": "BAC daily price history (Yahoo Finance)",
+      "snippet": "close 34.31 on 2024-02-28",
+      "published_date": "2024-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000070858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 38998990,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": -1.38,
+      "return_5d_pct": 1.81,
+      "dividend_last": {
+        "ex_date": "2023-11-30",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.92,
+      "dividend_yield_ttm_pct": 2.68
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000070858.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json",
+      "point_in_time": "facts filed on or before 2024-02-28",
+      "revenue": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 35629000000,
+        "latest_quarter_filed": "2024-02-20",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 130262000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 2838000000,
+        "latest_quarter_filed": "2024-02-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 24866000000,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-12-31",
+        "latest_quarter": 0.36,
+        "latest_quarter_filed": "2024-02-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-12-31 minus 9M to 2023-09-30",
+        "ttm": 3.1,
+        "ttm_end": "2023-12-31",
+        "ttm_basis": "FY ended 2023-12-31"
+      },
+      "shares_outstanding": {
+        "value": 7872657542,
+        "as_of": "2024-02-16",
+        "filed": "2024-02-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 333073000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 302204000000,
+        "as_of": "2023-12-31",
+        "filed": "2024-02-20",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 270110880266,
+      "pe_ttm": 11.07
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

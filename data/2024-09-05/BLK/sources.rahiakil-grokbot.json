@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2024-09-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-09-05",
+  "news_cutoff": "2024-09-05T20:00:00Z",
+  "generated_at": "2026-12-02T04:38:16Z",
+  "collected_at": "2026-12-02T04:38:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2024-09-01 before:2024-09-06",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE04UFJxbl9pZmd0NnhQNXVNdzYxdVJoRnkwYUNZV004NVFWVDhQZUl4WklqNTVIUHJuNU1xV0M4LWdwUUc1YTByS01B?oc=5",
+      "title": "SRC and BlackRock sign MoU to develop Kingdom\u2019s real estate finance market programs",
+      "snippet": "\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0628\u0644\u062f\u064a\u0627\u062a \u0648\u0627\u0644\u0625\u0633\u0643\u0627\u0646, 2024-09-04T07:00:00+00:00",
+      "publisher": "\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0628\u0644\u062f\u064a\u0627\u062a \u0648\u0627\u0644\u0625\u0633\u0643\u0627\u0646",
+      "published": "2024-09-04T07:00:00+00:00",
+      "published_date": "2024-09-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 876.64 on 2024-09-05",
+      "published_date": "2024-09-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-09-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 420185,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 4.38,
+      "return_5d_pct": -1.35,
+      "dividend_last": {
+        "ex_date": "2024-06-07",
+        "amount": 5.1
+      },
+      "dividends_ttm": 20.2,
+      "dividend_yield_ttm_pct": 2.3
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2024-09-05"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

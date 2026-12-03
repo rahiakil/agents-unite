@@ -1,0 +1,247 @@
+{
+  "ticker": "ROK",
+  "date": "2023-12-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-13",
+  "news_cutoff": "2023-12-13T21:00:00Z",
+  "generated_at": "2026-12-03T05:08:48Z",
+  "collected_at": "2026-12-03T05:08:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Rockwell Automation\" stock after:2023-12-09 before:2023-12-14",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ROK/history",
+      "title": "ROK daily price history (Yahoo Finance)",
+      "snippet": "close 290.97 on 2023-12-13",
+      "published_date": "2023-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001024478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3829 Measuring & Controlling Devices, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000090/rok-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-01",
+      "published_date": "2023-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000126/rok-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-08",
+      "published_date": "2023-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000122/rok-20231102.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000211/wk-form4_1702347141.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000209/wk-form4_1702346715.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000207/wk-form4_1702346641.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000205/wk-form4_1702346559.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000203/wk-form4_1702346472.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000201/wk-form4_1702346398.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000199/wk-form4_1702346320.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000197/wk-form4_1702346238.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 936555,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": 8.75,
+      "return_5d_pct": 4.62,
+      "dividend_last": {
+        "ex_date": "2023-11-10",
+        "amount": 1.25
+      },
+      "dividends_ttm": 4.79,
+      "dividend_yield_ttm_pct": 1.65
+    },
+    "company": {
+      "sic": "3829",
+      "industry": "Measuring & Controlling Devices, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001024478.json"
+    },
+    "filings": {
+      "form4_30d": 40,
+      "form4_90d": 53,
+      "10-K": {
+        "filing_date": "2023-11-08",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000126/rok-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000122/rok-20231102.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-08-01",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000090/rok-20230630.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 25,
+      "shares_bought": 0,
+      "shares_sold": 3985,
+      "value_bought": 0,
+      "value_sold": 1114215,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000211/wk-form4_1702347141.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000209/wk-form4_1702346715.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000207/wk-form4_1702346641.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000205/wk-form4_1702346559.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000203/wk-form4_1702346472.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000201/wk-form4_1702346398.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000199/wk-form4_1702346320.xml",
+        "https://www.sec.gov/Archives/edgar/data/1024478/000102447823000197/wk-form4_1702346238.xml"
+      ],
+      "net_shares": -3985,
+      "net_value": -1114215,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "point_in_time": "facts filed on or before 2023-12-13",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2562900000,
+        "latest_quarter_filed": "2023-11-08",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-06-30",
+        "ttm": 9058000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 301600000,
+        "latest_quarter_filed": "2023-11-08",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-06-30",
+        "ttm": 1381500000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2.62,
+        "latest_quarter_filed": "2023-11-08",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-06-30",
+        "ttm": 12.03,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 114672533,
+        "as_of": "2023-10-31",
+        "filed": "2023-11-08",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1080400000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-08",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2862900000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-08",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 33366266927,
+      "pe_ttm": 24.19
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

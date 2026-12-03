@@ -1,0 +1,188 @@
+{
+  "ticker": "NFLX",
+  "date": "2023-12-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-18",
+  "news_cutoff": "2023-12-18T21:00:00Z",
+  "generated_at": "2026-12-03T04:45:27Z",
+  "collected_at": "2026-12-03T04:45:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2023-12-14 before:2023-12-19",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2lwbUs2c1FRbXM1bjVKMkVLVEpLMWZ2LVlrNW9LRE5xYXNXc3dkMlY2N1ZSM1lsNmtRemtoX1AtT0NPSC1vSEJrQXplVS1CSDJPWVJIS2FaX2V1VUY5Z0tzcmN6TUlXTDRuTVhEc09iWlNlbVhPbnJTX2wxX1ZjUVZZWmlCQzdyNEYzMlVJdVkxMWxBZ1E4cHNtV3QzYWc?oc=5",
+      "title": "Pok\u00e9mon Concierge: Netflix Shares New Preview Images Prior to Check-In",
+      "snippet": "Bleeding Cool News, 2023-12-15T08:00:00+00:00",
+      "publisher": "Bleeding Cool News",
+      "published": "2023-12-15T08:00:00+00:00",
+      "published_date": "2023-12-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 48.612 on 2023-12-18",
+      "published_date": "2023-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000273/nflx-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-20",
+      "published_date": "2023-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000272/nflx-20231018.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-18",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000336/wk-form4_1702426164.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 39206400,
+      "volume_vs_avg_20d": 1.64,
+      "return_20d_pct": 4.34,
+      "return_5d_pct": 5.7
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 49,
+      "10-Q": {
+        "filing_date": "2023-10-20",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000273/nflx-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-18",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000272/nflx-20231018.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 6842,
+      "value_bought": 0,
+      "value_sold": 3142941,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000336/wk-form4_1702426164.xml"
+      ],
+      "net_shares": -6842,
+      "net_value": -3142941,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2023-12-18",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 8541668000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:Revenues",
+        "ttm": 32742525000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1677422000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4525436000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 3.8,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.2,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 437679669,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7356836000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 13900754000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 21276484069,
+      "pe_ttm": 4.77
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

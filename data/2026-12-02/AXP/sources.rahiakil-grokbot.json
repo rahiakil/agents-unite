@@ -1,0 +1,294 @@
+{
+  "ticker": "AXP",
+  "date": "2026-12-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-02",
+  "news_cutoff": "2026-12-02T21:00:00Z",
+  "generated_at": "2026-12-03T03:11:44Z",
+  "collected_at": "2026-12-03T03:11:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"American Express\" stock after:2026-11-28 before:2026-12-03",
+  "news_stats": {
+    "raw": 53,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 5,
+    "irrelevant_or_spam": 19,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUjVwSlpPRk9yZzdGbkVmaVBjaUJVU3JKbE9ubDFmY0FRRzF4TTR5YzRsdHIxeDdjSHpsYk1NRWU0UnI1eWdZOHpPR0FzbkN2QmJTc0VUam52ckJqS3F5T1UtT2JMS3VzMFd2WkViNmg0cGNPZHNER1k2RDJOWWdySW55QnQxNkRiNHVOMXV6RWFFb3JmRVEtY2IycmpheUxMdG1JTWJtTlRrT0RiNWl6bXQ1T1NSWkRldVFzZmo0VU0wRk5VVnRRTE44X2hITWJQSE9ScGhqakUzdkk1M1hN?oc=5",
+      "title": "Cherry Coke, Apple And AmEx: How Much You Could Have Made Following Warren Buffett's Biggest Bets",
+      "snippet": "Benzinga, 2026-12-02T16:30:44+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-02T16:30:44+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeE42Qm9vZm42azBMWHJtRy1tdWhhX1NWNkQyMzlpNW11dktfUGpjQ25mOFdxS09KU0htdGNzOGtGQ3dtVDEtckdJcTA2bnhWU3JEcWZNbzJCR2oxVFdRSUNGT0VuTjBFbjBJTUd3OXdIdTNuZUV4WnRTRktqY1YwbkxlTTRUdmV1U1YwTXplNXJxWW03S3RfRVI2bW9wMU12RUdGZklyZ1RFSnlKQXo0UXNNRU5tZVAyOUlydlR3?oc=5",
+      "title": "A refundable deposit from $200 can unlock up to $800 in credit on a new American Express card.",
+      "snippet": "Stock Titan, 2026-12-02T14:00:00+00:00",
+      "publisher": "Stock Titan",
+      "published": "2026-12-02T14:00:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSS04clpQc1RaOTl1UUxNMnV2WndVSzl6RXYzMlZsa2VRY29JaTN1cmdWZlRuZkxoVVhyWkg5Vm5jVUY1MGUydmh0Sk94SHAta1dCbFBaVVRFWlhCNl9hdzR5RXJHdjNTQlkxcXA2UXNhWGt6dVMwY1RQZmc5U2g0MWVrZUhQUFJRN2s0NmJ5TVktNkdhXzZUZ3FiXzQ2NG5RZFF0MXJsUjRCWWgxaUtLZWE2ZzJnd1p6Q1JVazFuUjNQb0czZlVOTnRUeXhSY1VXY2cyaTd2ellvSDNoaUNjaWl5UXd2M2Q1RGlpdnpKTlYwdXpiRXE0aGp3N0dvS1psUWcwblJzWERISi00Y2JLVXdZc241VWRDMWlueGJGcUZnM0wt?oc=5",
+      "title": "American Express - 9 stocks that turned legendary investor and \u2018Oracle of Omaha\u2019 Warren Buffett into a billionaire",
+      "snippet": "The Economic Times, 2026-12-02T12:43:21+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-12-02T12:43:21+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUk1Rbmt0ek1rX0diZlhRbDF5QUowS2dzMlVHNEhwX1Z5bmFsd1k3eV9DUEhjMlFkUTF0UGJsYzdSZWxFRGphaWFPd3JuLXN6eHkyX3gxbFZKNk9pZEdPOE5xd3VENTFiYWZKVTE1LUxISUlqQ0hhNG1jTDV4SVZwc01RWFFlXzBZMjh5cUp4YTBnOS0tYTRFWnRKX1pVWWVGWkxqMGJkRl8ydGU5bDhRMGNPQ1pObFM4VHo3QTdSdXRqSzRkeVlra3NZM1Z5MzBkcWRkMDhUYWFRSlk2NmRCVGhSbEtXZFF1RWhuUGkwaGg1TEZkRllNVk9WX1hXdmVTSE1FcWZ0Qm1vaERLcGw0?oc=5",
+      "title": "American Express: The bet that paid off - Warren Buffett\u2019s biggest investing mistakes and a winning contrarian bet",
+      "snippet": "The Economic Times, 2026-12-02T12:43:20+00:00",
+      "publisher": "The Economic Times",
+      "published": "2026-12-02T12:43:20+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MWIxaEc1YUNSOHBLY1lUczdTNGRhYjU2MkJBbG0yUGJoRm9pSE1ZVlBhWmM4NndINGlVTno2SExxUzJpWENxWHN6Mk9mYm5qWkFiRXNJLXZ5eEZqLTBMLW1EZkZkc2JsZG9sbzlZZjR4NTlTLWc?oc=5",
+      "title": "Buffett's AmEx Legacy: The Advice That Outlasted the Stock Gains",
+      "snippet": "BigGo Finance, 2026-12-02T11:25:00+00:00",
+      "publisher": "BigGo Finance",
+      "published": "2026-12-02T11:25:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObGhsM0VpcXJOUTQtdmhFbk1Kc0JYaDlJOFhseGhnczB6QnFrMjhrbmhmaGwyaWstTFQ0c29PWFRDSXFnUkF6SGJPT2NvV21uaHM2a2wyLXlGOTQ4cUQzNkswdE9DYjhKT0xnOWVZeVJQQ01WaGtwQVlhd3ltV0FTM3pnZDVLc091RDFwYVZqM2hHQ01fdjduUjMwRU9MOExSV3Q1YXJLLU43dmVPVlQteF9TcHBRbFdnT2IxcGpNbC05WTZZUURFb29tenZ6YTJ5ZUF5d2FySmdzX3dDcWtMRWhodnJUbjA4SGxtb2tzeGFBRms?oc=5",
+      "title": "Warren Buffett helped make American Express a powerhouse. Here's what he told its CEO when things got ugly",
+      "snippet": "Yahoo Finance, 2026-12-02T10:57:20+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-02T10:57:20+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVJPa2ZkVnRlbUxpb2lFMHdPdHp6VUdpRGp0QTgxTkVhcV9vQUc2ZEZGLXMySkhEbzYzcWJUS2FiYUhCOWFiZHp3UEd4aUlpeFVjd0tkVThLa2NGWUN5bU1yd1dUbVZvNmE0TkY1VV9XXzA2Zk41eFdmSzJmUEJieTM0YTk0NS0zdTc4TW5QbjhwOFhEYUVQbjFiZ3paWFA5OWh6cWY1UktzT2s3?oc=5",
+      "title": "What Does Shop Small Data Mean for American Express (NYSE:AXP) Now?",
+      "snippet": "Kalkine Media, 2026-12-02T09:39:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-02T09:39:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWlHMDRIMTdjRmk3Nm5qQVg1QnJPUjN5WlBhNl9ucUllZ1VETGozZndJN0w4RE40SUJFQjAwR2ZCNVZYcFFPUkZldm1WdktKa3dkTEwwVlZBemxfZ0hZczN2Q0Exel9hMjFKREtDbWtVQWticGQ2QUd2SjVkN29jTlNuTnZIdU83eURtaXFFUjJ0NXhORnFlTjFSeGpJNkk5cGVjTFM1M3pGMzN4dVVWV0tPWUJ3dw?oc=5",
+      "title": "American Express stock slips 0.43% to EUR 289.85 premarket",
+      "snippet": "ad-hoc-news.de, 2026-12-02T07:32:06+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-02T07:32:06+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWFydWFsd1FRVWZyWWRTVUdkNW81S2pLZktaZFFTSWdwM1lvUlF5Vkl6MVVwel8zd0NNNlpYSXVtUUszNF8yM0FJUXF5bWNlc2JuajctejdReFR4U0RTRkM3TEp6eDc1cnV0S1V5aEJEbTF6QmtNS0VfS2JyRkNuaDVPTTg4eGlfdUxEdVBNVzJ0UjB2aWM4Zk9sM2pWMlNy?oc=5",
+      "title": "AXP: Berkshire Hathaway Holds $47.89B Stake in American Express",
+      "snippet": "GuruFocus, 2026-12-02T02:18:12+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-02T02:18:12+00:00",
+      "published_date": "2026-12-01",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OYlpiNzQ4amZSdTJMTnZxaGtma2R4VDU2V3VJdFk1NTVESXBNcUhaQUFoazJMbndJT3lWd0tIbXN5Rm1EZXlwUTB2c1c4bU9ubFgtcEQ4RFlEQQ?oc=5",
+      "title": "AXP vs BTDR stock comparison - side by side",
+      "snippet": "Quantisnow, 2026-12-02T02:03:45+00:00",
+      "publisher": "Quantisnow",
+      "published": "2026-12-02T02:03:45+00:00",
+      "published_date": "2026-12-01",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXP/history",
+      "title": "AXP daily price history (Yahoo Finance)",
+      "snippet": "close 320.43 on 2026-12-02",
+      "published_date": "2026-12-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-23",
+      "published_date": "2026-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/axp-20261023.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-23",
+      "published_date": "2026-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2813925,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -1.56,
+      "return_5d_pct": 3.82,
+      "dividend_last": {
+        "ex_date": "2026-10-09",
+        "amount": 0.95
+      },
+      "dividends_ttm": 3.67,
+      "dividend_yield_ttm_pct": 1.15
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2026-10-23",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-23",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/axp-20261023.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "point_in_time": "facts filed on or before 2026-12-02",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 6858000000,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 26711000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3649000000,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12166000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 5.43,
+        "latest_quarter_filed": "2026-10-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.78,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 670552018,
+        "as_of": "2026-10-15",
+        "filed": "2026-10-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 43203000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 58538000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-23",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 214864983128,
+      "pe_ttm": 18.02
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "ticker": "CRH",
+  "date": "2023-09-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-29",
+  "news_cutoff": "2023-09-29T20:00:00Z",
+  "generated_at": "2026-12-03T12:06:05Z",
+  "collected_at": "2026-12-03T12:06:05Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2023-09-25 before:2023-09-30",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 7,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmFPZ1ZrRG5nMWx3anFydGVmcXNWZ3hMbnZxLWtHM0dpT0Q3S2UtYW5uc0JtUXFMeGJZY01UbWljRHhXS2pWajh1enJSY1RjSzQ4Q2JxZEZFMG5FVUZqdzg5X1g1TW9nM1Q1SGlnRTQwRWN5UVBaaEkycEVMMTJQNFprdDBMa1YwdTE2TnJCWnd1QVloTUE?oc=5",
+      "title": "Arthur Cox advises CRH on the transition to NYSE primary listing",
+      "snippet": "Arthur Cox LLP, 2023-09-29T17:01:27+00:00",
+      "publisher": "Arthur Cox LLP",
+      "published": "2023-09-29T17:01:27+00:00",
+      "published_date": "2023-09-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazljYnBhUVJHNEc1R3h2eTVSeXdMemFTcDdBOXFIWTQ2ZDVkVG1FRkxzei1HN1NIQ3YxM2stTi1qbHBaN29ROUtJWDRIZkwxTUNLZ2JFM2N0NFFDbmJ0MVBYbTMxNE9zUm5VS05XUFE4dFFLSVNuNzVnSmh0RDYxVXdGYUdXcUdpQU53eVZWZnNHU3o0ZUo4eU5aVW1US1lDa1hoUTN4OHF3cFRTYzRtVkZCeXQ2V0g2WEFpeXVB?oc=5",
+      "title": "CRH shares gain 3% on first day of trading in New York valuing the group at almost \u20ac39bn",
+      "snippet": "Business Post, 2023-09-26T07:00:00+00:00",
+      "publisher": "Business Post",
+      "published": "2023-09-26T07:00:00+00:00",
+      "published_date": "2023-09-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.727,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 54.73 on 2023-09-29",
+      "published_date": "2023-09-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8302040,
+      "volume_vs_avg_20d": 1.16,
+      "return_20d_pct": -4.93,
+      "return_5d_pct": 0.27,
+      "dividend_last": {
+        "ex_date": "2023-03-16",
+        "amount": 1.03
+      },
+      "dividends_ttm": 1.03,
+      "dividend_yield_ttm_pct": 1.88
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2023-09-29",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 41164640699
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

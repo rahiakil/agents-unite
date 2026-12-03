@@ -1,0 +1,84 @@
+---
+ticker: INTC
+date: 2023-12-27
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.11
+lexicon_score: 0.11
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2023-12-27
+news_cutoff: 2023-12-27T21:00:00Z
+generated_at: 2026-12-03T03:57:46Z
+collected_at: 2026-12-03T03:57:46Z
+---
+
+# Sentiment
+
+Sentiment score: 0.11 (neutral, lexicon)
+
+Backfilled report generated 2026-12-03T03:57:46Z from sources published at or before the 2023-12-27 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.11 over 3 headline(s) from the 72 hours before the close; 2 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Israeli Government Gives Intel $3.2 Billion in Incentives to Build a Chip Plant (Investopedia, 2023-12-26)
+- Israel grants Intel $3.2 billion for new $25 billion chip plant (Reuters, 2023-12-26)
+- Intel will build $25 billion chip factory in Israel’s ‘largest investment ever’ (CNN, 2023-12-26)
+
+# Sources
+
+3 headline(s) from Google News RSS search, date-bounded and filtered to the 2023-12-27 close (CNN, Investopedia, Reuters). Price data from Yahoo Finance daily bars dated on or before 2023-12-27. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2023-12-27 (US close) |
+| Close | 50.76 |
+| Prev close | 50.50 |
+| Change % | +0.52% |
+| Volume | 52,148,000 |
+| 52w range | 24.73 to 51.28 |
+| 52w position | 98.0% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Semiconductors |
+| SEC industry (SIC) | 3674 Semiconductors & Related Devices |
+| Volume vs 20d avg | 1.26x |
+| 5d return | +8.79% |
+| 20d return | +14.76% |
+| Market cap (close x shares) | 214.00B |
+| P/E (TTM diluted EPS) | n/a (EPS <= 0) |
+| Revenue TTM | 52.86B (to 2023-09-30) |
+| Revenue latest quarter | 14.16B (to 2023-09-30, filed 2023-10-27) |
+| Net income TTM | -1.65B (to 2023-09-30) |
+| Net income latest quarter | 310.00M (to 2023-09-30, filed 2023-10-27) |
+| Diluted EPS TTM | -0.39 |
+| Shares outstanding | 4.22B (as of 2023-10-20) |
+| Cash | 7.62B (as of 2023-09-30) |
+| Long-term debt | 46.59B (as of 2023-09-30) |
+| Dividends TTM | 0.7400 (1.46% yield) |
+| Last dividend | 0.125 ex 2023-11-06 |
+| Last 10-Q | filed 2023-10-27 (period 2023-09-30) |
+| Last 10-K | filed 2023-01-27 (period 2022-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2023-10-26 |
+| Form 4 filings | 14 in 30d, 27 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- None identified

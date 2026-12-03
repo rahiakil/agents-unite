@@ -1,0 +1,242 @@
+{
+  "ticker": "RF",
+  "date": "2024-01-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-22",
+  "news_cutoff": "2024-01-22T21:00:00Z",
+  "generated_at": "2026-12-03T01:06:37Z",
+  "collected_at": "2026-12-03T01:06:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Regions Financial\" stock after:2024-01-18 before:2024-01-23",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176124000003/rf-20240119.htm",
+      "title": "SEC 8-K filed 2024-01-19",
+      "snippet": "items 2.02,7.01,9.01",
+      "published_date": "2024-01-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RF/history",
+      "title": "RF daily price history (Yahoo Finance)",
+      "snippet": "close 19.07 on 2024-01-22",
+      "published_date": "2024-01-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001281761.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001281761.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176123000057/rf-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-07",
+      "published_date": "2023-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176123000012/rf-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176124000003/rf-20240119.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-19",
+      "published_date": "2024-01-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000999/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000998/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000997/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000996/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000995/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000994/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7997375,
+      "volume_vs_avg_20d": 1.21,
+      "return_20d_pct": 0.53,
+      "return_5d_pct": 4.32,
+      "dividend_last": {
+        "ex_date": "2023-12-07",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.88,
+      "dividend_yield_ttm_pct": 4.61
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001281761.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 8,
+      "earnings_8k": {
+        "filing_date": "2024-01-19",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176124000003/rf-20240119.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-11-07",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176123000057/rf-20230930.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176123000012/rf-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000999/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000998/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000997/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000996/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000995/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1281761/000122520824000994/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001281761.json",
+      "point_in_time": "facts filed on or before 2024-01-22",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1766000000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 6698000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 465000000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2269000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.49,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.42,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 930064938,
+        "as_of": "2023-11-06",
+        "filed": "2023-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9016000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4290000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-07",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 17736338368,
+      "pe_ttm": 7.88
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp500"
+    }
+  }
+}

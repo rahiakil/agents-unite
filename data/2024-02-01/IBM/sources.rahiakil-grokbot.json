@@ -1,0 +1,243 @@
+{
+  "ticker": "IBM",
+  "date": "2024-02-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-02-01",
+  "news_cutoff": "2024-02-01T21:00:00Z",
+  "generated_at": "2026-12-03T00:06:16Z",
+  "collected_at": "2026-12-03T00:06:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"IBM\" stock after:2024-01-28 before:2024-02-02",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUG5QUlZlYTRqMHo3aHdiMUlNLXczU1FxSThBdEk3QmpJSzN5SWFIOEJFSEFGSHNPWWdoMFBZbC13YWxpandzSGFTTWUtRmdOdmNzdURSUER3aTR4SXVJVUprZXl6bllCN0Y4dWZxbFpYaFhpNGo4NnhuWWlFNDFhVUs2SjB2M2FnVTMyazVNY3VLT3gtUGRRQkVuTGlxa3RUNGhaYU84VFVibmQ2Um1F0gHCAUFVX3lxTFBtLThmUDZtRGpHbzdITHVmajRKLXNtNl80NDRLcUl6T2htblkzelV6dlZYa0NZQ2RJUVdnVXBqZTM4Tk8zZ0pZSkdDcUZnQkNqQVNFVlc1S0JqWXRnenJILVFVanF6S0Z2QWZrOHJXeHV5MHMxMkFjZ1I5WFVpQk1nV1k4anF3cnFRWXU2YUc2M3MxR2pWejJySXNWQzhrS2s5U0tPN1lVT0hiY1pldk42T1RLZTNrdDRFWWtoTFM5NFpn?oc=5",
+      "title": "IBM to managers: Move near an office or leave the company",
+      "snippet": "Gulf News, 2024-01-31T08:00:00+00:00",
+      "publisher": "Gulf News",
+      "published": "2024-01-31T08:00:00+00:00",
+      "published_date": "2024-01-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWbV9EeTZ2US1vdUptX0Zib1EzeDJ6dVdubkFuWjJ1SGxPM3NMNXlHaDhIRW50cThkeE56VEppRFE4dVhfSTBUS1MyVDA3VHUyV1pTQ2hmUUhmdDAxY1l4R1Z1U0M3N3JMTVZQVnVkZVFOQdIBckFVX3lxTE45dGZHTmlKQU1JTWlqWkcybEFrVzIySDFiNVpocWsyVnlMU2RkTmdfYWR6NzljanRyX2hMS1JES1M4cnNrUzVzdFJlSjhlcFRULUhudmt4U3J6SGI4STg0di16Q1poeWZkTXQ1Zy1ZUVRuQQ?oc=5",
+      "title": "IBM scales back H-1B visa hiring but still employs thousands. What about US tech talent?",
+      "snippet": "Raleigh News & Observer, 2024-01-31T08:00:00+00:00",
+      "publisher": "Raleigh News & Observer",
+      "published": "2024-01-31T08:00:00+00:00",
+      "published_date": "2024-01-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazFFbThmVHQwRU9IdWJSQWt2Z0R2dV9XY1ItT1FwUVM0eG1fZFJqUTN3djBZVEY1cVB5bXJ1VU9IVHRhakpGVnBwcXpJMUV3c2UyeG4xTGNYSUFEWm5zSUFZMHkzeEFpQUg4WTAtMlRUMDBEbEk5SDlDd0kxYWZETFVUUHljVjU0OG5rWDBtaUlweWlac2FsVjdZVUFWR2szOTBWaldWYw?oc=5",
+      "title": "Never a dull day in tax for IBM\u2019s Kanthi Morrissey",
+      "snippet": "EY, 2024-01-30T17:26:27+00:00",
+      "publisher": "EY",
+      "published": "2024-01-30T17:26:27+00:00",
+      "published_date": "2024-01-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.309,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYU5NT25jNnJpMHJUSFFDc05sVF9hMmctY3UzVW9lbVpLRTlVbUFoaHV3MnU4VHhsNDR1UFY3R0tZc3BTMldwZUljTzZGWmNob1lMRm12Qi1SY1c0QmV6cTZGQzJ1R185XzVsV0IwWWVRWDhXSTdwN1RybzJfV080Q3ZYempvVlRkUDBKZ2R3a0w3ZmdTSGM1dGgxRGFaQ3BHSnc?oc=5",
+      "title": "IBM tells managers to come to the office or leave their jobs",
+      "snippet": "CNN, 2024-01-30T08:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2024-01-30T08:00:00+00:00",
+      "published_date": "2024-01-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU3g4S3E4Nl94S3NWVVlGX2htWUpHVnI0eGxsVERyZzdjc2pMbjQxVjNSaWwtb1p3REx3TlNEOURSd2ZuQmwydXloblpEMl9BNmRENFlHRjBOVUlVT1VkaFFQczNrQnBQOThVWkx0bUJJd2lBS2x2VG5TcEhHRlcyZEV1ZEl3U21Ia2FfWnhjb2FLaTNOZXVvbNIBngFBVV95cUxOTVBBS2VQamJYRzNyZDByLVQyX3RSNjVWU00tU21UOHNmN0FiVVhUaWlxMlAwak4zZTlHX255cWFpOFJPSnZnWWVjZzFPY3VRaUlneTlnZlE0VDJialNLQWhGWHJLZ0pydHBhTDdlOG9Ob2hVaHVvNXh0WEtTS19wOFRNODgzVTd3QVZPVEdpRGxkY2hSVUJGbE1LeGJCdw?oc=5",
+      "title": "IBM to Install an IBM Quantum System Two in Korea by 2028",
+      "snippet": "Quantum Computing Report, 2024-01-29T08:00:00+00:00",
+      "publisher": "Quantum Computing Report",
+      "published": "2024-01-29T08:00:00+00:00",
+      "published_date": "2024-01-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465924009477/tm244921d1_8k.htm",
+      "title": "SEC 8-K filed 2024-02-01",
+      "snippet": "items 5.02",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IBM/history",
+      "title": "IBM daily price history (Yahoo Finance)",
+      "snippet": "close 186.9 on 2024-02-01",
+      "published_date": "2024-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-02-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000051143.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3570 Computer & office Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114323000032/ibm-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-31",
+      "published_date": "2023-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837023002376/ibm-20221231x10k.htm",
+      "title": "SEC 10-K filed 2023-02-28",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114324000004/ibm-20240124.htm",
+      "title": "SEC 8-K item 2.02 filed 2024-01-24",
+      "published_date": "2024-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6303170,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 16.74,
+      "return_5d_pct": -1.85,
+      "dividend_last": {
+        "ex_date": "2023-11-09",
+        "amount": 1.66
+      },
+      "dividends_ttm": 6.63,
+      "dividend_yield_ttm_pct": 3.55
+    },
+    "company": {
+      "sic": "3570",
+      "industry": "Computer & office Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000051143.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 19,
+      "earnings_8k": {
+        "filing_date": "2024-01-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114324000004/ibm-20240124.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-10-31",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114323000032/ibm-20230930.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-28",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837023002376/ibm-20221231x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json",
+      "point_in_time": "facts filed on or before 2024-02-01",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 14752000000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 61169000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1704000000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 6924000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.87,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.64,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 913118581,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7275000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48828000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 170661862789,
+      "pe_ttm": 24.46
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "IT Consulting & Other Services",
+      "tier": "sp500"
+    }
+  }
+}

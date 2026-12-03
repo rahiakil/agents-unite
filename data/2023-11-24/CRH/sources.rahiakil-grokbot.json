@@ -1,0 +1,119 @@
+{
+  "ticker": "CRH",
+  "date": "2023-11-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-11-24",
+  "news_cutoff": "2023-11-24T18:00:00Z",
+  "generated_at": "2026-12-03T06:53:25Z",
+  "collected_at": "2026-12-03T06:53:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2023-11-20 before:2023-11-25",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN0RWc2NGcjNYa1VSdndod2d5TVQ0RjZZZlEyay15WlRPLVlTcjNpNF9LTHA4UGs3ZzBzVk1nZG5oWlh5cFowVURBWUpJeHd1Slctb3NXLVRzQTVVTXJfOGplUHdKZkRZZ3dlbFVTZmZsZXVfcjlLVUVHd3lkOHo0SDM5U09XeTEwaExsYlo2XzRZSHRpRGlLZHlxOFJiVVBJWjA0ZzdEN21oOXVlLTduY3VDMHY?oc=5",
+      "title": "White & Case advises SigmaRoc on acquisition of CRH's European lime businesses for approximately \u20ac1 billion",
+      "snippet": "White & Case LLP, 2023-11-23T08:00:00+00:00",
+      "publisher": "White & Case LLP",
+      "published": "2023-11-23T08:00:00+00:00",
+      "published_date": "2023-11-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWRQbzNHZXh3T3JEMHpMNnVmcVo0akxhaWZzWFFmRl81OWYwUTJTdk5XMFBPQU1QRGlRMGpwc1NGSEdQdHRIeXo0Q3c5bzR4TzdLaUE2NjhfeTJhaUgyOG8ya093SVk1Q3VNZ3NKOFBzVWRXUUloQkZ1aWtoaThaM01ZZ0ZCOWdGQjYwRUhKMjhmbnlrWkRYc0hWLVlJQQ?oc=5",
+      "title": "CRH CEO Albert Manifold on new building materials deal and infrastructure project pipeline",
+      "snippet": "CNBC, 2023-11-21T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-11-21T08:00:00+00:00",
+      "published_date": "2023-11-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 61.76 on 2023-11-24",
+      "published_date": "2023-11-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-11-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3751340,
+      "volume_vs_avg_20d": 0.62,
+      "return_20d_pct": 18.11,
+      "return_5d_pct": 4.34,
+      "dividend_last": {
+        "ex_date": "2023-10-19",
+        "amount": 0.25
+      },
+      "dividends_ttm": 1.28,
+      "dividend_yield_ttm_pct": 2.07
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2023-11-24",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 46452187275
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

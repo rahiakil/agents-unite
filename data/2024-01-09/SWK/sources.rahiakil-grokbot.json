@@ -1,0 +1,196 @@
+{
+  "ticker": "SWK",
+  "date": "2024-01-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-09",
+  "news_cutoff": "2024-01-09T21:00:00Z",
+  "generated_at": "2026-12-03T02:53:56Z",
+  "collected_at": "2026-12-03T02:53:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Stanley Black & Decker\" stock after:2024-01-05 before:2024-01-10",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SWK/history",
+      "title": "SWK daily price history (Yahoo Finance)",
+      "snippet": "close 97.54 on 2024-01-09",
+      "published_date": "2024-01-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093556.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000093556.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3420 Cutlery, Handtools & General Hardware",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000031/swk-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-30",
+      "published_date": "2023-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000007/swk-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000028/swk-20231027.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355624000002/wk-form4_1704236200.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1305995,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": 5.05,
+      "return_5d_pct": -0.67,
+      "dividend_last": {
+        "ex_date": "2023-11-30",
+        "amount": 0.81
+      },
+      "dividends_ttm": 3.22,
+      "dividend_yield_ttm_pct": 3.3
+    },
+    "company": {
+      "sic": "3420",
+      "industry": "Cutlery, Handtools & General Hardware",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0102",
+      "state": "CT",
+      "source_url": "https://data.sec.gov/submissions/CIK0000093556.json"
+    },
+    "filings": {
+      "form4_30d": 21,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2023-10-30",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000031/swk-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000028/swk-20231027.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355623000007/swk-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/93556/000009355624000002/wk-form4_1704236200.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093556.json",
+      "point_in_time": "facts filed on or before 2024-01-09",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 3953900000,
+        "latest_quarter_filed": "2023-10-30",
+        "concept": "us-gaap:Revenues",
+        "ttm": 16031400000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-10-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 4700000,
+        "latest_quarter_filed": "2023-10-30",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -949300000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-10-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.03,
+        "latest_quarter_filed": "2023-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.37,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-10-01"
+      },
+      "shares_outstanding": {
+        "value": 153311412,
+        "as_of": "2023-10-24",
+        "filed": "2023-10-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 352100000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6099200000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-30",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 14953995126,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

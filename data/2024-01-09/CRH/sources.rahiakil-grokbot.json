@@ -1,0 +1,119 @@
+{
+  "ticker": "CRH",
+  "date": "2024-01-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-09",
+  "news_cutoff": "2024-01-09T21:00:00Z",
+  "generated_at": "2026-12-03T02:53:56Z",
+  "collected_at": "2026-12-03T02:53:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2024-01-05 before:2024-01-10",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPQnNRUzRtMEtyZ3BoakFIQVpiWE1rV20xZnkycjRuWm5jQWF3ZExQYVpaT01rMWxHTk56OXpwTnliWGNMbVBWS0JQZXhRYVJkU2ZVMm81eVhmaG1mcTNJ?oc=5",
+      "title": "Optogenetic recruitment of hypothalamic corticotrophin-releasing-hormone (CRH) neurons reduces motivational drive",
+      "snippet": "Nature, 2024-01-08T08:00:00+00:00",
+      "publisher": "Nature",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSDM2em5tRnRKVFp5LTAtLURmbUpacmwtZUpMam1HUjhBa3hpbFM3RlEzUTA0aFJMbkFORzBWeC1YNTljY2gwUUdvX0J0aVkyLWhua251dGNCR0d4RmUwUjVOOW5yX3dKN3BTZTJodDdqRk1tYUhWRDN0NDB6NFYzbElxb2Y2SXpPUWl5WUVtSnJCSW1uRldWbG96cFVvVUZ1ZDlQT0VMbjI1UjBkN1BZYlBHRnRLcDNBVEd1bjZUWllobW8zU2dtT3BIZGFMdElkalZ1ZklveEtCYnA4NVdXVEVoMm9NMTIxcW5pazYxZ0hhYUg2bWRxLWhlZnllSmtm?oc=5",
+      "title": "Caterpillar Signs Strategic Agreement with CRH for Electric Off-Highway Trucks and Charging Solutions",
+      "snippet": "Caterpillar investor, 2024-01-08T08:00:00+00:00",
+      "publisher": "Caterpillar investor",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 69.09 on 2024-01-09",
+      "published_date": "2024-01-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3411910,
+      "volume_vs_avg_20d": 1.35,
+      "return_20d_pct": 6.37,
+      "return_5d_pct": 1.19,
+      "dividend_last": {
+        "ex_date": "2023-12-14",
+        "amount": 1.08
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 3.42
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2024-01-09",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 51965375952
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

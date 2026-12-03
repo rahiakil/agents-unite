@@ -1,0 +1,174 @@
+{
+  "ticker": "STBA",
+  "date": "2026-12-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-02",
+  "news_cutoff": "2026-12-02T21:00:00Z",
+  "generated_at": "2026-12-03T03:11:44Z",
+  "collected_at": "2026-12-03T03:11:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"S&T Bancorp\" stock after:2026-11-28 before:2026-12-03",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/STBA/history",
+      "title": "STBA daily price history (Yahoo Finance)",
+      "snippet": "close 49.14 on 2026-12-02",
+      "published_date": "2026-12-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719220.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000719220.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6022 State Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000122/stba-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-05",
+      "published_date": "2026-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000030/stba-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-27",
+      "published_date": "2026-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000114/stba-20261022.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 210520,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": -4.15,
+      "return_5d_pct": -1.4,
+      "dividend_last": {
+        "ex_date": "2026-11-12",
+        "amount": 0.38
+      },
+      "dividends_ttm": 1.48,
+      "dividend_yield_ttm_pct": 3.01
+    },
+    "company": {
+      "sic": "6022",
+      "industry": "State Commercial Banks",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "PA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000719220.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0,
+      "10-Q": {
+        "filing_date": "2026-11-05",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000122/stba-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-22",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000114/stba-20261022.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-27",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000030/stba-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719220.json",
+      "point_in_time": "facts filed on or before 2026-12-02",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 131752000,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 517257000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 38603000,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 144285000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.09,
+        "latest_quarter_filed": "2026-11-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.96,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 35266564,
+        "as_of": "2026-11-03",
+        "filed": "2026-11-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 192223000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 113144000,
+        "as_of": "2020-09-30",
+        "filed": "2020-11-05",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1732998955,
+      "pe_ttm": 12.41
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp600"
+    }
+  }
+}

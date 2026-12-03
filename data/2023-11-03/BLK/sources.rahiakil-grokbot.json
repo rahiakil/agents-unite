@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-11-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-11-03",
+  "news_cutoff": "2023-11-03T20:00:00Z",
+  "generated_at": "2026-12-03T08:47:00Z",
+  "collected_at": "2026-12-03T08:47:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-10-30 before:2023-11-04",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVB4alJJVzRxWkRsRGl2RHJkVlprQ1RvM05IUWhHNzJBeDBIMmFzWVJud3ZHQy1KSm9NVU5TMDVtajRqSlNfQnpVdXk4emRHX1lneXRsZnZJbFN3eE9PZGxNb0o2dF9zc2xocjN2QnpfVkFTbTllUFg4RVpmOVEwWFkwcUtTUURpZEZHTlJHTmlUWW5aLXl4VdIBngFBVV95cUxPb2RvZHYyWWRRVDQwWjFGQ0pSQkNvUmNfRU5xdE95UmUzbUM4aS1GYzBJbnNPUG9zQlRCY3A1VS0wdjVOdW9PVTFBYWpHbUY4RmtiSGhQeWRrTUpnVFZQeTJlUU0yV0xJX0xBSENyQUZocFJnTmdCYURCV0FBNFV6SVl1Mkd3TFo4SXkwd3RqU005V2QtQm9kTnp6UDF6dw?oc=5",
+      "title": "BlackRock's Rick Rieder: Don't underestimate the resilience of the U.S. economy",
+      "snippet": "CNBC, 2023-11-02T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-11-02T07:00:00+00:00",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.224,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 657.97 on 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-11-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 697970,
+      "volume_vs_avg_20d": 1.28,
+      "return_20d_pct": 1.5,
+      "return_5d_pct": 10.01,
+      "dividend_last": {
+        "ex_date": "2023-09-07",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.88,
+      "dividend_yield_ttm_pct": 3.02
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-11-03"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

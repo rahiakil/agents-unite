@@ -1,0 +1,186 @@
+{
+  "ticker": "MCO",
+  "date": "2023-09-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-28",
+  "news_cutoff": "2023-09-28T20:00:00Z",
+  "generated_at": "2026-12-03T12:14:10Z",
+  "collected_at": "2026-12-03T12:14:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moody's\" stock after:2023-09-24 before:2023-09-29",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHM0VVNFb2lmekdlemJSTUFvbmVJME1KcTdUVjRMY19Bd1E5QkJpZk00YzNZY0NkZlJpRGRwWDFQRjdGTkFkN3JJU1lTWjNLNWZGRVpRek1zWHQyZjM5OGMxckw3eHdCT3Vfa0FZenl0UG5EeG5vU0ItSnNpRzJuMnNVLUo1cGdWTzdZN25KZXdPV3U4cFg5eXpPSmtBdnVNUHZLYVplUzdMRnA2WUpuYlQ1V1QzUHBHcE9IdDVB?oc=5",
+      "title": "India reassures confidence in Aadhaar after Moody's questions its reliability",
+      "snippet": "Reuters, 2023-09-25T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.7,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCO/history",
+      "title": "MCO daily price history (Yahoo Finance)",
+      "snippet": "close 318.46 on 2023-09-28",
+      "published_date": "2023-09-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001059556.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7320 Services-Consumer Credit Reporting, Collection Agencies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000052/mco-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000016/mco-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000046/mco-20230725.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-25",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 561625,
+      "volume_vs_avg_20d": 1.07,
+      "return_20d_pct": -6.01,
+      "return_5d_pct": -1.79,
+      "dividend_last": {
+        "ex_date": "2023-08-17",
+        "amount": 0.77
+      },
+      "dividends_ttm": 3.01,
+      "dividend_yield_ttm_pct": 0.95
+    },
+    "company": {
+      "sic": "7320",
+      "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001059556.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2023-07-26",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000052/mco-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000046/mco-20230725.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-15",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000016/mco-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json",
+      "point_in_time": "facts filed on or before 2023-09-28",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1494000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5529000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 377000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1427000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2.05,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.79,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 183500000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2278000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6923000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 58437410000,
+      "pe_ttm": 40.88
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

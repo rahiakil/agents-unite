@@ -1,0 +1,205 @@
+{
+  "ticker": "F",
+  "date": "2023-12-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-20",
+  "news_cutoff": "2023-12-20T21:00:00Z",
+  "generated_at": "2026-12-03T04:30:21Z",
+  "collected_at": "2026-12-03T04:30:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ford Motor\" stock after:2023-12-16 before:2023-12-21",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/F/history",
+      "title": "F daily price history (Yahoo Finance)",
+      "snippet": "close 11.8 on 2023-12-20",
+      "published_date": "2023-12-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000068/f-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000012/f-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000066/f-20231026.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-26",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000121/wk-form4_1703034155.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000120/wk-form4_1703034143.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 52811560,
+      "volume_vs_avg_20d": 1.04,
+      "return_20d_pct": 15.8,
+      "return_5d_pct": 4.98,
+      "dividend_last": {
+        "ex_date": "2023-10-31",
+        "amount": 0.15
+      },
+      "dividends_ttm": 1.25,
+      "dividend_yield_ttm_pct": 10.59
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000037996.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 23,
+      "10-Q": {
+        "filing_date": "2023-10-27",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000068/f-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000066/f-20231026.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799623000012/f-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799623000121/wk-form4_1703034155.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799623000120/wk-form4_1703034143.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+      "point_in_time": "facts filed on or before 2023-12-20",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 43801000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 174228000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1199000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 6162000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.3,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.54,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3727332952,
+        "as_of": "2011-04-28",
+        "filed": "2011-05-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 26634000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 291000000,
+        "as_of": "2020-12-31",
+        "filed": "2021-02-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 43982528834,
+      "pe_ttm": 7.66
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "ticker": "CRH",
+  "date": "2023-11-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-11-27",
+  "news_cutoff": "2023-11-27T21:00:00Z",
+  "generated_at": "2026-12-03T06:45:26Z",
+  "collected_at": "2026-12-03T06:45:26Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2023-11-23 before:2023-11-28",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0dJYi1YSWdoMTBNQloydWg0RmF3Y1pwMWpIdTlqek1aUmFzOEk0YmVBX0RMbU5ON0JNSUJGd0JVV0RqVWs5eHZpWi1uU2hpNWJtTWNwR1FyZWdRLVktNFdFTzdWd0xUWEFFVXJHUG9zaTd0M2NyQ1NIUnR1dFlYNVIzN2tHMkZ4TU5ZNFNLalpKUnlFSTlOSzBKTy1qVzJVQ29iSFZTRURnMW1DZ3pZZFBhVQ?oc=5",
+      "title": "CRH\u2019s move to New York stock market justified by share price rally",
+      "snippet": "The Irish Times, 2023-11-25T08:00:00+00:00",
+      "publisher": "The Irish Times",
+      "published": "2023-11-25T08:00:00+00:00",
+      "published_date": "2023-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 61.97 on 2023-11-27",
+      "published_date": "2023-11-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-11-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3568430,
+      "volume_vs_avg_20d": 1.37,
+      "return_20d_pct": 18.38,
+      "return_5d_pct": 2.92,
+      "dividend_last": {
+        "ex_date": "2023-10-19",
+        "amount": 0.25
+      },
+      "dividends_ttm": 1.28,
+      "dividend_yield_ttm_pct": 2.07
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2023-11-27",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 46610136746
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

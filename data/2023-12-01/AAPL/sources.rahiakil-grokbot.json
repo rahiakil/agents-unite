@@ -1,0 +1,222 @@
+{
+  "ticker": "AAPL",
+  "date": "2023-12-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-01",
+  "news_cutoff": "2023-12-01T21:00:00Z",
+  "generated_at": "2026-12-03T06:12:45Z",
+  "collected_at": "2026-12-03T06:12:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2023-11-27 before:2023-12-02",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUVZaHh3MmJidWVoczBERUp6bVFENURhOTBEYmxUNGp5TlhLbWdPX05veVEtT2drSHZwQTNLUllSMWw5d2FFRmd3azRiM0lqZW5LMEoyYU4yY2xiYUdTeDBSMVVQeE1XV1ZJTGpXT0otbFNYMUk0MXJJcFVieVZYQzhYMkRSTTM4LWE5bzhIVE53ZUZBbnktUjV6UjdfY2wxT1BpdnJFcmQxNDZ0?oc=5",
+      "title": "Apple Shares \u2018The Lost Voice\u2019 Short Film, Companion Ebook",
+      "snippet": "Forbes, 2023-11-30T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2023-11-30T08:00:00+00:00",
+      "published_date": "2023-11-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHgtNFM4eGVVZWVoUUIyOGFZWTM0LU5UQlZ1TWViUGJLOEd0bTMzb2hBbHpWY1o0OWJJNDVmSWl4Qnl5UHlmTWtEZlRTNFI2Zmh5eXpNbHgzaEtZSnBFd0EtRTJvWFJ5YmhXZjZIRl83dklNSmxnNmk1UFJldXVYZl9aRDJCa0lkMmdPOTR3YXAtV3hnemNHV195Zk5sQmRWcGdieWRn?oc=5",
+      "title": "Former Apple Exec Lists Aspen Home for $45 Million",
+      "snippet": "WSJ, 2023-11-29T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2023-11-29T08:00:00+00:00",
+      "published_date": "2023-11-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 191.24 on 2023-12-01",
+      "published_date": "2023-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000077/aapl-20230701.htm",
+      "title": "SEC 10-Q filed 2023-08-04",
+      "published_date": "2023-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000104/aapl-20231102.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000113/wk-form4_1701473530.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 52135835,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": 7.7,
+      "return_5d_pct": 0.67,
+      "dividend_last": {
+        "ex_date": "2023-11-10",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.95,
+      "dividend_yield_ttm_pct": 0.5
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 13,
+      "10-K": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000104/aapl-20231102.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-08-04",
+        "report_date": "2023-07-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000077/aapl-20230701.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 5513,
+      "value_bought": 0,
+      "value_sold": 1058496,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000113/wk-form4_1701473530.xml"
+      ],
+      "net_shares": -5513,
+      "net_value": -1058496,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2023-12-01",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 89498000000,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 383285000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 22956000000,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 96995000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.47,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 6.16,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 15552752000,
+        "as_of": "2023-10-20",
+        "filed": "2023-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 30737000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 95281000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2974308292480,
+      "pe_ttm": 31.05
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

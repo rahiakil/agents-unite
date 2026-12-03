@@ -1,0 +1,160 @@
+{
+  "ticker": "STT",
+  "date": "2023-12-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-07",
+  "news_cutoff": "2023-12-07T21:00:00Z",
+  "generated_at": "2026-12-03T05:41:16Z",
+  "collected_at": "2026-12-03T05:41:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"State Street\" stock after:2023-12-03 before:2023-12-08",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm5RcTNyLVlHMldodmtfazN3TVFsNmxzdG9QRUtjNEVsRGh2a3hCN2lSSkRkVy1KZjROamx6Yy0zSGRUbFBYSUxjNF9yaEhMMUc1RE4zQVVsRVFsc095bUM3Nml6X04xbDdEaXE5WngzbXdwem5JQ2s2aVMycWRGWkZwY3c5dmE1QnJ4cUwyLVRVV3U3ZHNfNWNRUE9tZ2UwZHA0bnNLNUNtMjZaTFAzdzRtTQ?oc=5",
+      "title": "ON THE MOVE: BNP Paribas Hires John Fox; Anna Paglia to State Street Advisors",
+      "snippet": "Traders Magazine, 2023-12-04T08:00:00+00:00",
+      "publisher": "Traders Magazine",
+      "published": "2023-12-04T08:00:00+00:00",
+      "published_date": "2023-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGtaTHl3R1JCTHZJTGZqcW5XbGpMUHV4M3BCLTFZUDVkNTJaQ0E1UmNnei0yV0FFLXVfLS1Rb1RBNzlkWXFtVTRxQXQ5V1RLNTFjMkZvS1g1cnpra3ZwbjFWemhSRFlVQWdycThuRHFTNFVpSVU3SU1NQXYwQ0FURVZsbzk5OFFxOFp1Y1F5SElmZm1LQkljem5mNG1sRHhObXlyVGQzbzd0NG5GNXNnR05B?oc=5",
+      "title": "Asia Asset Management reporter wins State Street Asia Pacific press award",
+      "snippet": "Asia Asset Management, 2023-12-04T08:00:00+00:00",
+      "publisher": "Asia Asset Management",
+      "published": "2023-12-04T08:00:00+00:00",
+      "published_date": "2023-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.866,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/STT/history",
+      "title": "STT daily price history (Yahoo Finance)",
+      "snippet": "close 73.18 on 2023-12-07",
+      "published_date": "2023-12-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093751.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000093751.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6022 State Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1940745,
+      "volume_vs_avg_20d": 1.31,
+      "return_20d_pct": 9.95,
+      "return_5d_pct": 0.49,
+      "dividend_last": {
+        "ex_date": "2023-09-29",
+        "amount": 0.69
+      },
+      "dividends_ttm": 2.58,
+      "dividend_yield_ttm_pct": 3.53
+    },
+    "company": {
+      "sic": "6022",
+      "industry": "State Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000093751.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093751.json",
+      "point_in_time": "facts filed on or before 2023-12-07",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2328000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 8349000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 398000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2345000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.27,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.96,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 308583511,
+        "as_of": "2023-10-25",
+        "filed": "2023-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4009000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11834000000,
+        "as_of": "2016-09-30",
+        "filed": "2016-11-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 22582141335,
+      "pe_ttm": 10.51
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

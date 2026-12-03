@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-09-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-26",
+  "news_cutoff": "2023-09-26T20:00:00Z",
+  "generated_at": "2026-12-03T12:29:58Z",
+  "collected_at": "2026-12-03T12:29:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-09-22 before:2023-09-27",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rMGoweGdsYzBTaWItUUdXRUF6NGxiMWN1cFRQNGloaWpKZDdxQXRET1JOZWZFT0xPdWVXUXZ1XzZJTTduajFtT3VWcWU0YTVwcURPQUNBRFdXaHFqSDRySG5qNVlaQTVSME83RlhzSy1IUGc?oc=5",
+      "title": "Why Reggie from the Blackrock Rd has decided to run for President of Ireland",
+      "snippet": "Irish Examiner, 2023-09-24T07:00:00+00:00",
+      "publisher": "Irish Examiner",
+      "published": "2023-09-24T07:00:00+00:00",
+      "published_date": "2023-09-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 646.72 on 2023-09-26",
+      "published_date": "2023-09-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 604880,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": -4.75,
+      "return_5d_pct": -6.13,
+      "dividend_last": {
+        "ex_date": "2023-09-07",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.88,
+      "dividend_yield_ttm_pct": 3.07
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-09-26"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

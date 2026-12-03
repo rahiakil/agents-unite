@@ -1,0 +1,216 @@
+{
+  "ticker": "O",
+  "date": "2023-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-22",
+  "news_cutoff": "2023-12-22T21:00:00Z",
+  "generated_at": "2026-12-03T04:12:50Z",
+  "collected_at": "2026-12-03T04:12:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Realty Income\" stock after:2023-12-18 before:2023-12-23",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjNLVktWVER5Ty15OFVRbDhTWmsyalBTdzJjbnJYUXJpZ01jckV1NzdhTENCdkJfN1pKaldTVkt3dmVRVngyejJXMkc1TTNBaXl5aVFsZmlIRDl6Vlp2QUxyTFllLWFvbDZocW1nVzZhcHZRbnU1MGQwd1A2b1p6NG1nRXdZRE1aU1dLLTYzeGxzN3E2bmViT3VTSjJmWFI1UjhjYk1QTkN6SFk?oc=5",
+      "title": "Realty Income Vs. EPR Properties: I'm Obsessed With Monthly Dividends",
+      "snippet": "Seeking Alpha, 2023-12-20T08:00:00+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2023-12-20T08:00:00+00:00",
+      "published_date": "2023-12-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000110465923128199/tm2333451d1_8k.htm",
+      "title": "SEC 8-K filed 2023-12-21",
+      "snippet": "items 1.01,2.03,9.01",
+      "published_date": "2023-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/O/history",
+      "title": "O daily price history (Yahoo Finance)",
+      "snippet": "close 56.89 on 2023-12-22",
+      "published_date": "2023-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726728.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000726728.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000115/o-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-07",
+      "published_date": "2023-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000044/o-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-22",
+      "published_date": "2023-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000111/o-20231106.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-06",
+      "published_date": "2023-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000135/wk-form4_1703123935.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7673965,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": 5.53,
+      "return_5d_pct": -0.7,
+      "dividend_last": {
+        "ex_date": "2023-11-30",
+        "amount": 0.256
+      },
+      "dividends_ttm": 3.054,
+      "dividend_yield_ttm_pct": 5.37
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000726728.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2023-11-07",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000115/o-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000111/o-20231106.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-22",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/726728/000072672823000044/o-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 3500,
+      "value_bought": 0,
+      "value_sold": 199436,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/726728/000072672823000135/wk-form4_1703123935.xml"
+      ],
+      "net_shares": -3500,
+      "net_value": -199436,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726728.json",
+      "point_in_time": "facts filed on or before 2023-12-22",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1039104000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3891358000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 233877000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 885488000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.33,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.32,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 723923644,
+        "as_of": "2023-11-03",
+        "filed": "2023-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 430664000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4675000000,
+        "as_of": "2017-03-31",
+        "filed": "2017-04-26",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 41184016107,
+      "pe_ttm": 43.1
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "tier": "sp500"
+    }
+  }
+}

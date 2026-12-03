@@ -1,0 +1,156 @@
+{
+  "ticker": "TKO",
+  "date": "2024-01-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-04",
+  "news_cutoff": "2024-01-04T21:00:00Z",
+  "generated_at": "2026-12-03T03:16:16Z",
+  "collected_at": "2026-12-03T03:16:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"TKO\" stock after:2023-12-31 before:2024-01-05",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5odGI0XzRtdFJia2k0bzZhYnlHczNsNU9YcVd3Q3B3alBjVFl3STlrR1EzaUNPU0dLWWJkcFFSSnZ4MUFXUERjdDdDREFIZnptYm1adDdyMlNJczZGa1VtR1RGRkZna2tqV0hHbmlIS2J4U0x5UHQxZdIBeEFVX3lxTE1XaWd4NzRpZjNKZjh3bWhnbDBhcE9vMkxiRlRfN2o4NzVqanh6OGt6M19tRFhyOEV4SGFXN0ZwQVJGYUtxYVJXQy1jMmk4bUp1T0loLTVhV2xWZFJMSlZDUEMtZWNkQ21JaV9WdWtjQzV5X3BCWkNVTQ?oc=5",
+      "title": "Dwayne 'The Rock' Johnson appointed to TKO Board of Directors, Vince McMahon's absence raises questions",
+      "snippet": "MARCA, 2024-01-02T08:00:00+00:00",
+      "publisher": "MARCA",
+      "published": "2024-01-02T08:00:00+00:00",
+      "published_date": "2024-01-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TKO/history",
+      "title": "TKO daily price history (Yahoo Finance)",
+      "snippet": "close 78.87 on 2024-01-04",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001973266.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7900 Services-Amusement & Recreation Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973266/000197326623000009/tko-20230930x10q.htm",
+      "title": "SEC 10-Q filed 2023-11-07",
+      "published_date": "2023-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973266/000119312523272432/d520829d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-07",
+      "published_date": "2023-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1224975,
+      "volume_vs_avg_20d": 0.6,
+      "return_20d_pct": 6.65,
+      "return_5d_pct": -2.62,
+      "dividend_last": {
+        "ex_date": "2023-09-21",
+        "amount": 3.86
+      },
+      "dividends_ttm": 4.1,
+      "dividend_yield_ttm_pct": 5.2
+    },
+    "company": {
+      "sic": "7900",
+      "industry": "Services-Amusement & Recreation Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001973266.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2023-11-07",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973266/000197326623000009/tko-20230930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973266/000119312523272432/d520829d8k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "point_in_time": "facts filed on or before 2024-01-04",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 449058000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:Revenues"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 22020000,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:ProfitLoss"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -0.26,
+        "latest_quarter_filed": "2023-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "cash": {
+        "value": 188592000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2719463000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

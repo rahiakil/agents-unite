@@ -1,0 +1,112 @@
+{
+  "ticker": "XOM",
+  "date": "2023-12-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-05",
+  "news_cutoff": "2023-12-05T21:00:00Z",
+  "generated_at": "2026-12-03T05:55:45Z",
+  "collected_at": "2026-12-03T05:55:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2023-12-01 before:2023-12-06",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0JjOUlUVmVQbHRDUFJWRG1idF82V19IR19zcmsxOWotUHNISlZXcWZ0aEJ1bU1MVHNkNThoVVlOTDl4eXZSWmZXU3lZTjZwd1ZLVTN5OG1aOTVRTXcyTVBMaFFEYTJtQUlBeHUyN1JnYVlJSHV0a0hONF9UMWdxelNoQ1JjNC1hLWItZURpdldfQTJpYU16ajMxZDNTSUk5RUhF0gGoAUFVX3lxTE82cllPYVV4cWpFbmVaOUpFUDV2ZjZfdFNUUkZJNTk5a1NseFZtVWdIZHhZVDlUUE42SzBSX08xNnFkNVdRZG5aUktONkIxdDR6RGpTdmJlakRiN1daSXVVTEVaYUUxZTVEMmF0OWR5dkVsREtqWkJCbVR2MFU0aGxYU1l6Y1lveU55Y21OeUtsd2I1LUd2VlBNY1hGVWRzUUdIaDMxOFNRZA?oc=5",
+      "title": "Exxon Mobil CEO urges COP28 to focus on reducing emissions - not phasing out fossil fuels",
+      "snippet": "CNBC, 2023-12-02T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-12-02T08:00:00+00:00",
+      "published_date": "2023-12-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzQ5TC1QcHZHN3Y0UWxxVzRCVXNiTEpCbzVybktWV1pxN19rTXh6WHZiVG84amMxaC1pYWVTQThPYnBaSDRrdTFHTVN1S210X1VWQ1FHSUJ6SV9PcTJqajdxRVBCdTJsMkJCSWxOQUE2UFdiLTROTXNjalp1X2liNnR4T2hqak15SlNjRnFBdDQyd1ZRQlZOLQ?oc=5",
+      "title": "COP28: Exxon CEO Darren Woods, a Climate Villain to Many, Makes His Debut at COP",
+      "snippet": "Bloomberg.com, 2023-12-02T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-12-02T08:00:00+00:00",
+      "published_date": "2023-12-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 100.44 on 2023-12-05",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19399500,
+      "volume_vs_avg_20d": 1.15,
+      "return_20d_pct": -5.13,
+      "return_5d_pct": -3.33,
+      "dividend_last": {
+        "ex_date": "2023-11-14",
+        "amount": 0.95
+      },
+      "dividends_ttm": 3.68,
+      "dividend_yield_ttm_pct": 3.66
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2023-12-05"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

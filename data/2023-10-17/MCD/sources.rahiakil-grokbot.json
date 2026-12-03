@@ -1,0 +1,186 @@
+{
+  "ticker": "MCD",
+  "date": "2023-10-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-17",
+  "news_cutoff": "2023-10-17T20:00:00Z",
+  "generated_at": "2026-12-03T10:27:40Z",
+  "collected_at": "2026-12-03T10:27:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2023-10-13 before:2023-10-18",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZxcW9VeTRLbTJGdkoyOXh0WGIySVZuN0NFU3BMVDN2V3NRUUhSQkt4SVk1bVRUbkUyUzZaazdURzk3b2RYZnlScktfRFFGMVZjS3k3aDlBQUpqUXhQQ1VvM1J0YjRyVUNSRk5IbzRJdDYzQVZtV09NRC13dUc1amdZSy1FSnNnVnUtREZCMm9TZVNsbmJfUUhiUmvSAaIBQVVfeXFMTXNNRTlweXpDNEdQTGt4a3lZNW0zSzhYcE5Nb1N5LWFJZm1GeW91S2RhdEJ1RS1sbzBLWVhDU0gwRXB4YjNWXzNxclNCT1BNcFgzSHltbmFoZnJ0WWVvX2pwMGNEcDMxVjZPQ2FXY3pzSTM5NmRab2k5S0lKZklLTXFOVENCNWJTTHZjWDVVSUtwZmFOX1N4LWJWX2NsVVNaOHdB?oc=5",
+      "title": "Irish grandmother retiring from McDonald's shares favorite memories of fast food restaurant",
+      "snippet": "Irish Star, 2023-10-15T19:43:21+00:00",
+      "publisher": "Irish Star",
+      "published": "2023-10-15T19:43:21+00:00",
+      "published_date": "2023-10-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 251.14 on 2023-10-17",
+      "published_date": "2023-10-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000076/mcd-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-02",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000073/mcd-20230727.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-27",
+      "published_date": "2023-07-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2911580,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": -9.7,
+      "return_5d_pct": -0.15,
+      "dividend_last": {
+        "ex_date": "2023-08-31",
+        "amount": 1.52
+      },
+      "dividends_ttm": 6.08,
+      "dividend_yield_ttm_pct": 2.42
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2023-08-02",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000076/mcd-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000073/mcd-20230727.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2023-10-17",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 6497500000,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 24193900000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2310400000,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 7997700000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3.17,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.92,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 728763452,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1625600000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35710100000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 183021653335,
+      "pe_ttm": 23.0
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

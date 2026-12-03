@@ -1,0 +1,207 @@
+{
+  "ticker": "BBY",
+  "date": "2023-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-11",
+  "news_cutoff": "2023-12-11T21:00:00Z",
+  "generated_at": "2026-12-03T05:26:09Z",
+  "collected_at": "2026-12-03T05:26:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Best Buy\" stock after:2023-12-07 before:2023-12-12",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUN3Zy1DNHROVHpSSFdYUW1kY0h5eXdfUGZRNjJuZjVHNmxKb2g2TGMzdEYxOEFBVDJjT3lpenQ1akoyRVFEUG0zcjJMT3JIMm5LUzQtWlJmSmRfOThKVXFKODlwOEcyeVQ2NXZfVWV2YnpReFdjTFlKeTNNN1NhbnlVckZRQTJkb2JrT2JDa2FFeWU0MG4wZHJtTkFLRGJHR05pOV9tVVh2QWM?oc=5",
+      "title": "Best Buy seeks lower property tax with Richfield headquarters 'half vacant'",
+      "snippet": "Star Tribune, 2023-12-10T08:00:00+00:00",
+      "publisher": "Star Tribune",
+      "published": "2023-12-10T08:00:00+00:00",
+      "published_date": "2023-12-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BBY/history",
+      "title": "BBY daily price history (Yahoo Finance)",
+      "snippet": "close 74.14 on 2023-12-11",
+      "published_date": "2023-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000764478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5731 Retail-Radio, Tv & Consumer Electronics Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000053/bby-20231028x10q.htm",
+      "title": "SEC 10-Q filed 2023-12-01",
+      "published_date": "2023-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000006/bby-20230128x10k.htm",
+      "title": "SEC 10-K filed 2023-03-17",
+      "published_date": "2023-03-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000049/bby-20231121x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-21",
+      "published_date": "2023-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000122520823010900/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3575320,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 15.63,
+      "return_5d_pct": -0.74,
+      "dividend_last": {
+        "ex_date": "2023-12-11",
+        "amount": 0.92
+      },
+      "dividends_ttm": 4.56,
+      "dividend_yield_ttm_pct": 6.15
+    },
+    "company": {
+      "sic": "5731",
+      "industry": "Retail-Radio, Tv & Consumer Electronics Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000764478.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2023-12-01",
+        "report_date": "2023-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000053/bby-20231028x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000049/bby-20231121x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-03-17",
+        "report_date": "2023-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447823000006/bby-20230128x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 287871,
+      "value_bought": 0,
+      "value_sold": 21613921,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/764478/000122520823010900/doc4.xml"
+      ],
+      "net_shares": -287871,
+      "net_value": -21613921,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764478.json",
+      "point_in_time": "facts filed on or before 2023-12-11",
+      "revenue": {
+        "latest_quarter_end": "2023-10-28",
+        "latest_quarter": 9756000000,
+        "latest_quarter_filed": "2023-12-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 43541000000,
+        "ttm_end": "2023-10-28",
+        "ttm_basis": "FY 2023-01-28 + YTD 2023-10-28 - YTD 2022-10-29"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-10-28",
+        "latest_quarter": 263000000,
+        "latest_quarter_filed": "2023-12-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1276000000,
+        "ttm_end": "2023-10-28",
+        "ttm_basis": "FY 2023-01-28 + YTD 2023-10-28 - YTD 2022-10-29"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-10-28",
+        "latest_quarter": 1.21,
+        "latest_quarter_filed": "2023-12-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.8,
+        "ttm_end": "2023-10-28",
+        "ttm_basis": "FY 2023-01-28 + YTD 2023-10-28 - YTD 2022-10-29"
+      },
+      "shares_outstanding": {
+        "value": 215395970,
+        "as_of": "2023-11-29",
+        "filed": "2023-12-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1059000000,
+        "as_of": "2023-10-28",
+        "filed": "2023-12-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1130000000,
+        "as_of": "2023-10-28",
+        "filed": "2023-12-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 15969457216,
+      "pe_ttm": 12.78
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Computer & Electronics Retail",
+      "tier": "sp500"
+    }
+  }
+}

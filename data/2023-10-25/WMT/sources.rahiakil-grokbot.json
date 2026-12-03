@@ -1,0 +1,185 @@
+{
+  "ticker": "WMT",
+  "date": "2023-10-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-25",
+  "news_cutoff": "2023-10-25T20:00:00Z",
+  "generated_at": "2026-12-03T09:40:53Z",
+  "collected_at": "2026-12-03T09:40:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2023-10-21 before:2023-10-26",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdE1zbk0temYtSkFfT2NUWi1qNWlQWlZhdF9IazVxS1JrODV3bVRSSEhlZDRKUXNpeE5UWGtRN25YRnFrU1Z2bDFZU0xzdWhhSkxJaEZYRGgwdHAwYURtMU1TcUtMV0laRGIxS1NUbmhkRXl6TnJ2d3lRU1lJclB5Z1NRUS0yUVh5RkxzTU93TGRDQmxoZndLQk95YzM1UQ?oc=5",
+      "title": "Walmart taps inventory management system to predict demand ahead of holidays",
+      "snippet": "Retail Brew, 2023-10-23T07:00:00+00:00",
+      "publisher": "Retail Brew",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDlucXB1WlpRRzRNazlXcmNVb3lXYXZCWTRHeDI5WklOQlNUc3pJSVdoODRjZGYyaUxBdVRDU05aR0dHbXFFdnY3QWNlNlBkWXJ6RkQ3emY3WFBUZW9hOFNoWWlpeHd0eFdJdkVnR1dINEVwQzFyYWl1cGlSSEVfbjhzZU5hd9IBiwFBVV95cUxNV1ZoelVGT3FWUzV4TXQzaEN0YjFtNzBGdVpiZGJid1dvam0xbk9HMHYwdTVId182c1NmY28zaHJYMGdzaUxWS1dMVDZFUl84RjdkeXE5Qm1SUERyUFg4MG9paHpjY1duZUFsSzlOLS1Ob0Vxc01Ham5mb3BRVlJpOWVfQUV4VDJRcnM0?oc=5",
+      "title": "How Walmart became America\u2019s largest grocer",
+      "snippet": "CNBC, 2023-10-22T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-10-22T07:00:00+00:00",
+      "published_date": "2023-10-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 54.2533 on 2023-10-25",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000097/wmt-20230731.htm",
+      "title": "SEC 10-Q filed 2023-09-01",
+      "published_date": "2023-09-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000088/wmt-20230817.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-17",
+      "published_date": "2023-08-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15833940,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": 0.64,
+      "return_5d_pct": 0.76,
+      "dividend_last": {
+        "ex_date": "2023-08-10",
+        "amount": 0.19
+      },
+      "dividends_ttm": 0.7567,
+      "dividend_yield_ttm_pct": 1.39
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2023-09-01",
+        "report_date": "2023-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000097/wmt-20230731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-17",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000088/wmt-20230817.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2023-10-25",
+      "revenue": {
+        "latest_quarter_end": "2023-07-31",
+        "latest_quarter": 161632000000,
+        "latest_quarter_filed": "2023-09-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 630794000000,
+        "ttm_end": "2023-07-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-07-31 - YTD 2022-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-07-31",
+        "latest_quarter": 8053000000,
+        "latest_quarter_filed": "2023-09-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 13991000000,
+        "ttm_end": "2023-07-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-07-31 - YTD 2022-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-07-31",
+        "latest_quarter": 2.93,
+        "latest_quarter_filed": "2023-09-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.22,
+        "ttm_end": "2023-07-31",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-07-31 - YTD 2022-07-31"
+      },
+      "shares_outstanding": {
+        "value": 2691563850,
+        "as_of": "2023-08-30",
+        "filed": "2023-09-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13971000000,
+        "as_of": "2023-07-31",
+        "filed": "2023-09-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36806000000,
+        "as_of": "2023-07-31",
+        "filed": "2023-09-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 146026221023,
+      "pe_ttm": 10.39
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

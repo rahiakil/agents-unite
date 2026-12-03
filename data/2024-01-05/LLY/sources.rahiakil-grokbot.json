@@ -1,0 +1,315 @@
+{
+  "ticker": "LLY",
+  "date": "2024-01-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-05",
+  "news_cutoff": "2024-01-05T21:00:00Z",
+  "generated_at": "2026-12-03T03:09:01Z",
+  "collected_at": "2026-12-03T03:09:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Eli Lilly\" stock after:2024-01-01 before:2024-01-06",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQazVBdDU0elJqV1lmdGVBeFl1VEFUcmR4LUNsTnhURVc5OGQ0Z1RYbXFmWl9qQWxMSWxkY2hFcUpvajd1cmk0aDJka3ZxYk9zNGNqNGhLZnRxcUFwdmtBVFdBeF9SY0lnV3BjWDNfbW14cnNIRjU2Z0U3b3dFcVpSOWR6X0doeEpqeHNwbVlOaURyeWhHQVBMemFPaV9jYVQ3dm1VUEpmMzE1eFlBV3A1N09VNWNqOXpJbC1Dc2poTVQ5Mi1FRVZXTlFEZUNDejRQSkxxSVEtaVA?oc=5",
+      "title": "Pharmaceutical First: Eli Lilly Website Will Prescribe Weight Loss Drugs Through Service",
+      "snippet": "Forbes, 2024-01-04T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVlEMVpxclRjS1QyX0pxdFhuY01DTFAyc201OG5MMy1KbFJYMGtZTVFUTkRfek5fMzc1S1RyaDlqa29mOUFncjFoLUMya0tRbE9SaGh1YXI5Wmh1eW9nZmRhRGIwSUFGQlZBczVhTlA5d2dwRE1RWlB0UFdlVmpNRDAxTTNnNDlKWi1oTXcxTTJDamdvOHdBbGd0T0JoaUdWR0hGMFpZejB3Q2lhRTRKRlh3LS0tbVlCREVhZTNQc1A0OWwwUnZNd2Q5dUswbm5k?oc=5",
+      "title": "Lilly launches website, home delivery option for weight-loss drug",
+      "snippet": "Reuters, 2024-01-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXBLOXQ2RG15ZG9PZ1d0SncwZkN2RTVRLXAtbFoxZXczQnQ3bEZnVm5rNUtweTJTS2doREdfUWpySVVZb3Y4TVROckhTblFQQnA0SENwc1AtSXdHZmxia1hWcXBDZ29FWHktX2RzaXdMSTBkT05kNmRDamxFUEhybnRDcXBxLXlHVnhpOUtIaUlGYTVab1U0YmN5MzQzb2c1VHZSLWVzYjRTRG1NWnREdHlDRnhCQ1M5X3RNc3pn?oc=5",
+      "title": "Lilly Pens Open Letter Raising Concerns Regarding Use of Mounjaro for Cosmetic Weight Loss",
+      "snippet": "Pharmaceutical Executive, 2024-01-04T08:00:00+00:00",
+      "publisher": "Pharmaceutical Executive",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjNXOG5HRmxDWlZOc1JwRWVqTXJTWl9YU1pWWXZzX2NRRGVfN1pJbkRBRFlTUGNWLW5raURNSDkyOUp4RzFYMnZibnM3Nm82MXVQMjRpRzRPQjF5c0U1R0lHVVZaNU5XQXctZUJLb3RSZnh2Z3hzM0FQaVJpRmdXWVU4YWNUaVV0MGJianVqeWpBTkJ5Q3JVV05mRHQzamhCQ0c2ZtIBqgFBVV95cUxNTVdNeTJZREM1R1RkUExKdExVelNJS2JNalkyRmhGdGFaUzVQaXhUUzg2Y1JwU280Z0IxTmhqVnlFek83a1RRRjdkdzFYNTV4R1NKNDRRS3I5UmJMaVU5eldZVUF5LVNjNlpIUEhQbUtYM29JVGt5YmNwOTVMNWVsMHN2NkVLOG1UZEI4Tnk3UV9fLWpyTU5UVHhheDgtc0tZcUV0SVZadzQyUQ?oc=5",
+      "title": "Eli Lilly launches website to help patients get weight loss drugs",
+      "snippet": "CNBC, 2024-01-04T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnRMZ1B1aWpNNkZUTEhzZW9wMzRXWXpOVEc1TnZ1VjNhVTdIbm5UcjJBWDJfWjZVMlBaT09VeGtELUs4WlAybGZwTWFiblZnMGFFalE1VVFBUlpRYnlZUzZfSFBTTURBbTNrMzRwV1RZUmVyTkw2bTR2aXFyUEZya3NUWXEyUUFGMldsVmdaS3I0SWsySnZ6c0hFMHBqUm5seExhVlM3ZTN1aTl4MzFvRXlSWnItQ0ZOR0t0d3psRTR3WUZYVmJ5UkowenVJQQ?oc=5",
+      "title": "Eli Lilly launches home delivery of obesity drug Zepbound - but warns against its use for cosmetic weight loss",
+      "snippet": "MarketWatch, 2024-01-04T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.768,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWpqVW9Ta3hQMWdiaURjZV9kRGdpN014bUoxRUV4TnZ3Q1UwX0V0V1NGQ3BISDJHcWdPS0dIWnhGREM5ajB0b1V2UV91TU1DOWhQbHBBLV9lWXlQRnNBQ2pLSzl3Y2psRmZ2eW5LaTRZeEtJY0F6VUF2MWs0Y1pjYnBCbUhhR2Y3d0RIUldPWnV5VWFkRGh2Y041WQ?oc=5",
+      "title": "Eli Lilly launches LillyDirect: What you need to know",
+      "snippet": "CNBC, 2024-01-04T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXlVSlpsVVJNTl9majIxZ3lmNlBGd29OZ0x2VVhHNkRoeHNjb2gwS3JaYVRsWGthSnpncUtFVmJkaVhoYmVYOFJtb3pZR0d6a2xiVFVnajNHbGNPdHpEWHI2UTQxTUJhRmVkMXdrNUJYOVkyX1dwVFFrdVhCWC1PY19QUk5NNjQz?oc=5",
+      "title": "Eli Lilly jumps into direct-to-consumer weight loss arena",
+      "snippet": "Endpoints News, 2024-01-04T08:00:00+00:00",
+      "publisher": "Endpoints News",
+      "published": "2024-01-04T08:00:00+00:00",
+      "published_date": "2024-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWW9ubXdBbzBiWFFybTluNHROQ2UzQmFsQWFnN3ljaFljNVN4bFp5eC00NGZHY0dNRnBtdEFsempuWXd0TFcycW10bTFWcUxzQ0dHSTIwNjVBMWEtRUVuUU93R2ZfQ2QzcElyXzV5b0ltRWV4M3BuTzRlXzBmVno0TXB0Rk4wM3hTQ3dNd3phc2tWWkZXTlJDd3g1eXJ0MktNXzJMZ0J2LWl0NXJsYkNGX3hjNV8yOTEtWE5j?oc=5",
+      "title": "Novo Nordisk, Eli Lilly's obesity drugs will lead in new drug sales in 2024: Evaluate",
+      "snippet": "Fierce Pharma, 2024-01-03T08:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2024-01-03T08:00:00+00:00",
+      "published_date": "2024-01-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2JlR2NaTFVTdVF6THAzSG85VkV1YnVhSGZtSTR4c0xaNGRySkJRTXdRX1N5b2Vmd2NubURDT1dkc1o0dzZFRndfMmNtTFhtNVZRX2NBVXVhMmJOYUNndDJkWVdxeVpoYVd4VklaWG5MMU1yRUQxVWNiM3JoUlNSMURvaTdINi1hZlhVQ3Z1Y1UzSERXa3FFTWE3X3k?oc=5",
+      "title": "Lilly Completes $1.4 Billion Acquisition of Point Biopharma",
+      "snippet": "CHEManager, 2024-01-03T08:00:00+00:00",
+      "publisher": "CHEManager",
+      "published": "2024-01-03T08:00:00+00:00",
+      "published_date": "2024-01-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXdLMzZxaGpGWXlRbVcwcW5YeE5GS1NDYW1BUEI2aC1UbDdLNEgtY2RFS0lqQ1U4bXA5Rm9uRGgxQktkR0hTSzlnRVp4cURtM19HZ1hPRjZTMWkyMk9HNFNoUVhzSHBlTWlVTi10VW95T1BVazhoeUg4X3AxSkZMTVpxOERUa1BiOThlUHR3?oc=5",
+      "title": "Lilly Completes Acquisition of Point Biopharma",
+      "snippet": "citybiz, 2024-01-02T08:00:00+00:00",
+      "publisher": "citybiz",
+      "published": "2024-01-02T08:00:00+00:00",
+      "published_date": "2024-01-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LLY/history",
+      "title": "LLY daily price history (Yahoo Finance)",
+      "snippet": "close 618.55 on 2024-01-05",
+      "published_date": "2024-01-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000059478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000284/lly-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000082/lly-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-22",
+      "published_date": "2023-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000282/lly-20231102.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-02",
+      "published_date": "2023-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000141588924000758/form4-01052024_070143.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3156600,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": 4.97,
+      "return_5d_pct": 6.49,
+      "dividend_last": {
+        "ex_date": "2023-11-14",
+        "amount": 1.13
+      },
+      "dividends_ttm": 4.52,
+      "dividend_yield_ttm_pct": 0.73
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000059478.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2023-11-02",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000284/lly-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000282/lly-20231102.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-22",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947823000082/lly-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 14388,
+      "value_bought": 0,
+      "value_sold": 9068445,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/59478/000141588924000758/form4-01052024_070143.xml"
+      ],
+      "net_shares": -14388,
+      "net_value": -9068445,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "point_in_time": "facts filed on or before 2024-01-05",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 9498600000,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 32072500000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -57400000,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4988400000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -0.06,
+        "latest_quarter_filed": "2023-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.54,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 949307237,
+        "as_of": "2023-10-30",
+        "filed": "2023-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2380800000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-02",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 17923600000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 587193991446,
+      "pe_ttm": 111.65
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

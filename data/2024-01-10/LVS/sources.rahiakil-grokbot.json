@@ -1,0 +1,174 @@
+{
+  "ticker": "LVS",
+  "date": "2024-01-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-10",
+  "news_cutoff": "2024-01-10T21:00:00Z",
+  "generated_at": "2026-12-03T02:45:56Z",
+  "collected_at": "2026-12-03T02:45:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Las Vegas Sands\" stock after:2024-01-06 before:2024-01-11",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LVS/history",
+      "title": "LVS daily price history (Yahoo Finance)",
+      "snippet": "close 49.29 on 2024-01-10",
+      "published_date": "2024-01-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001300514.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001300514.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7011 Hotels & Motels",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000094/lvs-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-20",
+      "published_date": "2023-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000021/lvs-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000090/lvs-20231018.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-18",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4806210,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 3.53,
+      "return_5d_pct": -2.72,
+      "dividend_last": {
+        "ex_date": "2023-11-06",
+        "amount": 0.2
+      },
+      "dividends_ttm": 0.4,
+      "dividend_yield_ttm_pct": 0.81
+    },
+    "company": {
+      "sic": "7011",
+      "industry": "Hotels & Motels",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001300514.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2023-10-20",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000094/lvs-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000090/lvs-20231018.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051423000021/lvs-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001300514.json",
+      "point_in_time": "facts filed on or before 2024-01-10",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2795000000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:Revenues",
+        "ttm": 8574000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 449000000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 688000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.5,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.88,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 764490874,
+        "as_of": "2023-10-18",
+        "filed": "2023-10-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5698000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12576000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 37681755179,
+      "pe_ttm": 56.01
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Casinos & Gaming",
+      "tier": "sp500"
+    }
+  }
+}

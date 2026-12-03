@@ -1,0 +1,179 @@
+{
+  "ticker": "CRH",
+  "date": "2023-09-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-26",
+  "news_cutoff": "2023-09-26T20:00:00Z",
+  "generated_at": "2026-12-03T12:29:58Z",
+  "collected_at": "2026-12-03T12:29:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2023-09-22 before:2023-09-27",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmdkTnZXdk1rM05oUno5dW1pTDZoQUpWQU1WeUJoN0RqS1Y1dUtaQXVxYzVsX3NBZjRKdktQYVZsV2h2cHF4ZldRZGV6WTA0bUh3TW5HUE9tU1JUSnRYM0pUZURMSWI1Ti1TYkc3UndsYkFUMjFQWTZpaVc3b01vU3lIaGtpTF9S?oc=5",
+      "title": "CRH shares start trading on New York Stock Exchange",
+      "snippet": "RTE.ie, 2023-09-25T07:00:00+00:00",
+      "publisher": "RTE.ie",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaC1XVnNOOC1DaUx3bk1yTWhndGo0Y2JaZm9tVno2bE9PWU1qVXItMC1YTVVWR3RqWkJ4bzFOalVkNjhyOGZubjFEOFVBODQweUFYdi1jZUpqTnVoRmhJdzFMeG9EMGQ4eXA0WjFxQ2JsTzYwVm1iY05lbEZtYlJwV0o3T0hYc1pENmpMbjRpREJvc1AyWWZsX0c3bzFIR3I5VHpiRW9PcTNXOGtnenZ1OQ?oc=5",
+      "title": "CRH shares jump over 3% in New York debut",
+      "snippet": "The Irish Times, 2023-09-25T07:00:00+00:00",
+      "publisher": "The Irish Times",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGZMSkV4WVg0S3BiUFlSOEtTZ1lPd1VNOGk0dU5JVzR2dnFXZnpFa2VjdENTeDYxTFZkV1Y2OWRvS3BzYjZFd1pFVmxjWHdUUk1xT1NDaVk3cU5KWXNseXNiWnRCTjR2RlhFTkZaRkxBR19hczJyMWRSY2tHVU1JakJqdUVRTzRCTWdYckxKUjFKSnlV?oc=5",
+      "title": "CRH plc starts trading on the New York Stock Exchange",
+      "snippet": "Business & Finance, 2023-09-25T07:00:00+00:00",
+      "publisher": "Business & Finance",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CUTQ3dndIR0FlYWR5YzVjM0tJTnVETXZqbGZCenNUcURseTJjbGp5REMzazdydFJLV3F6UkZoS3ZhcTJhU01JVDhiV0lrWUl1NnVzc1pSN3pUOWRPWU50ZWJUeENfRmRoeUczaENxR2hVd2ktV25GNFJ3?oc=5",
+      "title": "CRH Has Moved to America. The Stock Is Up.",
+      "snippet": "Barron's, 2023-09-25T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXNjNHZDZFlqR09SdWwyTnNsbWZRNUlfY0NaQWpVa0tJd2FLbld1RWdJVzBLeV9uOW1FaVhaZDNnX0tZSWlCdjhnR2FYejNWOUd3MUlZT0VyTnBra0JzNV9VWGtTQlJRWEVZYlRSRUlsQnBQWnRfb2FGQmFnaFRjVHFpWWJScHRQNXRWaUZ1Wkp3ZDJWejZWTDdhZE5jenc3ZC1JbHZ2bXU5QjVZQmNENXduMWNubWZH?oc=5",
+      "title": "CRH CEO Albert Manifold on stock market transition to New York from London",
+      "snippet": "CNBC, 2023-09-25T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IWjM5bG11a1dvT2U0MmtaUnlFSW5qekJGZERzaU1CNjZOTXUyZ3JfZjh1SHo4TnZLUlZPRm5GVUNkMUZDWm5lQ05UYUl3WkJlUDJseG5fRDFiNkU?oc=5",
+      "title": "CRH CEO Albert Manifold on move to NYSE: 'Very exciting day'",
+      "snippet": "Fox Business, 2023-09-25T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.541,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43VUE3c3F0WVVnTWhGMXR2UlFzOG1QVGYyLTlLQW0taDJ4Ylp6N1FaZnJJX196d3k2X2RCUTY0VXI0TTBwRGVIaE5mZk11cTBvejhlOTZvQjRpakpFNUlkQWNOT3o1UlVobGhSdzNWd00tZFBxdXc?oc=5",
+      "title": "Building supplies company CRH completes move to New York Stock Exchange",
+      "snippet": "Irish Examiner, 2023-09-25T07:00:00+00:00",
+      "publisher": "Irish Examiner",
+      "published": "2023-09-25T07:00:00+00:00",
+      "published_date": "2023-09-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 55.81 on 2023-09-26",
+      "published_date": "2023-09-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6786685,
+      "volume_vs_avg_20d": 1.77,
+      "return_20d_pct": -2.91,
+      "return_5d_pct": 4.03,
+      "dividend_last": {
+        "ex_date": "2023-03-16",
+        "amount": 1.03
+      },
+      "dividends_ttm": 1.03,
+      "dividend_yield_ttm_pct": 1.85
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2023-09-26",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 41976952264
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

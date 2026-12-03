@@ -1,0 +1,253 @@
+{
+  "ticker": "TSLA",
+  "date": "2023-10-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-19",
+  "news_cutoff": "2023-10-19T20:00:00Z",
+  "generated_at": "2026-12-03T10:11:50Z",
+  "collected_at": "2026-12-03T10:11:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2023-10-15 before:2023-10-20",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSEJrUXJkT2pnVnY1eUYzQ2lTVFRSNDB6QkwwSjJUeFFNVUF5SEdKa1FMLU5PRXhsdGE5SzFlNlY5U21lOGJ6akljNDd5blpleThKVTJjaGtRUnhnSjRiQVE3akVMQk5nNzNjbW52M19ERFlWNkdvWXRKYnN4ZXZhQW5CMA?oc=5",
+      "title": "Why are Tesla shares dropping? (NASDAQ:TSLA)",
+      "snippet": "Good Money Guide, 2023-10-18T07:00:00+00:00",
+      "publisher": "Good Money Guide",
+      "published": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1k5eUxpQWF3UnI1WTU1RU0tczJCNWUzSGNZMTVSbmg1VHlRS2xncWQwaFBRM3JYQ0hwQzdxU2h6eUFua1UwVTRWOURpMGh0TTZHX2xkeHI1R3pZQnNVaFpmaHFPbmNQTl8zTEstSWNiQUJkb2lGZnN3X3FacF9EdVNGYzlBc3BIRTB6X2pMS2l1RnNC?oc=5",
+      "title": "Tesla earnings miss the mark, stock turns lower as Elon Musk tempers Cybertruck expectations",
+      "snippet": "MarketWatch, 2023-10-18T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.727,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOENLZ2dwZ0d5NWJ5WGNjNEIwdEdaVW5KamVnLURfeHhmbkJwQXZydmNsUXFnZThoeGZBSWpqcGFYVWMtUXY4THdQNk5uZXo2OXRGQ3FGMkJBTHZUU3lUMlZ0ZXJOaEFZUXQzSkl6NjZqd2E2MVRMOVVhNHNSOE1CSjZmNmFEUC1Odmo5VGM5cUVIcGQ0NVNvVFZpRnVJZmJJbjU2cDJSTUJiWkJnaWFJVFFoQQ?oc=5",
+      "title": "Tesla Q3 Earnings Drop As Price Cuts Squeeze Margins But Fail To Boost Sales",
+      "snippet": "Investopedia, 2023-10-18T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.535,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMkh5TEgyRkJkdzNhUFVpaHBlalFtUzN3T1Q4VTdmUnhsUHRwcll2ZThic0NJUm1ueXZyZkVvYS1uTGdfQTQ2TzJ0b25YaVZzWUd0MHNEdWZmcnpXZVF4RmFHbGU5Q1BoMFUyUlVhTEtfOGRCU1ZFUi1sNWdiVEVUa2hEZWY4SUVQVWlBekE0NjVrTlhpS1YxcERkSUJPc3g4b2tyTHBkcmJYUQ?oc=5",
+      "title": "Tesla CEO Musk raises alarm on interest rates, hesitates on Mexico factory",
+      "snippet": "Reuters, 2023-10-18T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2VKM1diT2xkWFZXTkFIX25XMk0xUWpVNzBTVVJOOFJsNi1aTndJYV9BLXRzeVdKQWlqNTdETERtdHFMVnN1VVRwSkxEcEZaWXh6bGtUb2NFZkQ1WHNycTlfYjk1Smh3NkhpMmZfbWFBZlJ3T1dOT2N6T21MZUp4WUZIdDNIb2VOU2ZEUlMxeXAwMUJuUkxVNXBrYndCb1dGUWhwQUNoZ0ZfcXJRc3RwMUtR?oc=5",
+      "title": "Even Musk Admits Cybertrucks Aren\u2019t Driving to Tesla\u2019s Rescue",
+      "snippet": "Bloomberg.com, 2023-10-18T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-10-18T07:00:00+00:00",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMi10eWFJcGJmdElFbjJzd2VoSm1aVUljQW9qRm1tX2xfanFWNXpGbHNtZmY0MlBwa0xXdjJCdUhORUJib2p1c3kyTFlONjBIOEQ0SlVCUkY5RVZSNnBxV0l0Um14Rzh4UERVY05GUHNLRlVxZHloUHVfaHBNRGdlVUFVV01rTzdmR0VvUHZHcXJHTElONS0zMXIxU0VjLXIwWVFscw?oc=5",
+      "title": "Tesla\u2019s $150 limited edition beer, CyberBeer, is officially out of stock",
+      "snippet": "Salon.com, 2023-10-17T07:00:00+00:00",
+      "publisher": "Salon.com",
+      "published": "2023-10-17T07:00:00+00:00",
+      "published_date": "2023-10-17",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828023034588/tsla-20231018.htm",
+      "title": "SEC 8-K filed 2023-10-18",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 220.11 on 2023-10-19",
+      "published_date": "2023-10-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023033872/tsla-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-24",
+      "published_date": "2023-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828023034588/tsla-20231018.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-18",
+      "published_date": "2023-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 113901645,
+      "volume_vs_avg_20d": 1.5,
+      "return_20d_pct": -13.92,
+      "return_5d_pct": -14.97,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 11,
+      "earnings_8k": {
+        "filing_date": "2023-10-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828023034588/tsla-20231018.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-07-24",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023033872/tsla-20230630.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-31",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2023-10-19",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 24927000000,
+        "latest_quarter_filed": "2023-07-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 94028000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2703000000,
+        "latest_quarter_filed": "2023-07-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 12235000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 0.85,
+        "latest_quarter_filed": "2023-07-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.88,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3173994467,
+        "as_of": "2023-07-17",
+        "filed": "2023-07-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 15296000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 504000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 698627922131,
+      "pe_ttm": 56.73
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "JBL",
+  "date": "2023-12-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-15",
+  "news_cutoff": "2023-12-15T21:00:00Z",
+  "generated_at": "2026-12-03T04:53:11Z",
+  "collected_at": "2026-12-03T04:53:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Jabil\" stock after:2023-12-11 before:2023-12-16",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523294910/d887670d8k.htm",
+      "title": "SEC 8-K filed 2023-12-14",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JBL/history",
+      "title": "JBL daily price history (Yahoo Finance)",
+      "snippet": "close 132.91 on 2023-12-15",
+      "published_date": "2023-12-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000898293.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3672 Printed Circuit Boards",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523179422/d508558d10q.htm",
+      "title": "SEC 10-Q filed 2023-06-30",
+      "published_date": "2023-06-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523259599/d533726d10k.htm",
+      "title": "SEC 10-K filed 2023-10-20",
+      "published_date": "2023-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523294910/d887670d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-12-14",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2303380,
+      "volume_vs_avg_20d": 12.03,
+      "return_20d_pct": 1.63,
+      "return_5d_pct": 11.69,
+      "dividend_last": {
+        "ex_date": "2023-11-14",
+        "amount": 0.08
+      },
+      "dividends_ttm": 0.32,
+      "dividend_yield_ttm_pct": 0.24
+    },
+    "company": {
+      "sic": "3672",
+      "industry": "Printed Circuit Boards",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0831",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000898293.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 51,
+      "earnings_8k": {
+        "filing_date": "2023-12-14",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523294910/d887670d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-10-20",
+        "report_date": "2023-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523259599/d533726d10k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-06-30",
+        "report_date": "2023-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/898293/000119312523179422/d508558d10q.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+      "point_in_time": "facts filed on or before 2023-12-15",
+      "revenue": {
+        "latest_quarter_end": "2023-08-31",
+        "latest_quarter": 8458000000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-08-31 minus 9M to 2023-05-31",
+        "ttm": 34702000000,
+        "ttm_end": "2023-08-31",
+        "ttm_basis": "FY ended 2023-08-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-08-31",
+        "latest_quarter": 155000000,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-08-31 minus 9M to 2023-05-31",
+        "ttm": 818000000,
+        "ttm_end": "2023-08-31",
+        "ttm_basis": "FY ended 2023-08-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-08-31",
+        "latest_quarter": 1.19,
+        "latest_quarter_filed": "2023-10-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-08-31 minus 9M to 2023-05-31",
+        "ttm": 6.15,
+        "ttm_end": "2023-08-31",
+        "ttm_basis": "FY ended 2023-08-31"
+      },
+      "shares_outstanding": {
+        "value": 127945064,
+        "as_of": "2023-10-12",
+        "filed": "2023-10-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1804000000,
+        "as_of": "2023-08-31",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2875000000,
+        "as_of": "2023-08-31",
+        "filed": "2023-10-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 17005178456,
+      "pe_ttm": 21.61
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Electronic Manufacturing Services",
+      "tier": "sp500"
+    }
+  }
+}

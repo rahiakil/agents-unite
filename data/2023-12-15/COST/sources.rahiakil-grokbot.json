@@ -1,0 +1,267 @@
+{
+  "ticker": "COST",
+  "date": "2023-12-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-15",
+  "news_cutoff": "2023-12-15T21:00:00Z",
+  "generated_at": "2026-12-03T04:53:11Z",
+  "collected_at": "2026-12-03T04:53:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Costco\" stock after:2023-12-11 before:2023-12-16",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrMlVBaVJyX0NxUjJ6b2hudy14ZXRKTkRFQ1ZVZmswbzZxNllyVlhxVXIxSkRvVjBoRXJ6aUxjWWpzam1NN0s4WUsxQnBmQTRwSEF0NVNtNXEtQmxHTFVvc0VRSGY4dmM5OEZYVmhrd0lmWm9LVkZrZlJWNA?oc=5",
+      "title": "What Makes Costco\u2019s Q1 Earnings So \u2018Special\u2019",
+      "snippet": "Progressive Grocer, 2023-12-14T08:00:00+00:00",
+      "publisher": "Progressive Grocer",
+      "published": "2023-12-14T08:00:00+00:00",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWNqbmlLQmpuYUcxZ1poSTRrSGl2SGMxT2cwRldCLTJpYXpmUEZNWGRnWDl6a0ZnX2xDcGZRdWRrWS1qcFZ5a3Naa25wU1FBTGhHcmVyeEl6eGhCOXVvRGxCZFlFa3B3eWdHcndZVlhVa0NsZ1A4cUV0YVJrbU5pczRWUjBVMFZzZ3o3clk5QTFoMC1jVVE0TGZ2a2xjNVpLR082NzNQeFpLcmU4NTRTY1VUbmNPU2x6b2JkSVBBUzNkZFhYWXc?oc=5",
+      "title": "Wall Street thinks Costco's record-high stock can go higher. We agree and see catalysts coming",
+      "snippet": "CNBC, 2023-12-14T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-12-14T08:00:00+00:00",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG91TF9WLUZyMzdDSENvZlpLcXh3M3VMV0lwbzg4QmZTaGpEVXBBZzVYUEJScEVnVHFiaEFqRVpCb0duRUFoQXFITDZYakhXU0lDdThyTGpXMjRSTDRKY3ZLYjJzSTNhN1U2U2ZxWmdtcVJzbDZZZ1g5MnA0RWRCd1l3?oc=5",
+      "title": "Costco to Pay Special Dividend of $15 Per Share: What You Need to Know",
+      "snippet": "Yahoo Finance, 2023-12-14T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2023-12-14T08:00:00+00:00",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFVNZ3BEbzAwai1yOWV0MFlVaHBuNXFLR1dtY3lCZF9LLTJhNTZvdHJUN2pZQXpDRWNpUzFfcXJVeFBhWjF3UW85ZThrd0hHbzhUc0MzMUVYNnEwR3YyYzFuWU02dHRWX3dwLWZOQng4LUprYzlUVDkxTG4xdzBYTGxwZVIwdE9razJzUFN6dEc0NHptQ2xwWHBSMnFjTGc?oc=5",
+      "title": "Costco sold $100 million in gold bars this quarter, sells out \u2018in a few hours\u2019",
+      "snippet": "New York Post, 2023-12-14T08:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2023-12-14T08:00:00+00:00",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTZybEVMOTFUMjIteWtpam5rdEczN3d3QlNpckktWktpb25ubWFEY3hGN1NXR2M3OHhEcHJMM3pKUHNGT24tRE1uOTQtd20tRnhGZ01vNHNWWFpXekpIQzY1Xy0tMmZIMkNST21mM3NFZ2ZtcEZkemRtS3RyNzVkUTk0azlLVGJvb1pma19mT0ZPLXZLUUJFWDRCRQ?oc=5",
+      "title": "Costco posts strong quarter; up store openings; no membership fee hike - yet",
+      "snippet": "Chain Store Age, 2023-12-14T08:00:00+00:00",
+      "publisher": "Chain Store Age",
+      "published": "2023-12-14T08:00:00+00:00",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FWVlXRGVEWDBteXBlcGJjYXFGRldNWW9HOGJXcUJqeFdqVUhFWmdEU3BGQ0N2SExtdlI0ZDZpNjZYUTZ6QW44MEpieDQ4NFpZRTBINUVpR2tTbEdPUWRHTTVKSlcxQQ?oc=5",
+      "title": "The $50 \u201cLuxury\u201d Costco Find I Always Gift Myself and My Holiday Hosts",
+      "snippet": "Apartment Therapy, 2023-12-13T08:00:00+00:00",
+      "publisher": "Apartment Therapy",
+      "published": "2023-12-13T08:00:00+00:00",
+      "published_date": "2023-12-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFkycGZLQUdxcFVWUldHbzUya0dRWFhpRFJnSFplZkpaU2pmU2RWellwTGdTdnBpeER2cFZXT0FzRGdnenctdHFwRkJKaFViS2VNc0l6NXFleGo3cXl3MXlIVFRBZVltcGNudVVSTk94a1ZZQThNLUlPOUlrdEEwcy1BOU5tT1k0dGpwLWJ1eXNpWnc?oc=5",
+      "title": "Costco quietly goes into business with an Elon Musk company",
+      "snippet": "www.thestreet.com, 2023-12-12T08:00:00+00:00",
+      "publisher": "www.thestreet.com",
+      "published": "2023-12-12T08:00:00+00:00",
+      "published_date": "2023-12-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/cost-20231213.htm",
+      "title": "SEC 8-K filed 2023-12-14",
+      "snippet": "items 2.02,8.01,9.01",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COST/history",
+      "title": "COST daily price history (Yahoo Finance)",
+      "snippet": "close 658.82 on 2023-12-15",
+      "published_date": "2023-12-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000028/cost-20230507.htm",
+      "title": "SEC 10-Q filed 2023-06-01",
+      "published_date": "2023-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm",
+      "title": "SEC 10-K filed 2023-10-11",
+      "published_date": "2023-10-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/cost-20231213.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-12-14",
+      "published_date": "2023-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1844745,
+      "volume_vs_avg_20d": 4.77,
+      "return_20d_pct": 13.87,
+      "return_5d_pct": 7.87,
+      "dividend_last": {
+        "ex_date": "2023-11-02",
+        "amount": 1.02
+      },
+      "dividends_ttm": 3.96,
+      "dividend_yield_ttm_pct": 0.6
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0830",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000909832.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 33,
+      "earnings_8k": {
+        "filing_date": "2023-12-14",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000062/cost-20231213.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-10-11",
+        "report_date": "2023-09-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-06-01",
+        "report_date": "2023-05-07",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000028/cost-20230507.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "point_in_time": "facts filed on or before 2023-12-15",
+      "revenue": {
+        "latest_quarter_end": "2023-05-07",
+        "latest_quarter": 53648000000,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 242290000000,
+        "ttm_end": "2023-09-03",
+        "ttm_basis": "FY ended 2023-09-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-05-07",
+        "latest_quarter": 1302000000,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 6292000000,
+        "ttm_end": "2023-09-03",
+        "ttm_basis": "FY ended 2023-09-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-05-07",
+        "latest_quarter": 2.94,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 14.18,
+        "ttm_end": "2023-09-03",
+        "ttm_basis": "FY ended 2023-09-03"
+      },
+      "shares_outstanding": {
+        "value": 442740572,
+        "as_of": "2023-10-03",
+        "filed": "2023-10-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13700000000,
+        "as_of": "2023-09-03",
+        "filed": "2023-10-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5377000000,
+        "as_of": "2023-09-03",
+        "filed": "2023-10-11",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 291686343645,
+      "pe_ttm": 46.46
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "ticker": "CVX",
+  "date": "2023-10-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-26",
+  "news_cutoff": "2023-10-26T20:00:00Z",
+  "generated_at": "2026-12-03T09:33:23Z",
+  "collected_at": "2026-12-03T09:33:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Chevron\" stock after:2023-10-22 before:2023-10-27",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1NSVGFTLXVqallFS1hTVnNmWVNIU05DUU5teVM5R3ZwaXNZMGdINjdZZkVMZDl4YnRUa0dZMGl2bEh4QVdUNmc1Y29vRjRhX3JuYUlobmQyZTVRNHoyd29iUXlHcUJfa2ZBcUloUDNWYmo5RGh1Qy1xUFNEd25WUVZ3?oc=5",
+      "title": "ConocoPhillips Should Buy an Oil Company After Chevron-Hess Deal. Here Are Two Targets.",
+      "snippet": "Barron's, 2023-10-24T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3d5Y1lENUpnekxsdy1ZZUI4ZHI1UU1mdWNYVzJUN0NWUVZBZENHM3Vfc0Z5d3doeV9RX2ZMXy1WRkFNYkdNZUI5SGpJcHpQbEZKLUhCOUVGLW5xYnZTYW1vVXZneWNQeGJJVTQtMzR3dHhQM0hDSFpyV2hEVVFBc1VGWFlMT1dEZ3dGbQ?oc=5",
+      "title": "Chevron to buy Hess Corp for $53 billion in all-stock deal",
+      "snippet": "Reuters, 2023-10-24T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaVdrbktCUDVXTE9WS3VfRk9QNDlJUDloUDdoN3VNSmJDUEgwTHpLX2FZbmthdUVKYVVTb25MY2Z6Rnk0X1d0blNKOTI5S0N4WEwzWk1pa1VhVmhSRi1oSi0zYlljVGlDUlk2bF9GVWxMMmF0T2tYamRtUXZqYXZHZnV5TGYxVC1ZZ0xF?oc=5",
+      "title": "Chevron to Buy Hess for $53 Billion",
+      "snippet": "WSJ, 2023-10-24T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaUZJQ3NSNnRMMlVrdkVYLWh5LXdBaDVPTFRFQkttNjM4Q0tNa3Nab1JObHBlem1SSFlWcHNtakFDSWc0Q0tGb3c3VldONFZrckxRWGhjczcydHhXLUFvOXB1RGFZWWR2WGJ5aDNTeTlQNUJiSkVVT0ZMLVduQUFjczYySnBZTVRJYjBPS2xuUFVUSEljM1h6UVE4dnhPdU91Wi1TM3A2cnJxdmd6RV93ejU0OTFhZ3h4dUNyOXVUaXhBVVNac3U2ZWswZVBWbUNKb3pSSHlnOFpmbzdPMW80eUlaSzJ4SzA?oc=5",
+      "title": "Cash-rich Exxon, Chevron use stock for mega deals amid energy market jitters",
+      "snippet": "The Globe and Mail, 2023-10-24T07:00:00+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlIyOUE3bGYtZ2ZGTENVUVI4YmhGbWdCWlZ5Q0tsRURaRXR1RUNFQW9FbE5RV21oRUF6WjVmdHlMajJhZW04aFZHcDZrS0RlN0M2YnROSVRaS2RHdm1yR0RScFU0X1d2WktSZnlJR2R3c1V3VHdzMzEzTEEzalJDd0NsZTNKZWpm?oc=5",
+      "title": "Hess unloads family business to Chevron for $53B - but will keep selling famed toy truck",
+      "snippet": "New York Post, 2023-10-23T07:00:00+00:00",
+      "publisher": "New York Post",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGt6Nlk5V2psOEY3TTJUMXgwOGUxN0MwZzhNM1BmTTBKMzlHUF9aWm9lUDNISXVNcDZPOGhoVEIweXRsV0h5VUs0WHNmUzRYYUtORTZCQjVKUm5SVTk4RjNrRFN2Mk04LVl2Y2N1SE5EaTZRZ3NQUUQ3WEVYaWdoNlJZUk45VDBsZ0dkNXlFWmFESnZTc0JucTdIWlJEOWhMRjZlUjByMHhIX2tGakFr?oc=5",
+      "title": "Hess Family Stake Valued at $5 Billion With Chevron Takeover",
+      "snippet": "Bloomberg.com, 2023-10-23T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUFPVTFEVVhyZmRFVXIyZlh5elZjOTZaTGFTa1JqWkhBQWFsVkJHamxnWWRjMDgxQkpNQUNCVElDcUc2QmMxUHNXRHRSYTM4RDM5bTBScXJCb2hQOF82WXoxRGZybGR6SVVBUVZDdnpfTEFLR3diaXlqVXh6ZW9jZVJhRGd6a3VWdHItME1CZ01EeW9TMk5wUHF4LWllSnVkZ3pNR1pESlVkLW40VmpjZ3JRUWNEb0xXV0gtZWdGbF85WUdRVm9RajI1Yl9aZFl4QkZTajZn?oc=5",
+      "title": "Hess CEO John Hess on Chevron deal: Strategic combination creates the premier oil and gas company",
+      "snippet": "CNBC, 2023-10-23T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mLTRBOHB6cXJxV29lZmYxb0VxYnZZYWo4V05mT0F1dGwxdHIyRXRHTGpVUmZCLURvdkhjQUwtRVZfa2tTcFRGQ3BDOFNzdUJ5d0dnYlloU0NqWlMxRWQzTHFVUmwycm1DOE9BeTI0RnFxVVB1S2lN?oc=5",
+      "title": "Chevron to buy Hess in $53B deal",
+      "snippet": "C-Store Dive, 2023-10-23T07:00:00+00:00",
+      "publisher": "C-Store Dive",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1FwSGloSUpMdERrYmVRMHpYeHRKcFQ5LWhCRWVhek5XTE9aMDBzd1d2dlI3bUUya0pYU3JoNUJEb2ZZRWNvUDh2OWplMy1yNFVHd2JSd1BMUUpwWjBKVlE1N2RrSXpGWHllWl92SUFoMHJCWGpZeWFXOFF4Qmlrd2ZteWdRcURtZE5mTjh4MGh0VWEwM05ld2dR0gGfAUFVX3lxTFBEeTZUS2RHNGs0TDJEQXJkTGFpSVBoYUduN2NxS0lmYmQtQWlVZHc2VlFpSHJBakZVNzZ1ZnFjQ3dmT3BkY1ppOG04cjJiY2RITXNiMV9xd1FtNGxxUEVweE1nNkZYT09LYi1hbXBTdUFvSldvdWpodDhlVHZWeEZ5aDNkTTctVld0N0ZNR25uTFhHYVpxeFJaVDFzN25rRQ?oc=5",
+      "title": "Chevron to buy Hess Corp for $53 billion in second oil mega-merger in weeks",
+      "snippet": "CNBC, 2023-10-23T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFBFVFJ1VkEtdmsxdFNJVmZ1dzI1MkpsWjV3cUlTOTYtQzJrdm5yWXRGX1FQRFI4VldQWnRsdU5fNnY0aDVhUTNkbzlKOWI3Zi0yelJXTEM3X283YnFoUWIxcG96V3hoNUJSaFN3LXNKdWUtalozMjMwc2dmNmh0T3ZHTHNzb2R3?oc=5",
+      "title": "Chevron stock falls on news that it will buy Hess amid a surge in oil prices",
+      "snippet": "Fast Company, 2023-10-23T07:00:00+00:00",
+      "publisher": "Fast Company",
+      "published": "2023-10-23T07:00:00+00:00",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014223002670/eh230413259_8k-agmt.htm",
+      "title": "SEC 8-K filed 2023-10-23",
+      "snippet": "items 1.01,8.01,9.01",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014223002657/eh230413256_8k.htm",
+      "title": "SEC 8-K filed 2023-10-23",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2023-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CVX/history",
+      "title": "CVX daily price history (Yahoo Finance)",
+      "snippet": "close 154.75 on 2023-10-26",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000093410.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000079/cvx-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000009/cvx-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000076/cvx-20230728.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-28",
+      "published_date": "2023-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8826605,
+      "volume_vs_avg_20d": 1.23,
+      "return_20d_pct": -9.29,
+      "return_5d_pct": -8.49,
+      "dividend_last": {
+        "ex_date": "2023-08-17",
+        "amount": 1.51
+      },
+      "dividends_ttm": 5.95,
+      "dividend_yield_ttm_pct": 3.84
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000093410.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2023-08-03",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000079/cvx-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000076/cvx-20230728.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341023000009/cvx-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json",
+      "point_in_time": "facts filed on or before 2023-10-26",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 48896000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 222806000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 6008000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 30229000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3.22,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.85,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1867245218,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10400000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 21375000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-23",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 288956197486,
+      "pe_ttm": 9.76
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

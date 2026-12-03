@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-10-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-11",
+  "news_cutoff": "2023-10-11T20:00:00Z",
+  "generated_at": "2026-12-03T10:58:46Z",
+  "collected_at": "2026-12-03T10:58:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-10-07 before:2023-10-12",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEp4Wm1nS1ItTU5DVldLMGJyRGc5RVNfbFBXWDNxbi1MTkY0U1dWVk9qR2ZGU3FlUnRJVUluZ25YUy1nZG1KVFFPUzlFRzdxNERIRTFQSk0yQUpyWnQ1MGJ5QnFGSzlneFBwcGZMNXd5RDY5aElWNnQtTVFENFZ5cU1GOW5yM0FRYVdlakx4M2U0M2diTTJTc2ozd2p0cnpxd1BqNQ?oc=5",
+      "title": "BlackRock Commentary: Why the structural matters now",
+      "snippet": "MeDirect Bank Malta, 2023-10-10T16:14:38+00:00",
+      "publisher": "MeDirect Bank Malta",
+      "published": "2023-10-10T16:14:38+00:00",
+      "published_date": "2023-10-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjZXS1dFbXFmY1VSQWwyeHBXaWNWdmFiazNDRUltS2hNZzNxcGxGM0tCSGpBRVNhbWpnSy11WUxYSDVrczN0VkNuVWhQVTEzcjFlbmEtMVQzWFo0U0ZRRzJmYUJDU0JYOE9QSzdBLUVKWjNFcmlIRkREZkdmdF9IdjJZTFZsOEM2WVVKb1J2VURkS1J5Q2g2YnNkYlpJS3hvQm5OemhQaGlfc1FtajRLWmQ4V05HZVpFYjBXY1l3dF9xYi1FM2ljakZFTQ?oc=5",
+      "title": "BlackRock And Commonwealth: Finance And Philanthropy Revolutionize Savings",
+      "snippet": "Forbes, 2023-10-10T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2023-10-10T07:00:00+00:00",
+      "published_date": "2023-10-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 642.67 on 2023-10-11",
+      "published_date": "2023-10-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 664420,
+      "volume_vs_avg_20d": 0.78,
+      "return_20d_pct": -7.83,
+      "return_5d_pct": 0.96,
+      "dividend_last": {
+        "ex_date": "2023-09-07",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.88,
+      "dividend_yield_ttm_pct": 3.09
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-10-11"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

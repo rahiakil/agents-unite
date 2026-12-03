@@ -1,0 +1,272 @@
+{
+  "ticker": "DIS",
+  "date": "2024-01-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-12",
+  "news_cutoff": "2024-01-12T21:00:00Z",
+  "generated_at": "2026-12-03T02:30:16Z",
+  "collected_at": "2026-12-03T02:30:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2024-01-08 before:2024-01-13",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RRWFBTU9Qckp6SDRIaWJaOEFncnFhMEdkdlQwN1hia19WeUFYZWlQcWJHRS1yWkdwcGQ5ZzQ4RFRuZnhEcFRlQndxa0p6V2VGamtWMHRQeVQxM20wOHB2cml5dTBSQQ?oc=5",
+      "title": "ValueAct's two-leg Disney thesis seeks running room",
+      "snippet": "Axios, 2024-01-11T08:00:00+00:00",
+      "publisher": "Axios",
+      "published": "2024-01-11T08:00:00+00:00",
+      "published_date": "2024-01-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPangzQWh6WEt2X0s2blM5aEYyQmNGZGx2b1pyVDcwc3VtVFg4Q2N1TkszSVdxVDNXeW4wSXhzSTNNZDJLeXNLclV5RV96ek9lWHgwS0NjSk5SSGhRUkhjUXE5SEFGNnROc1ZaS2N6MWI4T1dYZXVTcS1RWThrZC04ZVlvVFFLVUQwMDFjVWJBeVRZQ0pzcVFsdzM1aUZuOVpZWlJkd0ZFLXRPMUxPVk9SQVFqdFBvbWNlNXA2cXJhWWRwUFY5LUR3TWo4WkJJdw?oc=5",
+      "title": "Disney studio Pixar poised to cut jobs, number undecided - source",
+      "snippet": "Reuters, 2024-01-11T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-01-11T08:00:00+00:00",
+      "published_date": "2024-01-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lQjVUU2JxRXE2QUFLSTV4dDAtQXZBMVZseWNFYkx0eDBkd09OcGNfalppNG9ZanJEMkxfdE90dHZlWEZ3NzRVMzdQY3F0bk91cl9zRFNWQnNzYldHMG5zWTF6d0VJZ1ByRGdmbmMweHNLRVd0OXpFV3dsUGZIZw?oc=5",
+      "title": "Netflix Marvel TV shows now officially listed in Disney+ MCU timeline",
+      "snippet": "Brick Fanatics, 2024-01-10T08:00:00+00:00",
+      "publisher": "Brick Fanatics",
+      "published": "2024-01-10T08:00:00+00:00",
+      "published_date": "2024-01-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1VLSzl4VUhta241LUZfV2REemRhYXowUzlGZFJEMEFfMm5KRXJZR0tXcjNWSXVGQm9DQVQyc0RrZ1BxQ1AzcUhlQlUzbWVaTS05ZW5QTEVxZFpneVdCZFBYVGRlRGF0bTlwOFNhcWxvZmxHeUR0YzBqVEU2M0RuVE9ST2I4RmdfYTJfSmdDX2gwUzhLVUJ4aUFNYXI1bE1rUll0OFNvQ3l1emVFN0pKVi04dFI0d1NuOGlz?oc=5",
+      "title": "Disney Embroiled in Lawsuit Alleging Concealment of Executive's Sexual Misconduct",
+      "snippet": "Law Commentary, 2024-01-10T08:00:00+00:00",
+      "publisher": "Law Commentary",
+      "published": "2024-01-10T08:00:00+00:00",
+      "published_date": "2024-01-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaTYtaWU5RVdzNDQzRjVZNk5OUHBxclB0STV3RFdOQmdGQ0h1OHhZNzE5d1c5ck1pSGx1Y1FxVS1rbGQ0TDB1YUxiVFhKMEdfeEc0SllEVXBldUJRZUxUeTBVS3NETUFHUzQ0dkhyY2FIOU5lNE00NFJhMV9Wa0J6S2lnMGZiWFJKY1puVTJJMi02Rkk5NWMzWjRRcUN6bUNZRUM3SjlmMjhQQXdSRGdtZlIwcjlJc3JsVnhwcUtyb2Y4T0hrT2JEbGdnWnhxSHRVUW8tcmI2d2IxSF9B0gHkAUFVX3lxTE9sbkYzY3dxdHp1Q003Y1lKTTNNM2FZSGRjX1FpQ0ZtY0dfRXJlZFA1clV4Ny1XcGJLTGNfcm9ja1E0UmVEVnUzdVE4aXc4VHlQRW9IQjJSVlNIamJTbmQ2dktfNnlpLWpGMGY5cmI5MzJ4LThmOGM1WGVxNGZmS0xKajZYbkp6SUJ3Q3VJS1k0R2daTlFaM1dQNXVjdUtXaVRpZlRiSlVEMWppUmo5ajA0Ymd0OS1PZkt0V1lLNVctTE05UW12NmJjWGNoaUkxMlBjQnFJR0RvN0pfY1hCZFl5TFRpeQ?oc=5",
+      "title": "Zee Entertainment fumbles $200 Million cricket TV rights payment to Disney amid Sony merger uncertainty",
+      "snippet": "CricTracker, 2024-01-09T08:00:00+00:00",
+      "publisher": "CricTracker",
+      "published": "2024-01-09T08:00:00+00:00",
+      "published_date": "2024-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 90.35 on 2024-01-12",
+      "published_date": "2024-01-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000171/dis-20230701.htm",
+      "title": "SEC 10-Q filed 2023-08-09",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000216/dis-20230930.htm",
+      "title": "SEC 10-K filed 2023-11-21",
+      "published_date": "2023-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000213/dis-20231108.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-08",
+      "published_date": "2023-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000046/wk-form4_1705105439.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000045/wk-form4_1705105428.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000043/wk-form4_1705105406.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 11062990,
+      "volume_vs_avg_20d": 1.08,
+      "return_20d_pct": -2.67,
+      "return_5d_pct": -0.61,
+      "dividend_last": {
+        "ex_date": "2023-12-08",
+        "amount": 0.3
+      },
+      "dividends_ttm": 0.3,
+      "dividend_yield_ttm_pct": 0.33
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 26,
+      "form4_90d": 28,
+      "10-K": {
+        "filing_date": "2023-11-21",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000216/dis-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000213/dis-20231108.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-08-09",
+        "report_date": "2023-07-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000171/dis-20230701.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000046/wk-form4_1705105439.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000045/wk-form4_1705105428.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448924000043/wk-form4_1705105406.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2024-01-12",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 21241000000,
+        "latest_quarter_filed": "2023-11-21",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 88898000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 694000000,
+        "latest_quarter_filed": "2023-11-21",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 3390000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.15,
+        "latest_quarter_filed": "2023-11-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-09-30 minus 9M to 2023-07-01",
+        "ttm": 1.29,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY ended 2023-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1830315921,
+        "as_of": "2023-11-15",
+        "filed": "2023-11-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14235000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 42101000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 165369043462,
+      "pe_ttm": 70.04
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

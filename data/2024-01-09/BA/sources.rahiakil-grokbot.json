@@ -1,0 +1,360 @@
+{
+  "ticker": "BA",
+  "date": "2024-01-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-09",
+  "news_cutoff": "2024-01-09T21:00:00Z",
+  "generated_at": "2026-12-03T02:53:56Z",
+  "collected_at": "2026-12-03T02:53:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2024-01-05 before:2024-01-10",
+  "news_stats": {
+    "raw": 46,
+    "no_date": 0,
+    "after_cutoff": 16,
+    "before_window": 0,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSG0xQXBDS0ZTS0tqVWRINzVSaXRlYWsxY0Yya0hTLV9BQzlXaVhZYU4wVFhSejd3OEcwTlc1R1Q5NVd6UVM5NlNDSUQ1V3lyNk1YQTRpWlh0UHVtUXl6eVd5ZlpZblhOTGZyVjdGakc4M2RzdWczbHdUNGkyMkhwNGFaX2pUdW9pYVR3cUpjM3JwVWlNZkFOY2NTSjBkbFduQmFrb0llQ1ZhYlJJejg0RzJ3R1dPSmxtekF5eWJ3RkhWMDdyZHfSAcsBQVVfeXFMUENJeHExUUIzS09qcVNKZlFiMEhOTF9sZzRFejdPTzQ1cnpyeFhWT3Q1QjdDcXM0QjhuczRSZFRIaGJaQ3pyUHVxTGY5MWhxVzR1ZnFGMUFJemFrMHhEaW1PNnVDSUdFaG8tY25pRHMzd1VpalllM3liT0h1WFRFY3RoMnFfUVhuZFBDaEFjcmJUTG5HSlNYendSRlQ5M1pfemJkMWJNUldRUl9raWxDdEI3X2JTUHJVUzgzYmFmT0FPeUtJdzd1Njg5eXM?oc=5",
+      "title": "What to know about Boeing 737 Max groundings after Alaska Airlines emergency",
+      "snippet": "The Hill, 2024-01-08T08:00:00+00:00",
+      "publisher": "The Hill",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdktNX3p4Y1hmbEJSanAtTTFIWEFNMm9ZemdEa2pINS1jMnhlTjl2LUdtNVZVY1pmdVJFUlNOWWVTak92QXVQVE9XazBURjNWbE1BYXB2VkUtRGRiUkZnVWNUSWlaSk5qVzM3T29kWEJGa3ZVZHdYQ0V6M09FWHJUaXc3ME10OVlvYnc?oc=5",
+      "title": "What Is the Boeing 737 MAX 9 Jet - and What Went Wrong With the Alaska Plane\u2019s Door",
+      "snippet": "Barron's, 2024-01-08T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeVpOUFBrQVpfOW52RW9fMEZSdDJMUmNQZGs2Ym9GYlYzOVpfeHFsZXpiVXlmZ09kdUJnYnk2MUltRkhDcy10bjRRZVpjUTkxNElXaWNzWUZLc1B2Ui04WkV6U3BoampyR3FBUXFHZ1VDQXU3RGo5LXQ0Q0VIdWctSjRLcl9qcExwbzZ5U3IxdDluN1ZaQ3JSNThva3ZfUEZ5cWE3amdkLXh3V2FFcXlmMHcwM1NVd0RVbEJ2QzRON0d4LVVLblhpYmxpNGlQUQ?oc=5",
+      "title": "United, Alaska find loose parts on 737 MAX planes, raising pressure on Boeing",
+      "snippet": "Reuters, 2024-01-08T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTNFSXhSSHVJd2ZHamVzT1FDZ3pZZlFGaGhUa1hJNTVnN2dEMGEwaXc5dWlsWXhmTTNTdnVnV05WdFJqTDUtbVNzUXlzS1Z3d3ZMMWIyVDB3T1FmV0JEdm1oZ282ZlNLYkx6ay1CbUg5Y3lJOWlGQ0h6ZVFRSXNHdW1Qc09KcEo4akxMbUx5Sk9raDFaVGFUZkNtMzZoN1hn?oc=5",
+      "title": "The 737 MAX Blows Another Hole in Boeing\u2019s Reputation",
+      "snippet": "WSJ, 2024-01-08T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkhGUDBaM0ZaMExvUnpGdk0tRkwwaHU5blNxZ1dPemdPNFFBVkNqb0tMeDM5ZmczS1g2T0w0VlJpRFJuUzZrckNHa2pjZUtCTU1uTjFuRWF6c2E1cmJWZ0U1eTVpUURDcDZ1ZUZZVWUxV2NwSzAwTC1tMXBXOTAxLVVSUnNIcnlYdDJnYVFkaw?oc=5",
+      "title": "Investors Bail on Boeing Following Max 9 Grounding (Published 2024)",
+      "snippet": "The New York Times, 2024-01-08T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3k3UVlobXZabGgzaEw2QXpTS0JyUjhmNGdUREZxU0ZQRVNIVHhCc0lNdHRNYjNhVk80UzFVdnphMnZNTXhib3l3bHF6LXU1YlMwaEstRHllU0N2UUpYdlRrR3JwMUpHMUVGTU81Y19CT1NqWEtrdkdFNWlPZURpdUZiSzVPRGNKYkZMRjQtVW5mWnFhUG9SZF94d1ZJb1HSAaQBQVVfeXFMUHl4UkpIQ3IxREpqbEFvOU4xeXBGTnppSks5cmMxWklYLUt6UHJfWU9McXFuMzh0TU1UZnloSHRRWFVtTVBtVUkybEl1MzE2M2g1TzhNcW5RWUlfa2dFa0RDcGVGM1pIa2dvWmF6Y2Q1M0Fxb2cwdG50Z2lGSzZ3UjJ4TVdlUDhFVTItNTZNcVlzamFhaHI0X0pQMHJ1UUlUck0yLWU?oc=5",
+      "title": "Boeing, Spirit Aerosystems shares tank after 737 Max 9 incident",
+      "snippet": "Fox Business, 2024-01-08T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hVFkxcllDM0Z6T3pMUGNBZ1pWT1c0b0pQN2Zmd18wVmdyWTQtNmRRU1pCbHliTUJ6cE1GcjhXN0lnc0RmaFJnckhLN0U1bUMxQTdCeG9YRnRiQ2R4STFiVzV1aGw5aEFLYURrdUhSTnVFM05sZkHSAXtBVV95cUxOVDlKUXFQWWU5U0NIb0MyY0pwSnFDaWxxUnloTFlrYmdLeVZ5Ti1yUUlFZElaRm5Gc0g2b0lILVR4RkdOUlRBX2pxakc0WVZmU1c5QlE4M2N0QzlObWowMHRZVmFsbkh0YVV2NFBpWktDdXlqZi1lQndiVU0?oc=5",
+      "title": "Boeing stock plunges as Alaska Airlines incident adds to woes after a piece of fuselage on a Boeing 737 Max 9 blew out mid-flight",
+      "snippet": "ABC7 Chicago, 2024-01-08T08:00:00+00:00",
+      "publisher": "ABC7 Chicago",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.772,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnVyVnkzeFZ5R1NnOExaeW02Vkd1WFZYTk4tVUhHa21rdnJOR0lxVGlWbklyS0M4Rkd5bVY1cGljWVJDSUpZc0VNOXFubjdqUmRoRjc1b2FmQWhBM050REdBVHlrR3NGQ3FLdDdTUl94QmNjVDByOV9CLVZZTFRxWFg0RQ?oc=5",
+      "title": "Boeing stock drops as Alaska Airlines incident adds to woes | CNN Business",
+      "snippet": "CNN, 2024-01-08T08:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.66,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9McjBfZjEwS0FYQ0t2VlZNeUYtMU1PUld3LVJRTHAzU180eEZ4MWw4aXFyMklUb3doWWxqU015UDc3TmJXdmJZQ2dCX24zZ0J0MUw4bA?oc=5",
+      "title": "Boeing shares stumble after mid-flight blowout",
+      "snippet": "BBC, 2024-01-08T08:00:00+00:00",
+      "publisher": "BBC",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkN2MzNCS0c3OTJxVUpiRmt1eDJiRUZETnlQTFc1aXZjSC1yVnFva3A1X0JiNWhDVzBxYm9udm1XdGl2WENabS1MdFVmMG5zTU9FRnRuX1V0cVJXaTR3NVpCSHptVjBVZTZOUjhjbC12WUJUZGpfU1l0NkIyVGh4S0Z6TkgzRHB5clhndg?oc=5",
+      "title": "Boeing shares plummet after plane window blowout",
+      "snippet": "Euronews.com, 2024-01-08T08:00:00+00:00",
+      "publisher": "Euronews.com",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 225.76 on 2024-01-09",
+      "published_date": "2024-01-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000062/ba-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-25",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-27",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000059/ba-20231025.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-25",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000427/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000428/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000425/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000426/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000423/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000422/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000421/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520824000420/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7806160,
+      "volume_vs_avg_20d": 2.65,
+      "return_20d_pct": -7.74,
+      "return_5d_pct": -10.33
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2023-10-25",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000062/ba-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000059/ba-20231025.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000427/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000428/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000425/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000426/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000423/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000422/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000421/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520824000420/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2024-01-09",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 18104000000,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 75756000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -1638000000,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -2875000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -2.7,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -4.7,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 604976797,
+        "as_of": "2023-10-18",
+        "filed": "2023-10-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6832000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 47381000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 136579561691,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

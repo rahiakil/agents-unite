@@ -1,0 +1,234 @@
+{
+  "ticker": "JNJ",
+  "date": "2024-01-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-09",
+  "news_cutoff": "2024-01-09T21:00:00Z",
+  "generated_at": "2026-12-03T02:53:56Z",
+  "collected_at": "2026-12-03T02:53:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Johnson & Johnson\" stock after:2024-01-05 before:2024-01-10",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHctcDNMZTNQR0wzeElpOUNHUXdaNEI3cU1VYjJDcGRRTXdrM0pYX1hfZEVWQnpNSmpqaC1xb2ZubDA2My1BLTN0MXFtUHM5Zkk3MWxPdmZjNjNkcXpPY3pCRm1tTjhza1ViV1h2cG9IU1MxRDBpLUloOWQ2V0ppNXc3bDlzWlhWd2J0ZTVGVzVKZWszYXlqMzhoUmZIR0s0UGk0SHVnWTY3Mk9TYmJFcUgyYkFNYmtfeEFHSzY4dll5UUllN2c3S3UzV05rcGt1ZHp5Ui10VUNmbkNhMW9YMEdnMDg?oc=5",
+      "title": "Johnson & Johnson to Acquire Clinical-Stage Antibody Drug Conjugate Company Ambrx for $2 Billion",
+      "snippet": "Inside Precision Medicine, 2024-01-08T08:00:00+00:00",
+      "publisher": "Inside Precision Medicine",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1gza3RBanc5UVdmcWVjd0x2VTQwaHZiTjhoeXV0cHBLWTFiZ2N6T0tBNERWVGdlWTV0ZjF3bTJOTThSbzhWYl9zRURrb18xVW5NZ19OWmVwQWZjY0RsRjhURllTVldFZ3pZXzZPS2FiTm91b1B3U1dpTG80SzVoaXVMa3lrbjBJa3p3bVIxcUNCRTlF0gGaAUFVX3lxTE1udEhtdTg2eXhZbVV1cmhidUtlZDVnUEhXOUxpV3FDRGp6d3dCcUVhUC0zclI0Mi1uek1rdWFSaDdSZm5RY0NRRVROb0JLQlRmLVNzZEJoNk9BSlJ0MjR1NThfcmFkTHAyRXc2bkJVcmZzZmpfWDltNUdPUnVselROWGV2VE1VcENzTlBFR3FjVmhLSEhKb1dzY1E?oc=5",
+      "title": "J&J to acquire cancer drug developer Ambrx Biopharma for $2 billion",
+      "snippet": "CNBC, 2024-01-08T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.66,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2RnQ080R2Q1TUhCM202X1hEN0tfTHVmdjFWbU1iWU5wUk5HWFpGTjBaa2h0SWpwdW5RVE9ER092RERaYTRCWUoxOEJiMkVRdVNzanlNWW1jN3NIa3RvZnhWT3B5eVlEZ1pqR0hZbGRMTTRaUmZ5a0RfbEEtVnBIZEt5bFh2aFFZVnNpQk9lTEI4WUQ4SWJtMnRmdS1YcVJ0cG9YRDc0QXhLampIdFRJ?oc=5",
+      "title": "J&J to acquire ADC drug developer Ambrx for $2B",
+      "snippet": "BioPharma Dive, 2024-01-08T08:00:00+00:00",
+      "publisher": "BioPharma Dive",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWh6MVc0TWYtSkFNV2VqTm0taXlVc09TSkE1ZllYTUxXc1E3RlM1UTJfYWxwZm0zaHFJU0tvWFQ3Y040TXpRVjh6aFF3X3NISjZtbzFJTGtmMEdpZUdPX2lVYzc1QUkyYXpobTV0MHUzLWpSYjY1Sld0VXgycWxPOWFtNTd5ZUFDQUJhaVBMTkhUZVFXakdQRUdSd2xaVTN2clRQMkc2dkZNajNnS0p3cQ?oc=5",
+      "title": "J&J (JNJ) to Pay $700 Million to Settle States\u2019 Talc Baby Power-Marketing Probe",
+      "snippet": "Bloomberg.com, 2024-01-08T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWThVTTRURHhZZ2FwTU4tRnBvQ1RjTWxwVElESnltVnRoS3ZOdjlLVTVSbVhBRURXcmdGaUlkbURJc2F4Q3MxWkpoUk9FS2xFbnRfUDdwQXdxTnQ3enNVWjZDZHNGU2pkUzNXM21seElkV2paWUdRWVpBTlJPSENHaDh0ZlJjbEloeENXQlpPc2JqZmxSbFM0anFySjRXVzIxYXRkOUNsbWdMTE91QUI1Sw?oc=5",
+      "title": "Ambrx Announces Sale to Johnson & Johnson",
+      "snippet": "GlobeNewswire, 2024-01-08T08:00:00+00:00",
+      "publisher": "GlobeNewswire",
+      "published": "2024-01-08T08:00:00+00:00",
+      "published_date": "2024-01-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JNJ/history",
+      "title": "JNJ daily price history (Yahoo Finance)",
+      "snippet": "close 161.63 on 2024-01-09",
+      "published_date": "2024-01-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000200406.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000102/jnj-20231001.htm",
+      "title": "SEC 10-Q filed 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+      "title": "SEC 10-K filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000094/jnj-20231017.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-17",
+      "published_date": "2023-10-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7181680,
+      "volume_vs_avg_20d": 0.89,
+      "return_20d_pct": 4.67,
+      "return_5d_pct": 1.04,
+      "dividend_last": {
+        "ex_date": "2023-11-20",
+        "amount": 1.19
+      },
+      "dividends_ttm": 4.7,
+      "dividend_yield_ttm_pct": 2.91
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0103",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000200406.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2023-10-27",
+        "report_date": "2023-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000102/jnj-20231001.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-17",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000094/jnj-20231017.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-16",
+        "report_date": "2023-01-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "point_in_time": "facts filed on or before 2024-01-09",
+      "revenue": {
+        "latest_quarter_end": "2023-10-01",
+        "latest_quarter": 21351000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 98656000000,
+        "ttm_end": "2023-10-01",
+        "ttm_basis": "FY 2023-01-01 + YTD 2023-10-01 - YTD 2022-10-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-10-01",
+        "latest_quarter": 26028000000,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 34624000000,
+        "ttm_end": "2023-10-01",
+        "ttm_basis": "FY 2023-01-01 + YTD 2023-10-01 - YTD 2022-10-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-10-01",
+        "latest_quarter": 10.32,
+        "latest_quarter_filed": "2023-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.42,
+        "ttm_end": "2023-10-01",
+        "ttm_basis": "FY 2023-01-01 + YTD 2023-10-01 - YTD 2022-10-02"
+      },
+      "shares_outstanding": {
+        "value": 2407278620,
+        "as_of": "2023-10-23",
+        "filed": "2023-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19728000000,
+        "as_of": "2023-10-01",
+        "filed": "2023-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 26051000000,
+        "as_of": "2023-10-01",
+        "filed": "2023-10-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 389088443351,
+      "pe_ttm": 12.04
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "ticker": "CRH",
+  "date": "2023-12-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-12",
+  "news_cutoff": "2023-12-12T21:00:00Z",
+  "generated_at": "2026-12-03T05:16:22Z",
+  "collected_at": "2026-12-03T05:16:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CRH\" stock after:2023-12-08 before:2023-12-13",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNC1QWDBZc0Fyc2tRYVBaTUp1YzNDcjc4Y0hxX0F4WnVRNVFFaWJrYmpNZnRKMElfYnlnS0ExN2FtT0xJNzdISmREdFJidjQ2Rm93d1ZkSkh3MGdBRW5jRUF0QkQwVW1JbjNaYUo4ZXVueHVSYUZRYXhoeVZMVENEclRYMGE?oc=5",
+      "title": "Activist investor Cevian records 20% gain boosted by CRH relisting",
+      "snippet": "Financial Times, 2023-12-11T08:00:00+00:00",
+      "publisher": "Financial Times",
+      "published": "2023-12-11T08:00:00+00:00",
+      "published_date": "2023-12-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRH/history",
+      "title": "CRH daily price history (Yahoo Finance)",
+      "snippet": "close 65.63 on 2023-12-12",
+      "published_date": "2023-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000849395.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3241 Cement, Hydraulic",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3945865,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": 9.91,
+      "return_5d_pct": 4.03,
+      "dividend_last": {
+        "ex_date": "2023-10-19",
+        "amount": 0.25
+      },
+      "dividends_ttm": 1.28,
+      "dividend_yield_ttm_pct": 1.95
+    },
+    "company": {
+      "sic": "3241",
+      "industry": "Cement, Hydraulic",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000849395.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000849395.json",
+      "point_in_time": "facts filed on or before 2023-12-12",
+      "shares_outstanding": {
+        "value": 752140338,
+        "as_of": "2022-12-31",
+        "filed": "2023-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 49362970383
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Construction Materials",
+      "tier": "sp500"
+    }
+  }
+}

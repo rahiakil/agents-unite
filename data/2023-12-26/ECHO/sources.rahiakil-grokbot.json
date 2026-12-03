@@ -1,0 +1,196 @@
+{
+  "ticker": "ECHO",
+  "date": "2023-12-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-26",
+  "news_cutoff": "2023-12-26T21:00:00Z",
+  "generated_at": "2026-12-03T04:05:24Z",
+  "collected_at": "2026-12-03T04:05:24Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"EchoStar\" stock after:2023-12-22 before:2023-12-27",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ECHO/history",
+      "title": "ECHO daily price history (Yahoo Finance)",
+      "snippet": "close 14.76 on 2023-12-26",
+      "published_date": "2023-12-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001415404.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4899 Communications Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540423000020/sats-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-06",
+      "published_date": "2023-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540423000005/sats-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm",
+      "title": "SEC 8-K item 2.02 filed 2017-02-24",
+      "published_date": "2017-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465923128802/tm2333599-2_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465923128801/tm2333599-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 990020,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 37.43,
+      "return_5d_pct": 10.89
+    },
+    "company": {
+      "sic": "4899",
+      "industry": "Communications Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001415404.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2023-11-06",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540423000020/sats-20230930.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540423000005/sats-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2017-02-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1415404/000110465923128802/tm2333599-2_4seq1.xml",
+        "https://www.sec.gov/Archives/edgar/data/1415404/000110465923128801/tm2333599-1_4seq1.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "point_in_time": "facts filed on or before 2023-12-26",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 413074000,
+        "latest_quarter_filed": "2023-11-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1805636000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 3244000,
+        "latest_quarter_filed": "2023-11-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 92789000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.04,
+        "latest_quarter_filed": "2023-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.11,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 47687039,
+        "as_of": "2020-09-30",
+        "filed": "2020-11-05",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1095866000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1497396000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 703860696,
+      "pe_ttm": 13.3
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "tier": "sp500"
+    }
+  }
+}

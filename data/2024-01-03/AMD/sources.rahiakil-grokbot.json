@@ -1,0 +1,180 @@
+{
+  "ticker": "AMD",
+  "date": "2024-01-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2024-01-03",
+  "news_cutoff": "2024-01-03T21:00:00Z",
+  "generated_at": "2026-12-03T03:23:29Z",
+  "collected_at": "2026-12-03T03:23:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AMD\" stock after:2023-12-30 before:2024-01-04",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VN2YzVzJuZWcwVGZ1VnRSV0JEY0YzUWlYZFh5b09IRm54dzl0VVBhQTRKWUVWMzdwWDZ6UElZUDRpQ3lmTEt5T0ZCeWMyREZGaGVpZ3hhODQ1RDRBRXRYRm9WUQ?oc=5",
+      "title": "AMD vs Intel comparison - which is better in 2025?",
+      "snippet": "WePC, 2024-01-02T08:00:00+00:00",
+      "publisher": "WePC",
+      "published": "2024-01-02T08:00:00+00:00",
+      "published_date": "2024-01-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMD/history",
+      "title": "AMD daily price history (Yahoo Finance)",
+      "snippet": "close 135.32 on 2024-01-03",
+      "published_date": "2024-01-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2024-01-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-01",
+      "published_date": "2023-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-27",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000192/amd-20231031.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-31",
+      "published_date": "2023-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 65402475,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": 14.13,
+      "return_5d_pct": -5.64
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000002488.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2023-11-01",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-31",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000192/amd-20231031.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "point_in_time": "facts filed on or before 2024-01-03",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 5800000000,
+        "latest_quarter_filed": "2023-11-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 22111000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-24"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 299000000,
+        "latest_quarter_filed": "2023-11-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 208000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-24"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 0.18,
+        "latest_quarter_filed": "2023-11-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.13,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-24"
+      },
+      "shares_outstanding": {
+        "value": 1615498891,
+        "as_of": "2023-10-27",
+        "filed": "2023-11-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3561000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1715000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 218609309930,
+      "pe_ttm": 1040.92
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

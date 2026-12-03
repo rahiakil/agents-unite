@@ -1,0 +1,159 @@
+{
+  "ticker": "VZ",
+  "date": "2023-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-22",
+  "news_cutoff": "2023-12-22T21:00:00Z",
+  "generated_at": "2026-12-03T04:12:50Z",
+  "collected_at": "2026-12-03T04:12:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Verizon\" stock after:2023-12-18 before:2023-12-23",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVRkOFlkZm5TRWZ0VUdrQl9qLVZ6NkIxN1NVLUdYeTdGRUNFSjhaSHBWM2VXUTR6QXpTMGRkMXgxOEtHREItMFJLdXpuVC12UVRUUHpxbXZRaDBxU3hDVjlVenRqR18yMmN5d0Ezamd4MXR5eHdWQWQ1NW1nTHdUUFFTc2N3eFBBTDRFVVdwZnpSbGV1M3VYbQ?oc=5",
+      "title": "Video game giant Activision to open office in Boston\u2019s Verizon tower",
+      "snippet": "The Business Journals, 2023-12-21T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2023-12-21T08:00:00+00:00",
+      "published_date": "2023-12-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnp3dDNKTmtlTGZyNFF4a2RRQXBDcVoydXhiZ05GcDByb0lZbDE2V18zeGV6M2RCWlhHU2w4cC1abzJaY01fb05seGRHUVc2Qk9zZUtibUhCM0xiQVpnMHhjVkd2S2lva0ZFT05hUmR6Wi1OUWNZTWtEZHFaaHIycWpLRzg4OE1IcmZfcHVaVDJCRnI1d1I5cQ?oc=5",
+      "title": "Did Verizon Stock Have on Off Year in 2023? Does It Matter to Investors?",
+      "snippet": "The Motley Fool, 2023-12-20T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-12-20T08:00:00+00:00",
+      "published_date": "2023-12-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.118,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/VZ/history",
+      "title": "VZ daily price history (Yahoo Finance)",
+      "snippet": "close 37.49 on 2023-12-22",
+      "published_date": "2023-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000732712.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4813 Telephone Communications (No Radiotelephone)",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 21886230,
+      "volume_vs_avg_20d": 0.6,
+      "return_20d_pct": 0.21,
+      "return_5d_pct": 0.32,
+      "dividend_last": {
+        "ex_date": "2023-10-06",
+        "amount": 0.665
+      },
+      "dividends_ttm": 2.624,
+      "dividend_yield_ttm_pct": 7.0
+    },
+    "company": {
+      "sic": "4813",
+      "industry": "Telephone Communications (No Radiotelephone)",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000732712.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json",
+      "point_in_time": "facts filed on or before 2023-12-22",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 33336000000,
+        "latest_quarter_filed": "2023-10-26",
+        "concept": "us-gaap:Revenues",
+        "ttm": 134095000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 4884000000,
+        "latest_quarter_filed": "2023-10-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 21366000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.13,
+        "latest_quarter_filed": "2023-10-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.97,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 4204101659,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5660000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 134441000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 157611771196,
+      "pe_ttm": 7.54
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Integrated Telecommunication Services",
+      "tier": "sp500"
+    }
+  }
+}

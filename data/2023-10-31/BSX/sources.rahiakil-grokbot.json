@@ -1,0 +1,180 @@
+{
+  "ticker": "BSX",
+  "date": "2023-10-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-31",
+  "news_cutoff": "2023-10-31T20:00:00Z",
+  "generated_at": "2026-12-03T09:10:22Z",
+  "collected_at": "2026-12-03T09:10:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boston Scientific\" stock after:2023-10-27 before:2023-11-01",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV0dtTUtHUHJ2eDY2MFBnRXduSzdyODZEcllaQUhUUVZ1MTlPeHpRd3JYeElvazBTZUNSWjE3dF9wcHhLNXRZUmxNbXJxVVFib21DU2dHYV96SWo5RjZVeHlfRzQ1V1BOdkwySFBMS2xnRm1NemZ0UFVjVG5NeG1rZG5hbDlnT2ZLMV9nVw?oc=5",
+      "title": "Boston Scientific Corporation (NYSE:BSX) Q3 2023 Earnings Call Transcript",
+      "snippet": "Yahoo Finance, 2023-10-28T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2023-10-28T07:00:00+00:00",
+      "published_date": "2023-10-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BSX/history",
+      "title": "BSX daily price history (Yahoo Finance)",
+      "snippet": "close 51.19 on 2023-10-31",
+      "published_date": "2023-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000885725.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3841 Surgical & Medical Instruments & Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000043/bsx-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000008/bsx-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000045/bsx-20231026.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-26",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9204080,
+      "volume_vs_avg_20d": 1.1,
+      "return_20d_pct": -0.68,
+      "return_5d_pct": 0.45
+    },
+    "company": {
+      "sic": "3841",
+      "industry": "Surgical & Medical Instruments & Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000885725.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 12,
+      "earnings_8k": {
+        "filing_date": "2023-10-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000045/bsx-20231026.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-08-03",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000043/bsx-20230630.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572523000008/bsx-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885725.json",
+      "point_in_time": "facts filed on or before 2023-10-31",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3599000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 13400000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 270000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 856000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 0.18,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.6,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1464223263,
+        "as_of": "2023-07-31",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 409000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8494000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 74953588833,
+      "pe_ttm": 85.32
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "ticker": "L",
+  "date": "2023-10-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-12",
+  "news_cutoff": "2023-10-12T20:00:00Z",
+  "generated_at": "2026-12-03T10:51:14Z",
+  "collected_at": "2026-12-03T10:51:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Loews\" stock after:2023-10-08 before:2023-10-13",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOU5ScjF0c2Vqem9kUDZKQkNKMllieVN0V2d2eXJWUVRrbW5sVDhFNDA4c2lVZm4xOTZzaDZnWWhuUEVScm5pQ0FxZV9JT2JSZWRDUWRoWEVWWkFoVW01dWxXcTBBRmVkdDdCWVlYVzZqYlptQTdKb2VUbmRHS1dtY1ltcFJyVWJTcFRhVVhNOHoyNXVSMWpDR094RWU2NklmcURuQlVNYVQyc3FaZ3c?oc=5",
+      "title": "Loews Corporation to Release Third Quarter 2023 Results on October 30, 2023",
+      "snippet": "Quantisnow, 2023-10-10T07:00:00+00:00",
+      "publisher": "Quantisnow",
+      "published": "2023-10-10T07:00:00+00:00",
+      "published_date": "2023-10-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/L/history",
+      "title": "L daily price history (Yahoo Finance)",
+      "snippet": "close 63.6 on 2023-10-12",
+      "published_date": "2023-10-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060086.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000060086.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000134/l-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-31",
+      "published_date": "2023-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000025/l-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-07",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000132/l-20230731.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-31",
+      "published_date": "2023-07-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 893065,
+      "volume_vs_avg_20d": 0.58,
+      "return_20d_pct": -1.46,
+      "return_5d_pct": 1.24,
+      "dividend_last": {
+        "ex_date": "2023-08-15",
+        "amount": 0.063
+      },
+      "dividends_ttm": 0.252,
+      "dividend_yield_ttm_pct": 0.4
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000060086.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2023-07-31",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000134/l-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000132/l-20230731.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-07",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008623000025/l-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060086.json",
+      "point_in_time": "facts filed on or before 2023-10-12",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3934000000,
+        "latest_quarter_filed": "2023-07-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 14971000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 388000000,
+        "latest_quarter_filed": "2023-07-31",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1356000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1.58,
+        "latest_quarter_filed": "2023-07-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.38,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 225508650,
+        "as_of": "2023-07-28",
+        "filed": "2023-07-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 463000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-31",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8094000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 14342350140,
+      "pe_ttm": 11.82
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "tier": "sp500"
+    }
+  }
+}

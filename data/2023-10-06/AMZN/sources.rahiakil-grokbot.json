@@ -1,0 +1,217 @@
+{
+  "ticker": "AMZN",
+  "date": "2023-10-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-06",
+  "news_cutoff": "2023-10-06T20:00:00Z",
+  "generated_at": "2026-12-03T11:23:04Z",
+  "collected_at": "2026-12-03T11:23:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amazon\" stock after:2023-10-02 before:2023-10-07",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczZrMkp1VXUwTVhSVEIzUGh1TmZTZTIzNlhEZk1xa2xCOE8wSm9ZNEpLQk51ZHNIcjAzS1I3cmptbzNiYmdQZks2Sncwc0k1Vld6UTNuNmYzQmJoOXNKckJOYnVZNkhOZGtxQlVMX21MR254RUpqcG5tUU4tYmQ3YUJJQTdvLWdQ?oc=5",
+      "title": "Is Amazon Investing Too Much in Growth?",
+      "snippet": "The Motley Fool, 2023-10-04T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.511,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdno1S1JjNFg3X3dkWHlaU0M4M2twYzVLVXV5NmxXbjU2U1MtckRvNzB1aFdjeENWd05VUTBnSlUweVRqdVJxMTdMOXdLWFdpc1JOb3VMZUdDU2NKdHRVclFzTEh5UW51X29XTmdZbTdRUlhmUF9FQUsyMFltVElnYURuVTZxMkpCMnlHR2ZxWWpHNmRiNFAyd1VZaEZpcWRqSmRUMGVMUUZoS3FjcVpVeXh4REVYeFBCUEZ3U3dscVp1TFMwc2RxSTdpVlVLa3dl?oc=5",
+      "title": "Amazon DataZone Now Generally Available - Collaborate on Data Projects across Organizational Boundaries",
+      "snippet": "Amazon Web Services, 2023-10-04T07:00:00+00:00",
+      "publisher": "Amazon Web Services",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 127.96 on 2023-10-06",
+      "published_date": "2023-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000012/amzn-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-04",
+      "published_date": "2023-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000010/amzn-20230803.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465923106846/tm2327446-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 56602595,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -7.43,
+      "return_5d_pct": 0.66,
+      "split_last": {
+        "date": "2022-06-06",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2023-08-04",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000012/amzn-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000010/amzn-20230803.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 4000,
+      "value_bought": 0,
+      "value_sold": 508800,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465923106846/tm2327446-1_4seq1.xml"
+      ],
+      "net_shares": -4000,
+      "net_value": -508800,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2023-10-06",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 134383000000,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 538046000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 6750000000,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 13072000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY ended 2023-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 0.66,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.28,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 10317750796,
+        "as_of": "2023-07-21",
+        "filed": "2023-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 50067000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 63092000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 1320259391856,
+      "pe_ttm": 99.97
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

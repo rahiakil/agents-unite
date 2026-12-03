@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-10-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-06",
+  "news_cutoff": "2023-10-06T20:00:00Z",
+  "generated_at": "2026-12-03T11:23:04Z",
+  "collected_at": "2026-12-03T11:23:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-10-02 before:2023-10-07",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZENCekJRMUZ1aGc0TWYtWWp3b3d0bGdRVkdFWDlBS1hjMFp6bHBFaDdsQkcweVA5b1djQjVhZUI1VXFxWERsSjl5Mjc0RHNVZ01HaFlCQ1ZZalZPQTdRZUtpcnA0U1JVNkJJamExUWRkdlFYVldkbUVqV0hjYUhUbzVWNXd1R0NCU3J1LQ?oc=5",
+      "title": "A Case for BlackRock\u2019s New Defined-Maturity TIPS ETFs",
+      "snippet": "ETF.com, 2023-10-04T07:00:00+00:00",
+      "publisher": "ETF.com",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 648.26 on 2023-10-06",
+      "published_date": "2023-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 641860,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": -6.13,
+      "return_5d_pct": 0.27,
+      "dividend_last": {
+        "ex_date": "2023-09-07",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.88,
+      "dividend_yield_ttm_pct": 3.07
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-10-06"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

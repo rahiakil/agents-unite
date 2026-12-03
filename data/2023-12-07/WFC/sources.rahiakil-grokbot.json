@@ -1,0 +1,238 @@
+{
+  "ticker": "WFC",
+  "date": "2023-12-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-07",
+  "news_cutoff": "2023-12-07T21:00:00Z",
+  "generated_at": "2026-12-03T05:41:16Z",
+  "collected_at": "2026-12-03T05:41:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2023-12-03 before:2023-12-08",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRktzREw4MmpUdWdHcVctN0ZoMk1zSy1tdXNPYm0zdXVRNnFaS1BxV3JGRkxkVmtmNDcyQzlZUERJQmx6TGE0XzZvQzJjNDdtT2VCeW1PdVpvZmV0TmVoQU04VlpkbUJxM0ZkSko3b0h5ckpzUlJyamllWEZvWkM2NENhaWdkQlRxaDhIVjlyVGh5Q2tCNmJTM1J1cEg1NklHZ1pKdU5fQXlJQk5ZSUZKaHF6Tk5nd29nNjNTemR5WXF4Zw?oc=5",
+      "title": "Warren Buffett's Apple stake just hit $177 billion in value - more than Nike, Disney, or Wells Fargo are worth",
+      "snippet": "markets.businessinsider.com, 2023-12-06T08:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2023-12-06T08:00:00+00:00",
+      "published_date": "2023-12-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.649,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWDhMRmlyWXlySG9qY1dfcU5NOTRoYzQ4SVl2NE5ZT240ampxYnNCV2xXczZ3SWhYZUJCanZBaktRd2xZSlotOHZJSTBaRHhWTFZlaTRNSkNSaTdlTWpubG9kOER2NjVTRVlwUjlxYnZOaTByamdXVkZEMkRVeUxMbzdHOVhqeU10YmQxSTNMT3ZJcnBPSnJOeGU5RkhTUnFiSk1qZDZYSmFPTGFMTmxaSUVvMU5JMGlQTzhHQ2YxY0VYc2pGWTdnbGNxa0tpbDc1Y1Vv?oc=5",
+      "title": "Wells Fargo union-linked lawsuit, settlement get lost in the shuffle",
+      "snippet": "Banking Dive, 2023-12-05T08:00:00+00:00",
+      "publisher": "Banking Dive",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXN6bXJydnEtandLQ0JmeXFRSGttZngyZVF3cjZackV2dWJIb2tkSkEtQkI3bDF3SWdDLXhSV1E1MWNDNXZCc0VpLTM1RHFvcDNpcGpFT0R3OEEzWjdXSTFmYllNUmFjMUZISm5VRUQ5LWppWW9VdlEtSDRHVmZhYXl1elJXaTV1VFJ1RGtBdjFzeFUzcS1UYdIBngFBVV95cUxPakJ1Q2dYQ3czRDY0ci14QWM1YllrNi0xM09YblJDNzJfcjMzNjFhRDB3MXJCUkNUUF96Q2hTNGFwQkZuVk05QVNiVXltaVhHbkJZNGxDQ0dudDJUNHY0dUpWd2hCaldhTEVZZjRubmV2dG1JNjA4X2RPeFFydnlyVndKWHZhRG9qVm9oQmlaejJnYmZadUd0bVY4dUtwdw?oc=5",
+      "title": "Wells Fargo CEO warns of severance costs of nearly $1 billion in fourth quarter as layoffs loom",
+      "snippet": "CNBC, 2023-12-05T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlVYQVNmS1lFQzh5Mm1iNHR1S2d6c3NBdG9Ec0VCMXd3WW1iN3J2TjJSLVR5LTZXUE4wSWYyMzVCUmVzTW1jd0t0eUpiWjVseURYN18yTGdySWRzQnptZ1FLb1lmLW91ak5kY0dqN3Q2REtPem81NWpWZFJWaXB0LUE0RC1ZYzZqNW5hQ2Q3Tm9Wa0FzQ0xlcjk3VXp4ZDNJYTYwYm8wV3lfUQ?oc=5",
+      "title": "Wells Fargo CEO expects severance expenses to exceed $750 million",
+      "snippet": "Reuters, 2023-12-05T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlWXp6M3JhVTlaRUNmYW1pUGhQLVh0RHJJZEhsc3pPdmZwWi1tUTBtTklJelZGQXRvY1FNcXRvdXJrY3RtSDN1TnczdTZ6eEtaX0RYdlp2Z29kTDgweWRvY2NMd2psUDVwejUtYWFnMUV1QkFpTFgzbdIBeEFVX3lxTE9JaXBHOGFjRl9qVW9YbjhBX2JKQ19kUUlMWml6b1VoSzQ4TmhtekpWdHJvR255d01HUXJCd1ExV1RqZFBSdXR4Y2tqZzNTNmFIcWotOTZWQU03UTV4Vm1WMkVDQ0xuelEzaXBJRTU5VFBNOTBQZ3dPNw?oc=5",
+      "title": "Former Wells Fargo CEO sues bank for $34 million, says he was a sales scandal scapegoat",
+      "snippet": "Charlotte Observer, 2023-12-05T08:00:00+00:00",
+      "publisher": "Charlotte Observer",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHVxal9MSm5SOWhaa3NNV09QZGdyWTFvQno5WXR1a3ROS01hUkFQTFZnMFByLURVek0yT0YtT0xtMjNsMHVkVDNXZk05NXlJcFZaOEF0MFl2a2xsUXV0SXl6NUZsOXFaTnhxQ05YOW1RbFY1d1d2Q0pPMWJkeUhveDdUc1FZT1dDdnpJRGNMalRiTHpJUm5rZ0ZvaWY5U2RqcHdtYlREaF9SaXc?oc=5",
+      "title": "Former Wells Fargo CEO Tim Sloan seeks $34M from bank over withholding stock grants",
+      "snippet": "The Business Journals, 2023-12-05T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVNIQ1BpQ2lwbGtrRjNSVEJIMVFUN0FFdTFaYWV3RzU4bTF4cVZvLXM3aThuUnJSMjY3VWdxWXpTSjd3VkpXaTl1OGR1TzJxWm1JeUVPa3R0U2ltaVpZeDJTdnExLUIzVGJzMEVDU2JieTNiclFaOGhDNzB6M3B0bnJWblB5a0tBZXVPNHJqaDByT0laOWJIRFhFejJpYmZSQ1JNVUxFemRvVUlwRm5SQ09CS0hyS0FPUEZ1YzJwczhUUzZINi1aYkt0M3RlbXdDS2tNam42N2w?oc=5",
+      "title": "Wells Fargo\u2019s ex-CEO Sloan sues bank for $34M",
+      "snippet": "Banking Dive, 2023-12-04T08:00:00+00:00",
+      "publisher": "Banking Dive",
+      "published": "2023-12-04T08:00:00+00:00",
+      "published_date": "2023-12-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWdXVUpRRVBDX25ob0IzcGNBeF91WEZKZ04wbGZQZ3Zia3VpNnJibDluRkFhX2RsRjZiMEd1LXJOV2pUeERjaUp3RXpxb29wNVJxY0FraXZBdWVuVTJVMGIzRm5YRzZBM05PdC1uLVVKanhIMVBzcWZqUEE0SV82ZHBfS192UTVaUjFPRkFDQ3lNRkZnTkk0ZkFpQUU4VXhEc3c?oc=5",
+      "title": "Ex-Wells Fargo CEO sues bank for $34 million in withheld pay, stock",
+      "snippet": "Reuters, 2023-12-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-12-04T08:00:00+00:00",
+      "published_date": "2023-12-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 45.4 on 2023-12-07",
+      "published_date": "2023-12-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15410115,
+      "volume_vs_avg_20d": 1.22,
+      "return_20d_pct": 10.79,
+      "return_5d_pct": 1.82,
+      "dividend_last": {
+        "ex_date": "2023-11-02",
+        "amount": 0.35
+      },
+      "dividends_ttm": 1.3,
+      "dividend_yield_ttm_pct": 2.86
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2023-12-07",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 22093000000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 80072000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 5450000000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 17204000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.49,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.62,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3631639714,
+        "as_of": "2023-10-20",
+        "filed": "2023-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 216716000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 190035000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 164876443016,
+      "pe_ttm": 9.83
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

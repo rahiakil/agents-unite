@@ -1,0 +1,183 @@
+{
+  "ticker": "ABNB",
+  "date": "2023-10-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-27",
+  "news_cutoff": "2023-10-27T20:00:00Z",
+  "generated_at": "2026-12-03T09:26:01Z",
+  "collected_at": "2026-12-03T09:26:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Airbnb\" stock after:2023-10-23 before:2023-10-28",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXNlSmpSNEtTdW92Y0RSM2hqbWhaLThlYTIyZ0x5THpIRXBGaV9EZ3pzR1dUSElTUGFfdDdvQU1vNWRaa284RjNFRFdJRm9qSVF2R1VTejFkR3VvSHA4ZV9aUUFYdUdZa2E3bi1Ra1o3RTQwYjJyNlc1LVNOeTRVUU9xelNxUQ?oc=5",
+      "title": "This Airbnb alternative won\u2019t destroy Canada\u2019s housing market",
+      "snippet": "The Breach, 2023-10-26T07:00:00+00:00",
+      "publisher": "The Breach",
+      "published": "2023-10-26T07:00:00+00:00",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDZrQTN3OHlvYkswS3B4d2xuWUI4dHdkQ2d1MVNZM2lVVHFiNlJnekNiaUtManZITGk4RGVjN18tdXVFeFpTV3BTNWU0WV9FTXQxa0ZVbE90SEdDTERsMkhfTWJTUmlNRVNjMl9wOUhkUTZGaUF2N3Fvc0JmeW51bnlPQ2NYNV9QLXZqcDlOajg2eWl2b1hDREdn?oc=5",
+      "title": "These Airbnb owners support new B.C. regulations on short-term rentals",
+      "snippet": "CBC, 2023-10-24T07:00:00+00:00",
+      "publisher": "CBC",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABNB/history",
+      "title": "ABNB daily price history (Yahoo Finance)",
+      "snippet": "close 114.09 on 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001559720.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7340 Services-To Dwellings & Other Buildings",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972023000015/abnb-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312523202832/d446942d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000095017023055979/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4905695,
+      "volume_vs_avg_20d": 1.06,
+      "return_20d_pct": -16.85,
+      "return_5d_pct": -2.06
+    },
+    "company": {
+      "sic": "7340",
+      "industry": "Services-To Dwellings & Other Buildings",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001559720.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 40,
+      "10-Q": {
+        "filing_date": "2023-08-03",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972023000015/abnb-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312523202832/d446942d8k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 26077,
+      "value_bought": 0,
+      "value_sold": 3117791,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1559720/000095017023055979/ownership.xml"
+      ],
+      "net_shares": -26077,
+      "net_value": -3117791,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "point_in_time": "facts filed on or before 2023-10-27",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2484000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 9088000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 650000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2300000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "cash": {
+        "value": 16981000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1989000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

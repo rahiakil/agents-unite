@@ -1,0 +1,296 @@
+{
+  "ticker": "BA",
+  "date": "2023-10-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-27",
+  "news_cutoff": "2023-10-27T20:00:00Z",
+  "generated_at": "2026-12-03T09:26:01Z",
+  "collected_at": "2026-12-03T09:26:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2023-10-23 before:2023-10-28",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdWlVMHV3cl9KQkdEaWlUN2JfN1podDhFUEx4VDVaa3Zwd0x0bU1LcG5nbFFPS0paOHA0U2FjV2J3aVBnaEpBRUVuaklPVWpTeGJSLWE4dTRjanhoYjB4dWVScHNoVWVvOVdr?oc=5",
+      "title": "Southwest Orders 108 More Boeing 737 MAX 7s",
+      "snippet": "One Mile at a Time, 2023-10-26T07:00:00+00:00",
+      "publisher": "One Mile at a Time",
+      "published": "2023-10-26T07:00:00+00:00",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUhTUVk2TDB1V0hxNGxTM1YxazhVRGhTYnUwZ0hFYk9MeVhvaldXQlQ1YjhNdnB1aFpVVENaNHdqRzVyY3dseW43Z2lFTm9sX1dYMHBacEVGOFc4VHVEdzZMNHRFYlg3ZUVhZjFNbW5DVXJrOUhxUXFPUVh5TEZmUUtQa1MzdHd2ZmpySC0wcVQwTzY0TzhReW05bjFGUVRyalpIRUk3RjdnR1JmTk1GOXkwak9JczY3RmlzM0J2NlBtVGx3b3NlaHFyWWs?oc=5",
+      "title": "Southwest Airlines sees no letup in cost pressures, orders additional Boeing jets",
+      "snippet": "Reuters, 2023-10-26T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-26T07:00:00+00:00",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc1FCS0V1b0pzVTZIbWpudm56WS1aa0FwSTlBRmFxNVZCX3lIajZMUVFUMUlhQndUWlB5MnllcWlIRzBIZWxJYlR0bE94aENRM2RmenNJOHN3NmhSc1ZTalhMTldyazhpeHV3OEFHUVJ3aWZzUE03TFNaX3hENmhla19OZ2VyblgwcFJIRzFrUklLeUdUX0lVX20wWGdPMWdJZUxkVENqcTlFaGxqMzdqTm52VXRGQjFIR2s2YlBBUUNnblFBUTVEbUhURDNYdw?oc=5",
+      "title": "Boeing struggles to steer defense unit in another year of losses",
+      "snippet": "Reuters, 2023-10-26T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-26T07:00:00+00:00",
+      "published_date": "2023-10-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.572,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjVIaUdRbHR5d2lWXzJWSGlrMGs2UEJTYkl5YVVzUkJfQ3pUTmtVZUlMMTFkUkJFNmxHenpmUFJodVctWEdzTHJSNzVFSVRscjk0RU1kcFBheHpOeGhTaFZsN1N5dC1xSjV4eURNeHotcHYyS3duZV9xb2ExcTBpcG5ZNWNuUmpUQXR2dXRNNFZSUnRCU21oS1lERElnbEsyaVNDVERTdDRUTENmbGdCV1RyM0xFOTJYNDcybDg4dU9ZZw?oc=5",
+      "title": "Why Boeing lost $1.6 billion in the third quarter",
+      "snippet": "The Seattle Times, 2023-10-25T07:00:00+00:00",
+      "publisher": "The Seattle Times",
+      "published": "2023-10-25T07:00:00+00:00",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdElNNnB4aV9DYV9LX3JITEJhOHZyT2lkUm5PT2JEUkxMalhHSHJnbGhGWTYxdHJxRkRpVUVPLUk3c3dCWmRYc3lId1JqME00ZkxjYXBXdklkNWJtZXdESXFlUUx0SEhPVFJuV3NTWTBVQWx3amkyN1hScFpTQU5aTWMzVUo0a0V2RUNhR1BGcEludFRENXZXMF9WbWhxVzBIN1RnelNndm5zWmtkVDliOTNPR2ppZw?oc=5",
+      "title": "Boeing\u2019s Air Force One charges top $2 billion, drag down profits",
+      "snippet": "Defense News, 2023-10-25T07:00:00+00:00",
+      "publisher": "Defense News",
+      "published": "2023-10-25T07:00:00+00:00",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMUo3SlBiLTVBYlNpYWJoc1FMZmJfUlRfN3Q2M25aT0RKcVpRdkJQM1RLaWE2SElGdk04eGVSRk91OUxkTEpuc1FmaG9aaDh6Rng5SERLRlJsMnItc0FEUjhqNDJCLUM5UF91c2FabWNDbGdCczF4eTM5aUQtR2dVTmFBVDFfbWVCb3FPU0xoR3o4eFA3UWdpWDlpM3VKZHhqaXBJaUNBWXdQS0YtS0txS19ZTDQxM2Fqa0EyM2M1QQ?oc=5",
+      "title": "Boeing trims annual 737 delivery target citing supplier errors",
+      "snippet": "Reuters, 2023-10-25T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-25T07:00:00+00:00",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeDF1cXhJdHlBaGVLTklDNVpwOWh5N0dudFU5S1ZEaUxmSmRmamQ3aUU4MDFZRGxJOFlaakZFMWhjdkljbzlkUUtzZUxXMzJYX2FxWlJjdFR3cHg5LWhUTTZyZDdPQjRYaEhWUlBJN0lmcVBUaFNHYnRPUzZ0VS1pWlFoYjdVUHdaRDloYXZsSzRRa05HWXlMZUtSbVlwcC1nYS01NjJoNk4xNG9TWnY4ZlA4emZJdW9KSGNJVGtEUG02cF92RU5hNkdRNVF3OG5QV0IyaTE4SWJYeEJJNW16TXQ1R0s5TW9UbDJF0gH_AUFVX3lxTE1WN1F3dWlNcnkxRlpLSENVR29sUy1rcVVBdG1VYnotcmRqclViWXVwTGxKZnMyaHUwYklxU0pzR2V0LTdiaFZHZ2t5aU1HTWR1VkhKX1FubElhaEhBUkowUmF4VDFGN1VRSHJxVWhGb3U3dEhrZlhYMU5sS09tdnJZQi13aktrY3BybEJaVmpUNXdIUVNxYjIyNkNnY084dExQblhqYW13emJQTkROT1JYRmxxblN0SGZ1UGVtQU1nVlJKYWN3SERHLU9lODI1TVMwSUJkdWI2NUJHNEVrTnlEbFRKY3FweDFRZkdETXJkNnZFcXRfaUQ4elEtV1Znaw?oc=5",
+      "title": "Boeing loses $1.6 billion on fewer deliveries of airliners and higher costs for Air Force One",
+      "snippet": "EL PA\u00cdS English, 2023-10-25T07:00:00+00:00",
+      "publisher": "EL PA\u00cdS English",
+      "published": "2023-10-25T07:00:00+00:00",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeDdpVFJBTkZaUFV0YlZUQ0x1NjdhRG9KQ1hscDZjU0c0cWVXd3RlNWJmOXJ1NHBlbFByRWxzM3hQcUExM2ZjZFlTaEEyWkg0QzlDN3NGMVcxYW84WjVIQkphc0NudnUzV3RqQ25LX0NiXzZISnlkUDN6Z3BjV0Y2bGRnaUt5bW5PU09KdXFTNmtTQloxZmE4SE91b19IWVVzZTZFR0NxQi1ZOG1KWVNpMXpGQTI5bjdfVHhlek1IMDNZVS1zaTQ3cDdSbUhGZThsNklCVW96cGVUdHNkTTg3ZXBldlByUQ?oc=5",
+      "title": "Air Force One debacle: Boeing lost more than $1 billion on each jet",
+      "snippet": "WJRT ABC12, 2023-10-25T07:00:00+00:00",
+      "publisher": "WJRT ABC12",
+      "published": "2023-10-25T07:00:00+00:00",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT0FzVlItQ1l4TFlNWlh2SEVVOEhveHdOYXIxc3VLSk9HX2FlV05VbkFpN3hVbVJmOFprMUlBVXRyR2dmUDY2ZTFlSGF5SG5WQmM0YTB3R2ZZN1FSTlcxaVFwbU5fQm1RRGF6NlVMdVVKSzJrRmo3TlpqX3JWUkpkMnpKc1ItcVNlaVk3NTI1N3ZacHB1UERrdTF3eDZmN3RMQW9YeVgwQnhJVWdEQTNyUUVNVQ?oc=5",
+      "title": "Boeing, Ferra Continue Collaboration, Eye Powered JDAM Kit",
+      "snippet": "Aviation Week, 2023-10-24T07:00:00+00:00",
+      "publisher": "Aviation Week",
+      "published": "2023-10-24T07:00:00+00:00",
+      "published_date": "2023-10-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000059/ba-20231025.htm",
+      "title": "SEC 8-K filed 2023-10-25",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000062/ba-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-25",
+      "snippet": "10-Q",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 179.69 on 2023-10-27",
+      "published_date": "2023-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000062/ba-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-25",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-27",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000059/ba-20231025.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-25",
+      "published_date": "2023-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6147300,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": -6.26,
+      "return_5d_pct": -0.19
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2023-10-25",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000062/ba-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000059/ba-20231025.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2023-10-27",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 18104000000,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 75756000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -1638000000,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -2875000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": -2.7,
+        "latest_quarter_filed": "2023-10-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -4.7,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 604976797,
+        "as_of": "2023-10-18",
+        "filed": "2023-10-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6832000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 47381000000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 108708280653,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

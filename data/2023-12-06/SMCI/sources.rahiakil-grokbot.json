@@ -1,0 +1,206 @@
+{
+  "ticker": "SMCI",
+  "date": "2023-12-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-06",
+  "news_cutoff": "2023-12-06T21:00:00Z",
+  "generated_at": "2026-12-03T05:48:22Z",
+  "collected_at": "2026-12-03T05:48:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Supermicro\" stock after:2023-12-02 before:2023-12-07",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312523289241/d634974d8k.htm",
+      "title": "SEC 8-K filed 2023-12-05",
+      "snippet": "items 1.01,8.01,9.01",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SMCI/history",
+      "title": "SMCI daily price history (Yahoo Finance)",
+      "snippet": "close 25.342 on 2023-12-06",
+      "published_date": "2023-12-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001375365.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001375365.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000041/smci-20230930.htm",
+      "title": "SEC 10-Q filed 2023-11-03",
+      "published_date": "2023-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000036/smci-20230630.htm",
+      "title": "SEC 10-K filed 2023-08-28",
+      "published_date": "2023-08-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000040/smci-20231101.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-11-01",
+      "published_date": "2023-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000175855423000132/wk-form4_1701811811.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000175855423000130/wk-form4_1701811710.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 30300050,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -0.38,
+      "return_5d_pct": -11.89
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001375365.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2023-11-03",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000041/smci-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-11-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000040/smci-20231101.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-08-28",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536523000036/smci-20230630.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 21850,
+      "value_bought": 0,
+      "value_sold": 5851459,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1375365/000175855423000132/wk-form4_1701811811.xml",
+        "https://www.sec.gov/Archives/edgar/data/1375365/000175855423000130/wk-form4_1701811710.xml"
+      ],
+      "net_shares": -21850,
+      "net_value": -5851459,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001375365.json",
+      "point_in_time": "facts filed on or before 2023-12-06",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2119672000,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7391024000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2023-06-30 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 156995000,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 612570000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2023-06-30 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 2.96,
+        "latest_quarter_filed": "2023-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.54,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2023-06-30 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 53313542,
+        "as_of": "2023-10-31",
+        "filed": "2023-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 543650000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 105389000,
+        "as_of": "2023-09-30",
+        "filed": "2023-11-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 1351071781,
+      "pe_ttm": 2.2
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

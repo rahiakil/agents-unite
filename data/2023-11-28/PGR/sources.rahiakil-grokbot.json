@@ -1,0 +1,186 @@
+{
+  "ticker": "PGR",
+  "date": "2023-11-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-11-28",
+  "news_cutoff": "2023-11-28T21:00:00Z",
+  "generated_at": "2026-12-03T06:38:33Z",
+  "collected_at": "2026-12-03T06:38:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Progressive\" stock after:2023-11-24 before:2023-11-29",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUl9Kb285UFVETDdzaVliS3p0cFYtYVdxYXdsLUNYbTJBLWJrZ2NPMURzOHBfLXFqbEFlYXhmbkRfX3JnVGFIX1E4QmFPOGFCSy12LXNvMEFDSldoeHIwd0ktbjUyMVp6b3A2YnpPcGxZdmJEcDFYaTlQZzV6QWcyLWp1VGc4Wm9qYUJ5eHA1Zi1IM2lCa0tmdg?oc=5",
+      "title": "Everybody Knows Flo From Progressive. Who Is Stephanie Courtney? (Published 2023)",
+      "snippet": "The New York Times, 2023-11-25T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2023-11-25T08:00:00+00:00",
+      "published_date": "2023-11-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PGR/history",
+      "title": "PGR daily price history (Yahoo Finance)",
+      "snippet": "close 163.26 on 2023-11-28",
+      "published_date": "2023-11-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-11-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000080661.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000049/pgr-20230930.htm",
+      "title": "SEC 10-Q filed 2023-10-31",
+      "published_date": "2023-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-27",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000047/pgr-20231013.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-10-13",
+      "published_date": "2023-10-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2366775,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": 5.2,
+      "return_5d_pct": 2.45,
+      "dividend_last": {
+        "ex_date": "2023-10-04",
+        "amount": 0.1
+      },
+      "dividends_ttm": 0.4,
+      "dividend_yield_ttm_pct": 0.25
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000080661.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 25,
+      "10-Q": {
+        "filing_date": "2023-10-31",
+        "report_date": "2023-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000049/pgr-20230930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-10-13",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000047/pgr-20231013.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json",
+      "point_in_time": "facts filed on or before 2023-11-28",
+      "revenue": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 510200000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 1776400000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1110900000,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2707000000,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-09-30",
+        "latest_quarter": 1.9,
+        "latest_quarter_filed": "2023-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.63,
+        "ttm_end": "2023-09-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-09-30 - YTD 2022-09-30"
+      },
+      "shares_outstanding": {
+        "value": 585040907,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 123500000,
+        "as_of": "2023-09-30",
+        "filed": "2023-10-31",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 2664100000,
+        "as_of": "2016-06-30",
+        "filed": "2016-08-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 95513778477,
+      "pe_ttm": 35.26
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

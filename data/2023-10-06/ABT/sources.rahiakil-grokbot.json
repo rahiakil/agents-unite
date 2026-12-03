@@ -1,0 +1,216 @@
+{
+  "ticker": "ABT",
+  "date": "2023-10-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-06",
+  "news_cutoff": "2023-10-06T20:00:00Z",
+  "generated_at": "2026-12-03T11:23:04Z",
+  "collected_at": "2026-12-03T11:23:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Abbott Laboratories\" stock after:2023-10-02 before:2023-10-07",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABT/history",
+      "title": "ABT daily price history (Yahoo Finance)",
+      "snippet": "close 96.88 on 2023-10-06",
+      "published_date": "2023-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000001800.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023027203/abt-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023004026/abt-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-17",
+      "published_date": "2023-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023025156/abt-20230720.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-20",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000141588923013950/form4-10032023_101002.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000141588923013949/form4-10032023_101048.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000141588923013948/form4-10032023_101019.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000141588923013947/form4-10032023_101054.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4561325,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": -3.82,
+      "return_5d_pct": 0.03,
+      "dividend_last": {
+        "ex_date": "2023-07-13",
+        "amount": 0.51
+      },
+      "dividends_ttm": 2.0,
+      "dividend_yield_ttm_pct": 2.06
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IL",
+      "source_url": "https://data.sec.gov/submissions/CIK0000001800.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 9,
+      "10-Q": {
+        "filing_date": "2023-08-03",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023027203/abt-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023025156/abt-20230720.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-17",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023004026/abt-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1800/000141588923013950/form4-10032023_101002.xml",
+        "https://www.sec.gov/Archives/edgar/data/1800/000141588923013949/form4-10032023_101048.xml",
+        "https://www.sec.gov/Archives/edgar/data/1800/000141588923013948/form4-10032023_101019.xml",
+        "https://www.sec.gov/Archives/edgar/data/1800/000141588923013947/form4-10032023_101054.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json",
+      "point_in_time": "facts filed on or before 2023-10-06",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 9978000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 40226000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1370000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5140000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 0.79,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.95,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1735357980,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7835000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14562000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 168121481102,
+      "pe_ttm": 32.84
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

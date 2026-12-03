@@ -1,0 +1,350 @@
+{
+  "ticker": "AAPL",
+  "date": "2023-10-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-10-06",
+  "news_cutoff": "2023-10-06T20:00:00Z",
+  "generated_at": "2026-12-03T11:23:04Z",
+  "collected_at": "2026-12-03T11:23:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2023-10-02 before:2023-10-07",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpReWtJVUxmLXJWUnNsVVh5bm1UQnM2c19DekVYZHZxVkVDRXZDYVAxR1pqS3dVSHlJRGZyaE01VE5QOHFwTGM0eVlsdjdZOENNMTE3MEllS183NlBzQkFpQ3ZYV1ByRDhDR1ByeEZRQTJ4ajNyNE1WN0p6S0VNdWtJNE1ueG8?oc=5",
+      "title": "Where Will Apple Stock Be in 10 Years?",
+      "snippet": "The Motley Fool, 2023-10-05T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-10-05T07:00:00+00:00",
+      "published_date": "2023-10-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORER3QUszeGQxVVQ0eFR6QUJzYU5tbEJDRm5uWFo3YlpVQWxtZEYtalVHMXlKM0VmbnNvZlV2Vmt3bU1IRjRPVG5oczhZRUo4aFF0czNOeXdaRVYzTk5hczl3My00R293RkxqeWtJR0RxcGZFNXdMZ2ZIVGdXSC1ZSVU2OVpUN3RPcGVnR214Nzgtc2lT?oc=5",
+      "title": "Apple CEO Tim Cook sells $41M in stock in pay package",
+      "snippet": "Fortune, 2023-10-05T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-10-05T07:00:00+00:00",
+      "published_date": "2023-10-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMG9tMGtjLU10VlVWMWdOWjdrcGh4V3Y4TnhiUVo2T25XWWJabk42NGt1ekM3ZUNZZllEUmNFa2ZMYVZ3OXRmeVZaaGxHM0F3SEQ2SmZHazN4cTBOM3k4SFNPUnBpbF9mZEVoTTMyem84a1hKdGM1elM3RXhCU3p6Qm02ejgzdzRFRXVwYzFCU1QxVXFHNWhjNG9sTk1hUUk3STRMVV9qRDZjQ2Y2bWlwb0puNjdFRWw2X2RFSHZIdWk?oc=5",
+      "title": "Apple CEO Tim Cook just sold 13% of his stock for $42 million after taxes",
+      "snippet": "markets.businessinsider.com, 2023-10-05T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2023-10-05T07:00:00+00:00",
+      "published_date": "2023-10-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZnc0NlhYYWRhT2JpOEdCN2p2cWF5c1d1ZzR6bHRFbTFsYWxHOHpjVm5PTmJXTElhc1NGVG45WnpXcHl1NFBlYzJ3dUpsajBuRGVPTXg0ZmNELWxZeTI3TG5BQm9xak9HY193YkpoYi12bXZ6aTJ6cmVIM01iLVVmLUM5bzdZSWxncHNXc2xjTlpyLVp2MXh1VDc2V3gxNjY5Tk5kNlVROWxQYThHU2dj?oc=5",
+      "title": "Tim Cook makes $41.5 million in his first Apple stock sale since 2021",
+      "snippet": "AppleInsider, 2023-10-04T07:00:00+00:00",
+      "publisher": "AppleInsider",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOHdPTUJ2MmE4bUVSN3o1X2pCekgxT3YzV2pwWlZ6azlVbV9SMVp0N3dEVDJLa2labkYzZjNYdUh5YzlYdjJzUktIeVk5RzVtQW1RQ2ZUdUo3a2hlVF8yMUI5QXc2R21fVW9ZbnFTZHFTQS02ODlTVURMd2VzYmJSX2dmam85clh6MU5OLQ?oc=5",
+      "title": "Tim Cook Nets $41.5 Million After Selling Over 500,000 Apple Shares",
+      "snippet": "MacRumors, 2023-10-04T07:00:00+00:00",
+      "publisher": "MacRumors",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGFQV0F2ZFhyUDd6SVJNNjd6VmtuVlQ1bDQ4ZHV1X2hRc0FvOUk3Ujd4b291MkxqOUJYU0FHUEF1TzhVNkkzcHBZSUtTYWNOSENRVGRucm5kWlo5NjZ0WUU1UkQ1YTd4U3lrM25FU1paQWlyb1hzakJremZhbW1ZNTJIdkIxZVhEVEpBdExKN3Q0UlRvZnpN0gGcAUFVX3lxTE5xN1locXREeTZyM3hDaEdlWG9CMXN6elZhMkZCcGpGc3hsblVDRnVjeFkydFpOSTNSWTJ1aURuS3pZZTJYRW0yWDhQaXl3X2FteFNMN1d0ci1FWmgtNWRvdkc4cmxaWTVDNVRwVE1LREhZSUVvS3BXdHVoSXBWeDdxdVd1Ql9QNmhIVkZxS2IxMFhOQkY2V1BhMXpaMg?oc=5",
+      "title": "CEO Tim Cook sells some Apple stock, bringing him $41.5 million",
+      "snippet": "Fox Business, 2023-10-04T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHltVHpJbzBfYk1lLXdjeDE5SnExTnFMSUNETng3cUFFRWtjRVhvamhQc3UzS1pPdl9QTEJDakF4U2F1UEhsSEZXVDMzZk9lVWpka3o4LUxDeWl5Rjl0c1MxMFg4MlIwcEdOSmFaOTZKUlUwTU9LUmR3YnhBOEY4WEtqNFBDMk5UaWV4NUtkQzBFMzNaYnJwNHhUYnFTZTNuQ3k3SDNyUWljcktmZnVMOHQ2WDRhSmhZUWFRdGNaS3kwWWc5alJhcEdfYnFTS3pZRkZVZDhKX3pFOUdUZml1VFRoOWxmQkpJ?oc=5",
+      "title": "Bought a gold Apple Watch? Imagine if you had spent that $17K on Apple stock instead.",
+      "snippet": "MarketWatch, 2023-10-04T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUxkUjJzbFFBRHl2TlhmZU5jNUpsd2ZqajdGY0VqUHI5QUF0eXVramZYWlhlaFhMQkRYc3hkcS1xckIyTkJJLVBkMkt3NjBqNHRqcUVfTEl3aWxSdFlORGVicTJtd21NX3Z4aFpoRzdFZVRJRG5Zb3VoTE9QSDF6b1JvWW8yVlJrb3M2SU9VYzhBUlQ4MmZhMlBIY0ZjWk5xbnVMaGoycFpTa00?oc=5",
+      "title": "Apple CEO Tim Cook makes $41 mln from biggest stock sale in two years",
+      "snippet": "Reuters, 2023-10-04T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWUyWkNnbmhMRkdCdk8xUkVrdHFOSWJiYTUtbjQ1YTVlX2Z5NXNRbmVzQ0dyNHNPX2tGczFmVmw5UHJWR0kyVGk1c090d2xxeFd0bVotX2xWRmtIemI5UDRCQ3BxMHF4bmtBMEJpS182S3lzTDJqWTY4azgteTJmOXM3VmtJXzlnckdZYi1LV1p2akI2aHNFQ2VpcjcwRms?oc=5",
+      "title": "Apple CEO Tim Cook Sells Shares Valued at About $88 Million",
+      "snippet": "Investopedia, 2023-10-04T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR013WS1iRmlxMm1PcXFJZ0t2Y1hhSnZwaXdLclNfeU04ckwyLXNvZlZCc2NndUhRUVFHN1BhLXVNUjYzS0UtbFBfTWtENXJ0NENRekx0Y0Y0Tnd5YVZxcVo3cVctWFBuck1oLTd3bmVOWTJRYUxDOUZiZkFmLWpfWUNPanNJTWhGam91ejNHaFlqbWc1eTdYQzh6NlI1N2RYSi01WXNnbnhQVlhNWkkzZ1NXN1h4U3Q2Nnl4NnB2UXVUNmp3cU9r?oc=5",
+      "title": "Apple CEO Tim Cook Pockets $41 Million In Stock Sale - His Biggest Selloff In Years",
+      "snippet": "Forbes, 2023-10-04T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2023-10-04T07:00:00+00:00",
+      "published_date": "2023-10-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 177.49 on 2023-10-06",
+      "published_date": "2023-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-10-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000077/aapl-20230701.htm",
+      "title": "SEC 10-Q filed 2023-08-04",
+      "published_date": "2023-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+      "title": "SEC 10-K filed 2022-10-28",
+      "published_date": "2022-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000075/aapl-20230803.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000093/wk-form4_1696381746.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000092/wk-form4_1696381688.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000091/wk-form4_1696381604.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000090/wk-form4_1696381514.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000089/wk-form4_1696381457.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000088/wk-form4_1696381345.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 62791960,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -0.39,
+      "return_5d_pct": 3.67,
+      "dividend_last": {
+        "ex_date": "2023-08-11",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.94,
+      "dividend_yield_ttm_pct": 0.53
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2023-08-04",
+        "report_date": "2023-07-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000077/aapl-20230701.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000075/aapl-20230803.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-10-28",
+        "report_date": "2022-09-24",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 0,
+      "sells": 8,
+      "shares_bought": 0,
+      "shares_sold": 371641,
+      "value_bought": 0,
+      "value_sold": 64056321,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000093/wk-form4_1696381746.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000092/wk-form4_1696381688.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000091/wk-form4_1696381604.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000090/wk-form4_1696381514.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000089/wk-form4_1696381457.xml",
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000088/wk-form4_1696381345.xml"
+      ],
+      "net_shares": -371641,
+      "net_value": -64056321,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2023-10-06",
+      "revenue": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": 81797000000,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 383933000000,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-09-24 + YTD 2023-07-01 - YTD 2022-06-25"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": 19881000000,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 94760000000,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-09-24 + YTD 2023-07-01 - YTD 2022-06-25"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": 1.27,
+        "latest_quarter_filed": "2023-08-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.98,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-09-24 + YTD 2023-07-01 - YTD 2022-06-25"
+      },
+      "shares_outstanding": {
+        "value": 15634232000,
+        "as_of": "2023-07-21",
+        "filed": "2023-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 29898000000,
+        "as_of": "2023-07-01",
+        "filed": "2023-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 98071000000,
+        "as_of": "2023-07-01",
+        "filed": "2023-08-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2774919837680,
+      "pe_ttm": 29.68
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

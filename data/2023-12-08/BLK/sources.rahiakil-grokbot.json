@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-12-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-12-08",
+  "news_cutoff": "2023-12-08T21:00:00Z",
+  "generated_at": "2026-12-03T05:33:19Z",
+  "collected_at": "2026-12-03T05:33:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-12-04 before:2023-12-09",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1hwYjFaaVMzZDV4SjFLTkNha0E5Ui1sc2tab3NJMzlkS21ibTh5ZFlGeHUySUZleHFMY2Zlc3lRWV9malJ0SUw1a3pBWm5BN1RyS2hNSjV0b2YwSGE1Q3F3VnUzUnEwN2tJVGg3dkhkcjNHLW1jN1BrZ2J1Nk5aaUtwUFRYSEZ6VnFHMUFMTTFJWGRrdXB1T1Q2TDZPVVBOR2EwR9IBqgFBVV95cUxNMkVtZjFkNVg1cUJVcVUtdUMzVkk0cnRVbGRXNmppS1JMWlVYb3JZNGswbEc4a1RaRHFZWlVfd0xhQnZqa0h5Qm5hVFNVTTROenF0bnNIY2hXY0lhTmxUTldrdzNKR2Fra096bDBhNlR5TU9ubGxDbU15WUoyTjdCcHlBRzlqeld2djJJYkRmODJtSHBYb2xvZWp4M25NblJ4dUNmOW1ON0Nudw?oc=5",
+      "title": "BlackRock CEO Larry Fink accuses DeSantis, Ramaswamy of deliberately false attacks",
+      "snippet": "CNBC, 2023-12-07T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-12-07T08:00:00+00:00",
+      "published_date": "2023-12-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.649,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU29XMjJfNm9vMGt2WHpGOVcwMjlwYzIyTUpvdEdyLXAwUmZVQndRSVM1eV9hSGYwRGJOZ3UxbGsyQXJMZktFdDQ4NU96T3NYZ1k1dFgxUDFSd3dwWUh6MU1HUENZMTBEeWVId3FQSjU1WEI4TzlyQktCZnVQNXdBYXloNkI1cURrUk5zdkZxTEVtT1ZjQ1Ezb0VpX0FWak9TZFRKSw?oc=5",
+      "title": "BlackRock Received $100K Seed Funding for Spot Bitcoin ETF",
+      "snippet": "CoinDesk, 2023-12-05T08:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2023-12-05T08:00:00+00:00",
+      "published_date": "2023-12-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 744.73 on 2023-12-08",
+      "published_date": "2023-12-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-12-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 670600,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": 14.25,
+      "return_5d_pct": -1.54,
+      "dividend_last": {
+        "ex_date": "2023-12-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 20.0,
+      "dividend_yield_ttm_pct": 2.69
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-12-08"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "ticker": "TSLA",
+  "date": "2023-07-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-05",
+  "news_cutoff": "2023-07-05T20:00:00Z",
+  "generated_at": "2026-12-04T13:52:23Z",
+  "collected_at": "2026-12-04T13:52:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2023-07-01 before:2023-07-06",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFp4elY0bXc0RExGWnZ2V0Jib2diNVp4OTUtYlF4XzJjbzMta1ZheVJ5SUxKTk5vd01Tdy1WbUc4RlZETXdnSFh0djVWbjdQaE5qWmRhaTFHYlJ5X2hMSTlSaUZrY1g4NE5uUmtiSTUycDl0MDdmYzNpbVZidFdmRVZxaXR0S1ZyX1ZQQkdyNVVJMVJySVVvWQ?oc=5",
+      "title": "Why Tesla Stock Stomped on the Accelerator in June",
+      "snippet": "The Motley Fool, 2023-07-03T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEwySHJqVG9sTTlVN2FlZ0dPZk5ybmtvY1dKWmNIVzlUTkFza0g1Yk1SN1k1OTJnbHFKZmJobnNKZC1id2hXYUtjNG1uLWl6Y0lTNC0yaDl1eDZyYWpVdnRxeTdiZm0wTndVaXpwa3FLQ3pWUm40dnNqZFlGRmNZZXpMeE9BbjlJQjFSVUJLYlpGT2ltRTlPMlh6cw?oc=5",
+      "title": "Wall St ends slightly higher in shortened session, Tesla jumps",
+      "snippet": "Reuters, 2023-07-03T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.512,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTTRqTnF3NUpZVE9MeWR6aDU2QUJOUTFqeVNjcFlUcjUzWFdnR2VkaVpyMUExUnBRUzdUcERCY0I0c1N2eVdNNnV3QnE1M2sza3lhOFZjOFVkNjU3ZnpXVkV0LXJ1Q1R1WXFDclJOdVZla2F6b1F5WllaOGNEQlRHNkc0S01wYml6MWoyblEwQmtKRVBBSFM2RXN3aUtFcGpyeHFxMGRLbkQ0ckpRZFVNckdvYThyUTRiaUE?oc=5",
+      "title": "Tesla sees record global deliveries after lowering prices and tapping into EV tax credits",
+      "snippet": "NBC News, 2023-07-03T07:00:00+00:00",
+      "publisher": "NBC News",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUs4YnpBYkpVYjdNRmVaLWRPREFQQXM3YXhmSWtaZFN3RE9FS0FkTExKSzlrSm56OU90dFFlOGVxWnNuZmxXT0lBVGpFdmlGZnNVY0VReVZ5RkRvTW9oa2xMZy1LYVNGLWVPdDliX1dZdVBxekxYNmdZZWhBV0hjelhBU2dOWmoxYlVjaUhLMmtpU1Y5Y1ZiZWZNLVhRRW16NHdKZkdmV0ZFU0hVMWpseA?oc=5",
+      "title": "Tesla beats second-quarter delivery estimates as price cuts pay off",
+      "snippet": "Reuters, 2023-07-03T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUtsMmIwdHRfelYxaDA5VURzb3hITU1CS0psNE5YOVdfTV9ZRFZPVFQ5c2oyd1U1c3hMVFQ0d3kzcnJUOWhDTURXdVE0cTNSemR2MUlFM3IxNmFIX1pRYUo3d3dWSU50N1pMSmJmaUwxN2dHNjBwOVE1aFFWeFZPZUU3Sm92Y0tELTR2WEhDeEJfeE1yVlgxdk16Zm9jYzBBekHSAacBQVVfeXFMTnREZE8xdmlHTE5ENTk2aWUyQVUwRm9VOXFaUWRiU1I1QnJOWHRyT0REQ2VZd0h1d1ZuMnJ2X2xWeTFobHMtcGwwRVRLeHBDMzV1cEdfQTA3TWlXQVhpZWdsc1JLRGVINVhfd0RacDlSOWFuUEFPUUZ2NTA2VWp0NmFoZHpoMTY3SzZZb1FmdVhRYXhjeHBHNTF4THNHSmY0NG0zc2M2LXM?oc=5",
+      "title": "Shares of Chinese Tesla rival Xpeng climb as EV deliveries return to growth",
+      "snippet": "CNBC, 2023-07-03T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTJqN2xPVmstNGRha3FjVVJ5eUxqbXN2dTJvU1ZkUUt6YTgweGpjRU9GbHRmUl9hQm96Yk1fR1FQaFA0aWozaEdCMkZuQ0swQ1pTNHBYTlF3ejB0UTd0UVpnZS1MWEY0RGNSZktzV25ldm5HMnFXTU8xZWlaOVducnJjY1dMQUU4aE9oNWdQMNIBlAFBVV95cUxQWEVJcW9XRVNoMWE1QUxvYmxhSVhaMVFrTU04bVRXaWVPQk1oNzNpMm1Na0FNVDlQUjVTTWM4VEd0SzdIMXV6cWQ0aDNlemRUYVVJNENTaXdyalp2bGUzSVlZS1VMWi1aRUlGZnV3M0JCaDBZbVV2V0ZudFhkV1lwLVFyc3hzTjh5RjJ2aHpTUmo2cko3?oc=5",
+      "title": "BYD launches its most direct Tesla competitor yet",
+      "snippet": "CNBC, 2023-07-03T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023031241/tsla-20230702.htm",
+      "title": "SEC 8-K filed 2023-07-03",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 282.48 on 2023-07-05",
+      "published_date": "2023-07-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-24",
+      "published_date": "2023-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023031241/tsla-20230702.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-03",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000179056523000008/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 162497340,
+      "volume_vs_avg_20d": 0.81,
+      "return_20d_pct": 29.81,
+      "return_5d_pct": 12.9,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 12,
+      "earnings_8k": {
+        "filing_date": "2023-07-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023031241/tsla-20230702.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-04-24",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-31",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 10500,
+      "value_bought": 0,
+      "value_sold": 2552865,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000179056523000008/edgardoc.xml"
+      ],
+      "net_shares": -10500,
+      "net_value": -2552865,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2023-07-05",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 23329000000,
+        "latest_quarter_filed": "2023-04-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 86035000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2518000000,
+        "latest_quarter_filed": "2023-04-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 11788000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.8,
+        "latest_quarter_filed": "2023-04-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.75,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 3169504301,
+        "as_of": "2023-04-17",
+        "filed": "2023-04-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16048000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 817000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 895321574946,
+      "pe_ttm": 75.33
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

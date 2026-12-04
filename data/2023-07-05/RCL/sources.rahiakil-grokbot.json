@@ -1,0 +1,181 @@
+{
+  "ticker": "RCL",
+  "date": "2023-07-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-05",
+  "news_cutoff": "2023-07-05T20:00:00Z",
+  "generated_at": "2026-12-04T13:52:23Z",
+  "collected_at": "2026-12-04T13:52:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Royal Caribbean\" stock after:2023-07-01 before:2023-07-06",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXExcjFVS293V0VhOTdZRHdZVzRXanBKdUM5d29HSzI3VUkxX3lrWVRvSlRPX2pLSWZjaDg2bTJjVjh6OGlqMmM3SUlfdWNGbmtCYjd6N0NYX1ExaHVSMTR6Q0JpYXlnZl9DMVRBeUIxY1J5TlVBb19xYTlhY2xxZ0s2U3hkRUVzSzFDTS1VOFkxM1VVMnRpemp5UmxIemM?oc=5",
+      "title": "Royal Caribbean's 'Icon of the Seas' Completes First Sea Trials, Sets Sail Towards 2024 Debut",
+      "snippet": "Entrepreneur, 2023-07-03T07:00:00+00:00",
+      "publisher": "Entrepreneur",
+      "published": "2023-07-03T07:00:00+00:00",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RCL/history",
+      "title": "RCL daily price history (Yahoo Finance)",
+      "snippet": "close 103.24 on 2023-07-05",
+      "published_date": "2023-07-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000884887.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000018/rcl-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-04",
+      "published_date": "2023-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000006/rcl-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000016/rcl-20230504.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-04",
+      "published_date": "2023-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4287355,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": 17.85,
+      "return_5d_pct": 1.78
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0000884887.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2023-05-04",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000018/rcl-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000016/rcl-20230504.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488723000006/rcl-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json",
+      "point_in_time": "facts filed on or before 2023-07-05",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2885146000,
+        "latest_quarter_filed": "2023-05-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10666455000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -47910000,
+        "latest_quarter_filed": "2023-05-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -1036730000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -0.19,
+        "latest_quarter_filed": "2023-05-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -4.06,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 255736665,
+        "as_of": "2023-05-01",
+        "filed": "2023-05-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1226871000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 19404804000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 26402253295,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

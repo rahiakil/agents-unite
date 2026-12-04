@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-05-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-19",
+  "news_cutoff": "2023-05-19T20:00:00Z",
+  "generated_at": "2026-12-04T17:59:34Z",
+  "collected_at": "2026-12-04T17:59:34Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-05-15 before:2023-05-20",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzFDNWZJMExkbVlGWlNvcFp0ZlVkTEJuMjgySzVFTDhNYS1LaFlYOEo2Vkd4bFZrdmdBSWkyNWVoSmxOME40bVVfUExDSmV0enEyU05XR01uczZxclRjUENWbFB1N3YzRk4yR3pBNnE1enZJdF9jNmo1NDZ3bnR2MTFlYXpLaHdaelV3M1VNQzZXVTlDNjlUSkFaUzZuRjRONGpZ?oc=5",
+      "title": "BlackRock\u2019s Rieder: Grab High Yields on Super-Safe Bonds While You Can",
+      "snippet": "Morningstar, 2023-05-18T07:00:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2023-05-18T07:00:00+00:00",
+      "published_date": "2023-05-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3FPSEZBdkdrc0ZTdlVod1lqNEphc0JzbzRVemtBNXJLMnJmYjJITVcxSkFIaHdQcXpZVGFEQmVGZkFIaEJ3VmNQWmFic1lFMGFnS2pXaXJuaVBZbWMzc0VZMWhPSTc1RGVRaHpJQnU1cW9aY2V5RnZlemtjZXJRQ2tnc3lqMG8wbm1NRjdhTVZORE1qWk9TQmRsZEpYdHBqUVlKMUF3?oc=5",
+      "title": "BlackRock to call staff back to office at least four days a week",
+      "snippet": "Reuters, 2023-05-16T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-05-16T07:00:00+00:00",
+      "published_date": "2023-05-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 666.7 on 2023-05-19",
+      "published_date": "2023-05-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 573000,
+      "volume_vs_avg_20d": 2.38,
+      "return_20d_pct": -2.09,
+      "return_5d_pct": 3.35,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.95
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-05-19"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

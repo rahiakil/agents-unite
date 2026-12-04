@@ -1,0 +1,189 @@
+{
+  "ticker": "JNJ",
+  "date": "2023-04-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-13",
+  "news_cutoff": "2023-04-13T20:00:00Z",
+  "generated_at": "2026-12-04T21:33:53Z",
+  "collected_at": "2026-12-04T21:33:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Johnson & Johnson\" stock after:2023-04-09 before:2023-04-14",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWUpnYmV2d0JCaGl5Y1BrdnRHQkVCYVpqRVNhdllLMmlmd2hvc2drYm1iOUNremloTURwUkVvem8zdjdHYXh2Wm9IWXVzTVlmTWdWS2pOR3dkajZwVmE3dWg1RExFaEhtQmhOUlRhaTZ5U3FiYkZtLXJTQnZOV3I0ekQ3Q2x3aVd6bmhmU3J4cXY0Ym52QlEzbWxmNWRtWlRPTFc3blEzaEF3WEpiMThiVFV2LUxrYzI3bllUdU8zeDVXS2hJM2dQd01YblZvdkVZSGVvcTN4a2t6OVd3SzRLU0xiY1FRUlB1S0pnLTd3?oc=5",
+      "title": "Johnson & Johnson Greenfield plant is sold for $14 million",
+      "snippet": "LancasterOnline, 2023-04-11T07:00:00+00:00",
+      "publisher": "LancasterOnline",
+      "published": "2023-04-11T07:00:00+00:00",
+      "published_date": "2023-04-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JNJ/history",
+      "title": "JNJ daily price history (Yahoo Finance)",
+      "snippet": "close 166.11 on 2023-04-13",
+      "published_date": "2023-04-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000200406.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000086/jnj-20221002.htm",
+      "title": "SEC 10-Q filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+      "title": "SEC 10-K filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000005/jnj-20230124.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-24",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8297205,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": 7.62,
+      "return_5d_pct": 0.3,
+      "dividend_last": {
+        "ex_date": "2023-02-17",
+        "amount": 1.13
+      },
+      "dividends_ttm": 4.52,
+      "dividend_yield_ttm_pct": 2.72
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0103",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000200406.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2023-02-16",
+        "report_date": "2023-01-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000005/jnj-20230124.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-27",
+        "report_date": "2022-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000086/jnj-20221002.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+      "point_in_time": "facts filed on or before 2023-04-13",
+      "revenue": {
+        "latest_quarter_end": "2023-01-01",
+        "latest_quarter": 23706000000,
+        "latest_quarter_filed": "2023-02-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2023-01-01 minus 9M to 2022-10-02",
+        "ttm": 94943000000,
+        "ttm_end": "2023-01-01",
+        "ttm_basis": "FY ended 2023-01-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-01-01",
+        "latest_quarter": 3520000000,
+        "latest_quarter_filed": "2023-02-16",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-01-01 minus 9M to 2022-10-02",
+        "ttm": 17941000000,
+        "ttm_end": "2023-01-01",
+        "ttm_basis": "FY ended 2023-01-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-01-01",
+        "latest_quarter": 1.34,
+        "latest_quarter_filed": "2023-02-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-01-01 minus 9M to 2022-10-02",
+        "ttm": 6.83,
+        "ttm_end": "2023-01-01",
+        "ttm_basis": "FY ended 2023-01-01"
+      },
+      "shares_outstanding": {
+        "value": 2604286303,
+        "as_of": "2023-02-10",
+        "filed": "2023-02-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14127000000,
+        "as_of": "2023-01-01",
+        "filed": "2023-02-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 26888000000,
+        "as_of": "2023-01-01",
+        "filed": "2023-02-16",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 432597997791,
+      "pe_ttm": 24.32
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

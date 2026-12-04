@@ -1,0 +1,214 @@
+{
+  "ticker": "CI",
+  "date": "2023-07-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-27",
+  "news_cutoff": "2023-07-27T20:00:00Z",
+  "generated_at": "2026-12-04T11:43:10Z",
+  "collected_at": "2026-12-04T11:43:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cigna\" stock after:2023-07-23 before:2023-07-28",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVczYmNJY2F3VE4zbzd6X0N1X0o3TC1HUWhLYS0wRkNoYjMwSTY2YVBObE9UNlAya0tjNm1xY0NsVUVDNlNkdDFhc3BWZnYtbW1HM2kzUVpaVldSR3oxLU9hZ2hVS2RQekkwbXNlVFZKc3VPVTJlMUtOMFlsOFZRZzhrTGd5RW1jOVVpdGlaaTJ6dEtmb2Z5cUthOUU0c0lOdUE0X1l3?oc=5",
+      "title": "Cigna hit with class action alleging it used an algorithm to reject claims",
+      "snippet": "Fierce Healthcare, 2023-07-25T07:00:00+00:00",
+      "publisher": "Fierce Healthcare",
+      "published": "2023-07-25T07:00:00+00:00",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CI/history",
+      "title": "CI daily price history (Yahoo Finance)",
+      "snippet": "close 292.75 on 2023-07-27",
+      "published_date": "2023-07-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001739940.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001739940.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6324 Hospital & Medical Service Plans",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994023000016/ci-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-05",
+      "published_date": "2023-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994023000008/ci-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000095015923000159/cigna8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-05",
+      "published_date": "2023-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000122520823007627/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000122520823007626/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1424670,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 6.56,
+      "return_5d_pct": -0.5,
+      "dividend_last": {
+        "ex_date": "2023-06-06",
+        "amount": 1.23
+      },
+      "dividends_ttm": 4.7,
+      "dividend_yield_ttm_pct": 1.61
+    },
+    "company": {
+      "sic": "6324",
+      "industry": "Hospital & Medical Service Plans",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001739940.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2023-05-05",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994023000016/ci-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000095015923000159/cigna8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994023000008/ci-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 14664,
+      "value_bought": 0,
+      "value_sold": 4328959,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1739940/000122520823007627/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1739940/000122520823007626/doc4.xml"
+      ],
+      "net_shares": -14664,
+      "net_value": -4328959,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001739940.json",
+      "point_in_time": "facts filed on or before 2023-07-27",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 46517000000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 183027000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1267000000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 6738000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 4.28,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 22.06,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 295872231,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7989000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 29124000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 86616595625,
+      "pe_ttm": 13.27
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "tier": "sp500"
+    }
+  }
+}

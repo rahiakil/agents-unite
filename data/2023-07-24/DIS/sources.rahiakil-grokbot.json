@@ -1,0 +1,287 @@
+{
+  "ticker": "DIS",
+  "date": "2023-07-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-24",
+  "news_cutoff": "2023-07-24T20:00:00Z",
+  "generated_at": "2026-12-04T12:08:08Z",
+  "collected_at": "2026-12-04T12:08:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2023-07-20 before:2023-07-25",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDhhQWNQcFFhZzhwSVpuVGtqcHpXR241M2RReU05TGVxTUxuekJlUVdibUpKTDJsNTFBNGFnZnBjWmphOU5qUVJibzNqMVZhVmxDTEgzOGhmRF9sS3FYYWRHTjZYM1J3blVfOF9mLWZXdHp1WVJQWjJBbTlaV0FyNEJacjg5NGVsZ3dTWDBZTTg?oc=5",
+      "title": "An Intrinsic Calculation For The Walt Disney Company (NYSE:DIS) Suggests It's 47% Undervalued",
+      "snippet": "Yahoo Finance, 2023-07-23T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2023-07-23T07:00:00+00:00",
+      "published_date": "2023-07-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmk5UXdRem9UaEpUNlYyV0hCTDd4dEk4bnQ1TGRGR1NvMGl0ZTVDV3pwSEFkQzJJMVVzYW03T25KSUxlTDBjcUJjbzRpbnUxczJ1aVJNTmpqVHVIS2Myc1Yzd0FoN0JMa19hZjE1MzktYWticG45dHpWaHYtWVRCbjJDQnJVUm5RTkwwTlRHejRVUUYzdGJQNU1tc0FMWXpFYVBBaF9CSlliYmwySE16RHNDOWx0OGpnV01xNzFZS3RsNFotaVdDRF93MA?oc=5",
+      "title": "Throwback photos show what shopping at the Disney Store was like in its heyday",
+      "snippet": "Business Insider Africa, 2023-07-22T07:00:00+00:00",
+      "publisher": "Business Insider Africa",
+      "published": "2023-07-22T07:00:00+00:00",
+      "published_date": "2023-07-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wc0puVDJrN1EtTnZ5V0x2VS1hbHQxVU54bEVZQ2R0X3lZc3NBRnloa1VGV1NPR19wQUFTZ0ZCT0RMODBsSkoxOXBFSUpTTDl4LW9Vald2WWw2TnNReTlCVThDdjNpMXVzTFRISF9qZw?oc=5",
+      "title": "22 celebrities who are totally obsessed with Disney",
+      "snippet": "Business Insider, 2023-07-22T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-07-22T07:00:00+00:00",
+      "published_date": "2023-07-22",
+      "date_precision": "day",
+      "lexicon_compound": -0.248,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zemwwWjNPVzhOLU8zaXdhS3kyV3lub3VOZG9aUmFxZWNvOHFmdzJ3ZUl0WmVYamlnRWNYZW5QbmNiWnAtMWZaT19QVFJPRXpIdUdfaUQ3WG1ZUEhTRFlZNndjbHhsUlE2bDdhRVdfdGtGM0NXTk1BYTd3?oc=5",
+      "title": "YouTuber uses LEGO\u2019s new Walt Disney set to celebrate Oppenheimer release day",
+      "snippet": "Brick Fanatics, 2023-07-21T07:00:00+00:00",
+      "publisher": "Brick Fanatics",
+      "published": "2023-07-21T07:00:00+00:00",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnBYQWZDVjZXWE9PTVVqdHhNZEUzUzZPOXBXSzlQWWhSaVFMd3NSWm9HUl9wbE9UTVJ6RlQtMDdNNG9NazhSVDZ4MXkwOXh0TmNCczQ1ZFZCbEhEcFdPVU55QXpZT01nS3lkVUdOR2FNRTZaV0w5RmZCTzRsT2lwWnZYaEJLWFA2bHZ4bE9TN3hOWjBwdHBLNjRvQ3FzOUJkdlRWeWVISzVuRU9NU1g0?oc=5",
+      "title": "Fact Check: Photos don\u2019t show Ghislaine Maxwell working at Disney",
+      "snippet": "Reuters, 2023-07-21T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-07-21T07:00:00+00:00",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4N0l6V1B4S285X3lDbHNTOVZ0N1JVcWhqUnVrLUlLcXNnLW16bnU3RVdfUGRYVjFfUmtvaWdlNklwNEdWMno0MXBmREpZRl82Y3RfM3lCcTF4bzBjUUNDUkxZTzA1bExtRDVpVUhxUWR3VS12TVFhTdIBfkFVX3lxTE5WZEplYXlUZW5PblJxSHI0b1BkZ3RvckdXamNEOHBHZ3N5VmQxSVhJZzByUHE0UTJFaUFjRm01Z25fY1RlaGZoM1ZjVmtuOXpvZm91czFwOUpMM3FpYjg1UWRkTHNJQVFDOGRnLVU1b3Y1UEhiU1pNRWlMa3RKZw?oc=5",
+      "title": "Disney slammed for casting taller actors as dwarves in Snow White remake",
+      "snippet": "Daily Express, 2023-07-21T07:00:00+00:00",
+      "publisher": "Daily Express",
+      "published": "2023-07-21T07:00:00+00:00",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnNUempxdEt3VVlOTXVoVWljMGZSUTFtc24taUNzMnlQSlVuT0I3ODFtbjJrZm42bkpMVXg0Zmtjb2NSQ3pjcEJsWmcteEptNktxVXY1ek5XQlZQUmVqbFNXQXkzcEVsR2hnemFpRFBzdmVpd29WLTRsV3E4Q3VUTW1TSldSQjBuNmc4aloyUEVnZFE1M2MtQVBaUlVkeHZsZlNrWG9laHg?oc=5",
+      "title": "Bippity Boppity Bob Iger: What You Need to Know About the Two-Peat Disney CEO Who Rules the Magic Kingdom",
+      "snippet": "www.entrepreneur.com, 2023-07-21T07:00:00+00:00",
+      "publisher": "www.entrepreneur.com",
+      "published": "2023-07-21T07:00:00+00:00",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 86.6 on 2023-07-24",
+      "published_date": "2023-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000099/dis-20230401.htm",
+      "title": "SEC 10-Q filed 2023-05-10",
+      "published_date": "2023-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm",
+      "title": "SEC 10-K filed 2022-11-29",
+      "published_date": "2022-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000097/dis-20230510.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-10",
+      "published_date": "2023-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000161/wk-form4_1689808978.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000160/wk-form4_1689808926.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000159/wk-form4_1689808878.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14999475,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": -1.7,
+      "return_5d_pct": 1.22
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2023-05-10",
+        "report_date": "2023-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000099/dis-20230401.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-10",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000097/dis-20230510.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-11-29",
+        "report_date": "2022-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000161/wk-form4_1689808978.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000160/wk-form4_1689808926.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000159/wk-form4_1689808878.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2023-07-24",
+      "revenue": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 21815000000,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:Revenues",
+        "ttm": 86981000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 1488000000,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 4605000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 0.7,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.27,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "shares_outstanding": {
+        "value": 1827304988,
+        "as_of": "2023-05-03",
+        "filed": "2023-05-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10453000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-10",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 45066000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 158244611961,
+      "pe_ttm": 38.15
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

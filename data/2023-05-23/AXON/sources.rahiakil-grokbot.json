@@ -1,0 +1,231 @@
+{
+  "ticker": "AXON",
+  "date": "2023-05-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-23",
+  "news_cutoff": "2023-05-23T20:00:00Z",
+  "generated_at": "2026-12-04T17:43:06Z",
+  "collected_at": "2026-12-04T17:43:06Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Axon Enterprise\" stock after:2023-05-19 before:2023-05-24",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXON/history",
+      "title": "AXON daily price history (Yahoo Finance)",
+      "snippet": "close 195.8 on 2023-05-23",
+      "published_date": "2023-05-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069183.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001069183.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3480 Ordnance & Accessories, (No Vehicles/Guided Missiles)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918323000030/axon-20230331x10q.htm",
+      "title": "SEC 10-Q filed 2023-05-09",
+      "published_date": "2023-05-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000155837023002413/axon-20221231x10k.htm",
+      "title": "SEC 10-K filed 2023-02-28",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918323000027/axon-20230509x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-09",
+      "published_date": "2023-05-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008640/form4-05232023_090532.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008518/form4-05222023_080529.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008516/form4-05222023_080500.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008511/form4-05222023_080508.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008508/form4-05222023_080530.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008233/form4-05172023_110535.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008231/form4-05172023_110508.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1885890,
+      "volume_vs_avg_20d": 0.42,
+      "return_20d_pct": -11.34,
+      "return_5d_pct": -2.69
+    },
+    "company": {
+      "sic": "3480",
+      "industry": "Ordnance & Accessories, (No Vehicles/Guided Missiles)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001069183.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 27,
+      "10-Q": {
+        "filing_date": "2023-05-09",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918323000030/axon-20230331x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1069183/000106918323000027/axon-20230509x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-28",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1069183/000155837023002413/axon-20221231x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 3,
+      "sells": 1,
+      "shares_bought": 10250,
+      "shares_sold": 2013,
+      "value_bought": 2050198,
+      "value_sold": 397729,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008640/form4-05232023_090532.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008518/form4-05222023_080529.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008516/form4-05222023_080500.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008511/form4-05222023_080508.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008508/form4-05222023_080530.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008233/form4-05172023_110535.xml",
+        "https://www.sec.gov/Archives/edgar/data/1069183/000141588923008231/form4-05172023_110508.xml"
+      ],
+      "net_shares": 8237,
+      "net_value": 1652469,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069183.json",
+      "point_in_time": "facts filed on or before 2023-05-23",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 343043000,
+        "latest_quarter_filed": "2023-05-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1276552000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 45139000,
+        "latest_quarter_filed": "2023-05-09",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 137407000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.62,
+        "latest_quarter_filed": "2023-05-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.92,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 73885305,
+        "as_of": "2023-05-05",
+        "filed": "2023-05-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 265324000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 81000,
+        "as_of": "2015-12-31",
+        "filed": "2016-03-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 14466742719,
+      "pe_ttm": 101.98
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

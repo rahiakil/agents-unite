@@ -1,0 +1,202 @@
+{
+  "ticker": "SPGI",
+  "date": "2023-06-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-20",
+  "news_cutoff": "2023-06-20T20:00:00Z",
+  "generated_at": "2026-12-04T15:16:05Z",
+  "collected_at": "2026-12-04T15:16:05Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"S&P Global\" stock after:2023-06-16 before:2023-06-21",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SPGI/history",
+      "title": "SPGI daily price history (Yahoo Finance)",
+      "snippet": "close 370.7096 on 2023-06-20",
+      "published_date": "2023-06-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000064040.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7320 Services-Consumer Credit Reporting, Collection Agencies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000113/spgi-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000058/spgi-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-10",
+      "published_date": "2023-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000110/spgi-20230427.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000133/wk-form4_1686872064.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000131/wk-form4_1686871849.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1341481,
+      "volume_vs_avg_20d": 1.18,
+      "return_20d_pct": 7.23,
+      "return_5d_pct": 1.71,
+      "dividend_last": {
+        "ex_date": "2023-05-25",
+        "amount": 0.8515
+      },
+      "dividends_ttm": 3.3113,
+      "dividend_yield_ttm_pct": 0.89
+    },
+    "company": {
+      "sic": "7320",
+      "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000064040.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2023-04-27",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000113/spgi-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-27",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000110/spgi-20230427.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-10",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404023000058/spgi-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 2221,
+      "value_bought": 0,
+      "value_sold": 857906,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/64040/000006404023000133/wk-form4_1686872064.xml",
+        "https://www.sec.gov/Archives/edgar/data/64040/000006404023000131/wk-form4_1686871849.xml"
+      ],
+      "net_shares": -2221,
+      "net_value": -857906,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json",
+      "point_in_time": "facts filed on or before 2023-06-20",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 3160000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 11952000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 860000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3083000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.47,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.23,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 320800000,
+        "as_of": "2023-04-21",
+        "filed": "2023-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1405000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 10727000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 118923639680,
+      "pe_ttm": 45.04
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "ticker": "WFC",
+  "date": "2023-09-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-12",
+  "news_cutoff": "2023-09-12T20:00:00Z",
+  "generated_at": "2026-12-04T07:17:46Z",
+  "collected_at": "2026-12-04T07:17:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2023-09-08 before:2023-09-13",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcE1mQVhrV2ttT2xEM3prNEQ1TjFydW80WTUxejdrTzdXbDhYLUFfWnp1M1lWWXRldFM5NjF5Sk1xYjNCWTM0RURYSktNSV9LT3ZORDB6Wk13dXFGdGo3VXBaeEFENjlNelRxVXcwZnY0OWFVYWI5dmZqWV9lRnVtRWlMV0VsTzBkYUkwbDNPSmtpUzU4a2ZyLVlsMjBzUHBzcVQ2U2xadXZvcGtvSFJyOXBsSGtNM3ZlZURXeGRMRQ?oc=5",
+      "title": "Bill Ackman's first stock was Wells Fargo - and Warren Buffett was a big reason why he bet on the bank",
+      "snippet": "markets.businessinsider.com, 2023-09-10T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2023-09-10T07:00:00+00:00",
+      "published_date": "2023-09-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 42.54 on 2023-09-12",
+      "published_date": "2023-09-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13335130,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": -2.74,
+      "return_5d_pct": 2.41,
+      "dividend_last": {
+        "ex_date": "2023-08-03",
+        "amount": 0.35
+      },
+      "dividends_ttm": 1.25,
+      "dividend_yield_ttm_pct": 2.94
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2023-09-12",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 20830000000,
+        "latest_quarter_filed": "2023-08-01",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 72473000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 4659000000,
+        "latest_quarter_filed": "2023-08-01",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 15067000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1.26,
+        "latest_quarter_filed": "2023-08-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.0,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 3658783337,
+        "as_of": "2023-07-21",
+        "filed": "2023-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 154418000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 170632000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-01",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 155644643156,
+      "pe_ttm": 10.63
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

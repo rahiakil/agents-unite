@@ -1,0 +1,166 @@
+{
+  "ticker": "NFLX",
+  "date": "2023-09-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-01",
+  "news_cutoff": "2023-09-01T20:00:00Z",
+  "generated_at": "2026-12-04T08:04:06Z",
+  "collected_at": "2026-12-04T08:04:06Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2023-08-28 before:2023-09-02",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVYydFZjdzVZYjVKWHRGUndIbWl3Ym0tRDBvMkduRTk3MHFzUHhBUjVRQVhjVDJQWDBPdWZyb0dvcHdiOFNCSXViR2VJUmRTNnBtSEtjTU1NRWZOVVlRZ0RTRm5EaFc0anJaYlFmbldRT1J2dGx4Q3hpVjJCSGJ3cTUzVlZXUQ?oc=5",
+      "title": "Want to live to 100? \"Blue Zones\" expert shares longevity lessons in new Netflix series",
+      "snippet": "CBS News, 2023-08-30T07:00:00+00:00",
+      "publisher": "CBS News",
+      "published": "2023-08-30T07:00:00+00:00",
+      "published_date": "2023-08-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yaElPZlJrckRqWmNBaFBsME9sWEFITFlLanNSMTVMSTJDWjhrSnVENk13dVVCallyTWpuTHFoUmVfQi1ENmREMDdsWXMtVHJ1YXVHRlkzQjVhQ3lTQVExOVRoZURwSlNOaGp4V28zZnhCdw?oc=5",
+      "title": "New Netflix series shares the secrets of how to live to 100",
+      "snippet": "Indy100, 2023-08-30T07:00:00+00:00",
+      "publisher": "Indy100",
+      "published": "2023-08-30T07:00:00+00:00",
+      "published_date": "2023-08-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0xVUlBQMDhsRGZWNjljU24taUYwNUZSbHVEVWZabENmZEpRaHI4OV9WRXlqcjJ0VUpxdU94b0xreFU0enRvQy1WaTkzSmhQdmd1MER0S2NicnlDcjhwdXRrV3hYR2FkTERuRWdGTk12T3pQVThfWlRlNVRzRzNzZVYtTFJlLWduZU9pRWdwQlM0Tkk?oc=5",
+      "title": "The Wait Is Over. Netflix Shares Teaser of 'FERRY: The Series'",
+      "snippet": "About Netflix, 2023-08-29T07:00:00+00:00",
+      "publisher": "About Netflix",
+      "published": "2023-08-29T07:00:00+00:00",
+      "published_date": "2023-08-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 43.988 on 2023-09-01",
+      "published_date": "2023-09-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 45217750,
+      "volume_vs_avg_20d": 1.06,
+      "return_20d_pct": 1.92,
+      "return_5d_pct": 5.73
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 17,
+      "form4_90d": 17,
+      "form4_note": "recent filings list is truncated; counts are lower bounds"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2023-09-01",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 8187301000,
+        "latest_quarter_filed": "2023-07-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 32126446000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1487610000,
+        "latest_quarter_filed": "2023-07-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4246256000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3.35,
+        "latest_quarter_filed": "2023-07-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.54,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 443146751,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-21",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7666265000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14070151000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 19493139283,
+      "pe_ttm": 4.61
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

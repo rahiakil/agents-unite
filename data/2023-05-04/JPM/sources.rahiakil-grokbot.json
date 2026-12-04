@@ -1,0 +1,263 @@
+{
+  "ticker": "JPM",
+  "date": "2023-05-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-04",
+  "news_cutoff": "2023-05-04T20:00:00Z",
+  "generated_at": "2026-12-04T19:31:23Z",
+  "collected_at": "2026-12-04T19:31:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2023-04-30 before:2023-05-05",
+  "news_stats": {
+    "raw": 32,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 10,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mdUtNUHFTN1MtN01BWWhxUi05UVoxb1F2ZnFzYlc3WEVhZURqblZSekNzWEV0YjlVNTBjOUQ3YjBfT09hRWZvOGhxdV9GYUFRemlwbjJTc1dEakdyN28zb3JhQXVGZ3JqdDRUOTJVNkowLUdfV0ZSd3Rn?oc=5",
+      "title": "JPMorgan rescues First Republic, but what next for US banking stocks?",
+      "snippet": "TheBanker.com, 2023-05-03T07:00:00+00:00",
+      "publisher": "TheBanker.com",
+      "published": "2023-05-03T07:00:00+00:00",
+      "published_date": "2023-05-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.166,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVhFbWZEd0d3ZDFlUk1UdTctb0lBcjVfeDh1QkNHeWl0TG1hMEtJUWpjSE03Q3kya243dDVMNFJfeF9MbWp0cS1ENGlSQkpiOGxtYjMtdXk4LTBDOTdCVTMwMy1VLXJLNk43bkVkOXJfaWMzQXViTWpqaHlaaHNWc1k1VUxQOHk4UXhlck5JTGVpQlNZbVllUGJWRQ?oc=5",
+      "title": "How JPMorgan turned First Republic's nightmarish week into a dream scenario for shareholders",
+      "snippet": "Fortune, 2023-05-02T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-05-02T07:00:00+00:00",
+      "published_date": "2023-05-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlhyNDdGSGhFWVIwaHNaaFJrZFRmTU1iemlfdXMzMGNFMjRkeWdFZW5jcDFjUExadUF1VXR3Y0pHNXR4dlcyR21yUEhESVVZUnhVTi1vUG5tbzJ5ZU5KT0toTzU0R2g3WV9jeVdGQ1hVNGFVNXNXd3I0UHg3Z0JEbndtalNJc3NJN2pPQnd3?oc=5",
+      "title": "Democratic congresswoman sold First Republic stock and bought JPMorgan just before bank sale, financial disclosures show",
+      "snippet": "CNN, 2023-05-02T07:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2023-05-02T07:00:00+00:00",
+      "published_date": "2023-05-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUY3bHhPSjNsLS11OXktTlZXZGh2MVlBa1ZLSGNyaFUzNFNuWHBLdmNkRTVIWHhzbW9wdUxnS1pVQWZIc1g2RHR3dV9ESXZWZ25CaUxsdlN5LWJsZ0I2V19iTEIwbTNqT00wOXBVVzVCVVRfOWIybE1Pd01hRldOTnFXVXpUSWhsZG9rX1RoTE8tRV95OFE?oc=5",
+      "title": "Why This Is the Banking Crisis JPMorgan's Jamie Dimon Has Been Waiting for",
+      "snippet": "Business Insider, 2023-05-01T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVV2S293ZTZrbWRFazhKZW5XcVdtdjFRUWNjY0EtRTFEY1hhd0Y4RWR1REFzdEZtWGpZQTVJQVE3b3d4Y3d2ZW1SbmVOVURKVUJnV0lNeGZhRTVGLUpPR2NuY3NDaVlFcWpBTkw1aEJTRVBwWXZHaUxSMFZGRjZmVWRwT29qalNyZTZLV0JlemZ2QVVtTUhoalBqbDA0cmtpbmdMZm9wb20yLWkyNUE?oc=5",
+      "title": "Regulators seize First Republic Bank, sell its assets to JPMorgan Chase",
+      "snippet": "Los Angeles Times, 2023-05-01T07:00:00+00:00",
+      "publisher": "Los Angeles Times",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcmxQSzdqa2VpLVBfcndyblJIM1lUN0JBaDJfSUhRU0Q4NWZWUXcxUTBTd3hXLWtNeG9sOWhXaDZoSkdhdmpSbGQxOGM1TGJrRElXRTVvY01meDJ4b2JERXFaaEM5by1BV3AxUlB6d1VKT09Rc3FLSTcxZVpsRU5paXRxUDZHRTJhUGNjdDF3UFk0QUdsV1Y4clB3R1VnNUpPcWR5MzJhTGY0M1pxaWw3b0tuVElUbzBIQ0tLaQ?oc=5",
+      "title": "Regulators seize First Republic Bank, sell assets to JPMorgan",
+      "snippet": "Reuters, 2023-05-01T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55R3I3aF9ldDJxcWoyY2pkNEFOejgzeGJ6dmU2RXpzTnRlQUVUR0wtd0tOWkRFV3hIdk9oNk5kdzRkTWlFZVQ4OGdFSUFVOUJiejRKWnlKMFVoLUZQVkI1Q2ktYXp2RkFwQ29ZSGtQcVJPWmJYb0dOWg?oc=5",
+      "title": "Regulators close First Republic Bank, JPMorgan named as the buyer of $330B assets and deposits, FDIC on the hook for $13B",
+      "snippet": "TechCrunch, 2023-05-01T07:00:00+00:00",
+      "publisher": "TechCrunch",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGtaWnJvRnU5c3I4alVoSVZmMkU3U0UzMjlmaFRQVWNtQVMtaW9QbnRyYmJrOGRoeWkya3BpYmk1el9BWENkczhXS0pXWUZnNk1WbWVOWnlmMkpldGFVSVVraVNSUXpZS2RUaGdySUdkVjBHUUpwNkxWV0p5bHFXc3d3aVlqRXFvVmpmTFJ3c3VXNG1BQW00Rlh3?oc=5",
+      "title": "Reactions: JPMorgan buys First Republic Bank's assets",
+      "snippet": "Reuters, 2023-05-01T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUVwUURrR18zcGhVSFd2a2ZhdnNSNEhDQnFWN3FmNWtBZzBGU2RwVXVSZUhBUjFoRG5rSUMyQUI3Nnl0eEhQNWZmRDhKWmIwSXZ5ckxNOWZhT2o5MTY4LUZpNmxXMFhkZXJzUlg1WWd1V09MMGViNGN1RkY2eFNLanJNU203M0NJbkVFTldieVNqdk1kYTNQTXZhbzh0SXFoS1E?oc=5",
+      "title": "Jamie Dimon says JPMorgan rescued First Republic because the government asked his bank 'to step up, and we did'",
+      "snippet": "Business Insider, 2023-05-01T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa201N18zLTZ2WHBmNFZ4S3pMeUFyUWQ4eEREQ2FkdU9ESG9PTVViZUsxRjdtdXEzMVRwUEl5TGFWb0V2RlBuY01Ld2RUMFBDYkJmWXJ6c3hQSWlkTXBqRE1GMXdUbjRXTk82ZEY5WjNXNTN0Zm9mYXdnM1R3TWRSVVgtWXNxRUtMR1phX3pFYldzazg5VEp1S1Q2MXRBVGhIVkRfSA?oc=5",
+      "title": "JPMorgan's deal for collapsed First Republic explained",
+      "snippet": "Reuters, 2023-05-01T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-05-01T07:00:00+00:00",
+      "published_date": "2023-05-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 134.12 on 2023-05-04",
+      "published_date": "2023-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13348490,
+      "volume_vs_avg_20d": 1.28,
+      "return_20d_pct": 5.1,
+      "return_5d_pct": -2.14,
+      "dividend_last": {
+        "ex_date": "2023-04-05",
+        "amount": 1.0
+      },
+      "dividends_ttm": 4.0,
+      "dividend_yield_ttm_pct": 2.98
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2023-05-04",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 38349000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 136327000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 12193000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 40240000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 4.11,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.57,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2922288509,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 546000000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 391937334827,
+      "pe_ttm": 9.88
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "ticker": "MMM",
+  "date": "2023-09-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-15",
+  "news_cutoff": "2023-09-15T20:00:00Z",
+  "generated_at": "2026-12-04T06:52:37Z",
+  "collected_at": "2026-12-04T06:52:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"3M\" stock after:2023-09-11 before:2023-09-16",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekpaNEdFVVYzMXFYWVJpaVJpaVV0RmVldFBxRVhTeWIyX2ZkbDlPdTJoZEV6bjNrT2NBZldLempNOWFQcnBXS05MTGszdTFhZGNPUEdtM1V0R1M0NUlQTl95cGF3OTFfQ0tWTTBYMTg1WUNoR1Q4dGJXaXZtVzdtZzdHVXNsQ1JOZkx0UklPWjdMcVIyQmphZWlnZzk5US1JZFg2NW85eTY?oc=5",
+      "title": "Zamolodchikov Shares $3M Breakthrough Prize in Fundamental Physics",
+      "snippet": "SBU News, 2023-09-14T07:00:00+00:00",
+      "publisher": "SBU News",
+      "published": "2023-09-14T07:00:00+00:00",
+      "published_date": "2023-09-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MMM/history",
+      "title": "MMM daily price history (Yahoo Finance)",
+      "snippet": "close 84.4983 on 2023-09-15",
+      "published_date": "2023-09-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066740.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000066740.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3841 Surgical & Medical Instruments & Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000058/mmm-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-25",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000014/mmm-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-08",
+      "published_date": "2023-02-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000056/mmm-20230725.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-25",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4521705,
+      "volume_vs_avg_20d": 1.59,
+      "return_20d_pct": -0.73,
+      "return_5d_pct": -4.88,
+      "dividend_last": {
+        "ex_date": "2023-08-18",
+        "amount": 1.2542
+      },
+      "dividends_ttm": 5.0084,
+      "dividend_yield_ttm_pct": 5.93
+    },
+    "company": {
+      "sic": "3841",
+      "industry": "Surgical & Medical Instruments & Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000066740.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2023-07-25",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000058/mmm-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000056/mmm-20230725.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-08",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674023000014/mmm-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066740.json",
+      "point_in_time": "facts filed on or before 2023-09-15",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 8325000000,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 33054000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -6836000000,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -1449000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -12.35,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -2.8,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 551992430,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-25",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4258000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12954000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 46642421948,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Conglomerates",
+      "tier": "sp500"
+    }
+  }
+}

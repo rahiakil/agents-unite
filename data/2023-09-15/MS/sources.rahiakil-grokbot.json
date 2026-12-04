@@ -1,0 +1,168 @@
+{
+  "ticker": "MS",
+  "date": "2023-09-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-15",
+  "news_cutoff": "2023-09-15T20:00:00Z",
+  "generated_at": "2026-12-04T06:52:37Z",
+  "collected_at": "2026-12-04T06:52:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2023-09-11 before:2023-09-16",
+  "news_stats": {
+    "raw": 20,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 4,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWE9BSkhuSkI3U3RuQVdtMDVOMUdqNWxUVUc4VUJ2V2h0MzhQTU1yTlpObVp4YkdDSEs0ZkYtVkd3ZWVLRlVneC0yd19SckEyc2RCTE8zMnVBYVVMc3NRWkVEWmZpZVg4Tlp3V0FIaWNzQS1vRFRTbWdocTJPd01lcmNoaGRpTHJpUHBoTGd1OUs?oc=5",
+      "title": "Morgan Stanley lowers Macau gaming industry EBITDA estimates",
+      "snippet": "Macau Business, 2023-09-14T07:00:00+00:00",
+      "publisher": "Macau Business",
+      "published": "2023-09-14T07:00:00+00:00",
+      "published_date": "2023-09-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbi1NODhQTXFoRGlkdmVIc25QWXUxX1h2cTNSSTdpT1JqWFNGNVpyZmhGYzk3WHl2UVAtbDRBbXBLN0VUbTFsWTVHUUJuQzY3MTlGZHQ3MlRjbS1ISVZ6Vk5HX0FiclhtWlRVTW83RGRBZVpNdEUzeTlleG13NkduNW5yTnpvX040ZEJ2X1U1MWRKZFhJYVhSckRvRlMxTGZPTWVvSXdvUDBRNDkxdGx1WHUyV2JmSWZHTmd1NQ?oc=5",
+      "title": "HSBC, Morgan Stanley among creditors as money-laundering probe expands to associates",
+      "snippet": "The Business Times, 2023-09-12T07:00:00+00:00",
+      "publisher": "The Business Times",
+      "published": "2023-09-12T07:00:00+00:00",
+      "published_date": "2023-09-12",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 88.41 on 2023-09-15",
+      "published_date": "2023-09-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6383215,
+      "volume_vs_avg_20d": 2.76,
+      "return_20d_pct": 3.05,
+      "return_5d_pct": 4.11,
+      "dividend_last": {
+        "ex_date": "2023-07-28",
+        "amount": 0.85
+      },
+      "dividends_ttm": 3.175,
+      "dividend_yield_ttm_pct": 3.59
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2023-09-15",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 12048000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 38251000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2049000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 9492000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1.25,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.76,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1656966580,
+        "as_of": "2023-07-31",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 104994000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 243820000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 146492415338,
+      "pe_ttm": 15.35
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

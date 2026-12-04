@@ -1,0 +1,203 @@
+{
+  "ticker": "RL",
+  "date": "2023-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-14",
+  "news_cutoff": "2023-07-14T20:00:00Z",
+  "generated_at": "2026-12-04T12:54:40Z",
+  "collected_at": "2026-12-04T12:54:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ralph Lauren\" stock after:2023-07-10 before:2023-07-15",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3Z3WEs0QTJQVGNOYlhHaTJWSG1qMVNGZTJ1Ujc2WndScloxcmEwcnhOdW9hZ29UWE4yZ19rWElxRS1RUFBobVNBSnR5QWc5MHFQamFnS2hOVEdhZmp5V3phZ2JnMzU1SDZJWExBaW9yQ3ZxVXlsYVNERlBoNFFNZHZhNHl1VktsSGIyZnkzUjJsNFZDZm44YzBsaFJJSEJ6WGtWc2x6SQ?oc=5",
+      "title": "Ralph Lauren to return to NYC runway season in September",
+      "snippet": "FashionNetwork - The World's Fashion Business News, 2023-07-11T07:00:00+00:00",
+      "publisher": "FashionNetwork - The World's Fashion Business News",
+      "published": "2023-07-11T07:00:00+00:00",
+      "published_date": "2023-07-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RL/history",
+      "title": "RL daily price history (Yahoo Finance)",
+      "snippet": "close 125.38 on 2023-07-14",
+      "published_date": "2023-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037038.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001037038.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2320 Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000009/rl-20221231.htm",
+      "title": "SEC 10-Q filed 2023-02-09",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000015/rl-20230401.htm",
+      "title": "SEC 10-K filed 2023-05-25",
+      "published_date": "2023-05-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000013/rl-20230525.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-25",
+      "published_date": "2023-05-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037038/000095014223001976/es230378833_4-louvet.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1084430,
+      "volume_vs_avg_20d": 0.56,
+      "return_20d_pct": 2.99,
+      "return_5d_pct": 2.31,
+      "dividend_last": {
+        "ex_date": "2023-06-29",
+        "amount": 0.75
+      },
+      "dividends_ttm": 3.0,
+      "dividend_yield_ttm_pct": 2.39
+    },
+    "company": {
+      "sic": "2320",
+      "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0328",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001037038.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 11,
+      "10-K": {
+        "filing_date": "2023-05-25",
+        "report_date": "2023-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000015/rl-20230401.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000013/rl-20230525.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-02-09",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037038/000103703823000009/rl-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 9272,
+      "value_bought": 0,
+      "value_sold": 1159000,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1037038/000095014223001976/es230378833_4-louvet.xml"
+      ],
+      "net_shares": -9272,
+      "net_value": -1159000,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037038.json",
+      "point_in_time": "facts filed on or before 2023-07-14",
+      "revenue": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 1540800000,
+        "latest_quarter_filed": "2023-05-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-04-01 minus 9M to 2022-12-31",
+        "ttm": 6443600000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY ended 2023-04-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 32300000,
+        "latest_quarter_filed": "2023-05-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2023-04-01 minus 9M to 2022-12-31",
+        "ttm": 522700000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY ended 2023-04-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 0.53,
+        "latest_quarter_filed": "2023-05-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-04-01 minus 9M to 2022-12-31",
+        "ttm": 7.72,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY ended 2023-04-01"
+      },
+      "cash": {
+        "value": 1536900000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1138500000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 16.24
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Apparel, Accessories & Luxury Goods",
+      "tier": "sp500"
+    }
+  }
+}

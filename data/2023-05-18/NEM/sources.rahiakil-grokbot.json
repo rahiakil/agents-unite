@@ -1,0 +1,266 @@
+{
+  "ticker": "NEM",
+  "date": "2023-05-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-18",
+  "news_cutoff": "2023-05-18T20:00:00Z",
+  "generated_at": "2026-12-04T18:10:43Z",
+  "collected_at": "2026-12-04T18:10:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Newmont\" stock after:2023-05-14 before:2023-05-19",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ca2c3SzQ5cktaLXg3UGo1dFZ4cEhzM2FQZXBnTXFhMl9OQzY4YUthVzdaNzVGQV9OZGxYWHFiaU5BTmRTY2hXbERBYngzRVYwa0ljM2pEX1RwYkNRSVozSGlOWWpYSDBaT2stTUxCQQ?oc=5",
+      "title": "Newmont to get Newcrest shares",
+      "snippet": "Post Courier, 2023-05-17T07:00:00+00:00",
+      "publisher": "Post Courier",
+      "published": "2023-05-17T07:00:00+00:00",
+      "published_date": "2023-05-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTNUMFlWdmtSTHlnanhyb2ozTi1mNV9VMkZ5STJWNGhkRTlXbktmQTFqdjRaczJaWHNGdnJKbGVFRlBoTEItOHFGeDVHVmhMdjJMYk5LY3JFWGxRVGt2ZTRjOWh6UW9uWnlFcEcycm1URENZV3BfVnZCX3hTWW04SjdsZkpvS0FlYVpfZENsQXdKVG5vU3I2NG9HUks?oc=5",
+      "title": "White & Case Advises Newmont on Its Acquisition of Newcrest",
+      "snippet": "White & Case LLP, 2023-05-15T07:00:00+00:00",
+      "publisher": "White & Case LLP",
+      "published": "2023-05-15T07:00:00+00:00",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFBzd2wzTDVfX2tnejVuejdYMzZuUXBPSm9fbkdHUFd0WEQ2eFR2YndFSUVfNnVVaG1TS1RKLXJONlZRX3dDYXJtVnc3bThqcFl2MUZFZ0sxdmx5a2hkc0F5clRmejhPdlA4WkZCVkhDM3N3YzFPMDlKTU54b2tiaDl2dWVpZDdsdFhZX1J1bkFFa0VwTFpOZnBwQWNNMUNwTTNXWg?oc=5",
+      "title": "Newmont wins with its \u2018basic\u2019 plan to grow Newcrest",
+      "snippet": "AFR, 2023-05-15T07:00:00+00:00",
+      "publisher": "AFR",
+      "published": "2023-05-15T07:00:00+00:00",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0gxclNoT3g5cnJRbE4tS21Fd0FhSGtwclFUQ0dTcjZsTDNhZzY5Z2p4RnRUNkF6TmZVOWRMaWlJNDVJVnJXV05jRE5PbEdOcXlzOUVnLVhINGdVYmNucFFiTFZhWXJvU0NfZm1Hc0hEV0ViaDlsRUx0c1dsb2tnaG9taW5iWjB6OV9HYXNUeEpmUm8?oc=5",
+      "title": "Newmont to Buy Newcrest for $17.5 Billion. Why It May Have Struck More Than Gold.",
+      "snippet": "Barron's, 2023-05-15T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2023-05-15T07:00:00+00:00",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTU9KaHV1U0Q1cHJrRXh1SDJoYzdaQmhTejhpNGlYa0lWUnZsWElybHBUZmlCSHlvakVTeV80Z1lveFpVSXpXWjJyRG5QbG1XNURlZDJNSXUzV29vZEFGbVpJMVNNQXloZHBFVWpQZkpGWmQzd2FnQXdDZGxMYTMxeHVnd2I1bGhyTndfNWR2VGxRdE00RWhtVjdTMTVmS1hvZ3c?oc=5",
+      "title": "Newmont gobbles up Australian miner and B.C. mines",
+      "snippet": "Business in Vancouver, 2023-05-15T07:00:00+00:00",
+      "publisher": "Business in Vancouver",
+      "published": "2023-05-15T07:00:00+00:00",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzRDZFVRYjhiTTc1bHU4bVEyU0FQdHk0UGtaN1VxZ1F3YVk4WUtRU0IyRy1hNWozNXJwZ0NpWklPdnZrN3NuOWd3NXZtbElUT0tyamNMbFk3ekJMNy1VelQtamNOekhBZ1FmTVY1aGZBeXFkZ0V2c1pLcEdjMS1kZ0k0WTQzQThGVGZYSHp5dzc?oc=5",
+      "title": "Newmont Acquires Newcrest, Creating World\u2019s Biggest Gold Mining Company",
+      "snippet": "Investopedia, 2023-05-15T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2023-05-15T07:00:00+00:00",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465923061076/tm2315741d3_8k.htm",
+      "title": "SEC 8-K filed 2023-05-16",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2023-05-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465923060865/tm2315741d1_8k.htm",
+      "title": "SEC 8-K filed 2023-05-15",
+      "snippet": "items 1.01,3.02,8.01,9.01",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NEM/history",
+      "title": "NEM daily price history (Yahoo Finance)",
+      "snippet": "close 43.27 on 2023-05-18",
+      "published_date": "2023-05-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001164727.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1040 Gold and Silver Ores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000021/nem-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-23",
+      "published_date": "2023-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000115752323000631/a53388436.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7326555,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": -9.63,
+      "return_5d_pct": -5.69,
+      "dividend_last": {
+        "ex_date": "2023-03-08",
+        "amount": 0.4
+      },
+      "dividends_ttm": 2.05,
+      "dividend_yield_ttm_pct": 4.74
+    },
+    "company": {
+      "sic": "1040",
+      "industry": "Gold and Silver Ores",
+      "exchanges": [
+        "NYSE",
+        "OTC"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001164727.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 37,
+      "10-Q": {
+        "filing_date": "2023-04-27",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000021/nem-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000115752323000631/a53388436.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-23",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472723000011/nem-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001164727.json",
+      "point_in_time": "facts filed on or before 2023-05-18",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2679000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 11571000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 363000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -475000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.44,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.66,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 794712201,
+        "as_of": "2023-04-20",
+        "filed": "2023-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2725000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5572000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 34387196937,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Gold",
+      "tier": "sp500"
+    }
+  }
+}

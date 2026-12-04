@@ -1,0 +1,100 @@
+{
+  "ticker": "TKO",
+  "date": "2023-07-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-21",
+  "news_cutoff": "2023-07-21T20:00:00Z",
+  "generated_at": "2026-12-04T12:16:28Z",
+  "collected_at": "2026-12-04T12:16:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"TKO\" stock after:2023-07-17 before:2023-07-22",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPei1XbnZnSmlydGhBNHk3QW80QndGTEpDRl9BdzB2bzRRdlhLSGtvRGZQRlI0Q1RTMmE2alA0SjM4QkVRMk52V3E3Z0lhQ20xdTV5Uk9hejZ6X3Rzc05BT25wb2g1REFka1B3ZVUzdTNFUWFhczJoRDBIXzFoQVVsMnBuNFZnZmJscFg0N0dLZ3M0WnlEZEJnRldqX1dUUUNPT29rMlhvVC0tWEpkaVRBS1FqV0Qtd3k4aDVGcF9sa1ZvRThFSXB2LXVPSWlzdlNQ?oc=5",
+      "title": "Thomas Owens \u2018TKO\u2019 celebrates outside of court",
+      "snippet": "Adelaide Now, 2023-07-19T07:00:00+00:00",
+      "publisher": "Adelaide Now",
+      "published": "2023-07-19T07:00:00+00:00",
+      "published_date": "2023-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TKO/history",
+      "title": "TKO daily price history (Yahoo Finance)",
+      "snippet": "close 105.87 on 2023-07-21",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001973266.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7900 Services-Amusement & Recreation Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 573525,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": 4.35,
+      "return_5d_pct": -2.0,
+      "dividend_last": {
+        "ex_date": "2023-06-14",
+        "amount": 0.12
+      },
+      "dividends_ttm": 0.48,
+      "dividend_yield_ttm_pct": 0.45
+    },
+    "company": {
+      "sic": "7900",
+      "industry": "Services-Amusement & Recreation Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001973266.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "point_in_time": "facts filed on or before 2023-07-21"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

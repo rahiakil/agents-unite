@@ -1,0 +1,246 @@
+{
+  "ticker": "UAL",
+  "date": "2023-07-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-21",
+  "news_cutoff": "2023-07-21T20:00:00Z",
+  "generated_at": "2026-12-04T12:16:28Z",
+  "collected_at": "2026-12-04T12:16:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"United Airlines\" stock after:2023-07-17 before:2023-07-22",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc05XeWRjdHJWMXhqZl9zajRwLWplYWh1N3V6RHV4UG1MYkNuYjhtTmhUWThTRmpleEhDSnRLWTBITEp4eXpxX19WeDFaa25yV19KaXAxbDFlNzJYRC01bDAtSFNHSGlLS1ZvUFoycENQNy1JWUtjX3FweWdsOHhTT1dnWGtLQURIWFZB?oc=5",
+      "title": "United Airlines Moves To Terminal 2 At Singapore Changi Airport",
+      "snippet": "Simple Flying, 2023-07-20T07:00:00+00:00",
+      "publisher": "Simple Flying",
+      "published": "2023-07-20T07:00:00+00:00",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjYmtWTkprbVBHYVdaOFNURFNlN3RyOGpwUXhndWRqVHNrck84VFE1QnpBX1ZleUh6M25ZdEJ6aEQzY3k0N1VSOGxpdDh0TGN2RExmenBrS0lteF9aUkYwWWYxSmN2TTEzXzNUM3ZmZHBqeTFnVzlPZEdpVmhLYm8?oc=5",
+      "title": "Deadliest plane crash in United Airlines\u2019 history killed 112 people",
+      "snippet": "WBAL-TV, 2023-07-20T07:00:00+00:00",
+      "publisher": "WBAL-TV",
+      "published": "2023-07-20T07:00:00+00:00",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.66,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZSDdUY3BIU1hfcG5RUlBOdjZycHAtTlJrMGRiUjVVZ0Z2bkZ5UzRkb0NYbUpPRkQ5T0RubFFUTW5wRERST291SVRoVmd1WVlVUUZKRzc3NFBycFJ1NUowejVMSUkwblNfMFE?oc=5",
+      "title": "How Meal Preorders Actually Work On United Airlines",
+      "snippet": "Live and Let's Fly, 2023-07-19T07:00:00+00:00",
+      "publisher": "Live and Let's Fly",
+      "published": "2023-07-19T07:00:00+00:00",
+      "published_date": "2023-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGktd1dXajZUSWZQUHBJa2lHbUtmX2ZsTjNYM1lGY0VjaTRGTUNldlFvbkxoaXI3WVNadDdvMnFkVmlLci1hYTItNTFwdWFIME1QSVE4M3Y3MExUbnMzbGpucl9kLU1MellmOUpJWGFnVFRfZ0Fmckp3UUhkbEtlZlVESzhpemNBMUZWcmZDcVlPT19pWG5wY3Z5RmN3NF9zbFgwelNZS1I3dkN0YVlUemhFSUhicXhnVXh2VDJEbUk?oc=5",
+      "title": "Focus: United Airlines grapples with pilots avoiding the captain's chair",
+      "snippet": "Reuters, 2023-07-18T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-07-18T07:00:00+00:00",
+      "published_date": "2023-07-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQellkODBCckZqTzRseHc4MGZ1LW1IaTc3TEwtWGtBSjd1UFRTUWdPY2RBRXVJR1RxcVdJTmRGUUdROFdmR0tSaXZBLXRhbThOdFVDOUdJN1hJcFU2bDl3b3hUbkZQOC00SXJhUlBSc1Rpa2p2dzZJN3NuMzN1SjVNbjJvNHNPdkJSLXRJaUV2NVbSAZYBQVVfeXFMUFhIMGNNWkNWa3RuNkZUYmVRbk1hZWhtdnlWNWFwM2ZsRzJFcVk5dldCaVV2bUtSaF93VFZ1ZENtNUxqNWF3SW4tR1RWRG5rZnViNnp1QlZjY203NTdhcm1HeWhfZUEzUUd4WW1uMGxYMndYUEpUbGl5bDVkdHhZaHFiTkVJV0xDYnNjd1pqR2FDY3NOdmpR?oc=5",
+      "title": "Caught on camera: Emergency slide falls from plane, United Airlines Boeing 767, on N. Chester Avenue near Chicago O'Hare Airport",
+      "snippet": "ABC7 Chicago, 2023-07-18T07:00:00+00:00",
+      "publisher": "ABC7 Chicago",
+      "published": "2023-07-18T07:00:00+00:00",
+      "published_date": "2023-07-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.586,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000153/ual-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-20",
+      "snippet": "10-Q",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000150/ual-20230719.htm",
+      "title": "SEC 8-K filed 2023-07-19",
+      "snippet": "items 2.02,7.01,9.01",
+      "published_date": "2023-07-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UAL/history",
+      "title": "UAL daily price history (Yahoo Finance)",
+      "snippet": "close 57.61 on 2023-07-21",
+      "published_date": "2023-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100517.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000153/ual-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-20",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000048/ual-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000150/ual-20230719.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-19",
+      "published_date": "2023-07-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7151170,
+      "volume_vs_avg_20d": 1.6,
+      "return_20d_pct": 8.6,
+      "return_5d_pct": 8.01
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100517.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2023-07-20",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000153/ual-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-19",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000150/ual-20230719.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-16",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051723000048/ual-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json",
+      "point_in_time": "facts filed on or before 2023-07-21",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 14178000000,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 50884000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1075000000,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2666000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3.28,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.17,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 327979705,
+        "as_of": "2023-07-13",
+        "filed": "2023-07-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9881000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 26713000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 18894910805,
+      "pe_ttm": 7.05
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

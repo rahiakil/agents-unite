@@ -1,0 +1,160 @@
+{
+  "ticker": "GOOG",
+  "date": "2023-06-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-27",
+  "news_cutoff": "2023-06-27T20:00:00Z",
+  "generated_at": "2026-12-04T14:33:00Z",
+  "collected_at": "2026-12-04T14:33:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2023-06-23 before:2023-06-28",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXdUYXJ6QWFNWWg2U0Y1Z2ZjeVFrTVM1WlRMRmRtdFJkM0FUSjBQTDFlcG4wcUpMbEpweDhrUkd1bWczclZmamVEb0xHZmsyaDZ5MTR2YUdvQmpqWFRZX1hLTlFVcUprMHV0bzQ2WTJSWUFaS21lSGR1M2tYbVJDN3hrQ1ZLR2xjVFNGY2NGUVVrdGpkNVZzeDhuOVA4M0VSN2pxR1RoNU9tOG5FdElPb0F2eHJnMTFH?oc=5",
+      "title": "US Supreme Court lets Google win stand against Genius suit over song lyrics",
+      "snippet": "Reuters, 2023-06-26T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-06-26T07:00:00+00:00",
+      "published_date": "2023-06-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.813,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUElEUFZhYmVoclVNOE95T2gxS1pfQ2dkb1FtWVZqX0w2TVMxZWhLTzR3YWhYNkw4MHJRUkd5WHFFSmlJMW5uc2M3YUZNWXZBcG1yX3EzNlV2N3czSnlLSG5PZ0c2ZU9lQ2otMVBhOWdxLWF4TVNIaWFMSGpRd3JCZVZRTmdQQlRSSjlkYXNoQmhCNUtaNjVFRzF5aG05TU9kT0tuYU12Q3pkbjE0aHRKb3Q4NmwtWTg4TkNQaWJR0gHDAUFVX3lxTE9OYXFwYUp5VjBoR0owcXZIeVlRLXRKdzNmZ2c1S3Q0ZVlxbC1GODU2eEFpMkJ4YnJYbEZqVWx6YUZDWW5kZF9IQ1d1d2RYREkzbHJTRXp6OHloWjlHMWVJQ3lLWEpaeURwd2xTT2FQMkRfRUd5Yjhyb29tLTVrdlNVb0pVVFhxazFrZ3Y5M1VRa1FRTHdmVEZIMnRmbUE5UnBqNXdSSWJmSGcxT0VLbWwyWkJIQ0R1dXJkSVRmS2pnOTd0TQ?oc=5",
+      "title": "Google & Amazon pledge $25 billion in investments after White House meeting with Modi",
+      "snippet": "ThePrint, 2023-06-24T07:00:00+00:00",
+      "publisher": "ThePrint",
+      "published": "2023-06-24T07:00:00+00:00",
+      "published_date": "2023-06-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOG/history",
+      "title": "GOOG daily price history (Yahoo Finance)",
+      "snippet": "close 119.01 on 2023-06-27",
+      "published_date": "2023-06-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 26300505,
+      "volume_vs_avg_20d": 1.04,
+      "return_20d_pct": -5.12,
+      "return_5d_pct": -3.91,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2023-06-27",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 69787000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 284612000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 15051000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 58587000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1.18,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.53,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 12722000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9691000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 13697000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 1514045220000,
+      "pe_ttm": 26.27
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

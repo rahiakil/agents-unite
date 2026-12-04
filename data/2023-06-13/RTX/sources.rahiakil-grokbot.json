@@ -1,0 +1,186 @@
+{
+  "ticker": "RTX",
+  "date": "2023-06-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-13",
+  "news_cutoff": "2023-06-13T20:00:00Z",
+  "generated_at": "2026-12-04T15:48:32Z",
+  "collected_at": "2026-12-04T15:48:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"RTX\" stock after:2023-06-09 before:2023-06-14",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmVvS0ctYnQ4dXcxczlzVDluVHlxU20xeHF5S2h6a0ZaaXhCazRhNDhRMlZxMmt5SERwVXFualFUNncxdzVzbFIwakRWNHJtSUFMeVo5OTFlT3VKUVZoR0tib3BaWi1pX245bUxyYU93d2lfbGpOY2x6YkdTZmR4aDZ6OW1NcnY3eHR0eklvYjV4eFpSUW5CZ2RyVWxoMHBXZHhfVTR6SFctT2ROTVRIMHZUaWpmTjlRQmpBQTB3?oc=5",
+      "title": "GIGABYTE GeForce RTX GPUs are cracking, and the warranty does not cover it",
+      "snippet": "TweakTown, 2023-06-12T07:00:00+00:00",
+      "publisher": "TweakTown",
+      "published": "2023-06-12T07:00:00+00:00",
+      "published_date": "2023-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RTX/history",
+      "title": "RTX daily price history (Yahoo Finance)",
+      "snippet": "close 99.69 on 2023-06-13",
+      "published_date": "2023-06-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000101829.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3724 Aircraft Engines & Engine Parts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000015/rtx-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000009/rtx-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-07",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000013/rtx-20230425.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4351625,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": 3.09,
+      "return_5d_pct": 2.31,
+      "dividend_last": {
+        "ex_date": "2023-05-18",
+        "amount": 0.59
+      },
+      "dividends_ttm": 2.24,
+      "dividend_yield_ttm_pct": 2.25
+    },
+    "company": {
+      "sic": "3724",
+      "industry": "Aircraft Engines & Engine Parts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000101829.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2023-04-25",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000015/rtx-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000013/rtx-20230425.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-07",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000009/rtx-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json",
+      "point_in_time": "facts filed on or before 2023-06-13",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 17214000000,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 68572000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1481000000,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5682000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.98,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.77,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1461142016,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5893000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-25",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 32717000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-25",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 145661247575,
+      "pe_ttm": 26.44
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

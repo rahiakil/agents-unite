@@ -1,0 +1,225 @@
+{
+  "ticker": "DIS",
+  "date": "2023-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-05",
+  "news_cutoff": "2023-06-05T20:00:00Z",
+  "generated_at": "2026-12-04T16:38:32Z",
+  "collected_at": "2026-12-04T16:38:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2023-06-01 before:2023-06-06",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 6,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEg2dVZ3RV9iQXpzZi1qNVpfYkRVUlNKMm9ranRrMnBwZWRnektlNjZ3dW5uQlh4TWlVdXRONlVKTkFXdWZvS01tcDF6V05GZUJvaDctanV5U284eGtiZVJSSnFfbnRxeTlEZTFJR0tWaUczYko3N19XTVFoMDE1MFVaLWJiejBET0lxenpVYzJrMEh2aFBLQmc1Y3JTMTktZmVTUQ?oc=5",
+      "title": "Who Is Allen Winsor, the New Judge in Disney-DeSantis Lawsuit",
+      "snippet": "Business Insider, 2023-06-04T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-06-04T07:00:00+00:00",
+      "published_date": "2023-06-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHNlWkppNDI0ejBrdF9QLVpYU00zN1h3N09WOWhqTk1QcjVfSndRbkl1bGZEVHdzQ0lMdWk0dDBydnJNUTBDNDNRblg4cmUwdG9OYUFGMDJRNFlFWlhkc21CSVQ1SFJGaVFpMjF4aUpoM0JFSkMyZktHM1VscWxNWmFVVGV2WVV2OHpUanJWUjk1b051enNlTGxhWDFkUQ?oc=5",
+      "title": "EXCLUSIVE: Walt Disney's Pixar targets 'Lightyear' execs among 75 job cuts",
+      "snippet": "Reuters, 2023-06-03T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-06-03T07:00:00+00:00",
+      "published_date": "2023-06-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.06,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2ZVMzFrbTVHWGdOM0w1T0IzZ283bi15RHp0dGdMTHl0Z196XzR0clBEaXdTc1F2X1did2N4VUFocnBmNHhBeFc5LWNBLWVRUy0xMm9CYTh2czZ5UmxlMTQ4RzB2RkkzVWYwTDdJRGpsblpwQi1KWEtkVEVoS3NYMkE2cnhlalBwM3lNS1NNd01yek5LWnNqVlh4UFVhemdWaWFCbThzWEd6NFhHb2MzV29VR1FTOWd00gG-AUFVX3lxTE9vV2JwRFR0aHVRX094VGJpTGFsRmZkbE1GZW9CaGFPQjZ4SzM3QUFUQ1Jrd2lYU0d6T0hZcWZKUkw1LUZJWGNiZnhibXB1bDEtMFJJUWZpRFRHU1U2Tkx1RkFHZGdYZmt5MmRybno1NERRNkR2c19RNTA1TFdGVW1feENESGVVUWF2OGNCSURCekxwQjJWXzNxQmRQTkZvVHNhdm1Pa1N1ZVp2UlViUERUakFCMGpRNWZmZ2t2T3c?oc=5",
+      "title": "Judge removes himself from Disney lawsuit, but not for reasons cited by DeSantis",
+      "snippet": "PBS, 2023-06-02T07:00:00+00:00",
+      "publisher": "PBS",
+      "published": "2023-06-02T07:00:00+00:00",
+      "published_date": "2023-06-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemxUQXRyM0pLRXBhSUNvSlBjVVY3YUptLTZDbkYtVWlsOVhDdUNpdmdDU2c5UmZBbGlSMkw4SGJOazRwUFJjZHpPN1RWaVNwbU4yMEFZdEJ2VXRlRmRKU1dWcU05M0R5WlliekVrUXU4OElxZ2pCZmhsbVFfMTc5ZzVHTEJsM29KMkdjYnJvUmxTNjB6djhWRzZ0by1IaFhfZjdqUXVSUFFpcmNpUkZHVHpLRjdKczJkSktwenp3YUpRTU0xeEt2M3FOcV9JeHpXVWlIeExMY2Ezd2w0VjktdzA0Mkk4SXhUZl9yTUNFQWRnUEdOdVBWRXlXNjNaMThaREJ6a0sycTJpbjVQdEJUdzRjREJzT01odG5z0gGgAkFVX3lxTE16anJIUHd2dUp1SzFfM2gwLVI5c0FuS0pKbEQyc1ZLMGtYdURPQ0hNam9ZV1FhdVBaLThzeTFBeXhkMGRIN0JBN0RDV09NOU9ReFBaU2hsYmNqRGhodGhpQ3NpaXY1UlNkREp2UVEzVExucUd3d0JKbXN5Y25wM0pZY3pzaHQtcVdnSUpQSTlMdEhXczQ3SVQwYk9jTDBHWE1HNkh0dTJDWk5yMWpEc1lQNXBqN0FjYXVlUHhyMW1KTmRNR0p5RDZmZDdPUU9xOTQ2UHhnWGZCRkVSVkhsRVoyejJVUHZ5Tkh0aE5BSTNsTlVSWGFfU00xb3dvaHdnUm1CUEEyRW9iQ1BTUldSSEVuZmtJZXM0Yk9Ld3NFeWJveA?oc=5",
+      "title": "'Nothing more than rank judge-shopping': Obama-appointed jurist goes off on DeSantis for 'meritless' attempt to remove him from Disney case, steps aside anyway",
+      "snippet": "Law and Crime News, 2023-06-02T07:00:00+00:00",
+      "publisher": "Law and Crime News",
+      "published": "2023-06-02T07:00:00+00:00",
+      "published_date": "2023-06-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000107/dis-20230526.htm",
+      "title": "SEC 8-K filed 2023-06-02",
+      "snippet": "items 2.06,9.01",
+      "published_date": "2023-06-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 91.0 on 2023-06-05",
+      "published_date": "2023-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000099/dis-20230401.htm",
+      "title": "SEC 10-Q filed 2023-05-10",
+      "published_date": "2023-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm",
+      "title": "SEC 10-K filed 2022-11-29",
+      "published_date": "2022-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000097/dis-20230510.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-10",
+      "published_date": "2023-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 16325200,
+      "volume_vs_avg_20d": 1.13,
+      "return_20d_pct": -9.47,
+      "return_5d_pct": 3.07
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2023-05-10",
+        "report_date": "2023-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000099/dis-20230401.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-10",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000097/dis-20230510.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-11-29",
+        "report_date": "2022-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2023-06-05",
+      "revenue": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 21815000000,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:Revenues",
+        "ttm": 86981000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 1488000000,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 4605000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 0.7,
+        "latest_quarter_filed": "2023-05-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.27,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-04-01 - YTD 2022-04-02"
+      },
+      "shares_outstanding": {
+        "value": 1827304988,
+        "as_of": "2023-05-03",
+        "filed": "2023-05-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10453000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-10",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 45066000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 166284753908,
+      "pe_ttm": 40.09
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

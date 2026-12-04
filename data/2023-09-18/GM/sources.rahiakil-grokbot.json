@@ -1,0 +1,192 @@
+{
+  "ticker": "GM",
+  "date": "2023-09-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-18",
+  "news_cutoff": "2023-09-18T20:00:00Z",
+  "generated_at": "2026-12-04T06:44:53Z",
+  "collected_at": "2026-12-04T06:44:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2023-09-14 before:2023-09-19",
+  "news_stats": {
+    "raw": 22,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 9,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDBSWEhNQkhCc1FsYlZUMlJ1UFI0V0dBS2FIRHh0d1lrdV80d0h1M3BDazhUVEdvRF9NQXRPM1RzQWF2T1Nybm1UTFBDMVlpd1IyUzg2VHU2ZmgwVWc0b25hMnFNaWNwSHFsWVNwQklkTi1CMzNWZDRUdFdzTlpjNC1vWi10cHNQTUl1RS0yVUMyc0t3c2NCNmZrRzI0SE92?oc=5",
+      "title": "Here's how General Motors' CEO Mary Barra justifies her $29 million salary",
+      "snippet": "Business Insider, 2023-09-16T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-09-16T07:00:00+00:00",
+      "published_date": "2023-09-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW1CTmVMczRTSE1LOEtXNTVaTnNnei1NTzV5dWstRUptTFVybGhiSTJ1TkdfYmFWTlRnRzRBTGZEaHpjcnU2M29pWW5UR0w3bU9RT21YSk5BZ2pfcl8wLXJ5YnF5dzhkNDhvYkFhX2h3RVVERXM2M201Z0ZVTzk2V01sVEJEVGhRaGxRcENMMUVyWGM4a3VURS1nV3A?oc=5",
+      "title": "The UAW\u2019s Shawn Fain wants to wreck \u2018the billionaire class\u2019 as analysis reveals Ford, GM and Stellantis CEOs make at least 281 times their average employee",
+      "snippet": "Fortune, 2023-09-15T07:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-09-15T07:00:00+00:00",
+      "published_date": "2023-09-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 33.34 on 2023-09-18",
+      "published_date": "2023-09-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000098/gm-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-25",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000095/gm-20230725.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-25",
+      "published_date": "2023-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 11190810,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": 0.66,
+      "return_5d_pct": 2.21,
+      "dividend_last": {
+        "ex_date": "2023-08-31",
+        "amount": 0.09
+      },
+      "dividends_ttm": 0.36,
+      "dividend_yield_ttm_pct": 1.08
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2023-07-25",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000098/gm-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000095/gm-20230725.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-31",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2023-09-18",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 44746000000,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 169729000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2540000000,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 10170000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1.83,
+        "latest_quarter_filed": "2023-07-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.19,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1375905293,
+        "as_of": "2023-07-13",
+        "filed": "2023-07-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 26753000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 45872682469,
+      "pe_ttm": 4.64
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

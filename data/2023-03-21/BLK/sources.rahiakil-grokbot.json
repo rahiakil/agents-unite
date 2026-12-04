@@ -1,0 +1,124 @@
+{
+  "ticker": "BLK",
+  "date": "2023-03-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-21",
+  "news_cutoff": "2023-03-21T20:00:00Z",
+  "generated_at": "2026-12-04T23:45:01Z",
+  "collected_at": "2026-12-04T23:45:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-03-17 before:2023-03-22",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHdHNU5MTVAyRWtGdW1SQ29QbEdzZkhpUzRIZm1YZkxRenpGazBzdTZhUWJDN2h6QTBLbExITXdHVU5KencyZ2cwLVRCdTdndVhPQjg2QmFyQm5zN3ZHRmxyMHNvOTROLVRLMExWaGtyYkxPekhkbng0VVhkVmYyZ2xqUEROQ0VfMWVycldhSklxM1NGT1BwQ3BuaDZ6WVlJWnc0THBLZG5Iek5ONHp5dVJTZ0VHa29Oa2pfSUpIdXJxTXVR?oc=5",
+      "title": "BlackRock Investment Institute downgrades credit, favors short-term bonds for income",
+      "snippet": "Reuters, 2023-03-20T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-03-20T07:00:00+00:00",
+      "published_date": "2023-03-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX0s1dEFaSHhINGx6Mnk4UVdRUjdWUFVVenlfWlNTa0RndzZHWnFjdTlqd0pLNjBMRkVyWkU4T191dU9GRjNrVG0yRmZKTzdyTjFqUElhTVVqbU10QWJubzZnTWZ2Z3RYSTFUYkgySTVpRUtud0F2SW1QdDJZTUNQc00zMVZobWNtck1mWEFhOEZSbUZuZmVYSmRtQTZLa0hrR1hyNnptVE0zTmgxQmNqdXo2WjV1Mzd3?oc=5",
+      "title": "BlackRock says not participating in any plans to acquire Credit Suisse",
+      "snippet": "Reuters, 2023-03-18T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-03-18T07:00:00+00:00",
+      "published_date": "2023-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOU01SlNfa1l6RVd5YVZxT0ljdGVDOFlxY3kxekVZTnowUnZMSGhFNk9MVy1DZUh2RWQ3LVhCTnozWU1NYm51M2EwbkY0N0dTd2xpZk4wdF9PNnlyU1NXcGFnS2RpaHJpVXk4RnZ6dUktVTlPMldtUldnSnQ5blBLMHNnV2ktcWNwMjJYcXpBNE1adFhSTDlTQXg1d1pXd0NxZXRLOFVra2VXb0hPSEl5YTNWOXN2X2s?oc=5",
+      "title": "BlackRock CEO Larry Fink sees retirement as \u2018silent crisis\u2019 facing global economy",
+      "snippet": "MarketWatch, 2023-03-18T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2023-03-18T07:00:00+00:00",
+      "published_date": "2023-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 662.15 on 2023-03-21",
+      "published_date": "2023-03-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 839025,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -4.83,
+      "return_5d_pct": 3.81,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.97
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-03-21"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

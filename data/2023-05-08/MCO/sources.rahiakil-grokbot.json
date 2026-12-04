@@ -1,0 +1,207 @@
+{
+  "ticker": "MCO",
+  "date": "2023-05-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-08",
+  "news_cutoff": "2023-05-08T20:00:00Z",
+  "generated_at": "2026-12-04T19:16:08Z",
+  "collected_at": "2026-12-04T19:16:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moody's\" stock after:2023-05-04 before:2023-05-09",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjh2T3ZwZHNDUTdpNHpFTWZqR243VWk5LWZaRzM2MExrY09KZm5HSlBmMm9CTV9yeDY3Y0NKWENoRFdHR05SNG1mM0wxYVEwREtNald0MTBfQXdHNDF5dGVWeW5aOWlpYnYxR0hOdlJ5VEFNc0RIU2U3LVA2UlI3Q3Q4Wmx3MUQ0cGdubkU0X1pCWHo4aURuLVNQSnJKSmRSZmhvRnJKQ0NVNzRGNHFQSFdIQnNzdGgzOFlhaV84UVB4cVVEeExVWXRqeTM4TEZJaDF0NTh2OFNkQ2d5RUFKUg?oc=5",
+      "title": "WVU Medicine receives strong financial ratings from S&P, Moody's",
+      "snippet": "WV News, 2023-05-07T07:00:00+00:00",
+      "publisher": "WV News",
+      "published": "2023-05-07T07:00:00+00:00",
+      "published_date": "2023-05-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCO/history",
+      "title": "MCO daily price history (Yahoo Finance)",
+      "snippet": "close 305.94 on 2023-05-08",
+      "published_date": "2023-05-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001059556.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7320 Services-Consumer Credit Reporting, Collection Agencies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000030/mco-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-26",
+      "published_date": "2023-04-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000016/mco-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000023/mco-20230425.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000120919123026910/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 682290,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 3.48,
+      "return_5d_pct": -2.34,
+      "dividend_last": {
+        "ex_date": "2023-02-23",
+        "amount": 0.77
+      },
+      "dividends_ttm": 2.87,
+      "dividend_yield_ttm_pct": 0.94
+    },
+    "company": {
+      "sic": "7320",
+      "industry": "Services-Consumer Credit Reporting, Collection Agencies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001059556.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2023-04-26",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000030/mco-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000023/mco-20230425.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-15",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955623000016/mco-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1059556/000120919123026910/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json",
+      "point_in_time": "facts filed on or before 2023-05-08",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1470000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5416000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 501000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1377000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.73,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.51,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 183500000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2119000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6963000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 56139990000,
+      "pe_ttm": 40.74
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

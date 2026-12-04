@@ -1,0 +1,183 @@
+{
+  "ticker": "PYPL",
+  "date": "2023-03-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-24",
+  "news_cutoff": "2023-03-24T20:00:00Z",
+  "generated_at": "2026-12-04T23:18:23Z",
+  "collected_at": "2026-12-04T23:18:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"PayPal\" stock after:2023-03-20 before:2023-03-25",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeDc4NmwxZjhvRm9qd0hDa2pxS3RJNDhYUDlxUTlzUFpRaExqYk5zcVpuTzl6S01SaUFnZmhTbnNOWE10cGk5UlA2VzVSVjFtWnd5ZzY1TWp0STJBQ2VXVEc3TVpQZjVsZ25ETENMRzNvZGFwb2NiOTNqZndTUFJMei1nUExnVVF0WmJMQ0RCbENDckROMTJDZA?oc=5",
+      "title": "If You'd Invested $1,000 in PayPal in 2015, This Is How Much You'd Have Today",
+      "snippet": "The Motley Fool, 2023-03-21T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-03-21T07:00:00+00:00",
+      "published_date": "2023-03-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PYPL/history",
+      "title": "PYPL daily price history (Yahoo Finance)",
+      "snippet": "close 73.88 on 2023-03-24",
+      "published_date": "2023-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001633917.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000167/pypl-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-04",
+      "published_date": "2022-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391723000033/pypl-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-10",
+      "published_date": "2023-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391723000031/pypl-20230209.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-09",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12480915,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 0.45,
+      "return_5d_pct": 1.22
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001633917.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 15,
+      "10-K": {
+        "filing_date": "2023-02-10",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391723000033/pypl-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391723000031/pypl-20230209.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-04",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000167/pypl-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "point_in_time": "facts filed on or before 2023-03-24",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 7383000000,
+        "latest_quarter_filed": "2023-02-10",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 27518000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 921000000,
+        "latest_quarter_filed": "2023-02-10",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 2419000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.81,
+        "latest_quarter_filed": "2023-02-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 2.1,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1131373298,
+        "as_of": "2023-02-03",
+        "filed": "2023-02-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6800000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-10",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 10417000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 83585859256,
+      "pe_ttm": 35.18
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

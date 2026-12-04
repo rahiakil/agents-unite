@@ -1,0 +1,100 @@
+{
+  "ticker": "XOM",
+  "date": "2023-07-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-07",
+  "news_cutoff": "2023-07-07T20:00:00Z",
+  "generated_at": "2026-12-04T13:36:59Z",
+  "collected_at": "2026-12-04T13:36:59Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2023-07-03 before:2023-07-08",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWpzZ1I3TVh4TUJpUEJQdjZLZEFXN3hFbFNSS2xyS3F5U1kyUzVHMjZnZllGRjB5VjlkNU16Ums3Z1RCNUw0YlNVTVNXVlcybnJKRHp2Z3I5Y0dWWEhYRXlTMlpLWGNhR21uVEVFYThKbTNUQ1hwZEg0LTFONEtqLWU1YkFhZEdsTXpYeEdXa01Jd2ExM0NHaW9qTTZtT2lQLXJlc0JtQTV0Z1F1aENXVXh3?oc=5",
+      "title": "Exxon\u2019s Meager Bonuses Make Attracting More Traders Difficult",
+      "snippet": "Bloomberg.com, 2023-07-05T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-07-05T07:00:00+00:00",
+      "published_date": "2023-07-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.602,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 103.16 on 2023-07-07",
+      "published_date": "2023-07-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15498235,
+      "volume_vs_avg_20d": 1.41,
+      "return_20d_pct": -4.95,
+      "return_5d_pct": -3.32,
+      "dividend_last": {
+        "ex_date": "2023-05-15",
+        "amount": 0.91
+      },
+      "dividends_ttm": 3.61,
+      "dividend_yield_ttm_pct": 3.5
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2023-07-07"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

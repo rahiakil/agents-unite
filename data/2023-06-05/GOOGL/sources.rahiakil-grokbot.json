@@ -1,0 +1,148 @@
+{
+  "ticker": "GOOGL",
+  "date": "2023-06-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-05",
+  "news_cutoff": "2023-06-05T20:00:00Z",
+  "generated_at": "2026-12-04T16:38:32Z",
+  "collected_at": "2026-12-04T16:38:32Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2023-06-01 before:2023-06-06",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUHVOTWpmcmRLVzhxcldHRGVFWnBTd2ZpbVVod201RTBERXExZ0IwVG1nSjBOZU5FMDZNbGFQOWN2RTlMRjk5c0Q5SURoMVhwWnBMcjkxa2oxZk1SN0hjQTlOMmk5MGNJU3IxRVJja3hpa1Z3RFFzXzk3RmtveHRPb1NJeUp2cld5SWs5Q0RqeTl0V1dqMGd4aGRlZEw2UTh6OU4zc2JtOThGNVhVM19QMUx3V3BoN2o0d2ZXUVFCek1ONjF5RU9vTXhubmI3VnpydW5adUlmbXZqYUE40gHiAUFVX3lxTE9BSG12VXhUMFBJTTJld2ZybDVnQ0tLM3B0emZDTTIyeXpMT2ttak8wSDZROEs4T0FLUDRBSjhkU2JxOGdWQVB1eDA3cUVhbmltLXdmOVZ3dl9RZ1BwSFFWVVhtbFNERFJ4enpaaFFrM0QyX3BCSDdmY29rLW9UamVja2J6LU1lS2V0SE1OanhnN2tUMnZScXJlMWpqc0Y3Wk91bkstZW9Bb2RHTlBpZVhRMVRzekVtUEhRcWFRakhwREZGX1d5YTUzaWlKeHk5WVZuRHhQbjVJNEZHN19WTXhBRGc?oc=5",
+      "title": "Google leads funding round for Indian space startup Pixxel",
+      "snippet": "The Times of India, 2023-06-02T07:00:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2023-06-02T07:00:00+00:00",
+      "published_date": "2023-06-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOGL/history",
+      "title": "GOOGL daily price history (Yahoo Finance)",
+      "snippet": "close 126.01 on 2023-06-05",
+      "published_date": "2023-06-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 38773510,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": 19.36,
+      "return_5d_pct": 1.12,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2023-06-05",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 69787000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 284612000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 15051000000,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 58587000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1.18,
+        "latest_quarter_filed": "2023-04-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.53,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 12722000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9691000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 13697000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 1603099220000,
+      "pe_ttm": 27.82
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

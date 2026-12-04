@@ -1,0 +1,168 @@
+{
+  "ticker": "ADSK",
+  "date": "2023-07-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-03",
+  "news_cutoff": "2023-07-03T17:00:00Z",
+  "generated_at": "2026-12-04T14:00:09Z",
+  "collected_at": "2026-12-04T14:00:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Autodesk\" stock after:2023-06-29 before:2023-07-04",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ADSK/history",
+      "title": "ADSK daily price history (Yahoo Finance)",
+      "snippet": "close 203.7 on 2023-07-03",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000769397.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000769397.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000110/adsk-20230430.htm",
+      "title": "SEC 10-Q filed 2023-06-01",
+      "published_date": "2023-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000036/adsk-20230131.htm",
+      "title": "SEC 10-K filed 2023-03-14",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000106/adsk-20230525.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-25",
+      "published_date": "2023-05-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1607215,
+      "volume_vs_avg_20d": 0.51,
+      "return_20d_pct": -0.26,
+      "return_5d_pct": 1.45
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000769397.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2023-06-01",
+        "report_date": "2023-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000110/adsk-20230430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000106/adsk-20230525.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-03-14",
+        "report_date": "2023-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939723000036/adsk-20230131.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000769397.json",
+      "point_in_time": "facts filed on or before 2023-07-03",
+      "revenue": {
+        "latest_quarter_end": "2023-04-30",
+        "latest_quarter": 1269000000,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5104000000,
+        "ttm_end": "2023-04-30",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-04-30 - YTD 2022-04-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-30",
+        "latest_quarter": 161000000,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 838000000,
+        "ttm_end": "2023-04-30",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-04-30 - YTD 2022-04-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-30",
+        "latest_quarter": 0.75,
+        "latest_quarter_filed": "2023-06-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.89,
+        "ttm_end": "2023-04-30",
+        "ttm_basis": "FY 2023-01-31 + YTD 2023-04-30 - YTD 2022-04-30"
+      },
+      "shares_outstanding": {
+        "value": 213726419,
+        "as_of": "2023-05-24",
+        "filed": "2023-06-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1909000000,
+        "as_of": "2023-04-30",
+        "filed": "2023-06-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2300000000,
+        "as_of": "2023-04-30",
+        "filed": "2023-06-01",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 43536071550,
+      "pe_ttm": 52.37
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

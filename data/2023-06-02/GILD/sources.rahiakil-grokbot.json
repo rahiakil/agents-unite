@@ -1,0 +1,186 @@
+{
+  "ticker": "GILD",
+  "date": "2023-06-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-02",
+  "news_cutoff": "2023-06-02T20:00:00Z",
+  "generated_at": "2026-12-04T16:46:41Z",
+  "collected_at": "2026-12-04T16:46:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Gilead\" stock after:2023-05-29 before:2023-06-03",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnFBUXhOTEw1bkhRN0JocVM5amFqU2VkaXg1dzctdWItajhjZ2JOZDc5X2tXa3hCN2dWdHpja2k0bFVpM25GYTBkbURSQU9ObEV3MG9scWhPYWN3d3piVXp6TGtXcExqdHFfYmN0S1pYdDFaVEFKMXJ1dHlJZUxSUW1GaDdQS3dRZFhZOXAyTndpXzBSS1JMQjQ3VWx2UWhDWnV1cTdJUERJT0VzbkF5MGsxZFlBVWd4M01XeWJNZ0ZMdjBk?oc=5",
+      "title": "Gilead\u2019s Novel Work in Lung Cancer",
+      "snippet": "Gilead Sciences, 2023-05-30T07:00:00+00:00",
+      "publisher": "Gilead Sciences",
+      "published": "2023-05-30T07:00:00+00:00",
+      "published_date": "2023-05-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GILD/history",
+      "title": "GILD daily price history (Yahoo Finance)",
+      "snippet": "close 77.89 on 2023-06-02",
+      "published_date": "2023-06-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000882095.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000017/gild-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-03",
+      "published_date": "2023-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000007/gild-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-22",
+      "published_date": "2023-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000014/gild-20230427.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5110465,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": -0.8,
+      "return_5d_pct": 0.31,
+      "dividend_last": {
+        "ex_date": "2023-03-14",
+        "amount": 0.75
+      },
+      "dividends_ttm": 2.94,
+      "dividend_yield_ttm_pct": 3.77
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000882095.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2023-05-03",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000017/gild-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000014/gild-20230427.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-22",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000007/gild-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json",
+      "point_in_time": "facts filed on or before 2023-06-02",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 6352000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 27043000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 985000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5539000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.81,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.45,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1247352689,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4936000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 22956000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 97156300946,
+      "pe_ttm": 17.5
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

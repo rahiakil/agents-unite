@@ -1,0 +1,187 @@
+{
+  "ticker": "MTH",
+  "date": "2026-12-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-04",
+  "news_cutoff": "2026-12-04T21:00:00Z",
+  "generated_at": "2026-12-04T21:38:28Z",
+  "collected_at": "2026-12-04T21:38:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Meritage Homes\" stock after:2026-11-30 before:2026-12-05",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 2,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGZYUHRlcmlPb2YtYzBkcTl4S2N1SUlaOUt1SjBYQk53WmI5cy05dllpSmR0aFlyeC1oSE1xSFVQMU52V19WYzRzU3dyQWpwb05nVlFicDJvRC1rTTI0ZUdrOENvQWl2ejFpYzBsczNGVWx4T19uTDBaZXlMZUk1TjdHUDVnYUdLWlFXbUtzQQ?oc=5",
+      "title": "Meritage Homes Corporation (MTH) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-12-02T20:48:27+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-02T20:48:27+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MTH/history",
+      "title": "MTH daily price history (Yahoo Finance)",
+      "snippet": "close 62.83 on 2026-12-04",
+      "published_date": "2026-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833079.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000833079.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1531 Operative Builders",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000135/mth-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-30",
+      "published_date": "2026-10-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000010/mth-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000133/mth-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 669365,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": -11.54,
+      "return_5d_pct": -5.75,
+      "dividend_last": {
+        "ex_date": "2026-09-15",
+        "amount": 0.48
+      },
+      "dividends_ttm": 1.87,
+      "dividend_yield_ttm_pct": 2.98,
+      "split_last": {
+        "date": "2025-01-03",
+        "ratio": "2:1"
+      }
+    },
+    "company": {
+      "sic": "1531",
+      "industry": "Operative Builders",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000833079.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2026-10-30",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000135/mth-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000133/mth-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/833079/000083307926000010/mth-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833079.json",
+      "point_in_time": "facts filed on or before 2026-12-04",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1412381000,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 67784000,
+        "latest_quarter_filed": "2026-10-30",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 297754000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.05,
+        "latest_quarter_filed": "2026-10-30",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.47,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 64423225,
+        "as_of": "2026-10-26",
+        "filed": "2026-10-30",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 677498000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-30",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 905055000,
+        "as_of": "2013-12-31",
+        "filed": "2014-02-19",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 4047711227,
+      "pe_ttm": 14.06
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "tier": "sp600"
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "ticker": "KO",
+  "date": "2023-08-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-04",
+  "news_cutoff": "2023-08-04T20:00:00Z",
+  "generated_at": "2026-12-04T10:51:02Z",
+  "collected_at": "2026-12-04T10:51:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coca-Cola\" stock after:2023-07-31 before:2023-08-05",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSnR4TnpzRXJzaF9BeVBTRUxIVUtrei1NVkJSTlRoSW5xWkVZdGxMVmhub0xKSHAwT3diOG9zSUFKQkJOenFLZF80WWlwajFEU0kyV2RYd2tHWkhNZXVPcWxWMEFPMW1xbjBqc2NGYm8xTVUtdmctd2JQa1owTzVqLVVkUmVpV3JCNUhBRHh4bnVzcUp4WmVpcWRPT0Utb0ZxeWY0?oc=5",
+      "title": "Aboitiz Equity Ventures offersto buy Coca-Cola Philippines",
+      "snippet": "SunStar Publishing Inc., 2023-08-03T07:00:00+00:00",
+      "publisher": "SunStar Publishing Inc.",
+      "published": "2023-08-03T07:00:00+00:00",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVENpRkR3SXRoLWZzZVRqWXhqYk0wcGFLNDc2YzVnam9YaWRBYUVHTHlmSlN0bHB5czRxZW96OXowYkp1NWt6OXZxRUQ5QjJCbU0zd1dYNjJwQjZCYUNNOE1jdTR6ay1Dbmw2UmNLMGZJYlZMLUo5TEVWSEF6cUZoM09PSHJLQ0ZFQ2c?oc=5",
+      "title": "2 Charts That Show Coca-Cola's Resiliency",
+      "snippet": "The Motley Fool, 2023-08-03T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2023-08-03T07:00:00+00:00",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFGWUJtYTFjb2I4NHB0dGtVU1VYcjY3VHI5MWFzeUdsdlFjd3BKejJpOTViQjA1R0RhbzFtREczVW1UaUFvS19QMktxOWRCckNaeU9IaGNENkxLVjZmdFh1SllQREM5RmZEYUVyMHBWdFdkTWVmVk1SSHVHRUhQaFlXbXR2YXBib2R3dDFvN3RPZnJyeldra3Rn?oc=5",
+      "title": "How Coca-Cola used personalized ads to reach millions with 1 video",
+      "snippet": "Google Business Profile, 2023-08-02T07:00:00+00:00",
+      "publisher": "Google Business Profile",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGVoMEdrdC14YjF0blEyYXZmTVdiQTRmQUZXVmlDSzdJV0d6Ty00NnhHQ0ljV3FpOG4wMHIxT2h0b3JFSVdrTW1rZ0txb0pMX1pzaFBxNW0ydk1kdzN6M2Vtd29kSnlTams0enY2eWlZd1RxSXFETzBzMkNac3lqYmFOeVFRWTZYUGI0Y1VGTTZ6bHcxTF9BS01n?oc=5",
+      "title": "Breakingviews - COMMENTARY: Coca-Cola bottler bulks up challenged empire",
+      "snippet": "Reuters, 2023-08-02T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0h3QW5nODZsU2NJS0kxLU9aSXZMTm5DR2hINzdwY251a0YzVnN1T1hUMzUyTnB4Umx2bFpydUdyOC1JWm5YMk5mQkJISzMxTUN6X3dmVVpzcDVaTUpEUmJxUTJPQS1XdHYxMjdSVVNrd253Qnh2cTVjcVlUbmJTeXhZeElOcW52aFBnRWkxWmZCcDFkSmt6UmU1UldzTWFVeF9OQ0J3?oc=5",
+      "title": "Aboitiz, foreign partner in talks to buy Coca-Cola Beverages Philippines",
+      "snippet": "Rappler, 2023-08-02T07:00:00+00:00",
+      "publisher": "Rappler",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEd5N0Zmbks4WHJfbHM3RmdEV2NFWmtYTGlFV2FBaC1IeUM4Tk9hV3FqVnE5SldaVnNNd0VXRTBvQTY4Zm9KOVlUOHdTYU5hTnF5elhNNU5ZSnNOUFpmT2NpWkxlYjhfMG1vLUZ6LW10M2sxdFgxZGxpYUF5NEpOTWx1NmJubzg0dFhsZEg4RmpjcUh1czl1XzVkcWJlU1RWbzl0VXJKcFhQaGNMcThYZ3ZzemVySHY1ekN4TkpFVjRHMW_SAcgBQVVfeXFMT05tUjQtQmhtVk5FYVJoU2ZzbV9nbkpzclZpS1R5bHg2MHU0cWdDMkVGU0NkdnN5cXZIa1p2aU5YNlVRb1FQdjBzZ2dXUlphc0xjejIwQjlFX3EzM2pOUzJycG51dGpjOGJtWjU5cmk5TDI2OE1EM21CaExnZTVnbVNWRzFwRU1hbnV6emxrN215alJTUm9XZVRUQ2pOUU9MUEFLM3k4RkZPMEp5bFlFcWFJRXBxeS1yRXo5OU9naXAzOU1LQnZDUDI?oc=5",
+      "title": "Aboitiz, CCEP acquiring Coca-Cola Beverages Philippines for $1.8B",
+      "snippet": "GMA Network, 2023-08-02T07:00:00+00:00",
+      "publisher": "GMA Network",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOHJZTkVZdGZhUlNGSEdVY2NHMXpKM0xmZmRDc3FjTXlKRXVmbGxNVmhaRDUtRjdxQ2RRY2xHSHlDYldyQVFNbzZPcDMzYVRhTFpuNmZmVWh1SzBKWXZ1YlZOd0tteS1tOEh2TFdTdUplU01aWkl4c3RjaEg0V1lnWEpBU1U2RzIyak0zN3BwT0EzOUlTc1IzelExaXN0NUd4WkpWSFlB0gGsAUFVX3lxTE9nRHlXeGU0N3VrRVp1dHZrNEYxc05LczNJMkx0aWE0ZWVnWElNRUNsSGhMY2k4NW9WaHhkYnZYUXlxQXhPa21SZXNSTXoySVdWTEJGMnAwR3pkdGUxQ1dxZWRPQkhMQ2RSVEVYaUJEM05VTkVvTlBRa2N3cFpZOVNNaUtKallmNkNDc3d2S0kxeGVUQVpzM01JUnBRNXNuY2U0RlVCaUFlVXhxZGo?oc=5",
+      "title": "Aboitiz proposes Coca-Cola Philippines acquisition",
+      "snippet": "Philstar.com, 2023-08-02T07:00:00+00:00",
+      "publisher": "Philstar.com",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3ZCdG5iQmtPaXJjSVo3MjVFUjB5SDIxOW1icVRwOEFTRXFBQjZXNUhKdXBOcW5VdXl2U0E4YWRfb1VQMnFPMXNseVFHcWdrWDB1OWpUR0ozRFN3UWFnRlZrOVdKSW1MTWlxdGZUTHNhVmlHZ29IMk9VWU1iWlFnX01hamNabXJaUlVHOGFpc1lVZmp4Yi1DOFp6QlpoeDR4WmVYbWlzaERuSUVqUTRRZzhkQjRxM0k?oc=5",
+      "title": "Aboitiz Equity Ventures, Coca-Cola Europacific Partners to acquire Coke PH biz for US$1.8b",
+      "snippet": "marketech apac, 2023-08-02T07:00:00+00:00",
+      "publisher": "marketech apac",
+      "published": "2023-08-02T07:00:00+00:00",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KO/history",
+      "title": "KO daily price history (Yahoo Finance)",
+      "snippet": "close 60.71 on 2023-08-04",
+      "published_date": "2023-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000021344.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2080 Beverages",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000048/ko-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-27",
+      "published_date": "2023-07-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/ko-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-21",
+      "published_date": "2023-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000045/ko-20230726.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000112760223021988/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000112760223021493/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12383170,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": 1.59,
+      "return_5d_pct": -2.83,
+      "dividend_last": {
+        "ex_date": "2023-06-15",
+        "amount": 0.46
+      },
+      "dividends_ttm": 1.8,
+      "dividend_yield_ttm_pct": 2.96
+    },
+    "company": {
+      "sic": "2080",
+      "industry": "Beverages",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000021344.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2023-07-27",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000048/ko-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000045/ko-20230726.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-21",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/ko-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 206290,
+      "value_bought": 0,
+      "value_sold": 12838128,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/21344/000112760223021988/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/21344/000112760223021493/form4.xml"
+      ],
+      "net_shares": -206290,
+      "net_value": -12838128,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
+      "point_in_time": "facts filed on or before 2023-08-04",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 11972000000,
+        "latest_quarter_filed": "2023-07-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 44140000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-07-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2521000000,
+        "latest_quarter_filed": "2023-07-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 10512000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-07-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 0.59,
+        "latest_quarter_filed": "2023-07-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.43,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-07-01"
+      },
+      "shares_outstanding": {
+        "value": 4324344812,
+        "as_of": "2023-07-25",
+        "filed": "2023-07-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 12852000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35626000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 262530973537,
+      "pe_ttm": 24.98
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "tier": "sp500"
+    }
+  }
+}

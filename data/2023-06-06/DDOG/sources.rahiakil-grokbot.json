@@ -1,0 +1,187 @@
+{
+  "ticker": "DDOG",
+  "date": "2023-06-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-06",
+  "news_cutoff": "2023-06-06T20:00:00Z",
+  "generated_at": "2026-12-04T16:30:21Z",
+  "collected_at": "2026-12-04T16:30:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Datadog\" stock after:2023-06-02 before:2023-06-07",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DDOG/history",
+      "title": "DDOG daily price history (Yahoo Finance)",
+      "snippet": "close 101.85 on 2023-06-06",
+      "published_date": "2023-06-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001561550.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034857/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034856/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034854/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034853/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034852/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034851/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034848/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5272285,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 29.68,
+      "return_5d_pct": 8.71
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001561550.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 7,
+      "form4_note": "recent filings list is truncated; counts are lower bounds"
+    },
+    "insider": {
+      "filings": 7,
+      "buys": 0,
+      "sells": 12,
+      "shares_bought": 0,
+      "shares_sold": 146432,
+      "value_bought": 0,
+      "value_sold": 14828320,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034857/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034856/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034854/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034853/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034852/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034851/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1561550/000120919123034848/doc4.xml"
+      ],
+      "net_shares": -146432,
+      "net_value": -14828320,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
+      "point_in_time": "facts filed on or before 2023-06-06",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 481714000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1793784000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -24086000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -83984000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -0.08,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.27,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 0,
+        "as_of": "2019-12-31",
+        "filed": "2020-02-25",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 222548000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

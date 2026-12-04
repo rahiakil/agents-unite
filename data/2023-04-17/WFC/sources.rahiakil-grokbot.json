@@ -1,0 +1,193 @@
+{
+  "ticker": "WFC",
+  "date": "2023-04-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-17",
+  "news_cutoff": "2023-04-17T20:00:00Z",
+  "generated_at": "2026-12-04T21:18:27Z",
+  "collected_at": "2026-12-04T21:18:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2023-04-13 before:2023-04-18",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4bjdueVR4S1hPZHZhekFYeTk0ZUdqU1AzUml2NVBKVW9fbkhOMWhxam1kYk1GNWVCQzN6VXFlQ1hXRFNYanR4ZkcyQXBfNzVSbUtEcVFYUTJfXzdYZS1GUTZxVVRkTzZVaVhhRE1BQlRxQkVjV18xa9IBfkFVX3lxTE1lMjc5NnV0d3JBa1BZd1AtT0I2cUh2VGQxUW4xcTFILWZYR0h2LVpUb0tCaFdCZTIzZ0JWYnYtX0c2aGZzdE1VdUxOOFp3TWpGNE5BdWRrOE9tV1VmZDlqa21sbzF2bjljOVByMjVFVmVTajl2a0RNcDJKTkFOdw?oc=5",
+      "title": "Wells Fargo's first-quarter profit and revenue top the Street",
+      "snippet": "CNBC, 2023-04-14T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-04-14T07:00:00+00:00",
+      "published_date": "2023-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1FrdWtJcEZxSTRFNkg0Ml9SVl8zT2FlTVNmdW10dkVuQ1dmTTJwWHBqTGRkeW56MkZhYnNVTGI3bVppTmhaSXEtLVlkbVZTMVlIREpTamxpNUkxSG0yejg2Zno0ZkRoYnItSEhscjBPTGw5cTEyMU43SDFzYXBfY3VqSmo4M0hqNHl5M29sSzRSelBQQWlzYnpoYWpnSDVzc0ZFaNIBqgFBVV95cUxQSFo1ZGdIMlVVN3VSRlB0WDhpdjJ1Qk1WQ2VmbFozT2RQNzFEeXVJNUhqU2ZtemRJSFNkdEhneEgwTV9ISlJqdi1NaXNWRXZUbjJKa2JIVFVweEZQSm8yV1JxLVlvVGJJSUhPZi1TdTM3M21hcUhUMlBOWE9ON3RHUl80TmtKXzI5X08xS3M1TEdJUkdIdGF0X2psX2Z3akt1T0RtdFhQbjRPZw?oc=5",
+      "title": "Wells Fargo tops Wall Street 1Q targets, earning $5 billion",
+      "snippet": "The Hill, 2023-04-14T07:00:00+00:00",
+      "publisher": "The Hill",
+      "published": "2023-04-14T07:00:00+00:00",
+      "published_date": "2023-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTHZvei1IRWVsTGJPYzkwekFkazhya1ljN3h3RldRZE5RakFqUE9yVFR5cTQ0WV9NSXJSNGY1ZzlUSS10NGlaai0tYkw0aWt1SDQxTTZCbnNGd09lZUgwbUhSN2Z6M0xFUDJ5OTBXU0g5OFk0MllZZTRoT1dGeVQydDJPb253clg4RThDcHVnaHVxZGNTTHJIOTM2b2hMVHlLeUJxdV9ZdUxNWndvYXRndWFUTnY?oc=5",
+      "title": "Wells Fargo profit exceeds estimates as rising rates bolster income",
+      "snippet": "Reuters, 2023-04-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-04-14T07:00:00+00:00",
+      "published_date": "2023-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGFGMDNUN3F0VVE1LUluU2FrWmJ2S3dMMkl5RmlJNzNLa2N5ZW5wWURzUldxRWJMemxfTC0wNUw4U3pmTWdwZkVVZ2lIV3ZEdmN2YU5pYzRYNTVmc2dHVWtnXzJPT0JZTW1aMm4xejVKdEVhc2FpS2ZJZGlZSWpMWi05Zkx6NVZPODVsU1o1dmxCZjFGbkJRTExXN180R09mbVlqVmgtSlpQRTNsTWlfblIxOHI5Rnd3?oc=5",
+      "title": "Wells Fargo no longer reports how many financial advisors it employs",
+      "snippet": "InvestmentNews, 2023-04-14T07:00:00+00:00",
+      "publisher": "InvestmentNews",
+      "published": "2023-04-14T07:00:00+00:00",
+      "published_date": "2023-04-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 41.3 on 2023-04-17",
+      "published_date": "2023-04-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 26980725,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 9.38,
+      "return_5d_pct": 6.91,
+      "dividend_last": {
+        "ex_date": "2023-02-02",
+        "amount": 0.3
+      },
+      "dividends_ttm": 1.15,
+      "dividend_yield_ttm_pct": 2.78
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2023-04-17",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 17793000000,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 54024000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 2585000000,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 12067000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 3.17,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 3793867540,
+        "as_of": "2023-02-10",
+        "filed": "2023-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 159157000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 174870000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 156686729402,
+      "pe_ttm": 13.03
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

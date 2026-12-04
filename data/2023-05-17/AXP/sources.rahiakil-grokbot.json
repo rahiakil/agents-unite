@@ -1,0 +1,195 @@
+{
+  "ticker": "AXP",
+  "date": "2023-05-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-17",
+  "news_cutoff": "2023-05-17T20:00:00Z",
+  "generated_at": "2026-12-04T18:19:01Z",
+  "collected_at": "2026-12-04T18:19:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"American Express\" stock after:2023-05-13 before:2023-05-18",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FRmxnMTh2eFZ1aUlNNnBpN05qWkhWN1pOd2ZDekVmRzlhYXZfOHd1SXlEZlk3MC00c0hOZ0VqeTFYZEJ5WVZ6QVlLdGRYa0xkWDlvSTdHSGZoTldmTkR6c21QelhSS3l1?oc=5",
+      "title": "Navient names American Express exec Yowan its new CEO",
+      "snippet": "Delaware Business Times, 2023-05-16T07:00:00+00:00",
+      "publisher": "Delaware Business Times",
+      "published": "2023-05-16T07:00:00+00:00",
+      "published_date": "2023-05-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000019/axp-20230515.htm",
+      "title": "SEC 8-K filed 2023-05-15",
+      "snippet": "items 7.01",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AXP/history",
+      "title": "AXP daily price history (Yahoo Finance)",
+      "snippet": "close 152.09 on 2023-05-17",
+      "published_date": "2023-05-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000004962.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000016/axp-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-21",
+      "published_date": "2023-04-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000006/axp-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-10",
+      "published_date": "2023-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000015/axp-20230420.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-20",
+      "published_date": "2023-04-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3297295,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -7.8,
+      "return_5d_pct": 2.29,
+      "dividend_last": {
+        "ex_date": "2023-04-05",
+        "amount": 0.6
+      },
+      "dividends_ttm": 2.16,
+      "dividend_yield_ttm_pct": 1.42
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NY",
+      "source_url": "https://data.sec.gov/submissions/CIK0000004962.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2023-04-21",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000016/axp-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-20",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000015/axp-20230420.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-10",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000006/axp-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+      "point_in_time": "facts filed on or before 2023-05-17",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 4416000000,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 14554000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1802000000,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7174000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.41,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.54,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 743240707,
+        "as_of": "2023-04-13",
+        "filed": "2023-04-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 40836000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 41138000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 113039479128,
+      "pe_ttm": 15.94
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Consumer Finance",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "ticker": "UBER",
+  "date": "2023-06-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-15",
+  "news_cutoff": "2023-06-15T20:00:00Z",
+  "generated_at": "2026-12-04T15:33:18Z",
+  "collected_at": "2026-12-04T15:33:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Uber\" stock after:2023-06-11 before:2023-06-16",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLV9PdEdLbTZXdzVQdzA5NEhUMVVMTTA5bExreTNibmdGYlVVWTc3VHdXYXZfem5iYjRxTk9wZlpEWGxweThqSEY5TjlEN3FvX1d0ZWQwcTA1QWwySFcwYnZmeGlSTXY0TkxJd0Ruak8zSV9EMUxPMkpHalNtNHdGSmJlcVdTNHJnRDZlcXRsbmplUElwRWp0NEREN0xYYWVz?oc=5",
+      "title": "Uber CEO Dara Khosrowshahi shares the most common career mistake young people make",
+      "snippet": "Business Insider, 2023-06-14T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-06-14T07:00:00+00:00",
+      "published_date": "2023-06-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.119,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmRBQ3lUeWJXU1VJLVJTNDlvR19PV0VBNUhUSS1tZlprcjBGei0wSHBXWnlDNGlYdVBhM1pmMHA4YUFVV2ZTSDNPbVItQXY3LXF2cTEwajc0dDRKZHFJaDFackoxaEdwRzNtMmsya3ltN2o1VktkWjBiaTMtalhYU2V1REJ3Q0tTdEIxajhyN2tZYUhldFI2M0NR?oc=5",
+      "title": "The \u2018Taxi Prince\u2019 Is Taking on Uber - and Winning",
+      "snippet": "WSJ, 2023-06-14T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2023-06-14T07:00:00+00:00",
+      "published_date": "2023-06-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlVkcnhJbEN2aDlLc1Q3VDlremlXb0YzeTA1WmRGZFI5UW9GMmZXbXhyMm9EMFdvdnFJcTh6aEJxalg0b1hucUlYcV9Bc2ZvbkxXQ0hhR0lqQVBfbDA4SWZkZlNYUGFQOVBZd0VENktsMy1xRGJ5ZW1fUmRkNGgyRmdid296RHlYTkRmc3VoRThVdEpEMXRtYUc0a3RycG9hLUU3QW5YWVRrZVB5bXdqUW1UclBKY00?oc=5",
+      "title": "New Delhi city to impound bike taxis if Uber, Ola do not comply with ban",
+      "snippet": "Reuters, 2023-06-13T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-06-13T07:00:00+00:00",
+      "published_date": "2023-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.445,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON3NJaG9rYWplakgxbWxkUmpxbkduaE93VE8zWTdySl9JVzJNUXNHTWYxQ1o5b1V4LW5GM2lQdmdka1ctaTUwdGZ6VFp3MkJWTy1tSGYwVUpkLVJGOGVwVkdfclJEak9hWHpnNWZ6VnZGV0lHZFNPUlRORnREUUI0YWpSajQwenZacmN3bHBPQ0FNNDRZaTVwZHMwR2JKeURSbEM0aXRmTVBERzRPMnRjQVZmMERvNXNkM19sWWxRT0Q4TGFjUV9aeFFGYWtpTHJE0gHWAUFVX3lxTE56anE2WG81a2s0cnBwUkRVUTdDbTRFVFFqS1JzcEE3dTdwZTVoMVhOTEpwcDRFSWJicXZhNVd5YTE1eE1lbUNTN3ZjUE5HVXY1dEFURVhleXNWSGI4bVFwbWgtODFMcmF6ZkY0MWhGUzUzQ0FPS3VOMUFfbnFNRG1NQlNjdlRydjRIQXBDcmFMNVNwX19KRXk2QkRYUTcxdjd6QzhaMnB6UGZzZ3c2OWtrNkhKTzNZR1FwTUdUaFZXNDNLY2Z4V3hkQllvUlNrVUFRd0ItUkE?oc=5",
+      "title": "Delhi govt to ask bike-taxi aggregators Ola, Uber to stop operations",
+      "snippet": "Business Standard, 2023-06-13T07:00:00+00:00",
+      "publisher": "Business Standard",
+      "published": "2023-06-13T07:00:00+00:00",
+      "published_date": "2023-06-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.357,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTzUyUENaT2FKaDJjUVAtemNDRVdUZ2UzNEJENlpfajdzTkZiN0RuaUV2UEpsa1YxbloxWEtmcWRManNneXNIbjVoZ2NucjB0ejZRNXBUUGJrSkttaVdjVWQwaDJoSXVvZVktUUIyeTZSMkplYnVKc3JPMUhOWG5MaGt2ZUxNSGJrMDAzQ0N5RV9rQTlsNG5URGZjOXllajAxbDlJSHE3Nk5mVF9EakVtVUg1d3A2ZDM5aEd2WTVra3AwaVM1R09nSnJ6c2tGM25QY1JZeV93NWRZT055Z2NuRFhGcmtQYUdINVVGRjZpdTY2SVlkc2M5aDUxOEV5eWtkZ2fSAYcCQVVfeXFMT3U5Ny1nbEQ1djM1dEJROXdmbWM3amd3NFkxRWkzVmJBdHVSNnp3ejNrUXRnWVdjX3h6OVYwMEdoR1padVhqNHA5RWNCTnhPMTg4bEJnOHlqZlZ3cFRiN3YwT1JZWjI5ck11aEQ1SWFvTm1kMGFuY2JRR3V6Y2I3dEk4RVFIcEpReWR4cm1zblg5NXE5S3hqZ2ZrRzBPamZrb2pRUFdsaFNibVdhbTNwYUFzT0hSVGZMWUhLc1VSMnBEZVB5VWJBeHR2MjY5SHpuUmpWWEFuMzNodms4a2VxSk1YNktKb3hscjNPdFgtMXI1UjR3c1NjY0k4VFdXRG81QURBemo4Yzg?oc=5",
+      "title": "No two-wheeler Rapido, Uber bike-taxi in Delhi as Supreme Court stays HC permit order",
+      "snippet": "Livemint, 2023-06-12T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2023-06-12T07:00:00+00:00",
+      "published_date": "2023-06-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UBER/history",
+      "title": "UBER daily price history (Yahoo Finance)",
+      "snippet": "close 43.36 on 2023-06-15",
+      "published_date": "2023-06-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001543151.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000016/uber-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-03",
+      "published_date": "2023-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000010/uber-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-21",
+      "published_date": "2023-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000013/uber-20230502.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-02",
+      "published_date": "2023-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218023005235/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000156218023005128/primarydocument.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20598980,
+      "volume_vs_avg_20d": 2.01,
+      "return_20d_pct": 14.59,
+      "return_5d_pct": 7.7
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001543151.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 31,
+      "10-Q": {
+        "filing_date": "2023-05-03",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000016/uber-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000013/uber-20230502.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-21",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000010/uber-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 25642,
+      "value_bought": 0,
+      "value_sold": 1074236,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218023005235/primarydocument.xml",
+        "https://www.sec.gov/Archives/edgar/data/1543151/000156218023005128/primarydocument.xml"
+      ],
+      "net_shares": -25642,
+      "net_value": -1074236,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json",
+      "point_in_time": "facts filed on or before 2023-06-15",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 8823000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 33846000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -157000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -3368000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": -0.08,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -1.69,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2023827162,
+        "as_of": "2023-04-27",
+        "filed": "2023-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6793000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9257000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 87753145744,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Ground Transportation",
+      "tier": "sp500"
+    }
+  }
+}

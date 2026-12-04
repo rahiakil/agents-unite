@@ -1,0 +1,208 @@
+{
+  "ticker": "AMD",
+  "date": "2023-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-14",
+  "news_cutoff": "2023-07-14T20:00:00Z",
+  "generated_at": "2026-12-04T12:54:40Z",
+  "collected_at": "2026-12-04T12:54:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AMD\" stock after:2023-07-10 before:2023-07-15",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQks0WkV5RHEwV2F1ektnXzRIeHdYZXJZSGl3Sk85NlEwOUZMdVRMNU93b0NaVkowY0xMcmZDeUhGdE1CMTF0NWthTXhGVk1OX093NHFScDMxZ19ma1ZoVnBsdTFoTkx5R2ZieU81eWRVN1dINlZmZm9jcnpfNzFmUS01QlI3X2RxNWhSb1h0ekJyTWhSeWtfY3R0bWxKTTJMdmZtTFNSSWRFUVB6UEczNXVnbmx6VmpWdkk0M9IBwgFBVV95cUxQTUltb2xjbjVRb1kwN1ZSWDRCUXJ6aUJsMWo3RU5jRXB3TWdvOG9YRjJmRTZTdG44N25IbGE1S182aDdCVFBoV3RQOExGaXNRd2QxZEFZQk1GZGw2ckFmSHpkcGlrVWJCQm0xeTd0Tml1dEdaTGU4UXVsMFBLY2Q1Zzc0NW1mdUl0ODRpX2ZXcTR2S1A3cUR3OGNTcGMzQk45cmV5X3BnQkxuNzhNaWxvOWdEb1BiLU5lb2h3M2dxUzlYZw?oc=5",
+      "title": "AMD Ryzen 5 7500F Seems to be Chinese Market Exclusive, Reportedly Launching Late July",
+      "snippet": "TechPowerUp, 2023-07-11T07:00:00+00:00",
+      "publisher": "TechPowerUp",
+      "published": "2023-07-11T07:00:00+00:00",
+      "published_date": "2023-07-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMD/history",
+      "title": "AMD daily price history (Yahoo Finance)",
+      "snippet": "close 115.94 on 2023-07-14",
+      "published_date": "2023-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm",
+      "title": "SEC 10-Q filed 2023-05-03",
+      "published_date": "2023-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-27",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000074/amd-20230502.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-02",
+      "published_date": "2023-05-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000127/wk-form4_1689365351.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000125/wk-form4_1689020801.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 61704480,
+      "volume_vs_avg_20d": 1.49,
+      "return_20d_pct": -8.95,
+      "return_5d_pct": 2.45
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000002488.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2023-05-03",
+        "report_date": "2023-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-02",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000074/amd-20230502.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 31701,
+      "value_bought": 0,
+      "value_sold": 3534376,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2488/000000248823000127/wk-form4_1689365351.xml",
+        "https://www.sec.gov/Archives/edgar/data/2488/000000248823000125/wk-form4_1689020801.xml"
+      ],
+      "net_shares": -31701,
+      "net_value": -3534376,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "point_in_time": "facts filed on or before 2023-07-14",
+      "revenue": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 5353000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 23067000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": -139000000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 395000000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": -0.09,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.2,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "shares_outstanding": {
+        "value": 1610361870,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3825000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2467000000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 186705355208,
+      "pe_ttm": 579.7
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

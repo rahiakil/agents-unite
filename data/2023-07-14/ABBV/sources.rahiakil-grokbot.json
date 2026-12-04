@@ -1,0 +1,186 @@
+{
+  "ticker": "ABBV",
+  "date": "2023-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-14",
+  "news_cutoff": "2023-07-14T20:00:00Z",
+  "generated_at": "2026-12-04T12:54:40Z",
+  "collected_at": "2026-12-04T12:54:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AbbVie\" stock after:2023-07-10 before:2023-07-15",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOU5za3FNZFNwb0d5YWVJTFB4VFlRTVBhM0ZZa2VLREhZdUFreGk0YjdaWVlGM1dNUEFZaC0xQm5JQWpMZTA4VG9hN015QXBJaGFoS2d6ZHFQV29RZ0VoVkppN3hNcEJWZkZRaWF2LUs1dUJsemQxeFdCSld1RE5iN3lwX0tRLVEtMzF3TUhXdUpWZHhXZXBiZXY1eFpIUQ?oc=5",
+      "title": "Gut punch: First Wave's challenger to AbbVie fails phase 2 again",
+      "snippet": "Fierce Biotech, 2023-07-13T07:00:00+00:00",
+      "publisher": "Fierce Biotech",
+      "published": "2023-07-13T07:00:00+00:00",
+      "published_date": "2023-07-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABBV/history",
+      "title": "ABBV daily price history (Yahoo Finance)",
+      "snippet": "close 136.01 on 2023-07-14",
+      "published_date": "2023-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001551152.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000023/abbv-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-05",
+      "published_date": "2023-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000011/abbv-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-17",
+      "published_date": "2023-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000026/abbv-20230706.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-06",
+      "published_date": "2023-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6378690,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -0.16,
+      "return_5d_pct": 0.38,
+      "dividend_last": {
+        "ex_date": "2023-07-13",
+        "amount": 1.48
+      },
+      "dividends_ttm": 5.85,
+      "dividend_yield_ttm_pct": 4.3
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001551152.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 16,
+      "earnings_8k": {
+        "filing_date": "2023-07-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000026/abbv-20230706.htm"
+      },
+      "10-Q": {
+        "filing_date": "2023-05-05",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000023/abbv-20230331.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-17",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000011/abbv-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json",
+      "point_in_time": "facts filed on or before 2023-07-14",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 12225000000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:Revenues",
+        "ttm": 56741000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 228000000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7542000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.13,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.26,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1764289680,
+        "as_of": "2023-04-25",
+        "filed": "2023-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6711000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 59292000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 239961039377,
+      "pe_ttm": 31.93
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

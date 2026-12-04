@@ -1,0 +1,168 @@
+{
+  "ticker": "CRL",
+  "date": "2023-07-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-13",
+  "news_cutoff": "2023-07-13T20:00:00Z",
+  "generated_at": "2026-12-04T13:02:20Z",
+  "collected_at": "2026-12-04T13:02:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Charles River Laboratories\" stock after:2023-07-09 before:2023-07-14",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRL/history",
+      "title": "CRL daily price history (Yahoo Finance)",
+      "snippet": "close 209.16 on 2023-07-13",
+      "published_date": "2023-07-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001100682.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001100682.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 8731 Services-Commercial Physical & Biological Research",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100682/000110068223000009/crl-20230401.htm",
+      "title": "SEC 10-Q filed 2023-05-11",
+      "published_date": "2023-05-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100682/000110068223000006/crl-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-22",
+      "published_date": "2023-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100682/000115752323000819/a53397649.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-11",
+      "published_date": "2023-05-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 462070,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 0.56,
+      "return_5d_pct": 0.87
+    },
+    "company": {
+      "sic": "8731",
+      "industry": "Services-Commercial Physical & Biological Research",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1227",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001100682.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 25,
+      "10-Q": {
+        "filing_date": "2023-05-11",
+        "report_date": "2023-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100682/000110068223000009/crl-20230401.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-11",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100682/000115752323000819/a53397649.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-22",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100682/000110068223000006/crl-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001100682.json",
+      "point_in_time": "facts filed on or before 2023-07-13",
+      "revenue": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 1029373000,
+        "latest_quarter_filed": "2023-05-11",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 4091504000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 103954000,
+        "latest_quarter_filed": "2023-05-11",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 501336000,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-04-01",
+        "latest_quarter": 2.02,
+        "latest_quarter_filed": "2023-05-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.75,
+        "ttm_end": "2023-04-01",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-04-01 - YTD 2022-03-26"
+      },
+      "shares_outstanding": {
+        "value": 51182939,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 208891000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2743774000,
+        "as_of": "2023-04-01",
+        "filed": "2023-05-11",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 10705423521,
+      "pe_ttm": 21.45
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

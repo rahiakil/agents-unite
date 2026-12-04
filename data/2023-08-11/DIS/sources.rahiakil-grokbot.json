@@ -1,0 +1,306 @@
+{
+  "ticker": "DIS",
+  "date": "2023-08-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-11",
+  "news_cutoff": "2023-08-11T20:00:00Z",
+  "generated_at": "2026-12-04T10:11:01Z",
+  "collected_at": "2026-12-04T10:11:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2023-08-07 before:2023-08-12",
+  "news_stats": {
+    "raw": 19,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3FJbTZfSlFOLXVDeEdPV1FiYTFWVFBRNjRua1lDRmlLZ3JLdzR1Zk5YNnAzQkZsSEx2cy04MDFLdjVvNUk0RUZORElpMWoyc1JBSE1RaEJNOWNxM2JjM2Y2dFFVOEpWWXpKaGtTckN3NjhMMmNzVDFYczdxbEZ6R2h3VUJEZEhET21ObTJERWZNVy1pM1hLdl9n?oc=5",
+      "title": "Disney's Subscriber Woes, Restructuring Costs Weigh Heavy Amid Mixed Earnings",
+      "snippet": "Investopedia, 2023-08-10T07:00:00+00:00",
+      "publisher": "Investopedia",
+      "published": "2023-08-10T07:00:00+00:00",
+      "published_date": "2023-08-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.44,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT01DUTU0Z0FlajNBRFlOd3dYbkVnWFRqSG1sRW9rXzFNVFdRM1MyTlNwSzhzYmcxTGs0MDFpMEZtUE1kdGFfcDVvTFJoX25mTjBZN0g3bmdNT3l6X08wUHlPTk5SUDF6OFZ6bVRlbUd4ZHdmNW02eWpoaGx2a21ISkpVV0NNS2dsdm0wa0RTWGw3REhlc0wyUWY1THduWXlsZ1pjM0tPbw?oc=5",
+      "title": "Disney shares rise on plans to hike streaming service prices. How the pros are playing it",
+      "snippet": "CNBC, 2023-08-10T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-08-10T07:00:00+00:00",
+      "published_date": "2023-08-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVNJVDNoa1hSNmhwUXRVYUJKVEYtSVJTdl8zbVBmaUxqZ3VUSzFDeGFUUGpLSi04dE5vU29WQmdUVVB3UGFMSExuQmR6aF9mQUFpQndjZWZJZmJkUndaRV9DQkJrMVFXa0MxQWEzY0M5Zlk2OGpPS0UxUHBYSkpUZ05uWkNZYVRDLVNjX0daOXZmZW9lUkRnSmVxWGJwdnM3aldnbW1xSFlBY2JPODVZWHVRRUtTaThuaVo1THFiLVJQZw?oc=5",
+      "title": "Disney just hiked streaming prices by almost 30% and Wall Street is thrilled",
+      "snippet": "markets.businessinsider.com, 2023-08-10T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2023-08-10T07:00:00+00:00",
+      "published_date": "2023-08-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPai1Bak9oREN1N3ZjSUpiQ1FZeVI0NWhoQkJJMlpMeG5HajFxOEVQUW5HMGRyRlpVb3lpV25naFhlQWRJcXhWVHNRR2pFRkN1SVhMUFlLZXNSd2kzdmhENFJ3YWFHcGRGUTB0aTRrSXdadGpuZF90UzdXV2lyYXBIX1k5QTNoVjJTUEpVVVV0NHhIaUNPd3Y4VE8zWlpyLXptZFpUQ2l0TFkxYjNuT1E?oc=5",
+      "title": "Disney Executives Share NEW Details About the Upcoming \u2018Frozen\u2019 Land!",
+      "snippet": "Disney Food Blog, 2023-08-10T07:00:00+00:00",
+      "publisher": "Disney Food Blog",
+      "published": "2023-08-10T07:00:00+00:00",
+      "published_date": "2023-08-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.359,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2s5YnQwSkNiX00tU21TOUtOdm5CMlhFVEowR0R3TVFSOG9nSWpJZlNyTjE1d0psZUxTZUJTdE1MMGR4Z0VfMjJvZm5aeWdiTms4SjFld0h1eEplYk56NlRvUzZUTGp3T3lORGhDM2h2anF4cmRIdGxkZlVhQVF2bkthdnVwUTJ2UmJZbGZPXzdFdm1kRUVfU3E5XzI4VXRBTURj?oc=5",
+      "title": "Bob Iger Talks Streaming and Sports Betting on Disney\u2019s Q3 Earnings Call",
+      "snippet": "Observer, 2023-08-10T07:00:00+00:00",
+      "publisher": "Observer",
+      "published": "2023-08-10T07:00:00+00:00",
+      "published_date": "2023-08-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uRWNfOHh3Qk5VMVF4RXVESjZjTkF0dkF3SG5NaGN0SW8xTm9LeTlvazFLaDRpRjd0Q0Y4VmYyVnltcnRLVllDXzVidlBralNmeUVFLXZoaUh4RW9uOUYybDFqSUQzdUNlaE5BeTRYRWxzRDAwcnZMem5R?oc=5",
+      "title": "For Disney, Streaming Losses and TV\u2019s Decline Are a One-Two Punch (Published 2023)",
+      "snippet": "The New York Times, 2023-08-09T07:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2023-08-09T07:00:00+00:00",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPS0dlWVdDUk0yZ21YamV3NzRCWE95NHBvQzRIVmhsaDcxd0NXTWxadEJfNjd5SDVJRGMzOV9hQ3VvTlRJQUNfWF9mV1YyNUdkVXlYdXVjem1qTlRjeDJMQUcxRE8tanNiY3NDZ2RYa01GdFVMMS1lTHFIc0x3SXg0NEx2SWh1WUFYdEhxbHdzY2g0OHdNMlBZUHM2NUJOU2s5MVl5RVUxYlJBM0ZQWE9CbFZJQl9qVXpxY2pWaDhPei0xRWpKeGFVUWtpZ0tTRVNCOTk2c21vbENmQVpzQ254MDdGNzcwYWJ4RWhvZDNnZHNFOFVDN0pfd2E0TnhIYlFscGpneGg5V1AzbDE1ZTBKd0c4OGNjRUxHdUh5ZlUtS0JUOG9OWVdrUk9wcXhqZk5uMTYtbW9CNGRZZF9hVGVNdVlBeVVhazRBTGg40gHQAkFVX3lxTFBna0Nhdm5SWEV3OEJERWZVMDJqQlEtTUpCZVVoT0RZZzB4TlNUNUZBXzRqc19SOGJiWmV5WWFBTnpzYzRLVWFoZTRmX2FpOW9XY0hJUi1WQ0dGYllxWFBPZnJfNjJDUXM0OUh5Z0tKMmVKbWhtN0l1c21LVUJabmFma3hrU19uTWRuQ09rNkhjRE1jUVloQlhEM0haX1JrQU40a1VZTzNpcnpGeGhOdzlLbGxkRXNGcjdjZTFBNXEzT1o5WTBKSHdwZHh5V2ZYbS1pYVdadVJ6LXZXb1o2alF3OEUxUS1rVkw3ZmpRaFg4b1hteFVlakU5RXZGaUQydmJtcEw4aHI4eHRwcXh4dmpwYmZEbmk1RkRvMWNNUG53YS12Q3duVXE0QzZRaVBwVGxGQUpZUGc4SkZRYzVac3JZaTJ1SlliZTZ0Z19FdWRPSg?oc=5",
+      "title": "Disney's Dylan Mulvaney moment as it partners with gender fluid TikTok influencer Seann Altman to promote clothing for girls",
+      "snippet": "Daily Mail, 2023-08-09T07:00:00+00:00",
+      "publisher": "Daily Mail",
+      "published": "2023-08-09T07:00:00+00:00",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2JOTFNVODV0WWlXejhLekUwRjNHQlpZMG1IN0YtR1FjU21sMEd5My1UN2h5MU9xTGFiSEhndHcyanQ0T3ByR25QNUpGQ1Rmb3RMc05VWFprVVlOZUhYMkxydGhiYnU4MXJMbWlocFZ1N1NoR3B2S19uTVV5LXNyQzVjSlZEQ1Vkc3JBYkliR0pNNms?oc=5",
+      "title": "Apple Buying Disney Is a Possibility According to Some Anaylsts",
+      "snippet": "ComicBook.com, 2023-08-09T07:00:00+00:00",
+      "publisher": "ComicBook.com",
+      "published": "2023-08-09T07:00:00+00:00",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaURRUHhmdEpmN21ZQ2NPWGJYZnhsMUl4Q3BjNl9iUjViVzJxYkE0VDRHX3Vkc3dsUS1BZ2pIcGZFWjc0emNLdlBoVktMZmlKdDM3OXJYcnpsc05jOV9LQUtvYklmelZjR0YtaDZzWW1paUpiaFFCZUJGMVlRRDRKS09ob3hBWUFUYVdjVHRfRQ?oc=5",
+      "title": "A Disney Sale to Apple? Don\u2019t Count It Out This Time",
+      "snippet": "The Hollywood Reporter, 2023-08-09T07:00:00+00:00",
+      "publisher": "The Hollywood Reporter",
+      "published": "2023-08-09T07:00:00+00:00",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUZzVkdfU2oxdE10cXotczdzNktpcTZOT01Lb2l5WUdlYWFpQ0JfeHNZSkJKVTh1TVZBTTM0MkktdVN5ZkZyeDFzTDdhdmVpM0d2dlFGTndCLVp3MU9aM0E4MEV3V1dBUWZaVENJNXFTTGVGTEN0bGp5ek1OaElYeWl5RlVmWEtMc0poNUhzaTJUbFdlR2cwem9ydXJRUVRQQUwyd2dFaTNLMVYwbGZCNTZuNHNfU0tOQ3Q5ag?oc=5",
+      "title": "Walt Disney Q3 Earnings Preview: Long-Term Bottom Could Be in Ahead of Report",
+      "snippet": "Investing.com, 2023-08-08T07:00:00+00:00",
+      "publisher": "Investing.com",
+      "published": "2023-08-08T07:00:00+00:00",
+      "published_date": "2023-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000169/dis-20230809.htm",
+      "title": "SEC 8-K filed 2023-08-09",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000171/dis-20230701.htm",
+      "title": "SEC 10-Q filed 2023-08-09",
+      "snippet": "FORM 10-Q",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 89.02 on 2023-08-11",
+      "published_date": "2023-08-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000171/dis-20230701.htm",
+      "title": "SEC 10-Q filed 2023-08-09",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm",
+      "title": "SEC 10-K filed 2022-11-29",
+      "published_date": "2022-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000169/dis-20230809.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-09",
+      "published_date": "2023-08-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19664650,
+      "volume_vs_avg_20d": 1.12,
+      "return_20d_pct": 0.45,
+      "return_5d_pct": 3.15
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 19,
+      "10-Q": {
+        "filing_date": "2023-08-09",
+        "report_date": "2023-07-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000171/dis-20230701.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448923000169/dis-20230809.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-11-29",
+        "report_date": "2022-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000213/dis-20221001.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2023-08-11",
+      "revenue": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": 22330000000,
+        "latest_quarter_filed": "2023-08-09",
+        "concept": "us-gaap:Revenues",
+        "ttm": 87807000000,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-07-01 - YTD 2022-07-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": -153000000,
+        "latest_quarter_filed": "2023-08-09",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 2950000000,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-07-01 - YTD 2022-07-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-07-01",
+        "latest_quarter": -0.25,
+        "latest_quarter_filed": "2023-08-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.23,
+        "ttm_end": "2023-07-01",
+        "ttm_basis": "FY 2022-10-01 + YTD 2023-07-01 - YTD 2022-07-02"
+      },
+      "shares_outstanding": {
+        "value": 1829778789,
+        "as_of": "2023-08-02",
+        "filed": "2023-08-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11513000000,
+        "as_of": "2023-07-01",
+        "filed": "2023-08-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 44544000000,
+        "as_of": "2023-07-01",
+        "filed": "2023-08-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 162886907797,
+      "pe_ttm": 72.37
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

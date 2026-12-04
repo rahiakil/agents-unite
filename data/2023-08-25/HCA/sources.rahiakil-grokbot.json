@@ -1,0 +1,174 @@
+{
+  "ticker": "HCA",
+  "date": "2023-08-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-25",
+  "news_cutoff": "2023-08-25T20:00:00Z",
+  "generated_at": "2026-12-04T08:53:35Z",
+  "collected_at": "2026-12-04T08:53:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"HCA Healthcare\" stock after:2023-08-21 before:2023-08-26",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HCA/history",
+      "title": "HCA daily price history (Yahoo Finance)",
+      "snippet": "close 273.28 on 2023-08-25",
+      "published_date": "2023-08-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000860730.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 8062 Services-General Medical & Surgical Hospitals, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/860730/000095017023037237/hca-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-02",
+      "published_date": "2023-08-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/860730/000095017023003234/hca-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-17",
+      "published_date": "2023-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312523195360/d536904d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-27",
+      "published_date": "2023-07-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1152430,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": 0.01,
+      "return_5d_pct": 1.58,
+      "dividend_last": {
+        "ex_date": "2023-06-15",
+        "amount": 0.6
+      },
+      "dividends_ttm": 2.32,
+      "dividend_yield_ttm_pct": 0.85
+    },
+    "company": {
+      "sic": "8062",
+      "industry": "Services-General Medical & Surgical Hospitals, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0000860730.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2023-08-02",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000095017023037237/hca-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-27",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312523195360/d536904d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-17",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000095017023003234/hca-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000860730.json",
+      "point_in_time": "facts filed on or before 2023-08-25",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 15861000000,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 61920000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1412000000,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 6945000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 4.35,
+        "latest_quarter_filed": "2023-08-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 20.54,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 271988000,
+        "as_of": "2023-07-31",
+        "filed": "2023-08-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 862000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36537000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 74328880640,
+      "pe_ttm": 13.3
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Facilities",
+      "tier": "sp500"
+    }
+  }
+}

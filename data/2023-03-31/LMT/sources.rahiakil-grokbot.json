@@ -1,0 +1,201 @@
+{
+  "ticker": "LMT",
+  "date": "2023-03-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-31",
+  "news_cutoff": "2023-03-31T20:00:00Z",
+  "generated_at": "2026-12-04T22:38:23Z",
+  "collected_at": "2026-12-04T22:38:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Lockheed\" stock after:2023-03-27 before:2023-04-01",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUQwWkFxQUJPLW1XVzhzOXlid0l3ampDbFJCbzZEZHBNa2xKNmZRSk1pR0tpZm9ZbDBOMkRaU1BfMjlXMGxnaG9NV1Z3M0lYUG44a190OHZVRThqTHpYSTFHRTJZY0s1WDBGR0NIWnVOMk9nbHJWY0hYc2RYaXNramNoS1dwVVE0NmdQbFZDN0J2aVhDZkQ0bl84SUZfRHVzRlhWdjd3YXhRM2g2R0E?oc=5",
+      "title": "US Air Force drops Lockheed hypersonic missile after failed tests",
+      "snippet": "Defense News, 2023-03-30T07:00:00+00:00",
+      "publisher": "Defense News",
+      "published": "2023-03-30T07:00:00+00:00",
+      "published_date": "2023-03-30",
+      "date_precision": "day",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXpHVzA2TzlSYk9lN0dtRVdKV3Brczhwek9QWC1SQ3JjSlRzazdkT2dxc0FfdlZTbDJPbzZCTVI1R0dTbFBUWmc2Z1g2NXh2OXJwMWZrXzRoenR4ZUZuZE16ZnVoMUp4cEsySmhnelFjMnRwdUVtUzAydlhCS3dScFFLcE9mS2ZRNFpZYVdWZGZHWjJWTHAyRUN6UmJjbjc1NElQR016ZjN4TEMtYzN5Zjhwd0IxWm9jNERtOEx3REtadlJvaDZiazNJOGhackU?oc=5",
+      "title": "Parsec, a Moon-to-Earth Communications Satellite from Lockheed Martin to Help Astronauts Soon",
+      "snippet": "Tech Times, 2023-03-28T07:00:00+00:00",
+      "publisher": "Tech Times",
+      "published": "2023-03-28T07:00:00+00:00",
+      "published_date": "2023-03-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LMT/history",
+      "title": "LMT daily price history (Yahoo Finance)",
+      "snippet": "close 472.73 on 2023-03-31",
+      "published_date": "2023-03-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000936468.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3760 Guided Missiles & Space Vehicles & Parts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000120/lmt-20220925.htm",
+      "title": "SEC 10-Q filed 2022-10-18",
+      "published_date": "2022-10-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000009/lmt-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-26",
+      "published_date": "2023-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000004/lmt-20230124.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-24",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1560360,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": -1.08,
+      "return_5d_pct": -0.38,
+      "dividend_last": {
+        "ex_date": "2023-02-28",
+        "amount": 3.0
+      },
+      "dividends_ttm": 11.6,
+      "dividend_yield_ttm_pct": 2.45
+    },
+    "company": {
+      "sic": "3760",
+      "industry": "Guided Missiles & Space Vehicles & Parts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000936468.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 42,
+      "10-K": {
+        "filing_date": "2023-01-26",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000009/lmt-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000004/lmt-20230124.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-18",
+        "report_date": "2022-09-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000120/lmt-20220925.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+      "point_in_time": "facts filed on or before 2023-03-31",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 18991000000,
+        "latest_quarter_filed": "2023-01-26",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-25",
+        "ttm": 65984000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1912000000,
+        "latest_quarter_filed": "2023-01-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-25",
+        "ttm": 5732000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 7.38,
+        "latest_quarter_filed": "2023-01-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-25",
+        "ttm": 21.74,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 255297298,
+        "as_of": "2023-01-20",
+        "filed": "2023-01-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2547000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 15429000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 120686691684,
+      "pe_ttm": 21.74
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

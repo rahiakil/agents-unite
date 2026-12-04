@@ -1,0 +1,198 @@
+{
+  "ticker": "TRV",
+  "date": "2023-08-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-30",
+  "news_cutoff": "2023-08-30T20:00:00Z",
+  "generated_at": "2026-12-04T08:18:58Z",
+  "collected_at": "2026-12-04T08:18:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Travelers\" stock after:2023-08-26 before:2023-08-31",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlJScWJmMndjQ2JfNURVT2xjbThEVDFJVXM0dXhrdHpqN2huTHJMZkRFQnhXcWs2LS14dUg0QVQ4Qy03dXluWDhCSWFtUTVPMm0yd2xfOHo2SUZuU3ZyS3hQdXJzcUMwT0dpQnhlc0pxdFk1MDE3UVVZWkF5UmxlSUZ5VDZTc3ZIcE9wMjk1X0RaUmU2ZTM2MUFWVGdLR1MxZzF2Nm95XzhoSHo5TGQwdGZoVQ?oc=5",
+      "title": "Canada, citing potential dangers, warns LGBTQ travelers of US risks",
+      "snippet": "Reuters, 2023-08-29T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-08-29T07:00:00+00:00",
+      "published_date": "2023-08-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.796,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWoxVXEwNGZ0dXZkY05BNmZmYnRGQVdSaVJsalZHODBXcGNUaHBfUkJyVldJZm82ZEgtcWFuTkRCMGdzcnhEblR5ZW5vb3VBbXFUTmdxSWE3SHFVN3c4MHZlcEpCeEhPeG1ObzVDTWllc2QtQ1RpSTBfRHh3UzdDYlBSelBxYUMwMkx6OUxNc3ZQcUJRMDRKSEhIQjBXa1Fid3hhSExvS1k4NzNUQUY3VXdR?oc=5",
+      "title": "Google Flights will now tell travelers the best time to buy the lowest airfares",
+      "snippet": "TheStreet, 2023-08-28T07:00:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2023-08-28T07:00:00+00:00",
+      "published_date": "2023-08-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TRV/history",
+      "title": "TRV daily price history (Yahoo Finance)",
+      "snippet": "close 161.32 on 2023-08-30",
+      "published_date": "2023-08-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000086312.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000053/trv-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-20",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000011/trv-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000052/trv-20230720.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-20",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1098300,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": -5.72,
+      "return_5d_pct": 0.24,
+      "dividend_last": {
+        "ex_date": "2023-06-08",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.79,
+      "dividend_yield_ttm_pct": 2.35
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000086312.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2023-07-20",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000053/trv-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000052/trv-20230720.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-16",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000011/trv-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "point_in_time": "facts filed on or before 2023-08-30",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 10098000000,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:Revenues",
+        "ttm": 38741000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -15000000,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2218000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -0.07,
+        "latest_quarter_filed": "2023-07-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.55,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 228942328,
+        "as_of": "2023-07-17",
+        "filed": "2023-07-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 605000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-20",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 5861000000,
+        "as_of": "2014-12-31",
+        "filed": "2015-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 36932976353,
+      "pe_ttm": 16.89
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

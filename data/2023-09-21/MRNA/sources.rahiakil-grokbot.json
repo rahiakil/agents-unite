@@ -1,0 +1,209 @@
+{
+  "ticker": "MRNA",
+  "date": "2023-09-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-21",
+  "news_cutoff": "2023-09-21T20:00:00Z",
+  "generated_at": "2026-12-04T06:22:07Z",
+  "collected_at": "2026-12-04T06:22:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moderna\" stock after:2023-09-17 before:2023-09-22",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcG42aV8zb0hsdXdrclpEYk9GV0xkb1RwRHpyZDVEdlhFTEd1ay03VWZZakFwZnoxNEFtNG9YeHN2OVpkWnM3T2xWcGN0R1F6SnR4UWdlWkc1NkR4dWxQMEhsd2MxbFoxUVBMS2pFUFg2VlZJcmxMZERNcnRvTC03N2sxdGNfV3h5OVE5b1ptRldsLTZyaGNON3M0b1dDajFENnhobUpvNnlpSWcxSEFENkktUWowY1NYakpTeDl1U091YkpkaDg1MkVjUHVaeTc0WXlr?oc=5",
+      "title": "Moderna to cut mRNA drug substance production at Lonza facility",
+      "snippet": "Reuters, 2023-09-19T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-09-19T07:00:00+00:00",
+      "published_date": "2023-09-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRNA/history",
+      "title": "MRNA daily price history (Yahoo Finance)",
+      "snippet": "close 100.23 on 2023-09-21",
+      "published_date": "2023-09-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001682852.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000027/mrna-20230630.htm",
+      "title": "SEC 10-Q filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000011/mrna-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000025/mrna-20230803.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-08-03",
+      "published_date": "2023-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760223024300/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760223024257/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000089924323019166/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3809790,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": -13.19,
+      "return_5d_pct": -11.15
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001682852.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 24,
+      "10-Q": {
+        "filing_date": "2023-08-03",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000027/mrna-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-08-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000025/mrna-20230803.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000011/mrna-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 8,
+      "shares_bought": 0,
+      "shares_sold": 30000,
+      "value_bought": 0,
+      "value_sold": 3340372,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760223024300/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760223024257/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000089924323019166/doc4.xml"
+      ],
+      "net_shares": -30000,
+      "net_value": -3340372,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "point_in_time": "facts filed on or before 2023-09-21",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 344000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 10654000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -1380000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1207000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -3.62,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.21,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 380592588,
+        "as_of": "2023-07-31",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3822000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 38146795095,
+      "pe_ttm": 31.22
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "ticker": "GOOGL",
+  "date": "2023-04-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-25",
+  "news_cutoff": "2023-04-25T20:00:00Z",
+  "generated_at": "2026-12-04T20:31:45Z",
+  "collected_at": "2026-12-04T20:31:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2023-04-21 before:2023-04-26",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMjYtNllHSU9OQjJ1d0tWSFBDUVBjSWY1U0pmdWJfbGJWSlVPVTFQbGFRM1Z1bk1RbGQ5RF9sOVd0c2w0ME1aSEk0WjcxSVlncnBYUlBWYTdIXzJlX2Ffam04ZGlvNUJXdXRNNWtHdndMY2xCWjNsRDV1XzNINEdmQXJWZEZ3YlJtaFl0Nk9XbDE0VnFWM1FMMDBMM2FtWExaWWQ4enA1cC1WbXV5VVYwV1hsLUJfRVUxYnc1cFRyTkc4YUNyU1B3UUhRTDh0dUpVd1Jr?oc=5",
+      "title": "Google CEO Sundar Pichai made $226 million last year",
+      "snippet": "WJRT ABC12, 2023-04-24T11:59:43+00:00",
+      "publisher": "WJRT ABC12",
+      "published": "2023-04-24T11:59:43+00:00",
+      "published_date": "2023-04-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnk3eWpsM19MdVNqWDZDOEswbW9UWXc1WU1Vemd3OXJodTU5alcxQU5Ec2xrcnRObTc0Y256MDFHNUxQYU9PYUxrVVBlYVF6a1d6dDhnTWJjbTNScThGNU9GM0V4WFk2emFmeXlLbDNvTGJOTEFSa3JyQTUyQkxiTlVnbGVhSXZGQUV3Y1BjZ2NZRER1VWFhcmx4dVdjdUk2U092ZEZtRWFPT0U2bV9vRw?oc=5",
+      "title": "Google CEO Sundar Pichai receives third $200 million-plus stock award",
+      "snippet": "MarketWatch, 2023-04-24T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2023-04-24T07:00:00+00:00",
+      "published_date": "2023-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEt1M1FERmItcjgtc19JVGFSVmU1ai03VGlDdzVrbHptVndCVFRWWlNTNHdVZ3UxVVFZaEZ4eHVGaWNrR3lHQkRtNVRzRm1kQkZnNzFYMHBNdXlpazNwNzR0MWNvWnQzU0xtRkNfZTI1Sks1TTNpdnZ6b085TEJOcjFWODNmRnh0dDRVdzVwTXQ?oc=5",
+      "title": "Alphabet CEO Pichai reaps over USD200M amid cost-cutting",
+      "snippet": "Borneo Bulletin, 2023-04-24T07:00:00+00:00",
+      "publisher": "Borneo Bulletin",
+      "published": "2023-04-24T07:00:00+00:00",
+      "published_date": "2023-04-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOU1BNUh6djVZMFlMSUlHbFN0ZmFNRTA1c0t2TGpGcXdQZGpENlg0Q2JGNFM4OWJsNVpnOFJxbDU0VjBLZUJhcXZLOEJmZ1pRUUVoMFlmYVZuUG9nU0NRN1J1bmV4TEloNmhPckxqREUycFdfcVA3UkhPbDA1bUlNYmpGRlBlZGhWZWZVME0tTDdCYjhaby1GTzJiblZ3UFBIQk5qd2h3OXNZbHFlZFVHdFVJa3hvMW0xNXBQaDlZLWhqbnpYM3F4T1dQazJxWDjSAdQBQVVfeXFMTnllNUZCU1B1aTFEMUxmaWNicG9QQVhlRW8zNzBwS0ZGMDRncjEtVjkyaWlzRm9RdGxtTGQ0NUZhWmpMQTJTZVdjbmh6bS1oWE0ydVl3MGlvaHEwc0Rjbk1fY3ZCaWVRMW5pcHpIZlRQQ2tQWlYyUFJGd1J4VkxwdVNqdlhtZjlZTTYzcEVwMXVsYjZUeHhSTjlkeHJSWFN4V0JqX1hzTjU1T3c1eUtWLUFIbVFfU0h2SG5DRTI2S2txcHhqSnJvbDFhVHdOaWVoYXcyZmw?oc=5",
+      "title": "Google CEO Sundar Pichais pay package soars to $226 million (\u20b91854 crore) in 2022 amid layoffs,",
+      "snippet": "Free Press Journal, 2023-04-22T07:00:00+00:00",
+      "publisher": "Free Press Journal",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2RkT2FWbU10eWF0bk9XdThGNWY0OVJKVE5oQUMtbFRRcW85Mkc1cUZHdTluQkotbkpBdThXaHduMlpfOE1aYmZWeHR2alZaSm9KMjJSUUllZzdoQmdSLXB6TVp2ZEp4REhQMzVBSDZpbXRQcXU0SlU4LWhMWTVqQUVtcmV5VGdka2R3Y1kxMzE0SUZsM3dXUHluVm93T0YyNnppRmhzUHZvQnFfZ0xDRGFRWmlGanNZbW05ckloRkFJVDRHTHF6bjZNQldsZzFyX1VqVFh2RXdfZEFUeEk3S9IB5gFBVV95cUxOclBudFJNQ29QUTNqcXduY1JjTGh4S1Q5T0J2ZldXVjk5LXF5aFhzR1NOdTl0MXdhWFJJWVVQN2ZyV0tGcmJMSlJmbGlITnVFc2Y1ZEpaV2JDZGNNSnhIZDNtNkxzMUR0NFg2VTFCWmNpZW9CWXd2d0RFY1VkdE44NGI4VnBiOGdZN2NRWFM2bDg4X1A4Mi0wLW95MjRNYk5STklYb0NLdGRFSGlZYUpCU3BOSklQVElVRFloQmpRaVAyV2lmNGhUemxWa3p0TlJ1QVdUdy1Zdjh6eWhhQk13UERxRzFDUQ?oc=5",
+      "title": "Amid cost-cutting, Alphabet CEO Sundar Pichai\u2019s pay soars to $226 million on massive stock award",
+      "snippet": "Livemint, 2023-04-22T07:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.765,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzBkUU1QUUdGN2VaSXRvV2FjM25PV0xFT2dIcGpIc0d6ZTZIQ0xUcXJRRlhBTFZWeUI2cDBZWUFOdVJYaWRUb0hXV1NoTS1HLXlJdE9RcjVBTFhCQmxWRW85V0RlMXNXM3pqeFlMZjNWMTgzdDhXclJKTGRlU2d1STJ1dVRsQ2lKaDgxNHdSNy1ETzVpTTRsMWpSM1RvTzVvT2d2TFF2RkZtNXJaZTQzbElJWEJLY3J2R1pVelA5aWlkcVJP0gHKAUFVX3lxTE1LUXhkRjJmcnFaYzZPRVVYU2tHN09WRlBDVlhrYXhTeDc2OGpaOGpZZzJ0aFJ1cE9NeGRacXFzUzFGS2ZOMW5TZHZ4N0VQbWdMcHJzZnR6ZUZRT2ZibjJ3OGVEQTVJTWxFWGdSNFhnQlczN1hYNU13eFpIdFJrc3hlM1NPdW1iTkJmd1IyeUdLS0dYdnNqTnlqWDc5MklhRXUwSnZpZEFyUkV0VVV1ODFudHQ5MGhhY1ByNFNXbk1mcHRGN0RYNEVLT2c?oc=5",
+      "title": "Amid Layoffs, Google CEO Sundar Pichai's Pay Soars To $226 Million On Massive Stock Award",
+      "snippet": "India.com, 2023-04-22T07:00:00+00:00",
+      "publisher": "India.com",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUV4YkhySDFVTzhmai1kZU1UTE9kcFRzdXlja0tNREZGT25lbE5kaExvY0pFSXdGU2NULWFJYXJrUnBINmtkZXVhN0kzNUJOLThJQ0FUNWctUDJYOXgxa3JZQTQtT1FYakJuWjJnZGZOUlFuSnNsYjFyZ0pVd1F6NUQxR0ZUemRtbWwtY1pvZGlzZHpPVlZ0S3R3ODZrMEZxSW9Yb2F1a9IBrAFBVV95cUxPa245eC1oZjRIZXJOLXg3RWc0dngwMFREZVJPNldNb0Y5eHVzWmFBZXZQWG05RVdsU1VRQjhFT1UzbVdESFUzS3VOV3FVSjRpenkwVV9TbnRMWnBQSXVSVmFKSzJiak56eWYwY0dFVnNtaFB3Zi1hVkJFbVBxTUJmMG5iUGNQNWp1YTJUR0VySHlaSTNRTWdhNUNUT0x2N1BOb1FOVHJ1Z1UwakNr?oc=5",
+      "title": "Alphabet CEO Sundar Pichai's compensation topped $200 million in 2022",
+      "snippet": "CNBC, 2023-04-22T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlN2TXJVV0RsS0JUU19zZ210c04tYnNCNnIyejc2ZUx3N0dzNm1weGdwNW9CT0FycThuM0VJR0ZUQmxHQTc1QTRnVTRnZlctMGRIZGtvTzg5bnpxUlMyUHVaeE5ZSVFIWG1aem5pLU5RUTlyUURHMkV5WTd5cDlCeG5jRVdhRExidHlWUklUU1YyWkRZRXpnY2RiTWlEZVhMbWZ1cVQ3VHZIQjdadVY40gG0AUFVX3lxTE1maUdYLXdOaDJVSXNpT24xSlhCQ3RlSkF2MW51ZEhhampCbFFIU2M5VjBZLXdJZXdhZ0pxYVpnSzRJWm9ZalVZa0oxN3piQTZXb1lvWHR1MVlwa1RTaXFESndVSEtIU1Nnam5vVU5icXd1OW5iQW5mMnR0ZWNxWXVXQ1FTTHpGcEw1aGs5QjU1ZFZVampnVU5NRDFuTlV6V19fUUF0M0xhcFFYaWltNldtN08zRw?oc=5",
+      "title": "Alphabet CEO Sundar Pichai earned hundreds of millions in 2022",
+      "snippet": "WION, 2023-04-22T07:00:00+00:00",
+      "publisher": "WION",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVctQUJHTlVUamZ5Y2JLVm1OU29tVU5TV1pfajk0QVdaejJNZGN6U1RzTThVb0xKXzVjeHFWRmRZN2FwX256RklrR25PY2hCT2Z1UHlSakppSnFQSUR5aE4xUFhoc1dDM0l2NlBVNFhDS2IxNmZ1aEpJaUZaMGo5TjBMNzlpVUZJZ2RxckJLSGhNbThQREJzdXltMXpFb3dHanc?oc=5",
+      "title": "Alphabet CEO Sundar Pichai Earns $226 Million In 2022 Amid Cost-Cutting",
+      "snippet": "Equitypandit, 2023-04-22T07:00:00+00:00",
+      "publisher": "Equitypandit",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaklNVElhQ2ZWUWpBZEpVVFFWRnl1aTR5cWpwY0ZCSUpoVXpFakx6S3BFdWZuTk9Tb0xhUm0xWGJJT0plY0R1VnBpb0JiV3B5dEFKOUktTllocDQwUFFOMzRuQmt1X3NaX3c0RUdiOGVjVVh5MGlsYlk3SUg2eXhfRC02SjYtaWp2SlJxXzBBcFhxOEcxVWZIX1lDVHhJLTA3YnlRYjY4MXhnNl9Q?oc=5",
+      "title": "Alphabet CEO Pichai reaps over $200 million in 2022 amid cost-cutting",
+      "snippet": "Reuters, 2023-04-22T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-04-22T07:00:00+00:00",
+      "published_date": "2023-04-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOGL/history",
+      "title": "GOOGL daily price history (Yahoo Finance)",
+      "snippet": "close 103.85 on 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 28988680,
+      "volume_vs_avg_20d": 1.61,
+      "return_20d_pct": 1.36,
+      "return_5d_pct": -0.62,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2023-04-25",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 76048000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 282836000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 13624000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 59972000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.06,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 4.59,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 12849000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8561000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 14701000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 1334368650000,
+      "pe_ttm": 22.63
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "ticker": "AMGN",
+  "date": "2023-04-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-12",
+  "news_cutoff": "2023-04-12T20:00:00Z",
+  "generated_at": "2026-12-04T21:41:36Z",
+  "collected_at": "2026-12-04T21:41:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Amgen\" stock after:2023-04-08 before:2023-04-13",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMGN/history",
+      "title": "AMGN daily price history (Yahoo Finance)",
+      "snippet": "close 249.5 on 2023-04-12",
+      "published_date": "2023-04-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000318154.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000055/amgn-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-04",
+      "published_date": "2022-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-09",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000011/amgn-20230130.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2598300,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 8.21,
+      "return_5d_pct": 0.8,
+      "dividend_last": {
+        "ex_date": "2023-02-14",
+        "amount": 2.13
+      },
+      "dividends_ttm": 7.95,
+      "dividend_yield_ttm_pct": 3.19
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000318154.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 20,
+      "10-K": {
+        "filing_date": "2023-02-09",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-31",
+        "items": "1.01,2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000011/amgn-20230130.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-04",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000055/amgn-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json",
+      "point_in_time": "facts filed on or before 2023-04-12",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 6839000000,
+        "latest_quarter_filed": "2023-02-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 26323000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1616000000,
+        "latest_quarter_filed": "2023-02-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 6552000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 3.02,
+        "latest_quarter_filed": "2023-02-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 12.18,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 533976238,
+        "as_of": "2023-02-06",
+        "filed": "2023-02-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4970000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-09",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 37354000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 133227071381,
+      "pe_ttm": 20.48
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

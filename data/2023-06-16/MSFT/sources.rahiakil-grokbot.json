@@ -1,0 +1,304 @@
+{
+  "ticker": "MSFT",
+  "date": "2023-06-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-06-16",
+  "news_cutoff": "2023-06-16T20:00:00Z",
+  "generated_at": "2026-12-04T15:24:48Z",
+  "collected_at": "2026-12-04T15:24:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Microsoft\" stock after:2023-06-12 before:2023-06-17",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVU1oeEZiQVJIYl93WEEyZjBGazZMQ2ZCYXBKRWdUblhaVUJibnN2ZjdLNlIzVFBGQjhTMVVLY3JJVVY0ZWRoMXhHb3JWVzhWeHA4bklDLXZ2Qmtac3NFcjFvMGJob0drcHFNYWtPOXN3LXBvTVZlQklvYnJSQXFnV1I3cFpVTEVHZWl1MVFYanVuWm55ZUJYN0FQWEpwbkdkZDlUOTJiNEE0cE5OVDR6WUNncW9VMnlZakI4?oc=5",
+      "title": "Microsoft notches record high valuation of nearly $2.6 trillion",
+      "snippet": "Reuters, 2023-06-15T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-06-15T07:00:00+00:00",
+      "published_date": "2023-06-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeExhdlFLdDdGY1B6N0hxVHNERENob1JWazRxR2FYR19ma1J0a2l1R25LNEJGNmg0LXRHdEtnQmQ3aEpzRzg4VktlankycG9JY0Jvdl95SUllWVFqV19FZmxHZ2JTcEdzVDhBenZOUHZ5bmp5VmJacl9tUTgwUVpRejExQ0FXbTVFWUhXcmJNbTloaHl0d0hsbzJHNzJlYkI2MnFTRDZFa2k4bTkxODFZQg?oc=5",
+      "title": "Microsoft Shares on Course for New Record High as Rally Gains Steam",
+      "snippet": "Bloomberg.com, 2023-06-15T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-06-15T07:00:00+00:00",
+      "published_date": "2023-06-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.836,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2UxSGxCYU9XanJmOTJOazQ3OFJ5YllkQnhIbXdKMkdHQXZoNU5pdDk4VUVwNnZUQVl6aldwSGNISW0tT05xME40b0pYWi1qbl80bWlVVk1KU0ZLaXYwNDg1VEVRLUU0NmRPLTJ0Q1REM21STUU2Q2l0R0FmT3I0NkdCVFU5T25VaE1EUm00QmpHd9IBlwFBVV95cUxONi1YWWhZTjdaenlaNTZfdUo2dEdBSVdaOEhsZ3JFNlMzc3Uwb2NWc1Vpd25WdGhEZXR1MG90N0ctNzY3dDFKdFFCUzFHSDJmUUJhN0ozTEFqZnN4cklndDZ6NFVJRUtJNkwtdUZ3NmJaemtYa1R5OUo4WnBZM0hiTjdjdVl6YkxIRGdwTzV0XzJ1cHlBYUpZ?oc=5",
+      "title": "Mercedes-Benz and Microsoft to test ChatGPT in vehicles",
+      "snippet": "CNBC, 2023-06-15T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-06-15T07:00:00+00:00",
+      "published_date": "2023-06-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnJzaGUtV284Y0dKdzJBX0dud0VRd3dRVWdiM0d4eTd3d0ZCakFSYjZsdVNnaVd2UUk2SFlUdm5NZDhiWk94bnFqeU9OOFhCY1VmX3dkaFEzQ0VKM2N4cDdfaGtaMlE2YlJseVZjNWRfUV9oT2owa0V4UGlldWwyN1lmR0M2NFVSd3U5a2N4R3RNR29WaGl30gGcAUFVX3lxTE5VSU9uNWM1MHVZVnZTQlVNTXJ3eXIycklndlFzT3JUNDJjeFJLOGZUeVR0cDJOZUd6bi1vYmJDbXNxOXBQSVdGdWhqYUV0TE5VcjVLRURsUTh4d0tkRjNCRlFkX3g3cC1BRG1IbWd1SXROUmtmTVdabUFvUml3ZGJDVWwwMmRXbGpVakI4b05mS2NTbkc1ZmZveTJwVA?oc=5",
+      "title": "The man behind Microsoft's Clippy shares its backstory",
+      "snippet": "Boing Boing, 2023-06-13T07:00:00+00:00",
+      "publisher": "Boing Boing",
+      "published": "2023-06-13T07:00:00+00:00",
+      "published_date": "2023-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONVRfNWlCTlRtLW5hVmhnb251M1FodHhfN2ZlQkNUd2FBOTgwdXljaWtjbEY4ZEM3MHg1OGNITFBSRFU0Ymk1WHdsam8tMl9yd0pBSXZuamg1aE9WZzFSQ2phbkF5aG4zNlljTUUtMGdsNzFGS0tTUkFQTmpxMGtiajZlYXJFWGZPMGJ3Y19zTkVxRUEzaUk4WUEzcVBPN0NfN0dYRnc4RWdCYkNfMy1z?oc=5",
+      "title": "At last, Microsoft lets Windows 11 share files with Android apps",
+      "snippet": "The Register, 2023-06-13T07:00:00+00:00",
+      "publisher": "The Register",
+      "published": "2023-06-13T07:00:00+00:00",
+      "published_date": "2023-06-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSFT/history",
+      "title": "MSFT daily price history (Yahoo Finance)",
+      "snippet": "close 342.33 on 2023-06-16",
+      "published_date": "2023-06-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-06-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023014423/msft-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+      "title": "SEC 10-K filed 2022-07-28",
+      "published_date": "2022-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312523115280/d321368d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013585/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013584/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013583/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013582/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013581/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013580/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013579/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000106299323013578/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 29074790,
+      "volume_vs_avg_20d": 1.6,
+      "return_20d_pct": 7.48,
+      "return_5d_pct": 4.76,
+      "dividend_last": {
+        "ex_date": "2023-05-17",
+        "amount": 0.68
+      },
+      "dividends_ttm": 2.66,
+      "dividend_yield_ttm_pct": 0.78
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019.json"
+    },
+    "filings": {
+      "form4_30d": 23,
+      "form4_90d": 27,
+      "10-Q": {
+        "filing_date": "2023-04-25",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023014423/msft-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312523115280/d321368d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-07-28",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013585/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013584/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013583/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013582/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013581/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013580/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013579/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/789019/000106299323013578/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "point_in_time": "facts filed on or before 2023-06-16",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 52857000000,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 207591000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-06-30 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 18299000000,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 69020000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-06-30 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.46,
+        "latest_quarter_filed": "2023-04-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.26,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-06-30 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 7435487575,
+        "as_of": "2023-04-20",
+        "filed": "2023-04-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 26562000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 41965000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2545390461550,
+      "pe_ttm": 36.97
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

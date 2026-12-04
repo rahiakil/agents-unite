@@ -1,0 +1,244 @@
+{
+  "ticker": "BXP",
+  "date": "2023-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-06",
+  "news_cutoff": "2023-07-06T20:00:00Z",
+  "generated_at": "2026-12-04T13:44:29Z",
+  "collected_at": "2026-12-04T13:44:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"BXP\" stock after:2023-07-02 before:2023-07-07",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BXP/history",
+      "title": "BXP daily price history (Yahoo Finance)",
+      "snippet": "close 57.42 on 2023-07-06",
+      "published_date": "2023-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001037540.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000024/bxp-20230331.htm",
+      "title": "SEC 10-Q filed 2023-05-03",
+      "published_date": "2023-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000013/bxp-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-27",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000020/bxp-20230425.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-25",
+      "published_date": "2023-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000223/wf-form4_168856886823121.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000222/wf-form4_168856885398516.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000221/wf-form4_168856883814582.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000220/wf-form4_168856882440547.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000219/wf-form4_168856880862198.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000218/wf-form4_168856879370771.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000217/wf-form4_168856877579957.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000216/wf-form4_168856876008769.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1902490,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 10.34,
+      "return_5d_pct": 1.07,
+      "dividend_last": {
+        "ex_date": "2023-06-29",
+        "amount": 0.98
+      },
+      "dividends_ttm": 3.92,
+      "dividend_yield_ttm_pct": 6.83
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001037540.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2023-05-03",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000024/bxp-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000020/bxp-20230425.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037540/000165642323000013/bxp-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000223/wf-form4_168856886823121.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000222/wf-form4_168856885398516.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000221/wf-form4_168856883814582.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000220/wf-form4_168856882440547.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000219/wf-form4_168856880862198.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000218/wf-form4_168856879370771.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000217/wf-form4_168856877579957.xml",
+        "https://www.sec.gov/Archives/edgar/data/1037540/000124699123000216/wf-form4_168856876008769.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037540.json",
+      "point_in_time": "facts filed on or before 2023-07-06",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 803200000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3157474000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 77890000,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 783790000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.5,
+        "latest_quarter_filed": "2023-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.01,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 156835488,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 964282000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3300000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 9005493721,
+      "pe_ttm": 11.46
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Office REITs",
+      "tier": "sp500"
+    }
+  }
+}

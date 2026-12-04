@@ -1,0 +1,193 @@
+{
+  "ticker": "AMZN",
+  "date": "2023-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-06",
+  "news_cutoff": "2023-07-06T20:00:00Z",
+  "generated_at": "2026-12-04T13:44:29Z",
+  "collected_at": "2026-12-04T13:44:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Amazon\" stock after:2023-07-02 before:2023-07-07",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 128.36 on 2023-07-06",
+      "published_date": "2023-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000008/amzn-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-28",
+      "published_date": "2023-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000006/amzn-20230427.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465923078766/tm2320486-1_4seq1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 57175330,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 1.38,
+      "return_5d_pct": -0.53,
+      "split_last": {
+        "date": "2022-06-06",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2023-04-28",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000008/amzn-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000006/amzn-20230427.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 4000,
+      "value_bought": 0,
+      "value_sold": 523720,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000110465923078766/tm2320486-1_4seq1.xml"
+      ],
+      "net_shares": -4000,
+      "net_value": -523720,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2023-07-06",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 127358000000,
+        "latest_quarter_filed": "2023-04-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 524897000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 3172000000,
+        "latest_quarter_filed": "2023-04-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4294000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY ended 2023-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 0.31,
+        "latest_quarter_filed": "2023-04-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.42,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 10260353688,
+        "as_of": "2023-04-19",
+        "filed": "2023-04-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 49734000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 67084000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 1317018999392,
+      "pe_ttm": 305.62
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

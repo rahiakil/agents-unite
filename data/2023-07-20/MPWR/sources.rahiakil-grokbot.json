@@ -1,0 +1,168 @@
+{
+  "ticker": "MPWR",
+  "date": "2023-07-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-20",
+  "news_cutoff": "2023-07-20T20:00:00Z",
+  "generated_at": "2026-12-04T12:24:20Z",
+  "collected_at": "2026-12-04T12:24:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Monolithic Power Systems\" stock after:2023-07-16 before:2023-07-21",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MPWR/history",
+      "title": "MPWR daily price history (Yahoo Finance)",
+      "snippet": "close 529.05 on 2023-07-20",
+      "published_date": "2023-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001280452.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923012797/mpwr20230331_10q.htm",
+      "title": "SEC 10-Q filed 2023-05-05",
+      "published_date": "2023-05-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923004540/mpwr20221231_10k.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923012554/mpwr20230428_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-05-04",
+      "published_date": "2023-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 450005,
+      "volume_vs_avg_20d": 2.54,
+      "return_20d_pct": 4.75,
+      "return_5d_pct": -8.25,
+      "dividend_last": {
+        "ex_date": "2023-06-29",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.5,
+      "dividend_yield_ttm_pct": 0.66
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001280452.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 20,
+      "10-Q": {
+        "filing_date": "2023-05-05",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923012797/mpwr20230331_10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-05-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923012554/mpwr20230428_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774923004540/mpwr20221231_10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json",
+      "point_in_time": "facts filed on or before 2023-07-20",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 451065000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1867499000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 109802000,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 467908000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.32,
+        "latest_quarter_filed": "2023-05-05",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.98,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 47423000,
+        "as_of": "2023-04-28",
+        "filed": "2023-05-05",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 447746000,
+        "as_of": "2023-03-31",
+        "filed": "2023-05-05",
+        "concept": "us-gaap:Cash"
+      },
+      "market_cap": 25089138150,
+      "pe_ttm": 53.01
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

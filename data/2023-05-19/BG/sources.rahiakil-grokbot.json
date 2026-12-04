@@ -1,0 +1,88 @@
+{
+  "ticker": "BG",
+  "date": "2023-05-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-19",
+  "news_cutoff": "2023-05-19T20:00:00Z",
+  "generated_at": "2026-12-04T17:59:34Z",
+  "collected_at": "2026-12-04T17:59:34Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Bunge Global\" stock after:2023-05-15 before:2023-05-20",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BG/history",
+      "title": "BG daily price history (Yahoo Finance)",
+      "snippet": "close 90.45 on 2023-05-19",
+      "published_date": "2023-05-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996862.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001996862.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2070 Fats & Oils",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1030830,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": -4.89,
+      "return_5d_pct": 0.17,
+      "dividend_last": {
+        "ex_date": "2023-05-18",
+        "amount": 0.625
+      },
+      "dividends_ttm": 2.5,
+      "dividend_yield_ttm_pct": 2.76
+    },
+    "company": {
+      "sic": "2070",
+      "industry": "Fats & Oils",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "V8",
+      "source_url": "https://data.sec.gov/submissions/CIK0001996862.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996862.json",
+      "point_in_time": "facts filed on or before 2023-05-19"
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Agricultural Products & Services",
+      "tier": "sp500"
+    }
+  }
+}

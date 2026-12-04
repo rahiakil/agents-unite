@@ -1,0 +1,162 @@
+{
+  "ticker": "WMT",
+  "date": "2023-04-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-24",
+  "news_cutoff": "2023-04-24T20:00:00Z",
+  "generated_at": "2026-12-04T20:39:42Z",
+  "collected_at": "2026-12-04T20:39:42Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2023-04-20 before:2023-04-25",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa1BINGUyZVY0NWpVbU81a2huSXVrVlBrWnlncklJWFhiWmNlanFNR3BEYmZrVVdqLXg0QURCQ0R5NU1VdDBmNnQ3NTQ1a0M0dkdZWFpzR05IVURWR1NRV29GTVpBQUhzQ1RFdWtNLVRvaFZ6U1FPTmVCVWU4cGNuYmhJcHRabnZQR0lUMFRESFFQTEhOZE9aWg?oc=5",
+      "title": "Walmart CEO\u2019s Total Compensation Dips to $25.3M",
+      "snippet": "Arkansas Business, 2023-04-21T07:00:00+00:00",
+      "publisher": "Arkansas Business",
+      "published": "2023-04-21T07:00:00+00:00",
+      "published_date": "2023-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFpaRmQ0ZlhzQnhTTTVBVmxpVjR5OHpta1ZGYURocE1FSloyOHF4T1loT09IMG9ybElyMmcxZHJhQWI5QW0zVkttcEpEcWx1dFMwZUtmMEFXdUJiU01ScURITHhPLUdLaXhKekxOdmdFcUUwWDFqM1F1M05rMkhsVXpRcG5TU0l4QlNnUy1VUWJaQjhpYTZXOWN4aWY4bFFP?oc=5",
+      "title": "Fact Check: Did Man Protest Bud Light by Destroying Wrong Beer in Walmart?",
+      "snippet": "Newsweek, 2023-04-21T07:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2023-04-21T07:00:00+00:00",
+      "published_date": "2023-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.827,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 50.92 on 2023-04-24",
+      "published_date": "2023-04-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18449175,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 7.73,
+      "return_5d_pct": 2.17,
+      "dividend_last": {
+        "ex_date": "2023-03-16",
+        "amount": 0.19
+      },
+      "dividends_ttm": 0.75,
+      "dividend_yield_ttm_pct": 1.47
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2023-04-24",
+      "revenue": {
+        "latest_quarter_end": "2023-01-31",
+        "latest_quarter": 164048000000,
+        "latest_quarter_filed": "2023-03-17",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2023-01-31 minus 9M to 2022-10-31",
+        "ttm": 611289000000,
+        "ttm_end": "2023-01-31",
+        "ttm_basis": "FY ended 2023-01-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-01-31",
+        "latest_quarter": 5809000000,
+        "latest_quarter_filed": "2023-03-17",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2023-01-31 minus 9M to 2022-10-31",
+        "ttm": 11292000000,
+        "ttm_end": "2023-01-31",
+        "ttm_basis": "FY ended 2023-01-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-01-31",
+        "latest_quarter": 2.31,
+        "latest_quarter_filed": "2023-03-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2023-01-31 minus 9M to 2022-10-31",
+        "ttm": 4.29,
+        "ttm_end": "2023-01-31",
+        "ttm_basis": "FY ended 2023-01-31"
+      },
+      "shares_outstanding": {
+        "value": 2695655933,
+        "as_of": "2023-03-15",
+        "filed": "2023-03-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8841000000,
+        "as_of": "2023-01-31",
+        "filed": "2023-03-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34649000000,
+        "as_of": "2023-01-31",
+        "filed": "2023-03-17",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 137262800108,
+      "pe_ttm": 11.87
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

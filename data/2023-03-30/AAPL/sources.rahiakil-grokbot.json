@@ -1,0 +1,207 @@
+{
+  "ticker": "AAPL",
+  "date": "2023-03-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-30",
+  "news_cutoff": "2023-03-30T20:00:00Z",
+  "generated_at": "2026-12-04T22:46:49Z",
+  "collected_at": "2026-12-04T22:46:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2023-03-26 before:2023-03-31",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWUVJR2NwSmdDdGtEM0tGZE03dmxFQkpCSnp5cy0yajBYM1NRelNCcnM2ZU1IdnhhSXg1dGJNYk0xd0UtUm44ZlAwandJcGpJZU5jUUlhOXNURmdZT2ZDQXNHRDRwRmE3ajhuTXhwcHdVR2phV256blhkT0M0cUNrTkV0QWhHWF9nWE01TUFZbDRCcGhNeHd4U3pVZmlpb2JCa1VpeWJURkdXME1VSEZMR0R3TTBVZHRrXy1PNWdWeW9tOG8?oc=5",
+      "title": "Apple's Californian Autonomous Car Program Is Larger Than Both Tesla's And Mercedes' Efforts",
+      "snippet": "CarScoops, 2023-03-27T07:00:00+00:00",
+      "publisher": "CarScoops",
+      "published": "2023-03-27T07:00:00+00:00",
+      "published_date": "2023-03-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 162.36 on 2023-03-30",
+      "published_date": "2023-03-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000006/aapl-20221231.htm",
+      "title": "SEC 10-Q filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+      "title": "SEC 10-K filed 2022-10-28",
+      "published_date": "2022-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000005/aapl-20230202.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-02",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000040/wf-form4_167969705479427.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 67326805,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 11.27,
+      "return_5d_pct": 2.16,
+      "dividend_last": {
+        "ex_date": "2023-02-10",
+        "amount": 0.23
+      },
+      "dividends_ttm": 0.92,
+      "dividend_yield_ttm_pct": 0.57
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000006/aapl-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000005/aapl-20230202.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-10-28",
+        "report_date": "2022-09-24",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 187730,
+      "value_bought": 0,
+      "value_sold": 29991745,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/320193/000032019323000040/wf-form4_167969705479427.xml"
+      ],
+      "net_shares": -187730,
+      "net_value": -29991745,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2023-03-30",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 117154000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 387537000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-24 + YTD 2022-12-31 - YTD 2021-12-25"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 29998000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 95171000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-24 + YTD 2022-12-31 - YTD 2021-12-25"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.89,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.93,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-24 + YTD 2022-12-31 - YTD 2021-12-25"
+      },
+      "shares_outstanding": {
+        "value": 15821946000,
+        "as_of": "2023-01-20",
+        "filed": "2023-02-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 21974000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 99627000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2568851152560,
+      "pe_ttm": 27.38
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "ticker": "BA",
+  "date": "2023-08-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-16",
+  "news_cutoff": "2023-08-16T20:00:00Z",
+  "generated_at": "2026-12-04T09:48:02Z",
+  "collected_at": "2026-12-04T09:48:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2023-08-12 before:2023-08-17",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDRZa3BoYXJkYWVyYVNaU1VPR2ZrbnVjVnR6ZjhoeEJfWDNqX0VKWnluRU1EclEtdDNmVGU1ZTQxMEpTOUJWUXJ6NUloU2xsYUdmd0RQWF9ZNUgtSWFId2dpYm5ZX1VVNTRuY1pfU0ZzVVdSZkZ2YzlHQlNrTDdQeENINXd3WXpXQVVzcjlxT1pZOW5pd1hlQnVTN0pzd0xJejVvd3oyaFN2Yk5KSlA0SFdoYTdjWHhwT3A5TlJn?oc=5",
+      "title": "Boeing front-runner in wide-body jet talks with IndiGo -sources",
+      "snippet": "Reuters, 2023-08-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-08-14T07:00:00+00:00",
+      "published_date": "2023-08-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 229.95 on 2023-08-16",
+      "published_date": "2023-08-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000048/ba-20230630.htm",
+      "title": "SEC 10-Q filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-27",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000045/ba-20230726.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5967725,
+      "volume_vs_avg_20d": 0.38,
+      "return_20d_pct": 10.23,
+      "return_5d_pct": -3.33
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2023-07-26",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000048/ba-20230630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000045/ba-20230726.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-01-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2023-08-16",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 19751000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:Revenues",
+        "ttm": 73608000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -149000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -4545000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": -0.25,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -7.5,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 603203554,
+        "as_of": "2023-07-19",
+        "filed": "2023-07-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7275000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 47659000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 138706657242,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

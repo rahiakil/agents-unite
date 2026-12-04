@@ -1,0 +1,112 @@
+{
+  "ticker": "TKO",
+  "date": "2023-09-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-09-08",
+  "news_cutoff": "2023-09-08T20:00:00Z",
+  "generated_at": "2026-12-04T07:32:31Z",
+  "collected_at": "2026-12-04T07:32:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"TKO\" stock after:2023-09-04 before:2023-09-09",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyTHhUWHBrOVhENDFYVWhCYV82b011SXRrLVBFQmszek8ySTBMdExPdE81MmpyTEtkbTU0V1NfYi05OTdFdlpzM2stSXVIVUJLTWJjeXhvMFhGRGNIOGI3aE13WWpiVS1KenI2UUFMNHBaX3FzblE?oc=5",
+      "title": "UFC and WWE Merger Sets Close Date, NYSE Launch as TKO Group",
+      "snippet": "TheWrap, 2023-09-07T07:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2023-09-07T07:00:00+00:00",
+      "published_date": "2023-09-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjM4ZjBEU3hna0dZXy1kcGZ6NURiSWZST1MxUndtV0lYOTNjZ0tXeVZHMUltNXI5SHFKTkVJRGl3Q084YW5yUmxDWUxwQ3BpaFY3TjBiWTVIRDc2Y3ZzRUhvcmtpb3ZYMk9zWTR5QWRWV3FfQ21lMmY0aGdBU1JpejdOV1E?oc=5",
+      "title": "UFC And WWE To Close Merger Next Week, Make NYSE Debut As TKO Group",
+      "snippet": "Deadline, 2023-09-07T07:00:00+00:00",
+      "publisher": "Deadline",
+      "published": "2023-09-07T07:00:00+00:00",
+      "published_date": "2023-09-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TKO/history",
+      "title": "TKO daily price history (Yahoo Finance)",
+      "snippet": "close 98.05 on 2023-09-08",
+      "published_date": "2023-09-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-09-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001973266.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7900 Services-Amusement & Recreation Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 925040,
+      "volume_vs_avg_20d": 1.44,
+      "return_20d_pct": -13.99,
+      "return_5d_pct": 1.55,
+      "dividend_last": {
+        "ex_date": "2023-06-14",
+        "amount": 0.12
+      },
+      "dividends_ttm": 0.48,
+      "dividend_yield_ttm_pct": 0.49
+    },
+    "company": {
+      "sic": "7900",
+      "industry": "Services-Amusement & Recreation Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001973266.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001973266.json",
+      "point_in_time": "facts filed on or before 2023-09-08"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-04-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-17",
+  "news_cutoff": "2023-04-17T20:00:00Z",
+  "generated_at": "2026-12-04T21:18:27Z",
+  "collected_at": "2026-12-04T21:18:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-04-13 before:2023-04-18",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjNZRjNiUUxKZGZ2dXJBRWFibDR1dUZaQ2h4S3RWMXVOMzl4YUlERndreU4tak5HRXQxZ29jaU1fOWxjcFhjSkwyazdmS084bjJZeEJnd0ljUzhJU2NoYzFhSTljcndVMzVhUVAycGthVTFOWG52QnFmalpsRFFwRGVNOFlxMkpPTW4yajlEQlhqREtLYjMwQg?oc=5",
+      "title": "BlackRock eyes banking rout as chance for growth as inflows rise",
+      "snippet": "Reuters, 2023-04-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-04-14T07:00:00+00:00",
+      "published_date": "2023-04-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 698.36 on 2023-04-17",
+      "published_date": "2023-04-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 673750,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 9.68,
+      "return_5d_pct": 5.84,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.81
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-04-17"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

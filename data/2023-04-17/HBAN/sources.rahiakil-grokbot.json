@@ -1,0 +1,189 @@
+{
+  "ticker": "HBAN",
+  "date": "2023-04-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-17",
+  "news_cutoff": "2023-04-17T20:00:00Z",
+  "generated_at": "2026-12-04T21:18:27Z",
+  "collected_at": "2026-12-04T21:18:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Huntington Bancshares\" stock after:2023-04-13 before:2023-04-18",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HBAN/history",
+      "title": "HBAN daily price history (Yahoo Finance)",
+      "snippet": "close 11.71 on 2023-04-17",
+      "published_date": "2023-04-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049196.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000049196.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919623000020/hban-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-17",
+      "published_date": "2023-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919623000006/hban-20230120.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-20",
+      "published_date": "2023-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/49196/000122520823004825/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 22604855,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 13.25,
+      "return_5d_pct": 3.63,
+      "dividend_last": {
+        "ex_date": "2023-03-17",
+        "amount": 0.155
+      },
+      "dividends_ttm": 0.62,
+      "dividend_yield_ttm_pct": 5.29
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000049196.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 23,
+      "10-K": {
+        "filing_date": "2023-02-17",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919623000020/hban-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919623000006/hban-20230120.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/49196/000122520823004825/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049196.json",
+      "point_in_time": "facts filed on or before 2023-04-17",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1854000000,
+        "latest_quarter_filed": "2023-02-17",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 5969000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 617000000,
+        "latest_quarter_filed": "2023-02-17",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 2125000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.42,
+        "latest_quarter_filed": "2023-02-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1.47,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1443016884,
+        "as_of": "2023-01-31",
+        "filed": "2023-02-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6704000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9686000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-17",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 16897727712,
+      "pe_ttm": 7.97
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp500"
+    }
+  }
+}

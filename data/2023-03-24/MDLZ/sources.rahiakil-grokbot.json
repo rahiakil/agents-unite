@@ -1,0 +1,177 @@
+{
+  "ticker": "MDLZ",
+  "date": "2023-03-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-24",
+  "news_cutoff": "2023-03-24T20:00:00Z",
+  "generated_at": "2026-12-04T23:18:23Z",
+  "collected_at": "2026-12-04T23:18:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Mondelez International\" stock after:2023-03-20 before:2023-03-25",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MDLZ/history",
+      "title": "MDLZ daily price history (Yahoo Finance)",
+      "snippet": "close 69.04 on 2023-03-24",
+      "published_date": "2023-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001103982.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2000 Food and Kindred Products",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110398222000018/mdlz-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110398223000006/mdlz-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312523020409/d416039d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6550600,
+      "volume_vs_avg_20d": 1.1,
+      "return_20d_pct": 5.32,
+      "return_5d_pct": 3.98,
+      "dividend_last": {
+        "ex_date": "2022-12-29",
+        "amount": 0.385
+      },
+      "dividends_ttm": 1.47,
+      "dividend_yield_ttm_pct": 2.13
+    },
+    "company": {
+      "sic": "2000",
+      "industry": "Food and Kindred Products",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IL",
+      "source_url": "https://data.sec.gov/submissions/CIK0001103982.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 22,
+      "10-K": {
+        "filing_date": "2023-02-03",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110398223000006/mdlz-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312523020409/d416039d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-01",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110398222000018/mdlz-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json",
+      "point_in_time": "facts filed on or before 2023-03-24",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 8695000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 31496000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 584000000,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 2726000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.42,
+        "latest_quarter_filed": "2023-02-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1.97,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1363306849,
+        "as_of": "2023-01-31",
+        "filed": "2023-02-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1948000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20251000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-03",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 94122704855,
+      "pe_ttm": 35.05
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

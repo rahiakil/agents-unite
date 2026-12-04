@@ -1,0 +1,247 @@
+{
+  "ticker": "PGR",
+  "date": "2023-03-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-24",
+  "news_cutoff": "2023-03-24T20:00:00Z",
+  "generated_at": "2026-12-04T23:18:23Z",
+  "collected_at": "2026-12-04T23:18:23Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Progressive\" stock after:2023-03-20 before:2023-03-25",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PGR/history",
+      "title": "PGR daily price history (Yahoo Finance)",
+      "snippet": "close 140.43 on 2023-03-24",
+      "published_date": "2023-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000080661.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000080/pgr-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-27",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000002/pgr-20230125.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-25",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011295/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011293/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011291/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011287/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011285/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011283/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011281/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000112760223011279/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2817335,
+      "volume_vs_avg_20d": 1.15,
+      "return_20d_pct": -0.97,
+      "return_5d_pct": 3.01,
+      "dividend_last": {
+        "ex_date": "2023-01-05",
+        "amount": 0.1
+      },
+      "dividends_ttm": 0.4,
+      "dividend_yield_ttm_pct": 0.28
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000080661.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 59,
+      "10-K": {
+        "filing_date": "2023-02-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-25",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000002/pgr-20230125.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-01",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000080/pgr-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011295/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011293/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011291/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011287/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011285/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011283/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011281/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/80661/000112760223011279/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json",
+      "point_in_time": "facts filed on or before 2023-03-24",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 392100000,
+        "latest_quarter_filed": "2023-02-27",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1260300000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 819600000,
+        "latest_quarter_filed": "2023-02-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 694600000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.4,
+        "latest_quarter_filed": "2023-02-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1.19,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 585340036,
+        "as_of": "2023-01-31",
+        "filed": "2023-02-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 203500000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-27",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 2664100000,
+        "as_of": "2016-06-30",
+        "filed": "2016-08-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 82199301255,
+      "pe_ttm": 118.01
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "ticker": "LIN",
+  "date": "2023-05-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-11",
+  "news_cutoff": "2023-05-11T20:00:00Z",
+  "generated_at": "2026-12-04T18:49:47Z",
+  "collected_at": "2026-12-04T18:49:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Linde\" stock after:2023-05-07 before:2023-05-12",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LIN/history",
+      "title": "LIN daily price history (Yahoo Finance)",
+      "snippet": "close 367.04 on 2023-05-11",
+      "published_date": "2023-05-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001707925.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2810 Industrial Inorganic Chemicals",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828023013457/lin-20230331.htm",
+      "title": "SEC 10-Q filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828023005434/lin-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-28",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495423005242/lin_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-04-27",
+      "published_date": "2023-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1389885,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": 1.4,
+      "return_5d_pct": 1.73,
+      "dividend_last": {
+        "ex_date": "2023-03-13",
+        "amount": 1.275
+      },
+      "dividends_ttm": 4.785,
+      "dividend_yield_ttm_pct": 1.3
+    },
+    "company": {
+      "sic": "2810",
+      "industry": "Industrial Inorganic Chemicals",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0001707925.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2023-04-27",
+        "report_date": "2023-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828023013457/lin-20230331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495423005242/lin_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-28",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828023005434/lin-20221231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json",
+      "point_in_time": "facts filed on or before 2023-05-11",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 8193000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 33346000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1552000000,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 4623000000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 3.08,
+        "latest_quarter_filed": "2023-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.07,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 490251988,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4962000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11744000000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 179942089676,
+      "pe_ttm": 40.47
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Industrial Gases",
+      "tier": "sp500"
+    }
+  }
+}

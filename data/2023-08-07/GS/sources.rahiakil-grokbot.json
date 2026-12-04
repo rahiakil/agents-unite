@@ -1,0 +1,163 @@
+{
+  "ticker": "GS",
+  "date": "2023-08-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-08-07",
+  "news_cutoff": "2023-08-07T20:00:00Z",
+  "generated_at": "2026-12-04T10:42:51Z",
+  "collected_at": "2026-12-04T10:42:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goldman Sachs\" stock after:2023-08-03 before:2023-08-08",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0Z4REo5dW1qcXI0dDI4aEpsXzhOVjVsN0I1Qnl5NUowTkxMb3hTRHZERUE2SnFWZGtkMi0xXzctVVNoTkZoaWpIYml5a1pUZUlNaXd1SzJWNXh3UGx3ZkYyYVUxVE51QVJjTDI5dUw1SEpsZUpsS091Y2VpTDgyaFJDZFliQ1o2bGhFeUhobFV2M0hNZUVRUTdja0x2ajR6ZHJKM2hnNVVZQQ?oc=5",
+      "title": "Goldman Sachs Maintains AbCellera Biologics Buy Recommendation",
+      "snippet": "24/7 Wall St., 2023-08-05T07:00:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2023-08-05T07:00:00+00:00",
+      "published_date": "2023-08-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTcyNm5sM2l3VS05UWNXZWJrM3JtbjJScUFxOWlJQ1RxNUxvTjBZMkNqXzZrOHVCNTNJS2NRUkFHbXVKLVpyR01PWWZMWk5PMTY4c3NRbmNDWmhmLUJ5WjB0d3Y1Mlhkd2pFNXpFNVdVLUNWLWE4SVpPNGoyZzNQMFJ5LXJ0OU44Q3hCVVo3Wk5lVHRhVUV3YVJMOA?oc=5",
+      "title": "A Goldman Sachs Partner Shares His Tips for Interns to Snag a Full-Time Job",
+      "snippet": "Business Insider, 2023-08-04T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-08-04T07:00:00+00:00",
+      "published_date": "2023-08-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GS/history",
+      "title": "GS daily price history (Yahoo Finance)",
+      "snippet": "close 355.56 on 2023-08-07",
+      "published_date": "2023-08-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-08-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2580440,
+      "volume_vs_avg_20d": 0.49,
+      "return_20d_pct": 12.35,
+      "return_5d_pct": -0.09,
+      "dividend_last": {
+        "ex_date": "2023-05-31",
+        "amount": 2.5
+      },
+      "dividends_ttm": 10.0,
+      "dividend_yield_ttm_pct": 2.81
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000886982.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "point_in_time": "facts filed on or before 2023-08-07",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 16836000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 52735000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1071000000,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8305000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 3.09,
+        "latest_quarter_filed": "2023-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 23.75,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 329671083,
+        "as_of": "2023-07-21",
+        "filed": "2023-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 270931000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 228723000000,
+        "as_of": "2019-09-30",
+        "filed": "2019-11-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 117217850271,
+      "pe_ttm": 14.97
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-07-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-03",
+  "news_cutoff": "2023-07-03T17:00:00Z",
+  "generated_at": "2026-12-04T14:00:09Z",
+  "collected_at": "2026-12-04T14:00:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-06-29 before:2023-07-04",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHBXZVZMRDQ0M0tHUXM5bTI1MENhVUJ5djBfbldPME1kVW5ORC0zYnN0QXkzRkdNLTh5WEZuaE1zS29FUlk0TUVfdk1EUGw2c0hJb2JLQWkta0VIOHUxUmxUSkZNaUx4T1Z3WkpIcmFJay1ENlIta1luVkUxVENFa1FWOVh6aVRXT3JqN2lydVhoTS1faXVXV2gxRkFKRXA3aDVEM0FDQlVGQ0dweDFOZThsNmhvRml3bENvZtIBwgFBVV95cUxOOG1YTlZjRkVuaHUwMUd4c1JMdVE0WnVEeW5nMHhPZDdvOTRLUFVIMUlya19yYWtuamdLVmJhMElEWUtjSFhhZjZKYmtGX1NWZ0hCUC13RVVSd01BOXBfYkttNmV6ajRiSTRNem9xRFE2SE1OZmlxdTRFQng2Wkt6SGNNR2w4MmYwTEJGYkVYYWRLSExab2Z0LWdPMllPQzJFVVY3eW5uZTJkdFFwd3VpdVBhV1pHTmN0ZlhOXzhNYWdlZw?oc=5",
+      "title": "Aditya Birla Capital raises Rs 3K crore; BlackRock, ADIA among investors",
+      "snippet": "The Economic Times, 2023-06-30T07:00:00+00:00",
+      "publisher": "The Economic Times",
+      "published": "2023-06-30T07:00:00+00:00",
+      "published_date": "2023-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 693.58 on 2023-07-03",
+      "published_date": "2023-07-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 601310,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 1.72,
+      "return_5d_pct": 1.97,
+      "dividend_last": {
+        "ex_date": "2023-06-07",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.76,
+      "dividend_yield_ttm_pct": 2.85
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-07-03"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

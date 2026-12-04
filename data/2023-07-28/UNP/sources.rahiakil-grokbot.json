@@ -1,0 +1,273 @@
+{
+  "ticker": "UNP",
+  "date": "2023-07-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-07-28",
+  "news_cutoff": "2023-07-28T20:00:00Z",
+  "generated_at": "2026-12-04T11:35:13Z",
+  "collected_at": "2026-12-04T11:35:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Union Pacific\" stock after:2023-07-24 before:2023-07-29",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaVNoXzVuTUJZYk9NZ2VpM3Z1T3V5aHF0TmZSdDdFb2haUzgySm9NcTh5WDZBU084RWtIQzNmM0V2MmVOSEVkbEt1bF9lY3RPcHlyZUhQN25aNUg3RW9LTFNUci13UDBvMW1UcUN0a3ZkV1Z2cVp4UVRhQkVlcUVhQmM3N3hjTURRc0JXNTg1WHZSM0pXNWJZZ1dkWnpPOFpHYlBGUXRGemh3eEoya04wekJvV01QcGk2LUE?oc=5",
+      "title": "Union Pacific taps veteran rail executive Vena as CEO, shares jump",
+      "snippet": "Reuters, 2023-07-26T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jM19NNE5Da0ItZ3FMTjh6X0Z2ZE9STXpPTllHN1p6MG5MWkFVSDZwRE5qeEhyMXU2RVV0THpwdGRZVnVkQ3BZS2N1S1VKX1pLWDNkUUdIZDFhVmJkLVZ6cUREOFhmejRNMWthbnRTTlh3MEt5aDJLUzc5aw?oc=5",
+      "title": "Union Pacific names former chief operating officer Jim Vena as new CEO",
+      "snippet": "KETV, 2023-07-26T07:00:00+00:00",
+      "publisher": "KETV",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNlZfS1l0OHZ1RjlleWs3dUFXaFlzZHhveXVGcWdQSDg0ZlFEckt1eDNhQTFqdVlhQ3U0VmItcTdmRWRTSlZhT1M1OXBWbU1QYlJLTWU3T3FEd1VGWlJLOC1YVEpjUXdmdWlMQlFtQWpQUUdXcEk5YjVEWHhvV1p6NktoMmNHY0VxWFlLeUJPQlJhXy1tSG1WSk9QVHRjeGdSWkdrNW1vS2RsUW84UzNzaFlhREVhTWtiUlNTTExXVFYtRjlJUlN2RWJOYm9xSndhMUVDN000NNIB3AFBVV95cUxQeTlEb2I2TVB0WWk1NFE5dUJ6ZzNKVDlEeE9OU3A3UEVkU2ZNckRwU3Q4dXI3WUpaY1A3Ml9Ec0FuR0pVUmpmTWFNVWFSTWRNZTlCa09ra2U5QktnY0REUlkxWm1DNHdYWWtsWkMxcjB2X19OSG8wR0oxeEZXUUxLLXZVd21FMHpIc1BwRkRHbkFfZUJiS2RhUFV4NldaSmpxb0pXaFdJV1NfU1QzZk1BS1ZGR3YtUi16SEZOWGU2R0RYLWFSbDlDMHV4LVByWGZKS2JlemNQWk1ENVlD?oc=5",
+      "title": "Union Pacific hires CEO favored by hedge fund as profit falls 15% last quarter on weakening demand",
+      "snippet": "DC News Now, 2023-07-26T07:00:00+00:00",
+      "publisher": "DC News Now",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVNlTzBqVkdRTDF4MGtIX2ZOd3ZVLW1UZ0dxMERvOEpQUlJQcElfbE1iZXV3TU1KdElEQmI5UHZRQmRuZFk3QTg3MHhNTXhVNUlRRVVjN1VxdVFnUk5Bd1d2bkhGcEdIbmExS0UxTHdRRmNJaUVBWngyNW1BVTBmU3c0ZVRvYzIydEVnWHpfT1c2a3g0UjFDaGFnTmY2ejQ3T0hVWVQ0ejI?oc=5",
+      "title": "Union Pacific Names Veteran Rail Executive Jim Vena as CEO",
+      "snippet": "WSJ, 2023-07-26T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jTWFmOEhweUpDM2JCc2NCYjdKX0REdGhjWC16VThOTTFGOWRXODRNZXlxLTJsM0VKaGZUeW03U1pDZi1abzZfU2JnMFFwR1RFVVNwLUhHTHRPMkdxdHBIUmlidzg1eEFad3JGQ0FhYnJBSjhYZGw5b2dLUQ?oc=5",
+      "title": "Union Pacific Appoints Jim Vena Chief Executive Officer",
+      "snippet": "Union Pacific, 2023-07-26T07:00:00+00:00",
+      "publisher": "Union Pacific",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BX1ZXRXNpRnBXajRSM3dsdVg5M0c2RTVtWlpJMGkyZDUzSW84Z1daSS1TMkx2TERRQjM1aXEzakpNX0U1V3ZmT1R6MDdSSlJydVRKT2RyWVZuYXpHOG1Yd2dWbGJCUEJoMUpmZG5jOVJoQks1RnhHcTBWVQ?oc=5",
+      "title": "Union Pacific Appoints Doyle Simons and John Wiehoff to Board of Directors",
+      "snippet": "Union Pacific, 2023-07-26T07:00:00+00:00",
+      "publisher": "Union Pacific",
+      "published": "2023-07-26T07:00:00+00:00",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020718/unp20230726_8k.htm",
+      "title": "SEC 8-K filed 2023-07-26",
+      "snippet": "items 5.02,7.01,9.01",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020647/unp20230622_8k.htm",
+      "title": "SEC 8-K filed 2023-07-26",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020699/unp20230630_10q.htm",
+      "title": "SEC 10-Q filed 2023-07-26",
+      "snippet": "FORM 10-Q",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UNP/history",
+      "title": "UNP daily price history (Yahoo Finance)",
+      "snippet": "close 232.77 on 2023-07-28",
+      "published_date": "2023-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-07-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100885.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4011 Railroads, Line-Haul Operating",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020699/unp20230630_10q.htm",
+      "title": "SEC 10-Q filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923002959/unp20221231_10k.htm",
+      "title": "SEC 10-K filed 2023-02-10",
+      "published_date": "2023-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020647/unp20230622_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-07-26",
+      "published_date": "2023-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3089410,
+      "volume_vs_avg_20d": 1.16,
+      "return_20d_pct": 13.74,
+      "return_5d_pct": 7.38,
+      "dividend_last": {
+        "ex_date": "2023-05-30",
+        "amount": 1.3
+      },
+      "dividends_ttm": 5.2,
+      "dividend_yield_ttm_pct": 2.23
+    },
+    "company": {
+      "sic": "4011",
+      "industry": "Railroads, Line-Haul Operating",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "UT",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100885.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 29,
+      "10-Q": {
+        "filing_date": "2023-07-26",
+        "report_date": "2023-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020699/unp20230630_10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-07-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923020647/unp20230622_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2023-02-10",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100885/000143774923002959/unp20221231_10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json",
+      "point_in_time": "facts filed on or before 2023-07-28",
+      "revenue": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 5963000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 24765000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 1569000000,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 6732000000,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-06-30",
+        "latest_quarter": 2.58,
+        "latest_quarter_filed": "2023-07-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.98,
+        "ttm_end": "2023-06-30",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-06-30 - YTD 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 609456215,
+        "as_of": "2023-07-21",
+        "filed": "2023-07-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 830000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 31557000000,
+        "as_of": "2023-06-30",
+        "filed": "2023-07-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 141863123166,
+      "pe_ttm": 21.2
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "ticker": "BMY",
+  "date": "2023-04-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-04-04",
+  "news_cutoff": "2023-04-04T20:00:00Z",
+  "generated_at": "2026-12-04T22:22:02Z",
+  "collected_at": "2026-12-04T22:22:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Bristol Myers\" stock after:2023-03-31 before:2023-04-05",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BMY/history",
+      "title": "BMY daily price history (Yahoo Finance)",
+      "snippet": "close 68.91 on 2023-04-04",
+      "published_date": "2023-04-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-04-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000014272.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427222000196/bmy-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-26",
+      "published_date": "2022-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000046/bmy-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-14",
+      "published_date": "2023-02-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000018/bmy-20230202.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-02",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000100/wf-form4_168065647911412.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000098/wf-form4_168065520334631.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000097/wf-form4_168065518679814.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000096/wf-form4_168065515718896.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000095/wf-form4_168065513809774.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000094/wf-form4_168065512260636.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000093/wf-form4_168065510789715.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000092/wf-form4_168065507370589.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8435595,
+      "volume_vs_avg_20d": 1.02,
+      "return_20d_pct": 1.34,
+      "return_5d_pct": 1.04,
+      "dividend_last": {
+        "ex_date": "2023-01-05",
+        "amount": 0.57
+      },
+      "dividends_ttm": 1.65,
+      "dividend_yield_ttm_pct": 2.39
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000014272.json"
+    },
+    "filings": {
+      "form4_30d": 21,
+      "form4_90d": 42,
+      "10-K": {
+        "filing_date": "2023-02-14",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000046/bmy-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-02",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427223000018/bmy-20230202.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-26",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427222000196/bmy-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000100/wf-form4_168065647911412.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000098/wf-form4_168065520334631.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000097/wf-form4_168065518679814.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000096/wf-form4_168065515718896.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000095/wf-form4_168065513809774.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000094/wf-form4_168065512260636.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000093/wf-form4_168065510789715.xml",
+        "https://www.sec.gov/Archives/edgar/data/14272/000001427223000092/wf-form4_168065507370589.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014272.json",
+      "point_in_time": "facts filed on or before 2023-04-04",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 11406000000,
+        "latest_quarter_filed": "2023-02-14",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 46159000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 2025000000,
+        "latest_quarter_filed": "2023-02-14",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 6345000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.96,
+        "latest_quarter_filed": "2023-02-14",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 2.97,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 2098775978,
+        "as_of": "2023-02-07",
+        "filed": "2023-02-14",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9325000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-14",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 35056000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-14",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 144626652644,
+      "pe_ttm": 23.2
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

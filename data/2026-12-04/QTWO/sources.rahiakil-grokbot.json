@@ -1,0 +1,288 @@
+{
+  "ticker": "QTWO",
+  "date": "2026-12-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-04",
+  "news_cutoff": "2026-12-04T21:00:00Z",
+  "generated_at": "2026-12-04T21:46:27Z",
+  "collected_at": "2026-12-04T21:46:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Q2\" stock after:2026-11-30 before:2026-12-05",
+  "news_stats": {
+    "raw": 86,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 31,
+    "irrelevant_or_spam": 8,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMkJQWklOTzBQa0I4bWxoVEFMX2VMT0FRWjRqN1U4eThYZXk1RElPbmpFbXRGSGhvYlFqS2p1bkVibWV6cnJKdXpiSHVPV0RZNTdqeE92bjF3bEZCeTFKTFJtTF9OZDhFNVd0dTVFUVZxbHpPNllNdF9WcFNzTkNiV0dlSDJpcU41ZWxWYUU0MXFPMlhXMFExY01oT19CdE1ibmdjQmpKZzYtcUtDWEJwaTYxS0thVHc2ajlTMTAyZzhaZzlSYXM0UDY0R3l6QU51?oc=5",
+      "title": "Earnings call transcript: Major Drilling tops Q2 2026 estimates, shares rise",
+      "snippet": "Investing.com India, 2026-12-04T15:44:19+00:00",
+      "publisher": "Investing.com India",
+      "published": "2026-12-04T15:44:19+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.61,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeGo0U1dSYjFycERmNm9yMkxmYnFLVlltcUg1Mjg1eDg5UzRsbl9uajQtUHNXTGNKRG5Sd2d0YjhoTUU3Rnl1ZGFRdm52ZVRLTGFYS2tEdzAxVnVNQkxoZjZtbGlObmpCZXNwMWNjdGZ1MUROaVUyNDYwYVZ1S1VYTWFyZ0JqbFJESjNjdkcxTlR6Y0NmVm50TTc2bUhJNWV6NXgxZEI5Yl8tX1N2V3M1dVJPQ3ZSdlZKUEo4cUp1ODE2N2pCWUNjc2llNFNPQnV2X2JIaGhZakZyREdY?oc=5",
+      "title": "Q2 Metals Corp.: Small Cap Growth Stock on the TSX Venture Composite Watchlist - What Investors Need to Know (TSXV:QTWO)",
+      "snippet": "kalkine.ca, 2026-12-04T15:30:00+00:00",
+      "publisher": "kalkine.ca",
+      "published": "2026-12-04T15:30:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMF9YY1U4ald6OU83UkVwQkt1TTVpblMwTHFpV19McmMyaDJOd19FX21UWllONHBDYUxGRlhuSmVsZldXNHpKS2MxSkpucXBvNURqV05WcFVkVnFDS0JIVGo3V29nXzVfc3FvUERZaTFnVDgxVmVITnNwbWFIVzRaY3JwUkxmWU9VY2paaDB5V21WemR0NFhEYS1lbkZubHA1bXJyZkUxbW5YMEZNdVZRRU5CVXE0Nzl1eVotajFhakRHelhOdThOaVpFY3F6akctLUJNZFI0Y0xHcTFkR2l0dVJCQ0oyYkZqSmtGSWdxUF9QcEk?oc=5",
+      "title": "Smith & Wesson Brands (NASDAQ:SWBI) Stock Jumps 10.7% Pre-Market Today After Fiscal Q2 Sales Beat and a Higher Full-Year Sales Outlook",
+      "snippet": "kalkine.com, 2026-12-04T14:46:00+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-12-04T14:46:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.765,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVdQa0hBSjZCUWdTbzdSNG9LUU5FTFA3QjNNc3U4MXozbTljUVJIY21BRE9FX1NsWVNFbUJVWWFQWV9lTHBlb19PVDhWUklPRk9xQ3prVjlSVVg0VE15S3dzV3BYTkR1cnNRRWI2RXRLaUIwdVFmczF2c2dBOVlDNDVlNmhSUFdWQ0Fob0VGb3g3U3dESmJBLWFvMEpaNVBHYjJIbjB5Sjh3R21HUlJQVW5Fc3NSdjZJaVMzUjBpUXhqQWZLNDluVlVXWVc?oc=5",
+      "title": "Vikram Solar Shares Down 50% After 95% Profit Crash in Q2: Why Is PL Capital Bullish Now?",
+      "snippet": "Trade Brains, 2026-12-04T13:30:37+00:00",
+      "publisher": "Trade Brains",
+      "published": "2026-12-04T13:30:37+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWhhNGlYMXN0ZVFENmNNaDVqQnkweXNjbW9rRnhGWkliZTBjaER0RFFNRFJDbzhfMW5ZdlBDdXdzRlc2dmM1U0hhUDhsWm5uRUhFTDlqQlBPUUlPTVlySlN4TTVjMTVsSFZqenJ5dDVIbHF3QlhicTRlNE81dlBoT05PeDFIa1k3QURYeHlqMFUwMng2YnFJLTlNdkxtcG1lUnc1N25NdXE5SU9sZGZGSTFjR3lDczJ5V2c2bElB?oc=5",
+      "title": "Q2 Holdings (NYSE:QTWO): Strong Growth Meets Constructive Technical Setup",
+      "snippet": "ChartMill, 2026-12-04T11:51:00+00:00",
+      "publisher": "ChartMill",
+      "published": "2026-12-04T11:51:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RS3hjc2VjMjQ1d1VMUkxqWVN1WkF1X0F6eXVYRWFYaG9XcVI5SVl0NEdiaE1mVWppeDJMOTRVQXU3ak5RTUZpcTA5UFBiVFpFX1h2Y29VX1BUSGt5YWpCbWs4Wm5ReE0?oc=5",
+      "title": "Best Chemical Stocks in India 2026: Top 5 Ranked on Q2 FY27 Results",
+      "snippet": "Univest, 2026-12-04T10:47:00+00:00",
+      "publisher": "Univest",
+      "published": "2026-12-04T10:47:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.718,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSTFBN2NDd01RNjVsSE5NeDRZbllQTEtqckFtbGtndnVucmZsMnF4cWZoOHdUekcyb2Zsc2QtLUNvOUdRbmdjSlRIYm5KZFRoenk3WWQ4bUR2aW13M01VWnI0X2lmbnVGTFRuZl8zalpPclVMd29lLWZPVmdNSmlUejZjalBnYjlTSk8tMlVjb21KQ3BLeFlxY3BDM01zNUhfTmptdkgyenBoUERlNzNWY2NuZ2FleGR4WU9kRU9DNEd2WjYycnY0TXg3N1V5bFY4dVAxdjcxQ0JfTXpqVFRiaWR4VWRjMU5fRVVjbjBSdTVIVFdSTkVsOExnLUMzaW93VHNnbi1lSkxjUllySEVxOGkyblhfZUVI?oc=5",
+      "title": "MRVL Stock Heads For Worst Day In A Month After Q2: Analyst Sees Blue-Chip Customers, Broad Portfolio As Healthy Growth Signals",
+      "snippet": "Stocktwits, 2026-12-04T00:51:08+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-12-04T00:51:08+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWZGaFd0QTBkbWVmVnN5d3hjc1FZOWJNNW5YUkpOcm1aM0l3Q1czMnBtU3B5NTZyM01mMDBOTVg2NVUzMTc5aUxyb3JKaDBCbm1acERjUnV2UTAzWnlaZkZISmpBbG5WR2NmTHFvZnlwc3FWcjBFUmZ4cVZSM2Y5bUpja19HMDJTN3JNSXNPdFp1SE1iaEU4VGI0c0FfQ0YycDZXWXU4NEdSdlJ1cXYxNHZ6T2gxM2xrZ3E5OHZqTjNHUWFhZVNkekRoNmZTVThBdDVsXzhB?oc=5",
+      "title": "HUT Stock Rises Overnight: Why This Analyst Sees A 68% Upside Despite Q2 Miss",
+      "snippet": "Stocktwits, 2026-12-04T00:49:38+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-12-04T00:49:38+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.61,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmdySk5UT2ZvbDBKZ3VkcldESmc2alUyMkJNVzlJVHRyeHFTUmZDODh5WUNobFlFZTUyOGlhOTNvem1KVndJbHYwcjRHTmNXYXBBR1dRZ3R6Uk1ZeFZ3enFVRXRSbGJSNGVHLU1tUkREc043ZEhVNnhFZVJsZ2lTb1h0d1JreVdLZXVzT2hNeE1XQk4zNHhMWTBnUkVqYW1uOGY0azFzdjBkX2txVWxoWVlmdC1tTTlyLV80?oc=5",
+      "title": "TSLA Stock Rebounds Premarket After Q2 Rout - Cathie Wood Bought The Dip, Retail Influencer Sees SpaceX Merger Reveal In 3 Weeks",
+      "snippet": "Stocktwits, 2026-12-04T00:38:15+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-12-04T00:38:15+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT3djNXpSS1RQb1JYNk10U1l5dGxXMWp1cjE4clZJTzZPYjVFMjdCSWJTOWF5T1ZBa0twLTdqYVZoSmhZQkJYQ0VVY3Q5aml3Q0ozbVlJank1V21oQzB3Q0pzb083V2hONlo5aXk5bGRabkVUa2ZtTXQ2RTI5am1hcW5ROS16UEdjamh3bTJOYnQwMEFFVHJpTVNOZUppY2hWTV9yenZoelNVbml3T2lpVGZ1OHBmb3k3dHNJcnROSll6aG1ROHNwOF81UFU4aTJjTXJ2YU0wTWU1b1l0Yllkd1VWQUstWVM2ekww?oc=5",
+      "title": "KLAR Stock Is On A 3-Week Winning Streak: Can Klarna\u2019s Q2 Earnings Deliver The Next Catalyst?",
+      "snippet": "Stocktwits, 2026-12-04T00:10:41+00:00",
+      "publisher": "Stocktwits",
+      "published": "2026-12-04T00:10:41+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/QTWO/history",
+      "title": "QTWO daily price history (Yahoo Finance)",
+      "snippet": "close 65.6 on 2026-12-04",
+      "published_date": "2026-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001410384.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001410384.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000065/qtwo-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000006/qtwo-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000062/qtwo-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 606775,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": -13.25,
+      "return_5d_pct": -7.13
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001410384.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-10-28",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000065/qtwo-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000062/qtwo-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038426000006/qtwo-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001410384.json",
+      "point_in_time": "facts filed on or before 2026-12-04",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 225771000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 870264000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 33220000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 110152000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.53,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.77,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 61781542,
+        "as_of": "2026-10-28",
+        "filed": "2026-10-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 116300000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2014-12-31",
+        "filed": "2015-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 4052869155,
+      "pe_ttm": 37.06
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp600"
+    }
+  }
+}

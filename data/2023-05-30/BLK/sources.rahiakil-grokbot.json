@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-05-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-30",
+  "news_cutoff": "2023-05-30T20:00:00Z",
+  "generated_at": "2026-12-04T17:11:33Z",
+  "collected_at": "2026-12-04T17:11:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-05-26 before:2023-05-31",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaWXp1WHU3VHg1ODA5aXRHOVdYOGJjUE1mWkpXN1lrRjZxRHgwUWlpOUl3dzJ4dFZMMmJ5MTg1T0Roa0JicEIzbGtGandrMUczU2FDS0pJZGxvT09OVkZ5TnE5WlI2akhVMy1aaDBndXRkTVFMWjV6dg?oc=5",
+      "title": "Top period home, top Blackrock setting, top A2 BER for 230 year old Riverside: yours for \u20ac1.65m, give or take",
+      "snippet": "Irish Examiner, 2023-05-27T07:00:00+00:00",
+      "publisher": "Irish Examiner",
+      "published": "2023-05-27T07:00:00+00:00",
+      "published_date": "2023-05-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQngyNVY5eVo3N2djMUtScDJxejFqWXluZzlmeG56OTZ0MDZwSkFPVHl1VXRTMF9mR25XRUxuYnZMWFF6NHhHWjkxXzgzWDc0OVBlTHdmcHZfWGltMWxmb0NZZXZrNmV4ZUZaak1BU1RyWDJWanBzYXd0cklPTWl3c1c3enhVSVBHQmZucWZLeWxQRWtqNmxqWXZpbDFMa24xWnplUUJHNzJ3T1NVeVltRkx2VVZ0cmVkbGNNMTFOSHlJSUZMcEhn?oc=5",
+      "title": "JPMorgan, Blackstone, BlackRock Don't Expect a US Debt Default",
+      "snippet": "markets.businessinsider.com, 2023-05-27T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2023-05-27T07:00:00+00:00",
+      "published_date": "2023-05-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 673.58 on 2023-05-30",
+      "published_date": "2023-05-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 632985,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": 1.6,
+      "return_5d_pct": 0.33,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.92
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-05-30"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

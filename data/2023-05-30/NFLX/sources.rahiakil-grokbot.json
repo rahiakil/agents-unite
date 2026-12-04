@@ -1,0 +1,153 @@
+{
+  "ticker": "NFLX",
+  "date": "2023-05-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-30",
+  "news_cutoff": "2023-05-30T20:00:00Z",
+  "generated_at": "2026-12-04T17:11:33Z",
+  "collected_at": "2026-12-04T17:11:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2023-05-26 before:2023-05-31",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OdTFmaXEwZDh1WXZ0b2dweVQzWVE3SmVVN2RTTlFpOUJKUElJeHk1TW1ndElFR29maGtxTE1za0VFWkZ4LXV5LVprWXNmWjJMWGl0akJzZUhOV2N4ZzNiZmJsUHZ4TmhkbjYtU0NReTM4NmkyRWU0cWxtdV9jUQ?oc=5",
+      "title": "Netflix Shares Easy Tips to Enjoy A Night In",
+      "snippet": "GamerBraves, 2023-05-30T08:35:59+00:00",
+      "publisher": "GamerBraves",
+      "published": "2023-05-30T08:35:59+00:00",
+      "published_date": "2023-05-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.807,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXE5Q0ZxWWM0RWg0NTJoUHlxNlZkeE9zQTNkdm9mMmx1ZVlUUVZNOGh0ZllsRy1nYnhjWjFsNTl2eFBMa041T1FjWTFWRFBncTJwZkw0aEk3aXRlNmU4cVlNazlFUkxtNzBtRjR3Vmt1STd2QVpIenVac2FkWFRScmcyQmZvSE5oa3c2Q1VNcXBXbG4zX0JJbm0ycWhIR1B2d2xhT0xNZldtUXUtekJCZF9OOA?oc=5",
+      "title": "Netflix customers must now pay 4 euros a month to share their account",
+      "snippet": "IamExpat, 2023-05-28T07:00:00+00:00",
+      "publisher": "IamExpat",
+      "published": "2023-05-28T07:00:00+00:00",
+      "published_date": "2023-05-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 39.298 on 2023-05-30",
+      "published_date": "2023-05-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 63816000,
+      "volume_vs_avg_20d": 1.7,
+      "return_20d_pct": 21.25,
+      "return_5d_pct": 8.26
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2023-05-30",
+      "revenue": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 8161503000,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 31909286000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 1305120000,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4199597000,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-03-31",
+        "latest_quarter": 2.93,
+        "latest_quarter_filed": "2023-04-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.43,
+        "ttm_end": "2023-03-31",
+        "ttm_basis": "FY 2022-12-31 + YTD 2023-03-31 - YTD 2022-03-31"
+      },
+      "shares_outstanding": {
+        "value": 444536878,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-21",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6738019000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14037965000,
+        "as_of": "2023-03-31",
+        "filed": "2023-04-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 17469410232,
+      "pe_ttm": 4.17
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

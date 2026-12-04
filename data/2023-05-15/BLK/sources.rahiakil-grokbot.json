@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-05-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-05-15",
+  "news_cutoff": "2023-05-15T20:00:00Z",
+  "generated_at": "2026-12-04T18:34:12Z",
+  "collected_at": "2026-12-04T18:34:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-05-11 before:2023-05-16",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUh5MzJaM2tjSFpOanZkSFZWRE5DV1ZtZm9VZTBzQkNCMFh1VUptUzlBU3hVZHo1YVhJT0ZWbklTQk1jSl9BZHljdnV5ZjdRWU5yS2VqdE1LMjJRel9KQ0FOSWhhTjNDWWh1RFNEaHNGWEtYUGJNdHQxMWoyc1UxY29VUnpTZGdFQV85ZmVJWHg5MnJtZzg3TWxUYVpOcDlqdFVOLWExSkJ2ZkFtOUc3Y1laQV96MkF5WVgyNTRrMA?oc=5",
+      "title": "BlackRock CEO Fink trains successors, with no imminent plan to retire -WSJ",
+      "snippet": "Reuters, 2023-05-13T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-05-13T07:00:00+00:00",
+      "published_date": "2023-05-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 644.75 on 2023-05-15",
+      "published_date": "2023-05-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-05-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 554980,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": -7.68,
+      "return_5d_pct": 0.25,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 3.05
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-05-15"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

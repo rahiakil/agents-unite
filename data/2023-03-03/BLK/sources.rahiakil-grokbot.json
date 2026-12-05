@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-03-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-03",
+  "news_cutoff": "2023-03-03T21:00:00Z",
+  "generated_at": "2026-12-05T02:43:15Z",
+  "collected_at": "2026-12-05T02:43:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-02-27 before:2023-03-04",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVlrYTZXLW9Wa2x0LVdJZjZhQTNCRG1zMlRFYzFCcm1rQnJNWUdFYmlpVmtYOTdLbFRRanZHRlRHdVlwN2p4N2VBd0VtaERQajA1dUV4Z0R6aVJ1MFNVbTdPQ1ZHalk5MW41WFVucHRFSHpNYk1lTkVxR255dGFvS0lCNXRMeUY4eURJZE9laWU4Q2c5ZTJqM0NNcnJ2cTduODkydlNNQlFORm85T0xiTmp1QWRYdmQ3cnhn?oc=5",
+      "title": "BlackRock becomes Mapletree Logistics Trust\u2019s substantial shareholder",
+      "snippet": "The Business Times, 2023-03-02T08:00:00+00:00",
+      "publisher": "The Business Times",
+      "published": "2023-03-02T08:00:00+00:00",
+      "published_date": "2023-03-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2VtYVluZVc3TVk2dFBaTGx1Smstc1VRWk1aeVJWZ0VWUTJ4Tzd3VnlLOFFVUnNna1VJcEFMd1UycjctVFBZSGpseEpZLTBndS05cjY1OGtVZDItTHhmYld0dHZUMkxYYVVPZXRzanduZ0ljdC1OZHFaZXRrbDZLU1V5SUp0QmtBSEpMOGdqWUk4U2lzeGJQRFNpd3U1eDhnNGdlMEFfLVprQWc?oc=5",
+      "title": "Koch Funds BlackRock Bashing\u2026While Profiting from Joint Investments",
+      "snippet": "EXPOSEDbyCMD, 2023-02-28T08:00:00+00:00",
+      "publisher": "EXPOSEDbyCMD",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 695.24 on 2023-03-03",
+      "published_date": "2023-03-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 671515,
+      "volume_vs_avg_20d": 1.21,
+      "return_20d_pct": -9.79,
+      "return_5d_pct": 1.73,
+      "dividend_last": {
+        "ex_date": "2022-12-06",
+        "amount": 4.88
+      },
+      "dividends_ttm": 19.52,
+      "dividend_yield_ttm_pct": 2.81
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-03-03"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

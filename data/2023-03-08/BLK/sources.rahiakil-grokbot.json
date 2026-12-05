@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-03-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-08",
+  "news_cutoff": "2023-03-08T21:00:00Z",
+  "generated_at": "2026-12-05T01:11:19Z",
+  "collected_at": "2026-12-05T01:11:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-03-04 before:2023-03-09",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tZ3BPOHNQR3BtR0NyVmNyWnJqWER6OElidlN3YVllbzVXM1hJU0pqNG85N3BWVm9kS2Nnbk5lTFBqU2ZVRi1NaUdTbUtNcVplUFZrVUdtTDh3MWJUT3pfNHFRam1kaHVwWW11ckFaMXk?oc=5",
+      "title": "Blackrock 2037 Municipal Target Term (BMN-N) Stock Price and News",
+      "snippet": "The Globe and Mail, 2023-03-08T15:20:50+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2023-03-08T15:20:50+00:00",
+      "published_date": "2023-03-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTTk1WlVVSlRWN3pTbXRHNFRoYy1IaU9pdU90cFNyTTY2dVBkMTNjQ2ZQUVdUOTNNWGdWUlZKeUlBOTJCMW9TQzF6UW93SG5QTkVqMm1oQ2N4UVZJbkN5MWhIdXNEcUsySHk2d2NzenpCaVYzOUZId09HMDIxVU5lS25tRkFXUmpKLW9ub1lPQTRCVGJlYUV0WA?oc=5",
+      "title": "MACRO Completes $90M Investment, Led By BlackRock Alternatives",
+      "snippet": "Blavity News, 2023-03-06T08:00:00+00:00",
+      "publisher": "Blavity News",
+      "published": "2023-03-06T08:00:00+00:00",
+      "published_date": "2023-03-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 674.36 on 2023-03-08",
+      "published_date": "2023-03-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 610400,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -8.97,
+      "return_5d_pct": -0.91,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.91
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-03-08"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

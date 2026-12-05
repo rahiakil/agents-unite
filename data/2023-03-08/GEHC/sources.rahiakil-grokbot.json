@@ -1,0 +1,185 @@
+{
+  "ticker": "GEHC",
+  "date": "2023-03-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-08",
+  "news_cutoff": "2023-03-08T21:00:00Z",
+  "generated_at": "2026-12-05T01:11:19Z",
+  "collected_at": "2026-12-05T01:11:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"GE HealthCare\" stock after:2023-03-04 before:2023-03-09",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEHC/history",
+      "title": "GEHC daily price history (Yahoo Finance)",
+      "snippet": "close 76.63 on 2023-03-08",
+      "published_date": "2023-03-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001932393.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3844 X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000025/gehc-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000007/gehc-20230130.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-30",
+      "published_date": "2023-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006437/wf-form4_167789133085336.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006436/wf-form4_167789130903413.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006435/wf-form4_167789128408107.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006434/wf-form4_167789125566485.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006433/wf-form4_167789123073387.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006432/wf-form4_167789121158710.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006431/wf-form4_167789118758522.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006430/wf-form4_167789116476330.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2121205,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": 6.98,
+      "return_5d_pct": 1.77
+    },
+    "company": {
+      "sic": "3844",
+      "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001932393.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 36,
+      "10-K": {
+        "filing_date": "2023-02-15",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000025/gehc-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000007/gehc-20230130.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006437/wf-form4_167789133085336.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006436/wf-form4_167789130903413.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006435/wf-form4_167789128408107.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006434/wf-form4_167789125566485.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006433/wf-form4_167789123073387.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006432/wf-form4_167789121158710.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006431/wf-form4_167789118758522.xml",
+        "https://www.sec.gov/Archives/edgar/data/1932393/000162828023006430/wf-form4_167789116476330.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "point_in_time": "facts filed on or before 2023-03-08",
+      "shares_outstanding": {
+        "value": 453926139,
+        "as_of": "2023-01-31",
+        "filed": "2023-02-15",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 34784360032
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

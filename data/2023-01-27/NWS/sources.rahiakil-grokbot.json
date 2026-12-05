@@ -1,0 +1,197 @@
+{
+  "ticker": "NWS",
+  "date": "2023-01-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-27",
+  "news_cutoff": "2023-01-27T21:00:00Z",
+  "generated_at": "2026-12-05T06:11:25Z",
+  "collected_at": "2026-12-05T06:11:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"News Corp\" stock after:2023-01-23 before:2023-01-28",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTndrYWUyOXBPUDluNllPY25oYlJmTnlrc1B4SVFfOEtLWThLM0E3SFZwMVJxcHJLeEpjVEhIQkNoSDZ2ZjNfeElsc1lscERodjFEQkl1aldDLWpzSlVhQTVXdkJJc3pqOW94SmJGSjVJOU43dnJhYTlDUWk1WEgwMEVRaVJjWElRRE1vaFptOEF3SF94NXhfbDdQSG93b3VLbDROdg?oc=5",
+      "title": "Murdochs Drop Plans for Fox, News Corp. Recombination",
+      "snippet": "Bloomberg.com, 2023-01-25T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-01-25T08:00:00+00:00",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjRzaUl4TUthVlFtMVA0VWZPY0h0NUx6UDc0S3ZiVzcwdWlmM0ItMEVrZTV6Q0RJOVBwZzJxMl9HbllZX2stX0U0dFBqZkw5QVdzRjcxdmdnWEFCSnl1VDlsMHBpS05ha0pmVENLM1FjQVhjMkxOaGt0MGVCODJwcFllblE3MXkzMWhZNVlCcVJFU3BkbTdkT2ZfMEh0QQ?oc=5",
+      "title": "Murdoch pulls plug on possible merger of News Corp., Fox",
+      "snippet": "The Boston Globe, 2023-01-25T08:00:00+00:00",
+      "publisher": "The Boston Globe",
+      "published": "2023-01-25T08:00:00+00:00",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclN1MklmdWF6VktZQl9JSzU2ZUtrRzFHdTBEbm1LVVBDLTdnZ3FwODJQY29sU3c3cy0yRzNzZE9jZ190c2poQm1tSmZwV2NpSndGbmdMck1rSHN3eVlPUUZGZC15UnVvU2FNeW5FZ3doQWVJeFFkcWtxTFM0Z2ZTbzVmaEFmT3lrTkQyTHhTTG1OWWN2SThsZGpIUUlKZHBSeFdrQQ?oc=5",
+      "title": "Better Off Alone? Why the Murdochs Called Off a Fox-News Corp Merger",
+      "snippet": "The Hollywood Reporter, 2023-01-25T08:00:00+00:00",
+      "publisher": "The Hollywood Reporter",
+      "published": "2023-01-25T08:00:00+00:00",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzhKZEZrQlVVUE42TWwwUzlPTHlMQ3l5b0N4UFphNlF4LUFvNTZockxjaTRUUTJNckh3Tm1qWFhCVkpmbkpBSzFtel83bDFCc2ZsLXJ5b1BfbDNUeWZBS2NUTmJsMER3RGN3dGJGX1R4ZVY1b0pTNTNaa3lUdFMtSnEzTlBzeEsz?oc=5",
+      "title": "Rupert Murdoch calls off proposed Fox-News Corp merger",
+      "snippet": "The Guardian, 2023-01-24T08:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2023-01-24T08:00:00+00:00",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFU5NmFSTTFnbXJwN0M2LW4xVUtVYktJOUgxYVZNS3llRGpBRzNtSTdLYjdzR01YQWMycG1DZ29Rek5yc0E0ejJIUmRNOUNSczZpU0IzcDc4Y0s5MDJab0tQNmU0YnB2NGJNdS1aWEtxNEhJeW5kcHk2U2s4Zk1CeGJzMm5UalFQUlM2ZWExc2cxamVJM3c1aFFqVjFxT3k1WGwwelFfTjVlRWxWSUZqdi1R?oc=5",
+      "title": "Rupert Murdoch Withdraws Proposal to Merge Fox Corp. and News Corp",
+      "snippet": "WSJ, 2023-01-24T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2023-01-24T08:00:00+00:00",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NWS/history",
+      "title": "NWS daily price history (Yahoo Finance)",
+      "snippet": "close 20.71 on 2023-01-27",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001564708.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001564708.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2711 Newspapers: Publishing or  Publishing & Printing",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 776975,
+      "volume_vs_avg_20d": 1.71,
+      "return_20d_pct": 13.79,
+      "return_5d_pct": 5.45,
+      "dividend_last": {
+        "ex_date": "2022-09-13",
+        "amount": 0.1
+      },
+      "dividends_ttm": 0.2,
+      "dividend_yield_ttm_pct": 0.97
+    },
+    "company": {
+      "sic": "2711",
+      "industry": "Newspapers: Publishing or  Publishing & Printing",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "OTC"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001564708.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001564708.json",
+      "point_in_time": "facts filed on or before 2023-01-27",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2478000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10361000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2022-06-30 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 40000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 467000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2022-06-30 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 0.07,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.8,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2022-06-30 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 579000000,
+        "as_of": "2013-06-30",
+        "filed": "2015-08-13",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1458000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2977000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 11991090000,
+      "pe_ttm": 25.89
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Publishing",
+      "tier": "sp500"
+    }
+  }
+}

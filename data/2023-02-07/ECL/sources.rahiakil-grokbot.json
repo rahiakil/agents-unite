@@ -1,0 +1,207 @@
+{
+  "ticker": "ECL",
+  "date": "2023-02-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-07",
+  "news_cutoff": "2023-02-07T21:00:00Z",
+  "generated_at": "2026-12-05T05:15:17Z",
+  "collected_at": "2026-12-05T05:15:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ecolab\" stock after:2023-02-03 before:2023-02-08",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejRCNWQtSW1SX21ibFRJSXczMy13c3NFdTJ6bXhZQ3BPMWR5dnRzektYSm4yZmFEaDU5dXc4X0pIbEk4MHdKaEc0MU52a3hua0UyQm9YVDlXSTRhZzhxM2FBbVktR2tFZzVmUlBGSC1ITE53ZWhhZjFVNmxRMzVuX0FJcnAxYXlFdEhka0toVlZjcU01d051NnlGWFJjV3hUVS1fM0VxSUpQZjR0Vnp0dE85VnhJOTh6cEg2ag?oc=5",
+      "title": "Ecolab now selling products at Home Depot - the first time available at retail stores",
+      "snippet": "Star Tribune, 2023-02-06T08:00:00+00:00",
+      "publisher": "Star Tribune",
+      "published": "2023-02-06T08:00:00+00:00",
+      "published_date": "2023-02-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ECL/history",
+      "title": "ECL daily price history (Yahoo Finance)",
+      "snippet": "close 152.29 on 2023-02-07",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031462.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000031462.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2840 Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022016340/ecl-20220930x10q.htm",
+      "title": "SEC 10-Q filed 2022-11-04",
+      "published_date": "2022-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022002059/ecl-20211231x10k.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022015728/ecl-20221101x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000141588923001948/form4-02032023_100209.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1044275,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": 1.38,
+      "return_5d_pct": -1.64,
+      "dividend_last": {
+        "ex_date": "2022-12-19",
+        "amount": 0.53
+      },
+      "dividends_ttm": 2.06,
+      "dividend_yield_ttm_pct": 1.35
+    },
+    "company": {
+      "sic": "2840",
+      "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000031462.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 26,
+      "10-Q": {
+        "filing_date": "2022-11-04",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022016340/ecl-20220930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-01",
+        "items": "2.02,2.05,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022015728/ecl-20221101x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022002059/ecl-20211231x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/31462/000141588923001948/form4-02032023_100209.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000031462.json",
+      "point_in_time": "facts filed on or before 2023-02-07",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3669300000,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 13881200000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 352000000,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1130600000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.22,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.95,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 284800000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-04",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 112900000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-04",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 8026700000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 43372192000,
+      "pe_ttm": 38.55
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "tier": "sp500"
+    }
+  }
+}

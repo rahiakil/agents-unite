@@ -1,0 +1,358 @@
+{
+  "ticker": "GM",
+  "date": "2023-01-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-06",
+  "news_cutoff": "2023-01-06T21:00:00Z",
+  "generated_at": "2026-12-05T08:16:22Z",
+  "collected_at": "2026-12-05T08:16:22Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2023-01-02 before:2023-01-07",
+  "news_stats": {
+    "raw": 24,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15TlhKV19tMXZQeGk0b21aRXJLakdJRHVydjNDMzZNMGctLThoNmV1RG1wSnVldzNFNW9VSk0tUHd2ZkNIZkQzXy1xTWNFcEx5dEhEbzE5VTVNaUg0T1dES1piSjBRd0lOdDV2b3BCa0JoVUZIaUxKag?oc=5",
+      "title": "Does General Motors Make the Best Full-Size SUVs for 2023?",
+      "snippet": "MotorBiscuit, 2023-01-05T08:00:00+00:00",
+      "publisher": "MotorBiscuit",
+      "published": "2023-01-05T08:00:00+00:00",
+      "published_date": "2023-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjdFZ3BFWkM1cWtlTV9GdVBtNXdnZDRYZEh3alUwb2dWeGhzTFRleUNIbTBRa3l1aTJOc1NHSXJUM040M19rZllzNkxwbVItZTFlcUw1dk02NFhzU3JkTzdOX2JuOEFXT2pEZzFsZlV3RENmYU03WURzUHExTEhUa1U0UFkwaGZMc1FfNWtiTXE?oc=5",
+      "title": "Andretti teams up with GM for Cadillac F1 entry bid",
+      "snippet": "The Race, 2023-01-05T08:00:00+00:00",
+      "publisher": "The Race",
+      "published": "2023-01-05T08:00:00+00:00",
+      "published_date": "2023-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXpPVm95U0hEaG4tWnFpLUoyNnBUNk5tQjhJeEJOMzFjMUhNNy13WkdGcFJWaEFRVlRhTkpqazhfbERTSkxpdU93NjBwU1NET0lrNk1EbDhrVFNNWnY2Wlp4bnVxVFFMVkFTbzNaLVRRN3M0VUlKYW8tQW9UTGhyNHc2Q0w3R0JzeXVIX0lDRlpoUFNTUUhLZVUzRlJrUWh1TXFPY2xyWmd6X0puQ0JHYkE0aUhuN1d1?oc=5",
+      "title": "Andretti joins forces with General Motors for Cadillac Formula 1 entry bid | F1 News",
+      "snippet": "Sky Sports, 2023-01-05T08:00:00+00:00",
+      "publisher": "Sky Sports",
+      "published": "2023-01-05T08:00:00+00:00",
+      "published_date": "2023-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWx3TEZtTzVUSXc4YW5CckRIVzlBRmJqdTFKNVNWOEsxaGNrNkZucjBWQ3M3a1YyeTZFcFlrY0U5MFhNemxJX1VuOTltMHNxYV9tRDF3eURHbUtBenlGZFctRmtzQWJQSmlhVXNhcW1ncGN1eDdpYWJ3TWFTYmlkNnN2alMyOE5zcTJPSmZqMDRoSXZabTJnZlR3eXJRZw?oc=5",
+      "title": "Andretti Global & GM Team Up for F1 Pursuit",
+      "snippet": "Andretti Autosport, 2023-01-05T08:00:00+00:00",
+      "publisher": "Andretti Autosport",
+      "published": "2023-01-05T08:00:00+00:00",
+      "published_date": "2023-01-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHFpUjFOQXNvUHdxU1VwS0lMQ3FSQUFrZzhiM2NlRlpJejdfRUZ4QnB1LWlLNGpOUFgyTElxMjVpemxJNDE5SDdhR2JvNDhLbEFyaWpWUzFWb0tWcFhLekNsaUhoS196VEg0Y1RfazRfeXZnVWJkTjlURXNiZkJ6Tg?oc=5",
+      "title": "General Motors is Back as America\u2019s Top Automaker",
+      "snippet": "Newsweek, 2023-01-04T08:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM05Nb0xXXzdJLU55SDAwdjBOeVZIclRtMEl6U3RkclhBdXhmQVJsWTZyTE5YMjFTX2lBOUpwUTYzLWFadDFIVFhPOVdMazZzTUJ5QUp2U3FoZDNfNEp0dF9iMUUxa2FpMjlKTzRBWjgycDlvMnJwdmpfMXFpdktodA?oc=5",
+      "title": "General Motors Reclaims Its Title as the Top-Selling Carmaker in the US From Toyota",
+      "snippet": "Observer, 2023-01-04T08:00:00+00:00",
+      "publisher": "Observer",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkpRNE5kYmNmSU5BLVFMTFhNOEIzN19CazBhUTlVbzdZSFYxSjVXci1YY1RSWDBhMnlvU1h1UVNWdTE0cy16bkNnanU0MEZnS05ZcThnb3hySjZ6RVhsYng0TnNXaWxJRlpCQ2x4amdmeWtQLWVJN0hzeWtkQzROd01LOUp0VjA?oc=5",
+      "title": "GM ships 2.2 million U.S. vehicles in 2022",
+      "snippet": "General Motors, 2023-01-04T08:00:00+00:00",
+      "publisher": "General Motors",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMzl2OWl4czRkaVlCNGZTS3V0VDIyakxMaS1RaEszVnZzeURnRlpHZW5vT2lSTlhfcXN6ajlkMS1MVUNSaHBtUEp1Z0FoZU1GMTFFa0hLR0RFem5iLWVzVlVzdU90bWJXNE8ycDNxdFIyNFRMYTdyQzF1OHk1TkFpZWZLZGNjTnhfNkxpMW9OZXhEcjN6MWJkOTh0RGR6WjFlZDNVNE9ZTXhVbmhnMFZxbGNIZmpmYU1fRlNOXzBEYUZlMlJ5WGJKN3dGT0VYTFBSTTg2b19Wa0p2NHBLbGVENUpRa0o?oc=5",
+      "title": "GM reports sales increase in 2022, reclaims top automaker title from Toyota",
+      "snippet": "The Detroit News, 2023-01-04T08:00:00+00:00",
+      "publisher": "The Detroit News",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmVmJfY2Y0UXVKOVRKOWNfdlVXRVpEel96MHU0SVZWRU51TXN1dEpKRmFwVmtEMlJJeWdtN1ZfcHJDX2Q2VE02NmxyZ00zN1dTbWlhRGFMSTBFdlVFOF84NzR5Y2lRdXNYdFRvR3RKRHBCSktmT1Yw0gF8QVVfeXFMTWdaYmMzcEpBbkxSWkNJWnBES1BfM3lQWlhOSk1peFRtOVNTVG91SmxUUnBpOTNESHktOVhvV0RLT3VmVWtUbzMyOVBsZXdxOGV0ZHQ4d2wzTkwxc2VvOFQ5T2FYRm9GU05vRnNDZDU2LUVtZm1pYU1JQUxLNQ?oc=5",
+      "title": "GM reclaims title as America's top automaker after a 2.5% jump in sales last year",
+      "snippet": "CNBC, 2023-01-04T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPczd0bUJuUU54dnBFVEV3b1gtU056MnE1cWtBSTRwNU10Vkk5bHAxamJIbXZ3SzRZYzQxd3M3b09ZSjhGZE9hLWxOcHZ0SmFaZjRwN2Racl9RQ0FSc0I1c2lFbjkzdk5LdlQ2dU5hMF8wNlMzN0ktanN6eGxyZnRPS3JQbUNBVk5JVHVXNGtOU3U2bkp0b0lDdEUtei0wZXVNZ1FwTWJ0WmlRWXByc3NKV2xfbUh0ekNvMU0xTw?oc=5",
+      "title": "GM reclaims U.S. auto sales crown from Toyota",
+      "snippet": "Reuters, 2023-01-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-01-04T08:00:00+00:00",
+      "published_date": "2023-01-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 35.91 on 2023-01-06",
+      "published_date": "2023-01-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000114/gm-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-25",
+      "published_date": "2022-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-02",
+      "published_date": "2022-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000113/gm-20221025.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-25",
+      "published_date": "2022-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000024/wf-form4_167287079838119.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000023/wf-form4_167287076383958.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000022/wf-form4_167287073821524.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000021/wf-form4_167287069355439.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000020/wf-form4_167287065688472.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000019/wf-form4_167287062780918.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000018/wf-form4_167287059424785.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000017/wf-form4_167287053503633.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12396825,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -5.4,
+      "return_5d_pct": 6.65,
+      "dividend_last": {
+        "ex_date": "2022-12-01",
+        "amount": 0.09
+      },
+      "dividends_ttm": 0.18,
+      "dividend_yield_ttm_pct": 0.5
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2022-10-25",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000114/gm-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000113/gm-20221025.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-02",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000024/wf-form4_167287079838119.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000023/wf-form4_167287076383958.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000022/wf-form4_167287073821524.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000021/wf-form4_167287069355439.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000020/wf-form4_167287065688472.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000019/wf-form4_167287062780918.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000018/wf-form4_167287059424785.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000017/wf-form4_167287053503633.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2023-01-06",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 41889000000,
+        "latest_quarter_filed": "2022-10-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 147211000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3278000000,
+        "latest_quarter_filed": "2022-10-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8627000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2.26,
+        "latest_quarter_filed": "2022-10-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.93,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1420696787,
+        "as_of": "2022-10-12",
+        "filed": "2022-10-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 23499000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 51017221621,
+      "pe_ttm": 6.06
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

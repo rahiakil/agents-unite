@@ -1,0 +1,214 @@
+{
+  "ticker": "MRK",
+  "date": "2023-02-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-09",
+  "news_cutoff": "2023-02-09T21:00:00Z",
+  "generated_at": "2026-12-05T04:58:42Z",
+  "collected_at": "2026-12-05T04:58:42Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Merck\" stock after:2023-02-05 before:2023-02-10",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDJnNjZOT1pvUTg4R1dOZVk5TThRQ2JUUzZUVU5Xbm5DQ25oQm5KWVZtZnN1TTJTQnZrOW5iUm9RNmJOWnVqb0pvdXdWY09scVV6RkY0enZ5OTJfODRSY0xrV1ppQldGYTA3UEoyeW80eHg4cUFWaEhfUlh0S2w3bTdQVzF2b2QxTnFDVUw0QldPdnhLSnZBOTNxY2dRWC01NTByNDFMWDlwblprem16Rw?oc=5",
+      "title": "Led by Merck, Vertex and Lilly, pharma's share prices largely climbed in '22 despite economic angst",
+      "snippet": "Fierce Pharma, 2023-02-07T08:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRK/history",
+      "title": "MRK daily price history (Yahoo Finance)",
+      "snippet": "close 106.72 on 2023-02-09",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000310158.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015822000034/mrk-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-03",
+      "published_date": "2022-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015822000003/mrk-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923009552/tm235007d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-02",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760223003923/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000112760223003562/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8794630,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -3.92,
+      "return_5d_pct": 3.15,
+      "dividend_last": {
+        "ex_date": "2022-12-14",
+        "amount": 0.73
+      },
+      "dividends_ttm": 2.8,
+      "dividend_yield_ttm_pct": 2.62
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000310158.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 18,
+      "earnings_8k": {
+        "filing_date": "2023-02-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465923009552/tm235007d1_8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-03",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015822000034/mrk-20220930.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015822000003/mrk-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 79872,
+      "value_bought": 0,
+      "value_sold": 8245236,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760223003923/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/310158/000112760223003562/form4.xml"
+      ],
+      "net_shares": -79872,
+      "net_value": -8245236,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+      "point_in_time": "facts filed on or before 2023-02-09",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 14959000000,
+        "latest_quarter_filed": "2022-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 58974000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3248000000,
+        "latest_quarter_filed": "2022-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 15260000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.28,
+        "latest_quarter_filed": "2022-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.04,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2535395974,
+        "as_of": "2022-10-31",
+        "filed": "2022-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11279000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 28482000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 270577458345,
+      "pe_ttm": 17.67
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

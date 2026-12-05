@@ -1,0 +1,245 @@
+{
+  "ticker": "BA",
+  "date": "2023-02-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-09",
+  "news_cutoff": "2023-02-09T21:00:00Z",
+  "generated_at": "2026-12-05T04:58:42Z",
+  "collected_at": "2026-12-05T04:58:42Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2023-02-05 before:2023-02-10",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtaNDR3bDh2b012TS1mNU1KVEVFZUxPU1NPcWs2M0tTMXNuZXJnSU5kQmg2R1ZSNWJIQkNMMGZsZWt0clhMV1pvU3dHOVFxcFBXUTl3aFgzT3B0TWhVUTFEazl6SzdSWVMzdW9XUjZ2V01DbmF4dld3YTQ1M3lMaFBMRXhuanZtUXk3cTk0SVI3cFNuaUN2RS1mVGM1ckdRSS1vdQ?oc=5",
+      "title": "Boeing to cut 2,000 jobs nationwide, set to open 'finance hub' in St. Louis",
+      "snippet": "The Business Journals, 2023-02-08T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2023-02-08T08:00:00+00:00",
+      "published_date": "2023-02-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVN3MlpQaWJBbEpVcHdyTmpPZEs5NGV0RnJSM2JTckJHdEwybmI3SjdKVU9ERWdYbzdEZ2tVcG1CM3pLZUJ1NjNnTFpNQWJESzFya2drdEczanNkMUlNSkJZR3ZsM0tMQ2RFbjQ2M24xTmZvMTNUSU4yWTM3NlVwUDBYaHhxbEZLVlNYaDFibDZuTFNHVUtIR1VITkxGcUt6bV9JaENQQkNESXMwV293R0t3MEM4cEN2Y0pKXzVPVXNGMURPMnFBREhoNG9CbVQ2SVE?oc=5",
+      "title": "Shuttered South African airline Comair sues Boeing over 737 MAX purchases",
+      "snippet": "Reuters, 2023-02-07T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wZS1wa1NocDVJYndOLWpOdkNUcHlQR1RWQ2x2ckFuTTBpVl9oTEZaVXZFa0NEdXpnYWtCZFI3SVdXaE1hLXJaYTBlNl9IR1RwVGFlUg?oc=5",
+      "title": "Boeing: Plane maker plans to cut 2,000 office jobs this year",
+      "snippet": "BBC, 2023-02-07T08:00:00+00:00",
+      "publisher": "BBC",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbGI1Mks4cU9LOWhUMU91eXpndlhqRXJrX3dKenNUOFRGRG5IVkgwRUZPY25iT3o1bFJOY1J6a2wtVGMwd0pRdkxBWFhDWXM2NnZJMUdXczVyTzNpZGZud2x3dzROSGRjZ1lBODQzQ2lTRUdCeGxKNndqMWJ0a0pLSTZXV0VxVlMtZWRjSHJwVDNsQTdNbW9Yc3JDSFVCb0xmR0ZIZ1ZQamFGcEZKc09NSld2eWYyMWJDYWtzc3B2VWkweGtxWUxWTldlck9meDdzZ2dNY2I1d21MR3hyUG5IYnZBa0ZEYkNFaWfSAe8BQVVfeXFMTUxlVlZOdDVJRTNFMWtCTjl5STk1OUJxZENrTVk1Q0l5MVhnQlBvRzJyY20zb2w4alJHdFE4am1nZmc4cFVqYVVCdjRHWUlxbVlTc2dLNThtMzFiMTBTSkNScGFWTW5PYkxaQzE0RDZMYzhiVzJfUm9rVzBCcUxKSm5fY2JvNTNEcXBZVG5YbUN6ay0xT09LX2tkemxwNlNGcVpQQnBOVVJoZWljaWttX2NjdEo4R3dDZzVmdE1Vb0lLN1ZjWEJXZFFOdDAwSWxOb0pKQmlKLTIxZjdwUVBLTUlja1Z4S0dGYUVicTMwYlU?oc=5",
+      "title": "Boeing to cut 2,000 white-collar jobs in finance, HR; outsource many to TCS - All you need to know",
+      "snippet": "Livemint, 2023-02-07T08:00:00+00:00",
+      "publisher": "Livemint",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHZIajdHUFJQc3U3RGlYdVRaMzRkZWl1T1JfTWhXZ0NOdC1qbTM0eTdUVXNjaWp6RzQtaHJ0NFE5Y2JTRXN4XzBvUUtFQTNIZElvTlBNeEN2dVBQbk0wcnV0TUtXempwcHdwcXdEc1JHZmRSSjhtWHl3MnpvZnFaVmd5NlFVYkJmS2g0M0VfOGcwaGM4ZGFmdnhn0gGcAUFVX3lxTE55ellQQVNJS2dBS0N4WEhTbkVIaDRCNlBmUE9GSnY1bXFtZTVWcWhoUWMyUjBoTjlUY25ZbUVBNVdPWjZsUFhUT1VkZDFQdjRZdE84QWJWeWc2Rm9uZ3lZX1l2NG1IclJzWDUzSENMRWRRbXU5N29lcXhucGNfNmx2NWk5YjFiZkZKcy1QVkl0Ym9SVHgySFJZWTRJRA?oc=5",
+      "title": "Boeing Plans to Cut About 2,000 Finance, HR Jobs in 2023",
+      "snippet": "VOA - Voice of America English News, 2023-02-07T08:00:00+00:00",
+      "publisher": "VOA - Voice of America English News",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejRMX3JNVDZZbXRlT1NYblE4UXpGRWdyZ1NSNmVka1RKUXMwZF9UTzJGczhnYVlDWkNZLWFsUnRtOEowLVc4Z2J1bm1UZ1lTcFYtQzl3QVRvZVpPVF9MeVZBdUJWM0tsd1pkMnNQZ3ExYkoxeXZ2ZEVTdXFXQ0VfMFBsMlZjbGNfOWV3MGktV0ZoVVdSQWE2d9IBngFBVV95cUxPRkpVTTRyMEhXX0dTQ282YTlHUjJxcFVJOWFIZWVmYlViMEp1M3I1RkNmb2pQbDZZeWxuZDBfYzl5Vld5Tk9fb1d6NjREc21uN25LaWQzdWhSZjFxdldsTHVCc2E0QmhyWjQ4c0lfRG5yLW1vQjZLd1lubl8wWkE1RHZrazlqR0tENkdRcm5xdFJjYjJOWW9oMGk3LVNvQQ?oc=5",
+      "title": "Boeing 747: Enthusiast shares collection of manuals, checklists & more",
+      "snippet": "Team-BHP, 2023-02-06T08:00:00+00:00",
+      "publisher": "Team-BHP",
+      "published": "2023-02-06T08:00:00+00:00",
+      "published_date": "2023-02-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 211.99 on 2023-02-09",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000073/ba-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-26",
+      "published_date": "2022-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-27",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000003/ba-20230125.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-25",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6518620,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": 1.9,
+      "return_5d_pct": 1.27
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 18,
+      "10-K": {
+        "filing_date": "2023-01-27",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292723000003/ba-20230125.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-26",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000073/ba-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2023-02-09",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 19980000000,
+        "latest_quarter_filed": "2023-01-27",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 66608000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": -663000000,
+        "latest_quarter_filed": "2023-01-27",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": -5053000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": -1.06,
+        "latest_quarter_filed": "2023-01-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": -8.3,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 598239585,
+        "as_of": "2023-01-20",
+        "filed": "2023-01-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 14647000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 51811000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 126820809624,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

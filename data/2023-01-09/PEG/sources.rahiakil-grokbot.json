@@ -1,0 +1,244 @@
+{
+  "ticker": "PEG",
+  "date": "2023-01-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-09",
+  "news_cutoff": "2023-01-09T21:00:00Z",
+  "generated_at": "2026-12-05T08:09:11Z",
+  "collected_at": "2026-12-05T08:09:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"PSEG\" stock after:2023-01-05 before:2023-01-10",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PEG/history",
+      "title": "PEG daily price history (Yahoo Finance)",
+      "snippet": "close 63.49 on 2023-01-09",
+      "published_date": "2023-01-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000788784.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000788784.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4931 Electric & Other Services Combined",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000162828022027422/pseg-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-31",
+      "published_date": "2022-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000162828022003860/pseg-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312522273334/d408496d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-31",
+      "published_date": "2022-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000419/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000418/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000417/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000416/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000415/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000414/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000384/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000122520823000383/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2193620,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": 5.82,
+      "return_5d_pct": 3.62,
+      "dividend_last": {
+        "ex_date": "2022-12-08",
+        "amount": 0.54
+      },
+      "dividends_ttm": 2.16,
+      "dividend_yield_ttm_pct": 3.4
+    },
+    "company": {
+      "sic": "4931",
+      "industry": "Electric & Other Services Combined",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NJ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000788784.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2022-10-31",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/788784/000162828022027422/pseg-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-31",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312522273334/d408496d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/788784/000162828022003860/pseg-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000419/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000418/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000417/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000416/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000415/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000414/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000384/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/788784/000122520823000383/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000788784.json",
+      "point_in_time": "facts filed on or before 2023-01-09",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2874000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 11040000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 114000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 688000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 0.23,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.37,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 498949744,
+        "as_of": "2022-10-20",
+        "filed": "2022-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 418000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 16150000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 31678319247,
+      "pe_ttm": 46.34
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "ticker": "PFE",
+  "date": "2023-02-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-03",
+  "news_cutoff": "2023-02-03T21:00:00Z",
+  "generated_at": "2026-12-05T05:32:36Z",
+  "collected_at": "2026-12-05T05:32:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Pfizer\" stock after:2023-01-30 before:2023-02-04",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 4,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTDc3ZEV4R1RHRGlFOG95blB0b096Xy1wWnhwM012R0hoa3czQnZqSXpETGxFZ0Q3SzgxRGZDLTVFNTRWVUZ5WElIUXNEMEtrcGNqS1FsVmdETzVWaEJUVnBiTHJ1WExxd3JSV1A2SlQ2VEhfaFJHM29iYXVVSkRDbXdNeW5VSFZvUklrMmR4aDV6RXA2c3V1RnN0WWRUV2FhSHlGRjd2UG9yeGfSAbABQVVfeXFMUGdUTkJobnF1TE9OQTB4UmV1dk0yNnFfRTQtNzJ1Q1V0Y054Nm40V1FkdVNlM2g5WmxhVy1DNzdybGhhMHU0R29hRFBPam53aE0tQjUyMVNTUnlRQkEzcXQ0bGY5cmI2Qi1lTnNXVjlZOVV1dlpZSzJuOGJSeWp4cVI5bC1CZjhkQVhnYkJHRDZfc085dmdKQjdvNUNfb0lHcWRCZ1hIblR5VHZRZFByd2I?oc=5",
+      "title": "The Covid pandemic drives Pfizer's 2022 revenue to a record $100 billion",
+      "snippet": "CNBC, 2023-02-02T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-02-02T08:00:00+00:00",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlRzUlFERnNoWm9maVBORWgwUFBrSzFiUzFMbFdDbFk5ZFQtWlBGN1g1c2F4QlF6WmJuNk1vMlI1UWJSR0xBNkEwdVpGeTl6N2cxOGQ4SGFta0ROUjBRQlFwZjJJdFhESEZNQ2ZwVWZvMTRIZXczNHB4LXZvSlRoQ0NyY0Qza2NLUldqeGJsdzJERndhS1pwTkplVFRNMHczM011dUFUSDVkUHFRWlRxbzJUa09tZVQtbU5GV3BYQktWV0s3MHNVSncwbm1Mdw?oc=5",
+      "title": "Project Veritas\u2019 sting claiming Pfizer 'mutating' Covid virus goes viral; company responds",
+      "snippet": "Fortune India, 2023-02-02T08:00:00+00:00",
+      "publisher": "Fortune India",
+      "published": "2023-02-02T08:00:00+00:00",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzhoSHAxcFk3c1hRRjlRaTd6VU1iR2sxNnlqOUFNYm1UdnlWVTYtMmNwSmFKZ05GSi01Z1BUVElJZGdHbEdPMzQtckdodnk0eGx4V3lLV014MUhoWVhZMUdZMEtSRm9SWWk5Y2QzRkFOeFJqYUZzeHhOOXlUVjdmQmJ3MzV0R3NjcDRoUjROVQ?oc=5",
+      "title": "Pfizer Accused of \u2018Obscene\u2019 COVID Profits After Posting Record Revenues",
+      "snippet": "Newsweek, 2023-02-02T08:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2023-02-02T08:00:00+00:00",
+      "published_date": "2023-02-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTNrMzVDSV9DWkFQTG9PY21NcDluMGpvRGNxM0ZPbGZFUGlIT21NZmMxZVYwTVUyaXplRkFnYlFNdENSQk5RbmM5OUZDWnZReGNqVTJpQ3VsS1lhdHk1WmJiRWt1M1N2TFNMT3RuSmZBdVFrRE9mN3VwU3hlXzQzemJpamZwTDVKT1N6NWpnSk4wSUJvbS1zdWpVRTdxWk44N2RjR1c3bmRMY1FxOTFXQXhmTlNQbVM4MmFCQ2R6THFDaEVjTXdEZGJB?oc=5",
+      "title": "Pfizer sees steep 2023 fall in COVID sales, aims to bolster pipeline",
+      "snippet": "Reuters, 2023-01-31T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-01-31T08:00:00+00:00",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakNUNmxHU1kzMGNaU195NlpvYW5BMS1mOXM3ZGJ3bkQwSmZiRzZQTjc3MjM5SkRoWjNDUGw1aU9aZmJnUFBwYURBcGFFTVkwR1RFay1ZMHlkd3o2cUxNUmJucVdqS2txWU5HUl9YWGh0YmhQcERJd0hIaElfcjRhU0JkeGVkMkl2RVZGWXZTeEFjTWNMVDNXZjBTTHNuU2JZc1VyeXhKTU8zOWk1?oc=5",
+      "title": "Pfizer forecasts steep fall in 2023 sales of COVID products",
+      "snippet": "The Peninsula Qatar, 2023-01-31T08:00:00+00:00",
+      "publisher": "The Peninsula Qatar",
+      "published": "2023-01-31T08:00:00+00:00",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSnlGNldFdmRTQzBnaXZOR0ROWHhkdXE2ZnRaRDdWUldzNTdTd2V1ajE2aUhyN2tHTjZaMFZLUjJyWk1LR256a3ViNWFuVHo0WGJNZThacWFzMUVvTWxETEs4SWlyMnN5RmZscldvRXhaM0I1ZTlYVkE2NEpEZzVfRFItQW5SZ0hHWEdfZE5EbmZ6MWd3N2tPcTVxYw?oc=5",
+      "title": "Pfizer Pharma Day\u00ae to ignite breakthrough partnerships",
+      "snippet": "Massachusetts Biotechnology Council, 2023-01-31T08:00:00+00:00",
+      "publisher": "Massachusetts Biotechnology Council",
+      "published": "2023-01-31T08:00:00+00:00",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGxZamdOTzBCaWpzQUdKWWN5SXRTUGxuci1iOWo0UDlKbE8zZmp3TzFOZWFoTkJlZmpRckZSQ3hEM09LVm54cXhlcFlkQkt3VzJSTFJyLXlDRXZ1QVNxdXFHSG1sc2NMdG1pZFI1Y2VUR3FGQjZYZTRoeGJ0eVAtZlBrYjk0YzM4Y3ZmY0ljemtweXY3QmJzbmFvdzREMEJCUzN1bnhuU1hyNmJCQUE?oc=5",
+      "title": "Pfizer Loses $40 Billion of Value in Worst Month Since 2020",
+      "snippet": "Bloomberg.com, 2023-01-31T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-01-31T08:00:00+00:00",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "lexicon_compound": -0.612,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000004/pfe-20230131.htm",
+      "title": "SEC 8-K filed 2023-01-31",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PFE/history",
+      "title": "PFE daily price history (Yahoo Finance)",
+      "snippet": "close 44.06 on 2023-02-03",
+      "published_date": "2023-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000078003.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000101/pfe-20221002.htm",
+      "title": "SEC 10-Q filed 2022-11-09",
+      "published_date": "2022-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000004/pfe-20230131.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 27255915,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -11.28,
+      "return_5d_pct": 0.62,
+      "dividend_last": {
+        "ex_date": "2023-01-26",
+        "amount": 0.41
+      },
+      "dividends_ttm": 1.61,
+      "dividend_yield_ttm_pct": 3.65
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000078003.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 21,
+      "earnings_8k": {
+        "filing_date": "2023-01-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000004/pfe-20230131.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-09",
+        "report_date": "2022-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000101/pfe-20221002.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "point_in_time": "facts filed on or before 2023-02-03",
+      "revenue": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 22638000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 99878000000,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 8608000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 29771000000,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 1.54,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.31,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "shares_outstanding": {
+        "value": 5613314537,
+        "as_of": "2022-11-04",
+        "filed": "2022-11-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1338000000,
+        "as_of": "2022-10-02",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 32629000000,
+        "as_of": "2022-10-02",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 247322638500,
+      "pe_ttm": 8.3
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

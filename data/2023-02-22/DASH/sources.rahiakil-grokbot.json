@@ -1,0 +1,176 @@
+{
+  "ticker": "DASH",
+  "date": "2023-02-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-22",
+  "news_cutoff": "2023-02-22T21:00:00Z",
+  "generated_at": "2026-12-05T03:53:03Z",
+  "collected_at": "2026-12-05T03:53:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"DoorDash\" stock after:2023-02-18 before:2023-02-23",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXE5blMySmJhSXdCNUxPZWNPRjRDSFoxSnRkTUFBRHVET3FRSXFNeURmbk5wdzZQbElhNHB5ck5XaElobmlfa011MFVpeFJyeGM0QzZTZ2J5VHZ5R2dCRnBPUjZsUjRxdHdfMTFnTVJaaGJpMjVOQ3VSV0RUc0VmMnBpRUJ2UkhlQTlVN0lFMVBia01qRU5PUHNHMmV4dDhMZ2QtWDhGNjl2M1FGQXd1TE9uYTV5X1JHSW55MG9YR0ZBQnlpVDVLYk9kVDZ6MjUwSlpMaXAyTHh1ZGktSG1BLVNn0gHnAUFVX3lxTFBlQmc3YlI1SU45TWpTbHZsNlUwLUxZNGZzMGlueGppMzRGMk52VlBUbjNfUk4tNUFfZjFfMjFtSU9kaHh4ZEw2V1hvYTFLaERjTV9GbVE1dlZEMmlHVTBjbjBmUnJ4dVlqZW9kWENoWENCa1FlS0RTcGtDd1I3SXVCV2w2UUlDb2Z2TmZ2UWF5bGl3aHJFV2t5VjlaQmhTRmdrdEJVVXYzNFR2RndkSkQyaUpfQmt2R2NvTUdkeVN3Rzlpc0tKT3k1enlZb0VHeFNsU3dxdFc2NGt6QURTc3FzVUZjMFhocw?oc=5",
+      "title": "DoorDash beats revenue estimates as consumer demand remains strong",
+      "snippet": "ET BrandEquity, 2023-02-20T08:00:00+00:00",
+      "publisher": "ET BrandEquity",
+      "published": "2023-02-20T08:00:00+00:00",
+      "published_date": "2023-02-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DASH/history",
+      "title": "DASH daily price history (Yahoo Finance)",
+      "snippet": "close 57.89 on 2023-02-22",
+      "published_date": "2023-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792789.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001792789.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828022028457/dash-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-04",
+      "published_date": "2022-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828023003889/dash-20230213.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000120919123011141/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6446445,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -2.75,
+      "return_5d_pct": -6.04
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001792789.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 9,
+      "earnings_8k": {
+        "filing_date": "2023-02-16",
+        "items": "2.02,5.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828023003889/dash-20230213.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-04",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1792789/000162828022028457/dash-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 10997,
+      "value_bought": 0,
+      "value_sold": 769790,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1792789/000120919123011141/doc4.xml"
+      ],
+      "net_shares": -10997,
+      "net_value": -769790,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792789.json",
+      "point_in_time": "facts filed on or before 2023-02-22",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1701000000,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6065000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -296000000,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -881000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -0.77,
+        "latest_quarter_filed": "2022-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -2.43,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "cash": {
+        "value": 2327000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Specialized Consumer Services",
+      "tier": "sp500"
+    }
+  }
+}

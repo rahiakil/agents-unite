@@ -1,0 +1,181 @@
+{
+  "ticker": "PLTR",
+  "date": "2023-01-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-17",
+  "news_cutoff": "2023-01-17T21:00:00Z",
+  "generated_at": "2026-12-05T07:26:17Z",
+  "collected_at": "2026-12-05T07:26:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Palantir\" stock after:2023-01-13 before:2023-01-18",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHp0MDZmbDR1WUFNclBkOWFDSlBGVEEwZlMxekJsRUFZdGtqZFByWTN2ZGV1U0NmeEFfMDlYTmNxeDlROWZHMVRIdWpjejF0N1pwOG9aZG0zUUNNbGM5U2NpM3RDeU00VDFmbG9paGlNRGpzcVlhTU55RHV2VXhxcHpPQmNtS2tKNDR6M3ZsOXFDSTdjM3hPTUFNZi1QN3NpMlk2OHEyS2duY0RPeE85Wm1OQjM5NEowXzdQbg?oc=5",
+      "title": "Davos 2023: Palantir CEO predicts hiring while preparing for economic slowdown",
+      "snippet": "Reuters, 2023-01-16T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-01-16T08:00:00+00:00",
+      "published_date": "2023-01-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PLTR/history",
+      "title": "PLTR daily price history (Yahoo Finance)",
+      "snippet": "close 7.07 on 2023-01-17",
+      "published_date": "2023-01-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001321655.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165522000032/pltr-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-07",
+      "published_date": "2022-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312522050913/d273589d10k.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165522000029/pltr-20221107.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-07",
+      "published_date": "2022-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 30531860,
+      "volume_vs_avg_20d": 1.01,
+      "return_20d_pct": 0.86,
+      "return_5d_pct": 8.77
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001321655.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2022-11-07",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165522000032/pltr-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-07",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165522000029/pltr-20221107.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312522050913/d273589d10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
+      "point_in_time": "facts filed on or before 2023-01-17",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 477880000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 1830114000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -123875000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -560771000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -0.06,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.28,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2079664000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2452749000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 14703224480,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

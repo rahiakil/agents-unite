@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-03-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-06",
+  "news_cutoff": "2023-03-06T21:00:00Z",
+  "generated_at": "2026-12-05T02:30:14Z",
+  "collected_at": "2026-12-05T02:30:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-03-02 before:2023-03-07",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVhxejBaRFc3Wkh6amNNX3Z5TlVmZkFsdXdSTFRKRHVOekhyTVNaX2hsVVctVWFUNlJyQ3AyeXVNU0ltYkl2RnlVM2w4OWlPNC1FRVQ1aEM2S3IwWjZFeVpzZzA4MUdQSUtaZEw5M0xTWDFZX2x2RnhQdWFwRzRSakotOFZ6aVZlS3huWHBrU2VUdG4xRmFacjkyVXRKd9IBowFBVV95cUxPV2t1c3dLcFE4bURZQjl5TzI3WDFoRWJ4bkF6ZkxYeEQ4SG1kMEt4XzRLMGppd000S3B6QVpFazhaRVRKcVJzNmJIdEpXNVBjSnhrME5aR0hWWXRORE81MnkwT3N6NFFHQ1dTMEl1NUs1SEtQNG11MzJublJLSTRIUjZuVk50U2JvanctZzdUQzdxR2libkVrbnF1d3d1TzRfOGlR?oc=5",
+      "title": "Pro-ESG Chuck Schumer was top recipient of BlackRock donations in 2022",
+      "snippet": "Fox Business, 2023-03-03T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2023-03-03T08:00:00+00:00",
+      "published_date": "2023-03-03",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 688.39 on 2023-03-06",
+      "published_date": "2023-03-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 657040,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -9.08,
+      "return_5d_pct": 0.78,
+      "dividend_last": {
+        "ex_date": "2023-03-06",
+        "amount": 5.0
+      },
+      "dividends_ttm": 19.64,
+      "dividend_yield_ttm_pct": 2.85
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-03-06"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

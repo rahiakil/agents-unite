@@ -1,0 +1,183 @@
+{
+  "ticker": "ATO",
+  "date": "2023-03-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-07",
+  "news_cutoff": "2023-03-07T21:00:00Z",
+  "generated_at": "2026-12-05T01:19:18Z",
+  "collected_at": "2026-12-05T01:19:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Atmos Energy\" stock after:2023-03-03 before:2023-03-08",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731802/000119312523060230/d459080d8k.htm",
+      "title": "SEC 8-K filed 2023-03-06",
+      "snippet": "items 1.01,2.03,9.01",
+      "published_date": "2023-03-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ATO/history",
+      "title": "ATO daily price history (Yahoo Finance)",
+      "snippet": "close 111.2 on 2023-03-07",
+      "published_date": "2023-03-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731802.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000731802.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4924 Natural Gas Distribution",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180223000006/ato-20221231.htm",
+      "title": "SEC 10-Q filed 2023-02-07",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180222000037/ato-20220930.htm",
+      "title": "SEC 10-K filed 2022-11-14",
+      "published_date": "2022-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180223000004/ato-20230207.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-07",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 716585,
+      "volume_vs_avg_20d": 0.82,
+      "return_20d_pct": -5.47,
+      "return_5d_pct": -1.43,
+      "dividend_last": {
+        "ex_date": "2023-02-16",
+        "amount": 0.74
+      },
+      "dividends_ttm": 2.84,
+      "dividend_yield_ttm_pct": 2.55
+    },
+    "company": {
+      "sic": "4924",
+      "industry": "Natural Gas Distribution",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0000731802.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2023-02-07",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180223000006/ato-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180223000004/ato-20230207.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-11-14",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/731802/000073180222000037/ato-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731802.json",
+      "point_in_time": "facts filed on or before 2023-03-07",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1484009000,
+        "latest_quarter_filed": "2023-02-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4672885000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-30 + YTD 2022-12-31 - YTD 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 271693000,
+        "latest_quarter_filed": "2023-02-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 796540000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-30 + YTD 2022-12-31 - YTD 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.92,
+        "latest_quarter_filed": "2023-02-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.67,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-09-30 + YTD 2022-12-31 - YTD 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 143162520,
+        "as_of": "2023-02-03",
+        "filed": "2023-02-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 171597000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6551795000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-07",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 15919672224,
+      "pe_ttm": 19.61
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Gas Utilities",
+      "tier": "sp500"
+    }
+  }
+}

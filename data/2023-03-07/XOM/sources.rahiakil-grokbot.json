@@ -1,0 +1,112 @@
+{
+  "ticker": "XOM",
+  "date": "2023-03-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-07",
+  "news_cutoff": "2023-03-07T21:00:00Z",
+  "generated_at": "2026-12-05T01:19:18Z",
+  "collected_at": "2026-12-05T01:19:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Exxon\" stock after:2023-03-03 before:2023-03-08",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 4,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1VfbEVub2ZpNmJIb1R2WC1VOG9PVUJUdzZ4eWJpRmNpSVV5X05ZQmhYNzFRVmY2c2x4UXBuUUx0Y1NBanpMdUNBNDVkT3JIcjlpWXgxZTlLcGk2MF9JYk9yZEsyc0Jvb29JZDFRUTREemNXTzhWY1AtVnJlNXZkdVJNWHZfSlFYeExEbnNzbHE4TmhvRTg3U0kxUTN5b2daaERqc3czZw?oc=5",
+      "title": "Exxon Mobil sued as 5 nooses displayed at Louisiana facility",
+      "snippet": "Jamaica Observer, 2023-03-05T08:00:00+00:00",
+      "publisher": "Jamaica Observer",
+      "published": "2023-03-05T08:00:00+00:00",
+      "published_date": "2023-03-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdG01dlZUdnlMZEhlSUdDLUNDXzhhclY2a0w4dGtSendXRG02UzR2X2pwUVktMDhmVXB6WGxiN2Y5VGJXREl6TlVWU0x2V1gxTWdFWlBBWHEtVFVOM0tveGZoMnE1VkVYTXpBRXFmU3hPS3RpNzFmcEVuVjNPZDhYNWhCbG5EWDFzaDZJbm9jNDEwZDBBWWpwNg?oc=5",
+      "title": "A U.S. federal agency is suing Exxon after 5 nooses were found at a Louisiana complex",
+      "snippet": "NPR, 2023-03-05T08:00:00+00:00",
+      "publisher": "NPR",
+      "published": "2023-03-05T08:00:00+00:00",
+      "published_date": "2023-03-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/XOM/history",
+      "title": "XOM daily price history (Yahoo Finance)",
+      "snippet": "close 111.61 on 2023-03-07",
+      "published_date": "2023-03-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002115436.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14893935,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": -0.11,
+      "return_5d_pct": 1.55,
+      "dividend_last": {
+        "ex_date": "2023-02-13",
+        "amount": 0.91
+      },
+      "dividends_ttm": 3.58,
+      "dividend_yield_ttm_pct": 3.21
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0002115436.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json",
+      "point_in_time": "facts filed on or before 2023-03-07"
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Integrated Oil & Gas",
+      "tier": "sp500"
+    }
+  }
+}

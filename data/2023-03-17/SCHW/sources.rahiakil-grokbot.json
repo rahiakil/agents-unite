@@ -1,0 +1,321 @@
+{
+  "ticker": "SCHW",
+  "date": "2023-03-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-17",
+  "news_cutoff": "2023-03-17T20:00:00Z",
+  "generated_at": "2026-12-04T23:59:29Z",
+  "collected_at": "2026-12-04T23:59:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Schwab\" stock after:2023-03-13 before:2023-03-18",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmRlRVhOS3BXWUtlSW5pVzc5dzNYY1BtSURqSjBIYmpXUGhLNVllVlVhLVpmS2M1a1hIcXJ2Zy1NTTdWYThSOEVvbUtqcE8yM1BqVTdxd0lvRDQxT3hDODhhNXFpQ1BiT2lhcXNGUU5mZFNIeUlieVVqYzlsVFFqMGhKZlNJM2pzWFI1YU1yeXBZeXQxVGRvSGZob0c?oc=5",
+      "title": "Charles Schwab Goes On Sale Amid Bank Selloff",
+      "snippet": "Forbes, 2023-03-16T07:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2023-03-16T07:00:00+00:00",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTU9zU0JYbzV2T2NpZDluc1A2bTNZUXpPbUZESk5meWNSTGhSMFU5cEs4ZnJCd1p3cTZ3Z1c2cDdIbXg1ek00ZFhUUTlrRDVqUVpoQmlKZjF4RjVURFJVeVVpRGF5X0h0dnNBUXlZTE1VTGMtZGpCdkgzYjhMdWRwVTBiSW1JTDZKMkFTSDFQa0NEd0ZIOFZmemI1Yy1tYXNkNlFBLWV6MXdfUU1KR3ZzUXp3?oc=5",
+      "title": "Schwab Rallies as CEO Bettinger Says He Bought 50,000 Shares",
+      "snippet": "Bloomberg.com, 2023-03-14T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjQ0TENmMEhycm5oMXVCSzlQSWRXN25ULW4yMnNLWWRfckRrbGkyUnZscUhVeHhrSG94NzBvY002SFJmX3psUldSSDMtODF1UjFlMzVYdGZXUmxDZm0za1NDcmlZZEpKQ0ZlNDAtY245YlVfdXFkVTl5ODlEVVlGb3Q3Nmg3eElP?oc=5",
+      "title": "Charles Schwab\u2019s fortune battered by SVB collapse, with his wealth plunging more than any other American billionaire\u2019s in 2023",
+      "snippet": "Yahoo Finance, 2023-03-14T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXZsV1RJemxTOE5IbENZejRieHpiUlJGUFJPY21VX0luX2NaeHFLekFwdmRYNVdPdWFFcUhEYVFGQ0Q1QTVkbUhKMmNCVkdiVlZ6Ml9vZlo2bFdPdHRKWGhqX0F2ZnNIWFhzaTdPSGFDYTRjQmhoSlkyMTk5UThfclVROEx4OXJjVDN0X1ZNRWFOdWJjS3hiTXJqY3NJM0l1aGVEeTRkdUlOTGQ2RmVhUF9GSVEtTjloME5Ja0Z1cVZad2hqcUZSb2JERjFFdDZzdnNaTUZMQVbSAd4BQVVfeXFMT2V3eWJLTzdJV3NXUTZWNUxFSW1xTDBEV3I3UTM2cGI1aTJPOWtvak01NWlZMmZkRTdXYkt3SjcwcGJLT3JWNDRZVHFkeGRITm83aHFWTFNSLUVmLUtzLURTa3NEM3h1eXgwbUF6U21fVXpOSWNfR3dRUE16dUlMZHRtU2RTS2FYZVBfaW9MdmxFT0d0bW9DR011YjZ6Z2JVeHQ2alZUTjNYaFI2dm1DaXR1TEdWZGR0X1dhQTN6d0pqSUwyX0o2bEQxSzh6Q3FubWxfNDJ3Z0J1SXVKUHJn?oc=5",
+      "title": "Charles Schwab CEO says firm is seeing significant inflows and that he bought the stock Tuesday",
+      "snippet": "CNBC, 2023-03-14T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZUpHQWtSazJQdVFJUTl0c0c2OU05SzhoRUtaZ01UaC16cGtxeHZOWmJvczNoOWI0Q250c3llNllJZ2d3MFo1a1FJbEF6N05Fc2otd0c0alJnendHRGowSllVRUM2QUdvaC11OTVqYkpVeUZmQzRIUGZIcmRJeXlNcU9WVHY1dVpKdG1UeXdhOWRSdFFYcF9oN3BScjVITGVvWlVjT1RkeUpTMUhHcG95WlJiNmE0VTZFb2I0NkE5cHlXZw?oc=5",
+      "title": "Charles Schwab CEO says firm has liquidity, not seeking capital or deals",
+      "snippet": "Reuters, 2023-03-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjgwakYxekdpREJkaUpjNDYtZEtLMkRsbW4tdzRlZWtiTlFsSTdqWlFtR2tlWWZZZ1F4M01OSVdSTXhLeGl4Rk05NVd0RHE4ekxSTmJFcnlIUFJrV0pIR0xYYkFrMnNMdUh3a24tTTR5cXJfVFp6T1RyaTJ6bk1FM1FmNUlUSVlSdDdKUFBuMkZ6S0p5MUNWRzM0Xzd2Yzl5SHJzZ3VURVZSUWps?oc=5",
+      "title": "Billionaire Charles Schwab Has Lost Nearly $3 Billion of Personal Wealth Since Silicon Valley Bank Collapse",
+      "snippet": "Entrepreneur, 2023-03-14T07:00:00+00:00",
+      "publisher": "Entrepreneur",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SCHW/history",
+      "title": "SCHW daily price history (Yahoo Finance)",
+      "snippet": "close 56.41 on 2023-03-17",
+      "published_date": "2023-03-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000316709.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000045/schw-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-08",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000009/schw-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000004/schw-20230118.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-18",
+      "published_date": "2023-01-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323007229/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323007094/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006975/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006882/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006881/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006880/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006879/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000106299323006878/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 31669830,
+      "volume_vs_avg_20d": 2.04,
+      "return_20d_pct": -29.79,
+      "return_5d_pct": -3.9,
+      "dividend_last": {
+        "ex_date": "2023-02-09",
+        "amount": 0.25
+      },
+      "dividends_ttm": 0.89,
+      "dividend_yield_ttm_pct": 1.58
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000316709.json"
+    },
+    "filings": {
+      "form4_30d": 33,
+      "form4_90d": 45,
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000009/schw-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000004/schw-20230118.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-08",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670922000045/schw-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 8,
+      "sells": 0,
+      "shares_bought": 117144,
+      "shares_sold": 0,
+      "value_bought": 6844185,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323007229/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323007094/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006975/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006882/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006881/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006880/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006879/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/316709/000106299323006878/form4.xml"
+      ],
+      "net_shares": 117144,
+      "net_value": 6844185,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json",
+      "point_in_time": "facts filed on or before 2023-03-17",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 5497000000,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 20762000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1821000000,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 6635000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.98,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 3.52,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1288641882,
+        "as_of": "2020-07-31",
+        "filed": "2020-08-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 58720000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 20828000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-24",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 72692288564,
+      "pe_ttm": 16.03
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

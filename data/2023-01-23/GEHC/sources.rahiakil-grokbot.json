@@ -1,0 +1,95 @@
+{
+  "ticker": "GEHC",
+  "date": "2023-01-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-23",
+  "news_cutoff": "2023-01-23T21:00:00Z",
+  "generated_at": "2026-12-05T06:54:06Z",
+  "collected_at": "2026-12-05T06:54:06Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"GE HealthCare\" stock after:2023-01-19 before:2023-01-24",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEHC/history",
+      "title": "GEHC daily price history (Yahoo Finance)",
+      "snippet": "close 69.52 on 2023-01-23",
+      "published_date": "2023-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001932393.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3844 X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000004/gehc-20230106.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-10",
+      "published_date": "2023-01-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4927900,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": 22.05,
+      "return_5d_pct": 6.23
+    },
+    "company": {
+      "sic": "3844",
+      "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001932393.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 14,
+      "earnings_8k": {
+        "filing_date": "2023-01-10",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239323000004/gehc-20230106.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "point_in_time": "facts filed on or before 2023-01-23"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

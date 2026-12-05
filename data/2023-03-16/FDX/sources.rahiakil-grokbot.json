@@ -1,0 +1,192 @@
+{
+  "ticker": "FDX",
+  "date": "2023-03-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-16",
+  "news_cutoff": "2023-03-16T20:00:00Z",
+  "generated_at": "2026-12-05T00:22:52Z",
+  "collected_at": "2026-12-05T00:22:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"FedEx\" stock after:2023-03-12 before:2023-03-17",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008463/fdx-20230316.htm",
+      "title": "SEC 8-K filed 2023-03-16",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008475/fdx-20230228.htm",
+      "title": "SEC 10-Q filed 2023-03-16",
+      "snippet": "10-Q",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 164.4239 on 2023-03-16",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048911.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008475/fdx-20230228.htm",
+      "title": "SEC 10-Q filed 2023-03-16",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017022012762/fdx-20220531.htm",
+      "title": "SEC 10-K filed 2022-07-18",
+      "published_date": "2022-07-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008463/fdx-20230316.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-03-16",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2078762,
+      "volume_vs_avg_20d": 3.03,
+      "return_20d_pct": -4.22,
+      "return_5d_pct": -1.82,
+      "dividend_last": {
+        "ex_date": "2023-03-10",
+        "amount": 0.9267
+      },
+      "dividends_ttm": 3.7067,
+      "dividend_yield_ttm_pct": 2.25
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048911.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2023-03-16",
+        "report_date": "2023-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008475/fdx-20230228.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-03-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023008463/fdx-20230316.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-07-18",
+        "report_date": "2022-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017022012762/fdx-20220531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "point_in_time": "facts filed on or before 2023-03-16",
+      "revenue": {
+        "latest_quarter_end": "2023-02-28",
+        "latest_quarter": 22169000000,
+        "latest_quarter_filed": "2023-03-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 92619000000,
+        "ttm_end": "2023-02-28",
+        "ttm_basis": "FY 2022-05-31 + YTD 2023-02-28 - YTD 2022-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2023-02-28",
+        "latest_quarter": 770000000,
+        "latest_quarter_filed": "2023-03-16",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2987000000,
+        "ttm_end": "2023-02-28",
+        "ttm_basis": "FY 2022-05-31 + YTD 2023-02-28 - YTD 2022-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2023-02-28",
+        "latest_quarter": 3.07,
+        "latest_quarter_filed": "2023-03-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.7,
+        "ttm_end": "2023-02-28",
+        "ttm_basis": "FY 2022-05-31 + YTD 2023-02-28 - YTD 2022-02-28"
+      },
+      "shares_outstanding": {
+        "value": 251351937,
+        "as_of": "2023-03-14",
+        "filed": "2023-03-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5373000000,
+        "as_of": "2023-02-28",
+        "filed": "2023-03-16",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 20122000000,
+        "as_of": "2023-02-28",
+        "filed": "2023-03-16",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 41328265754,
+      "pe_ttm": 14.05
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "tier": "sp500"
+    }
+  }
+}

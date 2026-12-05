@@ -1,0 +1,169 @@
+{
+  "ticker": "WFC",
+  "date": "2023-03-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-16",
+  "news_cutoff": "2023-03-16T20:00:00Z",
+  "generated_at": "2026-12-05T00:22:52Z",
+  "collected_at": "2026-12-05T00:22:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Wells Fargo\" stock after:2023-03-12 before:2023-03-17",
+  "news_stats": {
+    "raw": 14,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3lqSkwyaXJKN0FuMmZyVHkyazZaZmtGZi1fSzJweXhUN3QtbW1RN3AtS0lMalVvWWRaTExIelJLeXBFWEluRTlYSGE4RG9uT1ZwSENQWXBVQnBfamNrWWYtM0d5TEdCdXhBYXNRLXl6NXhvVWlpclc1azNENkdKcTlwcWZ6XzJ1ZEtVcmFKWlV4TnlIOTVqdlRlMlBvNkZhbENtY3h1ZXltNHRGa2ZFd3lWX1hUNC1WUXRteUFfQQ?oc=5",
+      "title": "Former Wells Fargo exec faces prison, will pay $17 million fine over fake accounts scandal",
+      "snippet": "Reuters, 2023-03-15T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-03-15T07:00:00+00:00",
+      "published_date": "2023-03-15",
+      "date_precision": "day",
+      "lexicon_compound": -0.784,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkdBOVFod3RJZ2tuOUhIaG9rOXd4dHp1VkIwdGduNFNLd2FBTmVhQTNWTkRLZ2pyM0NzVDdFVXZleldRTzgtNm5rV0VjR1p6a1YyTEs1WUxwU1o5WDI2bGkxUENfeThHTUYzODQwcHg4cU91TGxVbjZGTFZNd1dEYnJQNm02a0FPUzVFeDhBMlpRZ2xIT0pNNVFqdnBkWl9QUzZrb3lFY2pZMExreUdEcVlnUEtSSUI3UVE?oc=5",
+      "title": "Wells Fargo Agrees to $3.75M Settlement in Connection to Equitybuild Ponzi Scheme",
+      "snippet": "Law Commentary, 2023-03-14T07:00:00+00:00",
+      "publisher": "Law Commentary",
+      "published": "2023-03-14T07:00:00+00:00",
+      "published_date": "2023-03-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WFC/history",
+      "title": "WFC daily price history (Yahoo Finance)",
+      "snippet": "close 39.3 on 2023-03-16",
+      "published_date": "2023-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072971.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 24976770,
+      "volume_vs_avg_20d": 1.62,
+      "return_20d_pct": -18.07,
+      "return_5d_pct": -4.45,
+      "dividend_last": {
+        "ex_date": "2023-02-02",
+        "amount": 0.3
+      },
+      "dividends_ttm": 1.15,
+      "dividend_yield_ttm_pct": 2.93
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072971.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json",
+      "point_in_time": "facts filed on or before 2023-03-16",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 17793000000,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 54024000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 2585000000,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 12067000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.68,
+        "latest_quarter_filed": "2023-02-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 3.17,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 3793867540,
+        "as_of": "2023-02-10",
+        "filed": "2023-02-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 159157000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 174870000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 149098994322,
+      "pe_ttm": 12.4
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

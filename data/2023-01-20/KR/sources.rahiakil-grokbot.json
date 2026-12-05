@@ -1,0 +1,198 @@
+{
+  "ticker": "KR",
+  "date": "2023-01-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-20",
+  "news_cutoff": "2023-01-20T21:00:00Z",
+  "generated_at": "2026-12-05T07:01:51Z",
+  "collected_at": "2026-12-05T07:01:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Kroger\" stock after:2023-01-16 before:2023-01-21",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVzR5VTdSUWtNRnNKNEJ3S2xxWDBfYXhvN1Z6LTZHbWw2N3NLUy16aFZsWVRIaWhjR1R6MWxCTmxHWV9QbndZeFJoWmw4bmtlSzIzYkxSbnVrbkp5VnM1dTFXTkZpLVQtWTF1UkdDSkt1bkVDMzlSMDFueGZUUjVtUllB?oc=5",
+      "title": "Kroger Sees Success With Purpose-Built Applications",
+      "snippet": "Progressive Grocer, 2023-01-19T08:00:00+00:00",
+      "publisher": "Progressive Grocer",
+      "published": "2023-01-19T08:00:00+00:00",
+      "published_date": "2023-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnJxZGVDTXRyaS1HTlZ5b1g5bXRHaGVabGhGQ29xNVd3ZU1IR0dtZWd1eEhyV29RR3NNamhWQ3JTbXR6RWRTa3R2N0dRaXFqbHJ1R3M3NlJrODFPZHZzR3l3UVNqYkZfMEtyWHh5WVpSQUw3RG05UWNiSEZnd2N3SUY0RzFQc2gzand2WlRwbEx4R0xicW13cWQ3YmxXOTFZLXZ1OTN3WU5WMVNMRlhTcVl0V1ZtN0JjWEhYQ1JnRQ?oc=5",
+      "title": "Shell Acquires US EV Charging Firm With Plugs at Kroger, Six Flags",
+      "snippet": "Bloomberg.com, 2023-01-18T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2023-01-18T08:00:00+00:00",
+      "published_date": "2023-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KR/history",
+      "title": "KR daily price history (Yahoo Finance)",
+      "snippet": "close 44.45 on 2023-01-20",
+      "published_date": "2023-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000056873.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5411 Retail-Grocery Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837022018508/kr-20221105x10q.htm",
+      "title": "SEC 10-Q filed 2022-12-09",
+      "published_date": "2022-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837022004595/kr-20220129x10k.htm",
+      "title": "SEC 10-K filed 2022-03-29",
+      "published_date": "2022-03-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465922123457/tm2231551d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-12-01",
+      "published_date": "2022-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4074340,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -0.29,
+      "return_5d_pct": -2.67,
+      "dividend_last": {
+        "ex_date": "2022-11-14",
+        "amount": 0.26
+      },
+      "dividends_ttm": 0.94,
+      "dividend_yield_ttm_pct": 2.11
+    },
+    "company": {
+      "sic": "5411",
+      "industry": "Retail-Grocery Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000056873.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2022-12-09",
+        "report_date": "2022-11-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837022018508/kr-20221105x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-12-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465922123457/tm2231551d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-29",
+        "report_date": "2022-01-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837022004595/kr-20220129x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
+      "point_in_time": "facts filed on or before 2023-01-20",
+      "revenue": {
+        "latest_quarter_end": "2022-11-05",
+        "latest_quarter": 34198000000,
+        "latest_quarter_filed": "2022-12-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 146484000000,
+        "ttm_end": "2022-11-05",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-11-05 - YTD 2021-11-06"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-11-05",
+        "latest_quarter": 395000000,
+        "latest_quarter_filed": "2022-12-09",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2337000000,
+        "ttm_end": "2022-11-05",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-11-05 - YTD 2021-11-06"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-11-05",
+        "latest_quarter": 0.55,
+        "latest_quarter_filed": "2022-12-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.23,
+        "ttm_end": "2022-11-05",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-11-05 - YTD 2021-11-06"
+      },
+      "shares_outstanding": {
+        "value": 715821875,
+        "as_of": "2022-12-06",
+        "filed": "2022-12-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 916000000,
+        "as_of": "2022-11-05",
+        "filed": "2022-12-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 10664000000,
+        "as_of": "2022-11-05",
+        "filed": "2022-12-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 31818282344,
+      "pe_ttm": 13.76
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Food Retail",
+      "tier": "sp500"
+    }
+  }
+}

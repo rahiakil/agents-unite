@@ -1,0 +1,227 @@
+{
+  "ticker": "TSN",
+  "date": "2023-03-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-03",
+  "news_cutoff": "2023-03-03T21:00:00Z",
+  "generated_at": "2026-12-05T02:43:15Z",
+  "collected_at": "2026-12-05T02:43:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tyson Foods\" stock after:2023-02-27 before:2023-03-04",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXhNSXlCcnpMOERCYlZZTGc5Q1lrVGhrVGtCa1hBczVVbnlhYV9RNG0zRE5QQkZKU0VQVkVKRE1vRkNIWVg2TTFlazlQNlRZWlNDOTY2R0VkbUkwb04wTDYzV1R1NWJuVE9jaWZvN3BncUY1SkxVVkJKZzZYRVROR2ItRVdUQnV2M1pLbFA2QlZaYTRrNVNEcnFHWmxxWEx4bHpVeVVCUUxCaFZRdVE1UF8yZnh5VlZta1NiOHl3?oc=5",
+      "title": "Tyson Foods introduces flow wrap packaging for case-ready beef products",
+      "snippet": "The National Provisioner, 2023-03-02T08:00:00+00:00",
+      "publisher": "The National Provisioner",
+      "published": "2023-03-02T08:00:00+00:00",
+      "published_date": "2023-03-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkVTRElGbDNmUVllQnRPUVYyanRLQ3dmSUNJRzRrdG5QckRNcDNQQWtxOXRFalZ4RGgxSUplOUduX0dYZGVPVVBnUWJkZk52cUYwOTB0U3ZGYkoxd3VvQVYxLXNuU0pXU2RKNmlXakR5ZkJmeDIzc3NCdmVuTEUxNlhMNTFQUEczbkthVzY4VlJCTm5HT1hhUWY5eVEwaFJW?oc=5",
+      "title": "Tyson Foods Nurse Forges License, Practices Illegally For 15 Years",
+      "snippet": "Drovers Magazine, 2023-03-02T08:00:00+00:00",
+      "publisher": "Drovers Magazine",
+      "published": "2023-03-02T08:00:00+00:00",
+      "published_date": "2023-03-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0padFRVSVBrQ1VnZ2Z4cGRBSjB0dUJVT1dMUEJRUzhNeUJQcHJ1UE5CNl8zQ0U0cjgwNjFhMm1rejdKVjdDVlhWX0hqazBVR25WbUw1VE1SRE82d01WTUJ3X0FpcmdaOGxFNEt4ZW54NFltNldUa2lPWG9zMjl3eTFySEZ2bVB3aXpuTEFrVzQ5VkZzaTJfQWNObUNpMFN6a0pVLVVJVmtDNGkyb0JwcEctY05PWTBZV1HSAb8BQVVfeXFMUHdwUUNsNVJjblA1LURuWUJtMlZZdzJsUlVPOGNuUTBwVFZ2UnJBSXQ5dWIwZjlEcExqYU1iWkdZQ0E1X3pwYzNWTXpRSkwySTlvcFNKM3pXcXNCakNkTUF5NkFvaFJCalJNZUtfVUhlOWJvTjJQT0E1YkhiUF9uS3hUUFNZSy04M3BDSWNXS2lPQ0JBZzVtTXFDeVQyb0gtTWhsWEdzTzQtdVR6Zllmd3NRNVlZX0FvWUhnT1gyOGM?oc=5",
+      "title": "Lightfoot\u2019s mayoral loss follows corporate exodus from Chicago led by Boeing, Citadel, Tyson Foods",
+      "snippet": "Fox Business, 2023-03-02T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2023-03-02T08:00:00+00:00",
+      "published_date": "2023-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkc4UnlaemNJWk14SVNpeUQxN09FTjZjdUhOekFWRnBWeTlXSnVwMVlJYWUwcGVLeXBKNjdWNm5NMTA0aHc5NXA5YXEtVV9COUF2cF94LV9nZW1rSjE0TzFxLWh4aTBTbERvVnJtSmlvY01WT0pHY2hoMklBSk9VdnoyVWw0MlpYTVVLQ3Jzd3h1bHU3T0tTMWdnWVo5U29qM2pOeVppck9JREhObERVMk1paGptWUVxQURJ0gHAAUFVX3lxTE5xUUwzU29ialQxUUdiMXNkWmVkLTdTcmRlcDNPeWFLWnNuYTlTclMwaGpkaUpLSXl2WklqTS1pVktMVTlkQWJ2M01ZaWM3bTRuYl9qbTJlZ0tUUU4tRUdTWlhPYjhJLU1YOGg2RWdPQ0ZiVmItRmNzQzVyenJuNGNoNEpOQWdjdEc4aVdHdzNZWjFxN2xnekdacExKV1BHUk9WazRUQWJlcjU4cUIxNVRTVkc0MmVXWnRESnM2aER5bQ?oc=5",
+      "title": "Company used by Tyson Foods penalized in child labor investigation",
+      "snippet": "KNWA FOX24, 2023-03-02T08:00:00+00:00",
+      "publisher": "KNWA FOX24",
+      "published": "2023-03-02T08:00:00+00:00",
+      "published_date": "2023-03-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHBxSThFODVkWGdRd1c5TGJWUXVTS1VOamxjX0ZIcWVlbmp0RDRCNnhpRDBqdGh0My1ySzJpZTlJTXY3Z3hCUGxFQlpFYjdFWjNWZXJWOHpQakRsa29QYms0ZlFMSEFqZFhoVXNMUVY2czNqaUU0MFFZZ2lHeEFtUDkta3VhdGRxLVpGQnpoclhaclFrM2lIeDlOblQ5bWtFUU11bnFuRQ?oc=5",
+      "title": "Tyson Foods\u2019 Green Forest plant implicated in child labor investigation",
+      "snippet": "Talk Business & Politics, 2023-03-01T08:00:00+00:00",
+      "publisher": "Talk Business & Politics",
+      "published": "2023-03-01T08:00:00+00:00",
+      "published_date": "2023-03-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSN/history",
+      "title": "TSN daily price history (Yahoo Finance)",
+      "snippet": "close 59.23 on 2023-03-03",
+      "published_date": "2023-03-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100493.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000100493.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2015 Poultry Slaughtering and Processing",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049323000025/tsn-20221231.htm",
+      "title": "SEC 10-Q filed 2023-02-06",
+      "published_date": "2023-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049322000097/tsn-20221001.htm",
+      "title": "SEC 10-K filed 2022-11-14",
+      "published_date": "2022-11-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049323000022/tsn-20230206.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-06",
+      "published_date": "2023-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3991960,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": -9.06,
+      "return_5d_pct": -3.27,
+      "dividend_last": {
+        "ex_date": "2023-02-28",
+        "amount": 0.48
+      },
+      "dividends_ttm": 1.88,
+      "dividend_yield_ttm_pct": 3.17
+    },
+    "company": {
+      "sic": "2015",
+      "industry": "Poultry Slaughtering and Processing",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000100493.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2023-02-06",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049323000025/tsn-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049323000022/tsn-20230206.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-11-14",
+        "report_date": "2022-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049322000097/tsn-20221001.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100493.json",
+      "point_in_time": "facts filed on or before 2023-03-03",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 13260000000,
+        "latest_quarter_filed": "2023-02-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 53609000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-10-01 + YTD 2022-12-31 - YTD 2022-01-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 320000000,
+        "latest_quarter_filed": "2023-02-06",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 2443000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-10-01 + YTD 2022-12-31 - YTD 2022-01-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.88,
+        "latest_quarter_filed": "2023-02-06",
+        "concept": "us-gaap:EarningsPerShareDiluted",
+        "ttm": 6.73,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY 2022-10-01 + YTD 2022-12-31 - YTD 2022-01-01"
+      },
+      "cash": {
+        "value": 654000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7859000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "pe_ttm": 8.8
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

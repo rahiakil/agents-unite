@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2023-02-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-21",
+  "news_cutoff": "2023-02-21T21:00:00Z",
+  "generated_at": "2026-12-05T04:00:49Z",
+  "collected_at": "2026-12-05T04:00:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-02-17 before:2023-02-22",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTmJneDVuZ3NJbDZSU3lyOHVtaThGYUxVMGxNOHVHY25VeXdXYklrcmNQWFMxb0J6elVZVUNRQ2xVcm4xVTJseEhIZDUyazdhQVRQYjZtaG1xQnlpc0xMSjFzMTloTnY1OGpwVHJTVXNyenRRYkhuMkdRVlJZZmtKRHZ5UG41OWViTzJhUW5yc0NqVzlydEZ3cVlpLXpMV2lRQ1VqMHViWGJQRFVyQlB3ODhMTWtDbGQxRkJkVV9lR1B6dXNYZU9wZUt30gHPAUFVX3lxTE14VHljM19vNHIzem10V2llUVBCM1hfQ2RIOTlvU3RpMDQ2a09ZR2p5dVNCUk5LM0dkemFNSkZDbTM3TThDOC1KYkZ3NEotRGNJa29JTUQyc2R0OHl2NHVRY1I4ME9OcTVHMjRVYUdWOG9wVnJseEpmRGhEX1FOY2otRndPUGNHT1MyVGhjR2U5dWFDZ2V4aEtYbl9weENvb0tkR2x1Zzd3a1hxa2xRQUpncFk1YXphWXpwV1pQNVBrSjYzcUVBVFl2cGtiejZyVQ?oc=5",
+      "title": "UK firms Fidelity and BlackRock invest millions in Chinese spying giant",
+      "snippet": "This is Money, 2023-02-18T08:00:00+00:00",
+      "publisher": "This is Money",
+      "published": "2023-02-18T08:00:00+00:00",
+      "published_date": "2023-02-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeTZNSHp0NktKbXVoWjFmeG5QVVJaaHhZcGhxTF8yX3JCT3FnMUctX0ZlNUw2bkFQTTZWY1NPaTJNOXhHUGEyLVZvTWNEa3hmVEhNbTdWbklFOWxtM0twSy1lUldLU0dGV2s4bVF0bmZDOEQzX3Q1bW96WmtlM0JTa3pDUEJVZUY1MFkzOFFyUG9fdlVyUzkwWTlDMXZsZi1qWGNva2xvMEI2dEFGNGIyWmpnbjBXUjV1?oc=5",
+      "title": "Stock Market Crash: 17% Drop Ahead, Former BlackRock Stock Chief Says",
+      "snippet": "Business Insider, 2023-02-18T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-02-18T08:00:00+00:00",
+      "published_date": "2023-02-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.637,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 695.75 on 2023-02-21",
+      "published_date": "2023-02-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 660135,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -6.99,
+      "return_5d_pct": -5.59,
+      "dividend_last": {
+        "ex_date": "2022-12-06",
+        "amount": 4.88
+      },
+      "dividends_ttm": 19.52,
+      "dividend_yield_ttm_pct": 2.81
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-02-21"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

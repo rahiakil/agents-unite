@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2023-01-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-24",
+  "news_cutoff": "2023-01-24T21:00:00Z",
+  "generated_at": "2026-12-05T06:34:59Z",
+  "collected_at": "2026-12-05T06:34:59Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2023-01-20 before:2023-01-25",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yWW45d29pazBTY3Q5cHRudlZNSWdFd0ZINlFWdy1fVldEZEZ5ZmQyUWt6a21uWDl4OXVFX2xnSEMwWUc4YjhCc01sdkViaFptMDZMNzNB?oc=5",
+      "title": "Blackrock Inc. (BLK) sentiment score, message volume, participation score and buzz level",
+      "snippet": "Stocktwits, 2023-01-24T04:32:56+00:00",
+      "publisher": "Stocktwits",
+      "published": "2023-01-24T04:32:56+00:00",
+      "published_date": "2023-01-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 752.07 on 2023-01-24",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 698055,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": 6.93,
+      "return_5d_pct": 0.31,
+      "dividend_last": {
+        "ex_date": "2022-12-06",
+        "amount": 4.88
+      },
+      "dividends_ttm": 19.52,
+      "dividend_yield_ttm_pct": 2.6
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2023-01-24"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

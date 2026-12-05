@@ -1,0 +1,270 @@
+{
+  "ticker": "HD",
+  "date": "2022-12-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-30",
+  "news_cutoff": "2022-12-30T21:00:00Z",
+  "generated_at": "2026-12-05T09:00:53Z",
+  "collected_at": "2026-12-05T09:00:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Home Depot\" stock after:2022-12-26 before:2022-12-31",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGZVeFdTc1gyODVvTXhiYWMtOTBzWjhPNnNhRi13c0VidWZYTjdVTDVjdXBtU2F4UHF3d3B0Wkk4N0hxVzE5VzM3R0c5UVc1SmE0Q2FCMHhSY0N4S0lYX19GaGpxZGJLczNZNTJXaUptbnhOZm9lMU1tVVB5RnI1anUyQVBuUmVRU1B3dXlqalltWUF3MU9QQg?oc=5",
+      "title": "Trump-supporting billionaire Home Depot founder says 'nobody works anymore' because of 'socialism'",
+      "snippet": "Fortune, 2022-12-29T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZV9nTDZrdUxFVTdwUHYwbDZiWFo1TktfdzF6MTVBNHZ0ZFUxNmcwc19DUlVSTXlKTjZ4bXhsWHlPQUJONUdpMWpwQ3dwU2hUU3dBVlR3d2l3SjZNUWs0NUVSSng1YUk1Zlh1WGhDNm8yb3dZTFpLOEtMdmRvRzdFZ0dNQlE?oc=5",
+      "title": "Home Depot\u2019s Bernie Marcus: \u2018I\u2019m worried about capitalism\u2019",
+      "snippet": "Financial Times, 2022-12-29T08:00:00+00:00",
+      "publisher": "Financial Times",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2s0SGo2bkxnRXRDSE5PZVl2NGwxV2NJb3RONl9ySm5tNkt3b09zNjRSZHZfTW9TbEs2MjQ0VDhMVlJ3ZkVfY0xNV3AxQ0lIaDQ0WThxT3h2RDR0aS1sWG9aOHpyTUV4MVFYaVpTeFhOVmhLSjNwZS1VNC1GQ3hjY3dXeW1na21vaGNTUkZEV0NrbWNHQTlZSjJZcVZIaUxqNGRnTA?oc=5",
+      "title": "Home Depot 'Nobody Works' Cofounder Donated $64 Million to GOP, Trump",
+      "snippet": "Business Insider, 2022-12-29T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0diV3F4YXlieEpTOXlKS3l4cTJpb0NjTGFDV3AxVmhyTzJuRDZUMzhLdnhtQko3LUUxaVlvR3NiMFpBSzZ3SV9oRW9MN3ZYZEgxbm9ZYjNvTnRqLTl5UUFEeDByODBNOHZFN1dJMzhLcVJZVWxBTXpFRFZMNkZWZFlsSDVnQXdibGlBU3lkNmpXQTVWMWRWUnpNemhZb0lmRldvU0R3?oc=5",
+      "title": "'Nobody works, nobody gives a damn' anymore because of 'socialism,' Home Depot's 93-year-old cofounder says",
+      "snippet": "Business Insider, 2022-12-29T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjVLbXVfNUJsZjZUWjRBYXFxQ0gwZGJlZE1FeWY2X3dvbDZHTXZtM2lieDM2ZHpNSGl6VmRWc2tmdEtBb3BVdkZWU1JxaUJtNGN2eTRqQXFwQlJyY21nTlpCQ3I1bTV6bm05X2dUQ2NBS0gzTzdVa3QwY1NVYlhCbGNDeVhvNHZDLWNON2hiWXlEMWhEaGdVZEpkUzFmMnM?oc=5",
+      "title": "Q&A: The Home Depot Merchant Patty Stoffelen Shares the Best Toilets for Water Savings and Performance",
+      "snippet": "The Home Depot, 2022-12-28T08:00:00+00:00",
+      "publisher": "The Home Depot",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxbm1RcVJrX2dDalJ5aGtQYUNORElmNEt5dDFDQVMzektuQmZTdHJxV29UMUpfcUhYR3FFcmNoQzdlU3JkUWZvYjdkdW1COFBhR2hRY01KS192TGlfVlpwS0w4M2xuMzZvb3hlUA?oc=5",
+      "title": "Someone made the Home Depot music into a rap and it\u2019s perfection",
+      "snippet": "Upworthy, 2022-12-27T08:00:00+00:00",
+      "publisher": "Upworthy",
+      "published": "2022-12-27T08:00:00+00:00",
+      "published_date": "2022-12-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNblVqam14NVJzek9aUU5aUU5VNEFzeXc5a2N0VlVxYUp5d1VxeEZxVkk1VS1iUFZhcWhqREhHajRzSHRPam5rVjdnTXZVY0xEY2hkYXlwRU5raFV0NHhTaDRIYzhiR0Z0QlhTckp2ekZ1Y3U3eTRRNW05SE1DWENTblpHLWpWdzFPQlE?oc=5",
+      "title": "Home Depot will be there to fix up your virtual house in the metaverse",
+      "snippet": "The Business Journals, 2022-12-27T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2022-12-27T08:00:00+00:00",
+      "published_date": "2022-12-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0x0RlMxMVhyNDNsS0tDZ012RWx2bmJtd3JLU0RPYm1UQkNwckV6bzFWSjNjMW8zRDBpbFB2bkdEUGxxVGpyNmVXZ2tWUHpMRS0zanlVOFRUb2VfcEx2a0xZaXp3T2doLTFWNU1DdzZNajRfOTBuZEpVMTd5Vld1QndoODNNUDlIQkZ3S3dYMWlhZlBZRmtpandvX0RUczhUenc?oc=5",
+      "title": "Home Depot launching new distribution center in Rosemount",
+      "snippet": "The Business Journals, 2022-12-27T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2022-12-27T08:00:00+00:00",
+      "published_date": "2022-12-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HD/history",
+      "title": "HD daily price history (Yahoo Finance)",
+      "snippet": "close 315.86 on 2022-12-30",
+      "published_date": "2022-12-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000354950.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5211 Retail-Lumber & Other Building Materials Dealers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000239/hd-20221030.htm",
+      "title": "SEC 10-Q filed 2022-11-22",
+      "published_date": "2022-11-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000070/hd-20220130.htm",
+      "title": "SEC 10-K filed 2022-03-23",
+      "published_date": "2022-03-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000219/hd-20221115.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-15",
+      "published_date": "2022-11-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3757470,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": -3.43,
+      "return_5d_pct": -0.08,
+      "dividend_last": {
+        "ex_date": "2022-11-30",
+        "amount": 1.9
+      },
+      "dividends_ttm": 7.6,
+      "dividend_yield_ttm_pct": 2.41
+    },
+    "company": {
+      "sic": "5211",
+      "industry": "Retail-Lumber & Other Building Materials Dealers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000354950.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2022-11-22",
+        "report_date": "2022-10-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000239/hd-20221030.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-15",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000219/hd-20221115.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-23",
+        "report_date": "2022-01-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495022000070/hd-20220130.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json",
+      "point_in_time": "facts filed on or before 2022-12-30",
+      "revenue": {
+        "latest_quarter_end": "2022-10-30",
+        "latest_quarter": 38872000000,
+        "latest_quarter_filed": "2022-11-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 157291000000,
+        "ttm_end": "2022-10-30",
+        "ttm_basis": "FY 2022-01-30 + YTD 2022-10-30 - YTD 2021-10-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-10-30",
+        "latest_quarter": 4339000000,
+        "latest_quarter_filed": "2022-11-22",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 17095000000,
+        "ttm_end": "2022-10-30",
+        "ttm_basis": "FY 2022-01-30 + YTD 2022-10-30 - YTD 2021-10-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-10-30",
+        "latest_quarter": 4.25,
+        "latest_quarter_filed": "2022-11-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 16.66,
+        "ttm_end": "2022-10-30",
+        "ttm_basis": "FY 2022-01-30 + YTD 2022-10-30 - YTD 2021-10-31"
+      },
+      "shares_outstanding": {
+        "value": 1019186022,
+        "as_of": "2022-11-15",
+        "filed": "2022-11-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2462000000,
+        "as_of": "2022-10-30",
+        "filed": "2022-11-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 41740000000,
+        "as_of": "2022-10-30",
+        "filed": "2022-11-22",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 321920096909,
+      "pe_ttm": 18.96
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Home Improvement Retail",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "ticker": "LUV",
+  "date": "2022-12-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-30",
+  "news_cutoff": "2022-12-30T21:00:00Z",
+  "generated_at": "2026-12-05T09:00:53Z",
+  "collected_at": "2026-12-05T09:00:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Southwest Airlines\" stock after:2022-12-26 before:2022-12-31",
+  "news_stats": {
+    "raw": 45,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 3,
+    "irrelevant_or_spam": 16,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDBTaGR6ZGhFMUlqZFpiNnA4bUV0S283cFFlZnp2SEwzdk9ISTcyOWxFbTI2YTFsREVzelY0V0NyNVRwY1I2d2VOYWM0dEU5V0kweWIzWnIxZXlSYXhHQy1pUkxtaVBtdDY1OEFobTZQbVFsemN0UVVYR2V3VGthUFF2akN5SEMtdjFhQTg4OC1JSWVGVWVkRA?oc=5",
+      "title": "Southwest Airlines' troubles continuing: Thousands more flights canceled",
+      "snippet": "CBS News, 2022-12-29T08:00:00+00:00",
+      "publisher": "CBS News",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTVlzenFrbTlzX0xObkVQRVFyV1h1alVyRW1yYmUtNVI0TkdIdFU3enZ4LVZPTW5fSUY0U0NsWXJ6Z1ZVdjA1WllFcHp4VmJSdGhxTWJUd01qT1A5S1RKQk9DTGEzTFpPdDVLZUFnazFaR0wzZnV4RnNIVzhnWFg0ZGxB0gGHAUFVX3lxTE1tTXVOb3FTdFFqcHpLUHRPUU9yWEhmblU4T1cwXzNoQW5JNUJEdjRQT1pIR3llTlZwSGd2anJuRDFackczdm1OVWt4V2pIcUxwQnlsT0Q3eEdEblRKd3FFU1N2Unczd3BkX1JPT0EybVIxMnp3d09SZVFSWVBrWkpkV3I1dm5mUQ?oc=5",
+      "title": "Southwest Airlines says holiday meltdown will 'certainly' hit fourth-quarter results",
+      "snippet": "CNBC, 2022-12-29T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTFwNm1qRy1HY0F2amc1X2xjX0NfOTVnRjhkQUxnOVR3cExuMUxhQ2FKakNJbGV0ZkxQS2dWdms0aWw2YUZiTG1mNFR4Q2Q3X01TejVxN3FJNm9rUlVJUUdTaVFvdUJLTkhtR2tkd21FcFJ3QnUyMmdrUWg3RlRaWWdyb1RPUFlnb2Y0NDJ3MVZBdHlSQjBmWDlteDNZTmhZcEdvSldLX01KWHZWT3fSAbYBQVVfeXFMTzhtLTVaUkRLRnJUZzlxTkdqMmpjZ3hzYTJpbHlyM3FGX0lkNi1FWEpuZGFPZUhGdFFVWVJFNFZLWk9NVGY0a0poejNXS0tWNHdGYnFjNWVGLS1oTHk4VU1CbVE5Y1FnZWlRSXpIQzhJZVJ4RmdYM0FUSHhlaDc3MXc3UFNNaEFpaDZoTUpmTHZXQl9MTTI1Qmw3QkJtUzJrOFpQQ3ZocFlJMWhNd0o2ZXRpa2hfdEE?oc=5",
+      "title": "Family Drives 21 Hours From Texas to LAX in Search for Stranded Southwest Airlines Luggage",
+      "snippet": "NBC Los Angeles, 2022-12-29T08:00:00+00:00",
+      "publisher": "NBC Los Angeles",
+      "published": "2022-12-29T08:00:00+00:00",
+      "published_date": "2022-12-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnN2Nm8zcWtjUm1tQVdiRk8yZDZuaVJ4amhHS1JPeW8zRVV4dy1zUXZSTndMZzBZakxKVWRvVnZVRUNkV29yVmJEcUpxY1JfdGdzMVZmZ0J6TEUwLXhwTzRabUJ6dC1Pdy1YSi1DUlYyeWhKcmRBc0ZMMmR0UUJvTE1SUXRCYUhoUS02emdkV0M2RjF2NE5NclFkdU1TVE1scEF3ZmNyWVEtSFUzb1ZlT1ZydXZZaHVNcWc?oc=5",
+      "title": "Southwest Airlines spent $5.6B on shareholder gifts ahead of mass cancellation crisis",
+      "snippet": "Salon.com, 2022-12-28T08:00:00+00:00",
+      "publisher": "Salon.com",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.625,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnZBT2NUU3VlT2JqV09CMnFWdGVRbmdhVDRiTU1LZnYtT05uUUlPTVQxbDRjYmtsSkNlOWhFSVU4SGtMUS1zSlBPQmY1ck9iZllUZHhveThyRHl4LTZvTGZtQ01fUW9PVXhwMTdjSFU0X3EweC1uZkxzYlBUOExraUdJOFI2WGFQek5DOTdmcEdhY3BCb0JTRHZWVkvSAaIBQVVfeXFMT1VQZUlULS11WDhNRWhCYzdJQ1BTcXVsQ3p2ZUdJQkxYbUptMU1xNWZZUUJydzJoTDFYckFVNTNZVTdrSGRkZWd3b2JpNFNaZ1ZJeDVrZk1ncmFfbjhDMmhJazFwdlVlLUpHTmsyNkd3d3lubHBGWG5nYmxFOWJoZi1WeUUyUGdLaWZXSXFMM2ZIc2t5d0dTOVdEc1Znd3ZwNzBn?oc=5",
+      "title": "Southwest Airlines problems today: Flight 1715 from Chicago Midway to Phoenix diverted to Milwaukee due to mechanical issue",
+      "snippet": "ABC7 Chicago, 2022-12-28T08:00:00+00:00",
+      "publisher": "ABC7 Chicago",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWQ3RlNXM0JsSC1IMWpReXpBa0gwWWJ2Zzg4NE1uQXVydW11NHVLaE5oOWxzU0RsdjBlT2xzUG55R1hGWWlaMUNTWnJ1cnBpM095VFREUTRUT1hCZjlvem1CR1FxQjRmNHoxUEtOQ0FCOGUwWkF4SnBZM183Uk9DbTR6T3VuRm5LZGdHN25raDFRYlJBdFJuSWNicXNMZE5pMTFfTWFWY9IBrAFBVV95cUxPVkZ5NUlIOHJ4M0JXNWo0SjNuajMxZEJKTy1JelRjOS1SY0Fta2JyN21tbGc4c0RkcXROWmUxUG9FYWRoWE5QWWFFS3M3dFV3THJuTnBuUkt6QTZpR2xYT1YtRE9IN2ZESG5qWkZyNmtLR1NQV08tVWRhVnQ5NzBWSmNGRklvUENZUk5XYmowY3Q1c0RhTzZzY1gteXUweHQySmZha0NBVkVqbF9B?oc=5",
+      "title": "Southwest Airlines ground workers call out unreasonable demands amid meltdown",
+      "snippet": "ABC7 Bay Area, 2022-12-28T08:00:00+00:00",
+      "publisher": "ABC7 Bay Area",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3pvcVplVHRTN2F3QUVGbmdnU21NNk9QaFlKMWZfVnpEYWZpQkZ5LWpsTkcxRTBHRHlsT3llOEFYX0RuVjhwN1FSa2NXLWd2Qmo4bjZ2eTZqR0tDOTBPZk83MFp0WE1nd05GemhBbjdqNTJoWlFOeGtZXzJaQ3N3WUJZU1Jjd3dDQThjdGZjdEpYZ2EybmZ4NUc2WERLNlVIV1VoemstVko2aVdjNlRTY0REM1lDSzZaaHV0dnEzd3lhVjJWc2fSAcsBQVVfeXFMTnVwQXRsV21VQ1N4WUxwc2w0b1RfMTA1dHp6LWhQY0R1S1ZwLWk5V2tSMmQtSXZtM2h3RVB6UFVWQ0JSUVVvdU9rOTBtQ1lnUF82Y1ZSZjhtdDRiejdieWN1bGxCS3VUS1cwLUQ1R1ZOaDhORUM4LS1hMlRrWlJMS3VOYW1GYzc5OEw0MWYxQW1vTFM4ZWJNcFR4RGJwRnZsd0lsMHBFM2ZjVnJLQ1FheGpSLUpoR2l4ZW5VZFJJQ3ZpM093RnNYWThraG8?oc=5",
+      "title": "Southwest Airlines cancels nearly 90 percent of Philadelphia flights as meltdown continues, luggage piles up",
+      "snippet": "6abc Philadelphia, 2022-12-28T08:00:00+00:00",
+      "publisher": "6abc Philadelphia",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEVZT1ZjSlFoTF9DRjdtcllLNkEyRUZqVGFNT3ZGWXJrTW9PLUt3N1dieHpsRzFmdktHM2VHMGVXWGNOVDBmcGpHXzF1RXh5YmVmN01aM3ZNcV9PcXRILWx0SWI3NnBqaHBnZ0U4d09CVkk1REYwRDNJYjd0bjdtWWVwY3hVc3AwM2RZMDRjUVVIcVY2cVdZZ0FhTQ?oc=5",
+      "title": "Southwest Airlines Videos Show Thousands of Lost Luggage: \u2018Sea of Bags\u2019",
+      "snippet": "Newsweek, 2022-12-28T08:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeHFwOGo2bW8wNXhEQzRMX2cxYVI4dVg5Um9TSXUyZjBlREpwSHNYbW1YZERXd0N5VlRDeWVSazg5UGpuWGh4THZHX0NHNlVHSmE1NHI4TGFyNmVReFk4V2NaamI5eWJqelhJZ1ZXdmNIM01xd1RiTGhtY9IBgAFBVV95cUxOQl9oejFmQ2VBbXIwRGJmZm9jSFIyQ21YVmxpc1lpWDdQTjA0NTlLZE4xZ0ZzY2VBR3BLSXpfd3Y0YVptZEtLQmp1dENvSFNGWHJpLUUxQzlXbGdqSWpqMDR1Um0yb1lTTF9Tdm9hZVUxTTVrWkxpR1Z5NVBMLVZUTw?oc=5",
+      "title": "Southwest Airlines CEO apologizes for cancelation chaos; stranded baggage piles up at RDU",
+      "snippet": "ABC11 News, 2022-12-28T08:00:00+00:00",
+      "publisher": "ABC11 News",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yYU5UUVpVeHVOSmQ2RVZMdFUwT2xZYzRITjVZRm5kcFQ1MjBiaVMwM2k2WTIwTmJESC14ai0tX0tVdGc4SmFTbXg3bHFuVGtLT1o4ME1DYXJFS3NobkpVdEhQUTdZNFhERktzN2R4aTUwVlk?oc=5",
+      "title": "Review: Southwest Airlines Boeing 737-800 (AUS-FLL)",
+      "snippet": "One Mile at a Time, 2022-12-28T08:00:00+00:00",
+      "publisher": "One Mile at a Time",
+      "published": "2022-12-28T08:00:00+00:00",
+      "published_date": "2022-12-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LUV/history",
+      "title": "LUV daily price history (Yahoo Finance)",
+      "snippet": "close 33.67 on 2022-12-30",
+      "published_date": "2022-12-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000092380.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000060/luv-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-31",
+      "published_date": "2022-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000007/luv-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000058/luv-20221027.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6876365,
+      "volume_vs_avg_20d": 1.3,
+      "return_20d_pct": -15.99,
+      "return_5d_pct": -5.05
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0000092380.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2022-10-31",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000060/luv-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000058/luv-20221027.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238022000007/luv-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json",
+      "point_in_time": "facts filed on or before 2022-12-30",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 6220000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 22693000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 282000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 844000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 0.47,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.39,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 593752004,
+        "as_of": "2022-10-27",
+        "filed": "2022-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10443000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8315000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 19991629975,
+      "pe_ttm": 24.22
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

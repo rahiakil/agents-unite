@@ -1,0 +1,304 @@
+{
+  "ticker": "MCD",
+  "date": "2023-01-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-11",
+  "news_cutoff": "2023-01-11T21:00:00Z",
+  "generated_at": "2026-12-05T07:49:02Z",
+  "collected_at": "2026-12-05T07:49:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2023-01-07 before:2023-01-12",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdlX3U2ZExMS1lna1NLdEV6enBsUllMeVJDbDhUYTBwZGVsNEJKcHFORVFTU1Q4blpuRUgxZWIyeVpVX3pPV0pVbVZMeG9oYUxPbFk2OFV3MGo2UGVrZS1mc1dJUWxILWp6VVFadHlRU3ZkM2Z2SjU1dW1YZXUtdVNrX0JhY1hYa1hZWURIS1ZNQWNkQlRUcmlSRkg0R1ZrbmVNM3BWVzZ6eDRYaFU0eEZB?oc=5",
+      "title": "McDonald's Australia ignites a culture war after revealing they'll soon be selling 'potato scallops'",
+      "snippet": "LADbible, 2023-01-10T08:00:00+00:00",
+      "publisher": "LADbible",
+      "published": "2023-01-10T08:00:00+00:00",
+      "published_date": "2023-01-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.599,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekkzcklibWlpTEdTbUV1azhUT3lpMW1qZVNicTlaUUFuencyR1JWWXlCQnVoWWlmbzRPSEpOV2lMTnhTQ1FVbnBVU1ZLYWh2RUlOUUZGWXdCemZPRFV4WEplS0lfUTFPcTBobVZuTzZHTWhxMzRNYW5ZR01sVHQ2eXk4cDcxYTF4RlZwTGlqZlVFYnZxV3RydWlqclhrOUQ5OHo0LVhFWTF6UHQ0R1HSAbMBQVVfeXFMTlpWaFlPNXl0blhsbXVWR2J4d3kwWmVZMzRIS1d2bkNubVQwQ3R5VjJkQnZKdXk4YWZ2RjZoSDdvRWlEb2xkd2JrbFhOU0hOR0Z6UHVvZFBVczRGdENWNFFoWm5nNTF1N1RINTNpMlVRN0c5MXJNRkVNcEZDcDF0TzE1a19qbGFHeGVTaWhBbkM2dXZWUFZxekRyTzF1dWlhNGNkVWJzd3ptemFJMzVqekRDRlk?oc=5",
+      "title": "Former McDonald's boss Steve Easterbrook's rise and fall from grace",
+      "snippet": "Daily Mail, 2023-01-10T08:00:00+00:00",
+      "publisher": "Daily Mail",
+      "published": "2023-01-10T08:00:00+00:00",
+      "published_date": "2023-01-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1FhMWhzMGpvZ1prM0lfWlNrb3g4N1FmVkttVV84bk9PZF9ZakJDZlNlT2V0MWJVZUhFaTVUUUhiRzNVb2poR2t5bU5fVFdHUG9XM0RsSXZoV3MtN1pkU0EyV2d3dDNtNjY2TEE2SFN6RGFtZ1N0N2NYTUotdmNCeXgtYjBOUjZRZW5DVmlDVGl3STBOQzlvdTdtaWJxeXlFQXNjM3lLbHRUdmZlM01VQQ?oc=5",
+      "title": "U.S. SEC charges McDonald's ex-CEO for misrepresentations to investors",
+      "snippet": "Reuters, 2023-01-09T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2023-01-09T08:00:00+00:00",
+      "published_date": "2023-01-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0ZSVEVsU2ttZWh6NHFrR0RnZVh5Umw1V1M2bUhkWFpfdUdBMHJQemlYNmNERnlSZjNtWER2alRiQUZwZzBGTUkzaXpKUktld1EwREJ0SEdWV2VTVTAwcFlNOXZPbFkwNWNHS295eGZfMk52ZE1HTF8ydjUxVzNKR0lMTGdOM3Y2SzVEbWUyVV9ZTmJnb2FCOWp6Y3dOc2pKSHZfQy1fVDVPR2MyMWt2MGs4LWZnMFRy?oc=5",
+      "title": "SEC: Former McDonald's CEO Stephen Easterbrook hid improper relationship, settles for $400,000",
+      "snippet": "Fortune, 2023-01-09T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-01-09T08:00:00+00:00",
+      "published_date": "2023-01-09",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkVFa1lybW1tVmZUZkdRSlFORGNQdDNHdGVnRWl6ZTJkRmMtT2JnSjJqbHBBTC1vN1FpbzJKcmtGUzRXQVRYQ1FRNTd1RDVOdFpkNFlFb3pLaW14b3hvY2x1cTd0aHI0bzFaT0JjMjlmTUxfeTJibHVtR2Q5N05VUnVoaVUwQlQ4RHdoQzFPLUpPd1Jt?oc=5",
+      "title": "How to save over \u00a33.50 on a McDonald's Big Mac and fries",
+      "snippet": "LADbible, 2023-01-09T08:00:00+00:00",
+      "publisher": "LADbible",
+      "published": "2023-01-09T08:00:00+00:00",
+      "published_date": "2023-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 268.81 on 2023-01-11",
+      "published_date": "2023-01-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-07",
+      "published_date": "2022-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000052/mcd-20221027.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000190/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000187/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000184/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000182/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000180/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000178/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000175/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923000164/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2430830,
+      "volume_vs_avg_20d": 0.98,
+      "return_20d_pct": -2.82,
+      "return_5d_pct": 1.67,
+      "dividend_last": {
+        "ex_date": "2022-11-30",
+        "amount": 1.52
+      },
+      "dividends_ttm": 5.66,
+      "dividend_yield_ttm_pct": 2.11
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2022-11-07",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000052/mcd-20221027.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000190/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000187/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000184/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000182/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000180/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000178/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000175/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923000164/doc1.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2023-01-11",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 5872100000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 23265200000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1981600000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5912800000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2.7,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.99,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 732423892,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2828300000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34866200000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 196882866409,
+      "pe_ttm": 33.64
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

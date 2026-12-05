@@ -1,0 +1,316 @@
+{
+  "ticker": "TSLA",
+  "date": "2023-03-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-01",
+  "news_cutoff": "2023-03-01T21:00:00Z",
+  "generated_at": "2026-12-05T02:58:40Z",
+  "collected_at": "2026-12-05T02:58:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2023-02-25 before:2023-03-02",
+  "news_stats": {
+    "raw": 30,
+    "no_date": 0,
+    "after_cutoff": 15,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVzlxMTJwS24zdEk2WkpUOHNJNF9HMDNKTUQ3Q2xBdzV3TlAwUlFzVkljV0s0M1ZjZ0FpSXZSV3RTZGp5R204VFhqQzZFM0xyZVNwWG5pQjdfeE1xLXY1RkhEejZtSjhCcXdKd012UHhYbXB3?oc=5",
+      "title": "Wall Street\u2019s bullishness for Tesla shares is at a 11-year high by one metric following a year of turbulence",
+      "snippet": "Fortune, 2023-02-28T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVdZanZuNkl1cEdSdUZOTHNqX1Y5aHUxWDBpQnpoaE1BeU1DdFdxUTJtbGZmWDZTZWZndFdhalZqWFUxX3B3SkRfbmk3cDNfU3dyS3JlNG5zR05COUg2RzRGZ3R0TlRPcmQwblAxa3M2OHpsQXBWRUxhYmd3dUc2ZURIbDVfU2p3cFI5c3VUWlg0STBZ?oc=5",
+      "title": "Elon Musk reclaims title of world\u2019s richest man after Tesla shares rise",
+      "snippet": "The Guardian, 2023-02-28T08:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.681,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjVBbDdDMFBHVDhMWVlnTUtyeWVUazdWdjNuUVhFeG0wWVhzVzJtZzN5NTNDT2VPRXZOTkp5MWV2YXF0NVFlQ3MwTnljX0dCNHB0dExWd0QzOFRIR0F2OWp0ZjZFOFpzOW1sc0FtY0hMbXFndXBITjJqR1Z3cHVQVXR0d2RqYl9ueGxmLTliUFFsNkpHMk1ld01lMjkwQTI0UXpKeWxpcmZGcmZZYnN1TFY5cUNTRzZQaE9qd1VoNjBuRzBtZmxB0gHMAUFVX3lxTE1fako5d00tNE0xVzdzNUhmUU1WcEFoY1Fsd0EyT3hWVUdMTUR3SnlrYnhCSFZmb2R3cVh0ZzQ4bmt5N0MwUjFjYVQ1SEhldXBQRk1lREowbnJyalUwcEU4NHk2OUY2R3pRaFdmOTR2UlRDaElFVFhObW82RUthTVFCZm5uRU1JODB4VTlQM0lfQjNGemdoanB1RW9vSFJadGhSRm9QOGFJQ3l6WVhMNlVzLVhMUWZKZ3pRckxFTXhzRGNjZXQzeG1KSTNyMw?oc=5",
+      "title": "Elon Musk is world's richest person again after Tesla shares surge",
+      "snippet": "HT Auto, 2023-02-28T08:00:00+00:00",
+      "publisher": "HT Auto",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.844,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb0xRaTFZbGlvZmpQWW1UOG1YeVNJdnd4T1FJRS1YWFVBcFlyTWwxRTJNa1lEMTB2ZnV1OGZuTlRiNGdPMmo5aXdwZDZabklPcUxtaFpyOXQ3UEdEMTI5ME1rLUFlTnI5OUttaXpVUkZBSkVfVDh3V1VEU0VyM2x3YW1ELXNSb181NTJhaV9rV21ZeDQwMS1HcVhVLXpCTk5KeGg5MlhHN1JUUnpDSUV3cVZEN2tCeFlfNzlEQ08wM29CcF9XNENZelhR0gHPAUFVX3lxTE03cEZHRU1SdzNoNkFMd2NvOXI4aG5YalZtYXZBX1lYV0JvS0duNDVpdzJINFA4NTRiaGE1WTNtejZTX2Y3Si1TME9IakljWU9CNC1xdkdld3FRNThidHU0dTNrWkw1a1FYTDFVQ2EtMDNPOXFoNktSVVUwQkRVS2tQajlfVktUclcxSmtmbW5fZzBEdEplUmhlZDdTM0gzN0Q4TVdMX1lEQncxYWRpUDNQb1h3TUhnMkZQQjFqX2h4S1p1T01kOWh1Q1FVdFRlSQ?oc=5",
+      "title": "Elon Musk is world's richest person again after 100% Tesla stock surge | Business News",
+      "snippet": "Hindustan Times, 2023-02-28T08:00:00+00:00",
+      "publisher": "Hindustan Times",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnNTa2NWNkVhVnJURXY2Y2J0QnJwSC1veDNTa2pmdWVXQlZJQU1oaWlIaHJmWnhyNllUdkNHdGxDZjZTSnJaakd4amZFUzhxT3FWbF9rS251elNVYWl3elU1NG5XYV9CX1VZcGNvMlhIcGU0cndpcUxCSkdMMXBtZl9mXzRfX3dnVzdzU0lBOUc0U2lWell1T0o2U3c1MDg0LVNTaXdkeVcxb1JNUW4wSkFwcG5RZnk4SlNxdi1JWEM2b2JINUlmbUhjVm8td9IB0wFBVV95cUxOQ0lHa2pXUEF1TWhvZ3c0Yk5KT0hHUTQ0elZTSnlCb0RtMll0Wl9NWmgyMjJrRjk5bVV6dXU2QnpPMG83emktcXQwNVNMSk5sWlFfc3BweXRCM2FmWmVKelpWY3hYYlROaDFGMl9lSjlWbV9xSXVwUkkxbnZvd2RwVVdsTUkzR1FYTXZXVWNHMGQ3QzdkZk52aHdzMjNOd1lWM2RNM3lXeFZoNDItWnpWM205dFBIQXBHUzZIVUh0bl81bVJlQ2pDaFdFLUt2ZDl4U184?oc=5",
+      "title": "Elon Musk becomes world's richest person once again thanks to Tesla",
+      "snippet": "India Today, 2023-02-28T08:00:00+00:00",
+      "publisher": "India Today",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.743,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM1VmeDUzXzkxWE91YlBFeDBSV1ZPYmlEbmc4Y21lcWNHeDRuVkExQjhXWmMzT2ZxVlhxcUl3X1dvV2xVbzY5azFQTnpNWEhteHMxdVdMQ2g5eFphU3hibzdwUjkyajJWbWxwSHRjX2V2UFFBUllfRm1RLU5oRDNqc19MVnpsVWhRRnFic3VCdy1LWjMyc2xsR21aVm5ZdEg2WGJPOUFqbUNIblZnc1lJN0hqdw?oc=5",
+      "title": "Elon Musk and Tesla face a fresh lawsuit alleging his self-driving tech is a fraud",
+      "snippet": "Fortune, 2023-02-28T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.649,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUtYQ0hNNkFHX2UxTkx6bW9TTW9aZFB0WGJ6cVFISUpHMEktM1RRT3FscU5GbTZXdzhaX0VKWjRMZFJmQmJnVlp5Y1p5LTEwTDJVTmN3S0kzTl9kZ2RrU2pobUFQRTBKUDdnMGZaNlRVS083d2tXQTFQbkMzaGEtQ2JMSGZiTVBhMktkbTJEdXV4ZDhvNHJYTHlaaExEU25mcldVZ21IdEpncGphRmhCNG8yQkJmcnPSAbwBQVVfeXFMUGpSZWxJU1lZNGlMVHNzMHVIWS1mTEp4ekhjSnBnU25xOFkxZnZKTUlUeVpFc054c3NxcWxnYkZXR3FmWlQxcFFUUmhkV202VkxRMldfNlhfSGhSOGNlZ1ZnYXFvcEpNWXB6Q2U5TmxSdG5Qc3c2MjVqSVphOTRPVGU1eVdwemtQYXNuY0FBNk93NHhtcWoyakJsdEZDQTN4Yi1LWVVsTVI4dHJ0U25mN1NMZ0V4QWpzS0s3U2k?oc=5",
+      "title": "Elon Musk Regains Top Spot As Worlds Richest Man On Surge In Tesla Shares",
+      "snippet": "ABP Live English, 2023-02-28T08:00:00+00:00",
+      "publisher": "ABP Live English",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.872,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2R3U3hBWFRsRkR3QnYtdktKdlBCSDJwc1pPMG1ydk5VVjF1VmpydU9YUGFqRzhxNHlKSTdJVzhfaXl1VDRtZTdQVXN3ZU1EUnJXcGhwaFNkLU5rNUpqdG9MalJNUU1CQXUwNi1WWXZScXZvLWdCMDh2aFc4RFM1RTdnYk5aa1pSRzBySmhJenM2dmRM0gGcAUFVX3lxTE5sa1JyQWZzZ3VwdEVWOUdUZHBULXl5czZnSnN3eFd6LTlMTnlZdjZOMnZXU1JvZ3JoU3JId2IyRUFMZFBJZ1ctMm1yV3l5LWN4aGhIUkpCTFpETUJxVFBNVHdjcWhOR1FZc2FuYXExcXNfUENyc1JGbTNKSEFrSkpqZHZYZkhYaVFSdWZQaFQ3d2d1X0RwNG8xZHlPNw?oc=5",
+      "title": "Elon Musk Is World's Richest Person Again After Tesla Stocks Surge 100%",
+      "snippet": "NDTV, 2023-02-28T08:00:00+00:00",
+      "publisher": "NDTV",
+      "published": "2023-02-28T08:00:00+00:00",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFEtOFkxVmZjcHUtSTUxSXlUaXdJOTBISmRGT0Z4T2o0UVFtdUVkNUZJSkpOenF6bUg5V1hjemJ5MGxBSmVmOXpjbXNDbk5fZU1rM0xuc3FhcFpnSE05V1NBU0RXNVJyQVlKY05FN2g3WGYtVzRDQ1JRcHVINnVsUnVrcl9jTS1VUWpqcW4ta2Rta29OclROZ1p5aHpWdEgyc1hHbmhDMA?oc=5",
+      "title": "DeLorean Has Hit the Brakes. Catching Tesla Is Proving Hard for EV Rivals.",
+      "snippet": "Barron's, 2023-02-27T08:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2023-02-27T08:00:00+00:00",
+      "published_date": "2023-02-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjhYZFpUbFRGMnVZTnE1cDB1ZHdiMGE3ZnV0Yy02YlNjZ0pObDFaejhCbk1JYXNFaWJWaWMwelRrNHRibVVWRWhqMmxLWEE1UHZfd1U2aXVrY1ZzZW5ESnhfdktndmZjR1lWSUNFSVphdUF2Qk5EVVB3MURrTzFha0xXcXZ0T0RMa3Bna09CbHhXSEVMV3NkYTZlTjJ4Unc?oc=5",
+      "title": "Tesla got lazy - and now it's getting beat by its old-school rivals",
+      "snippet": "Business Insider, 2023-02-26T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2023-02-26T08:00:00+00:00",
+      "published_date": "2023-02-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 202.77 on 2023-03-01",
+      "published_date": "2023-03-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-24",
+      "published_date": "2022-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459023000799/tsla-8k_20230120.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-25",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000179056523000002/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 191082930,
+      "volume_vs_avg_20d": 0.82,
+      "return_20d_pct": 17.06,
+      "return_5d_pct": 0.95,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 10,
+      "10-K": {
+        "filing_date": "2023-01-31",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-25",
+        "items": "1.01,1.02,2.02,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459023000799/tsla-8k_20230120.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-24",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 10500,
+      "value_bought": 0,
+      "value_sold": 2121000,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000179056523000002/edgardoc.xml"
+      ],
+      "net_shares": -10500,
+      "net_value": -2121000,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2023-03-01",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 24318000000,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 81462000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 3722000000,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 12583000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.18,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 4.02,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 3164102701,
+        "as_of": "2023-01-25",
+        "filed": "2023-01-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16253000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-31",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 1029000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-31",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 641585104682,
+      "pe_ttm": 50.44
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

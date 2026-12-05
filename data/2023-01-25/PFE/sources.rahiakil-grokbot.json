@@ -1,0 +1,198 @@
+{
+  "ticker": "PFE",
+  "date": "2023-01-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-25",
+  "news_cutoff": "2023-01-25T21:00:00Z",
+  "generated_at": "2026-12-05T06:26:45Z",
+  "collected_at": "2026-12-05T06:26:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Pfizer\" stock after:2023-01-21 before:2023-01-26",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkZ6ckhIMnJJYndiVEE5Q1ZTZnhLekMtTGVhdUlMOWF6RU44d3V6MUloRzUyVVRRVG9vaHZuU0ZaZ3Q4SmJlcXZ6cEVTdlNtLTRSNC00a0djeWpIUUR2bnNTY1pQMTVWMU5KaDktemVoaGtLeFZMYWcxdHlMenFPOHd5SQ?oc=5",
+      "title": "The Truth About Pfizer's COVID-19 Vaccine",
+      "snippet": "Health Digest, 2023-01-24T08:00:00+00:00",
+      "publisher": "Health Digest",
+      "published": "2023-01-24T08:00:00+00:00",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yZlAwS1dZY2JiQWRHQWJZNHRXbkRnOXpLSEpsM3lxd3dRcjRwX3BpSk14Z0szQWtYUTNGZmEwVnctWGJ5YUxJQ0ZCZ1diMEU3MGpwV3dLMTNnZVRzNVhRYUxvSHJvbUE?oc=5",
+      "title": "How to Buy Pfizer Stock (PFE)",
+      "snippet": "SmartAsset, 2023-01-24T08:00:00+00:00",
+      "publisher": "SmartAsset",
+      "published": "2023-01-24T08:00:00+00:00",
+      "published_date": "2023-01-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PFE/history",
+      "title": "PFE daily price history (Yahoo Finance)",
+      "snippet": "close 45.07 on 2023-01-25",
+      "published_date": "2023-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000078003.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000101/pfe-20221002.htm",
+      "title": "SEC 10-Q filed 2022-11-09",
+      "published_date": "2022-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000098/pfe-20221101.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20933695,
+      "volume_vs_avg_20d": 0.99,
+      "return_20d_pct": -13.04,
+      "return_5d_pct": 0.16,
+      "dividend_last": {
+        "ex_date": "2022-11-03",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.6,
+      "dividend_yield_ttm_pct": 3.55
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000078003.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 24,
+      "10-Q": {
+        "filing_date": "2022-11-09",
+        "report_date": "2022-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000101/pfe-20221002.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000098/pfe-20221101.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "point_in_time": "facts filed on or before 2023-01-25",
+      "revenue": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 22638000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 99878000000,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 8608000000,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 29771000000,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-10-02",
+        "latest_quarter": 1.54,
+        "latest_quarter_filed": "2022-11-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.31,
+        "ttm_end": "2022-10-02",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-10-02 - YTD 2021-10-03"
+      },
+      "shares_outstanding": {
+        "value": 5613314537,
+        "as_of": "2022-11-04",
+        "filed": "2022-11-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1338000000,
+        "as_of": "2022-10-02",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 32629000000,
+        "as_of": "2022-10-02",
+        "filed": "2022-11-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 252992086183,
+      "pe_ttm": 8.49
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

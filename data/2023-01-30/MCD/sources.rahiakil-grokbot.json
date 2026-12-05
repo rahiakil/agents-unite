@@ -1,0 +1,198 @@
+{
+  "ticker": "MCD",
+  "date": "2023-01-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-30",
+  "news_cutoff": "2023-01-30T21:00:00Z",
+  "generated_at": "2026-12-05T06:02:29Z",
+  "collected_at": "2026-12-05T06:02:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2023-01-26 before:2023-01-31",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0dPTHYza0F5NDkzNjU1TFJVTER0aWlfSmdjdWtBT3pfR1hYTTA0dmd2TjBoazdzRTlmMEc0R1BIM2JnWDR4RGZRaGdVdUpwdVdzdXgyVHpNQzQ1Y0M1bjduaDllTGRKd2VlYlh5c005QzRKQzYtQkozSWZhdGN3ZkZZb3A1b0lkSEtRWERHbmo2VEwwVlHSAZsBQVVfeXFMTll0WVRMUDF0V1Z4akxFak13ckhKQ0hyRjdyZ0NPcG45aGhkR2tMeHpOM1hLcXlaakNCV0tvNlVkR3RqeHFtbWl6eHpLYl9oMWhaYjNrajk3RlpTZXNvaU5sZEZqZWcyTzhYcGh5VGFJblFSQ1JJUkNXdGRnay1uX1ZfT2NYa21rX1VFUmk1ZE5lYkVnSEVtVE1UcFk?oc=5",
+      "title": "Unopened McDonald's plastic straw from the Eighties selling for a whopping \u00a31,500",
+      "snippet": "The Mirror, 2023-01-27T08:00:00+00:00",
+      "publisher": "The Mirror",
+      "published": "2023-01-27T08:00:00+00:00",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkkwVDlaS0xOcWVXbklFWWpqbU1kV1ZTbkk5ajQtZHJtMFpWNmpkRGpEM2IwZV91RmRfUVpCZ2dzNFh0SUZmamxFbmt5bWZIVGp2SlMwZDRVZGcwcmJkRjlpUk53QzNKRFVwbHc2TlZEQkd0SnZrZ3NQVTI2U3F5c0lSeFFZTXpZZ1czeE94dw?oc=5",
+      "title": "Guy who ate McDonald's three meals a day for a month suffered horrific consequences",
+      "snippet": "LADbible, 2023-01-27T08:00:00+00:00",
+      "publisher": "LADbible",
+      "published": "2023-01-27T08:00:00+00:00",
+      "published_date": "2023-01-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.823,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 270.89 on 2023-01-30",
+      "published_date": "2023-01-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-07",
+      "published_date": "2022-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000052/mcd-20221027.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2446705,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": 1.87,
+      "return_5d_pct": 0.59,
+      "dividend_last": {
+        "ex_date": "2022-11-30",
+        "amount": 1.52
+      },
+      "dividends_ttm": 5.66,
+      "dividend_yield_ttm_pct": 2.09
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 14,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2022-11-07",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000052/mcd-20221027.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2023-01-30",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 5872100000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 23265200000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1981600000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5912800000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2.7,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.99,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 732423892,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2828300000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34866200000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 198406308104,
+      "pe_ttm": 33.9
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

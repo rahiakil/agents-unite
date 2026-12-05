@@ -1,0 +1,313 @@
+{
+  "ticker": "MCD",
+  "date": "2023-02-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-15",
+  "news_cutoff": "2023-02-15T21:00:00Z",
+  "generated_at": "2026-12-05T04:28:11Z",
+  "collected_at": "2026-12-05T04:28:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2023-02-11 before:2023-02-16",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjF5NjFEbnBUSWY1UjBrRzFfZEdZaDkzOWN3MVhRWWxUdG5BMXZQcjF3SkkybllQM1JiMXVyQ3NvOTdGVHZEWVBLenB1WTFlT21Tb3RJSjlGZEVIWDhoVXJkU01sR3RsSVR1TUpUYzU1bklVT0ZlQVF3XzhOUTIwNFY4UEtmMndXRldHSXRjVFBFWENLLVJ4OWlB?oc=5",
+      "title": "McDonald's New Cardi B & Offset Meal Actually Sounds So Good",
+      "snippet": "Seventeen Magazine, 2023-02-14T08:00:00+00:00",
+      "publisher": "Seventeen Magazine",
+      "published": "2023-02-14T08:00:00+00:00",
+      "published_date": "2023-02-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.578,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ2dGcGdjU0JxTS1DQ3NmTTl6dnFuVEtmSDViZTdVQWhUQ2lnRmItblhEODIwa3NtTUNwMXoxY3EyeFR5UEFTVnZ5bGd4aWxnWWhQMmc5LXhaRVhPaTU1UzJCVE1aWWRpaHR1OHRUYkZWNnY3VHBzRXh5RlZocDBzeTBPZXJUMTl4aHfSAY8BQVVfeXFMUE1TUmxNZGlJclVBMzR6M1VUOW1nQUF2SUlEMHZfSFBWSjJIbWYtazYyRFlWWHp4S3ZQdVZiRnpSQ0w5ZWJzOW83eEl4bTJoSkQ4QTMyUW9TN3luVkg0M3U3NnhsbnNrdWtoMlVsVktfdmNsRXlMWlhoeTZ1ODBrVUhrRnNfVTFLajVzWlRkZU0?oc=5",
+      "title": "How much M&S favourite Colin the Caterpillar, a McDonald's meal and a Freddo will cost you by 2042",
+      "snippet": "My London, 2023-02-14T08:00:00+00:00",
+      "publisher": "My London",
+      "published": "2023-02-14T08:00:00+00:00",
+      "published_date": "2023-02-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVN3d3hpVk1BN1dVTWNSZXFwWnc3UFFOam5PbWk2dHNaZFJNNmZkRmZnU2FHQXJHRGt2TXppM2N1MGpJU0pjRzdjeWdiNHV6UHNYSnhhd0Qtbi1BckRYZkFYRlk2TDVsQ3luTWdrWVQxaTNhTXMtV0tXREl6V3VfTnhzb0IzRW0zSkJsVWZZQdIBlAFBVV95cUxQMFhaQXQ4WFo1SFJlY3NmUHkxT2FaRGVDckxiLWdzRVhEeGUwT1MxNWxfS21SeHRPOHY2SzdXWEt2Q21YQm9CT3p4Qm5hbENuTlg2NWRsZkVzeWM3ZjVNbko4ajdsa1c2UEUtV05vcW5KbWowVlMyZGt4Rl8teDdOd2tQVTRFWjZKX1BDU3hCZkJTNkZ0?oc=5",
+      "title": "McDonald's adds new Cardi B and Offset meal for Valentine's Day",
+      "snippet": "Good Morning America, 2023-02-13T08:00:00+00:00",
+      "publisher": "Good Morning America",
+      "published": "2023-02-13T08:00:00+00:00",
+      "published_date": "2023-02-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRi1CUUYtLXc4N2lCd2ExMzgtODZ0bWVSUVhWM2FFUV9wcy1taHN5T3pRWDZXekJuTGlIVFk2WW1VNjl6NkpaRnhxdm8yVk9CSjNDQ0M2aDJVaHJrVzZfZm53T1ZDakl1ZEVSNWZpT0g0WEZYa09iZzl4NktlY2tuRHBIWWxhbnV5OHBGdWs0R1pVbkFKNklKN2t5alBIYlg2T1NkV1JXRzZPWF8yZ2RxTktxbWJYR1NKcWZKeTNVUTR5b3lr?oc=5",
+      "title": "Cardi B's and Offset's Favorite McDonald's Order Revealed For Must-See Super Bowl 2023 Ad",
+      "snippet": "E! News, 2023-02-12T08:00:00+00:00",
+      "publisher": "E! News",
+      "published": "2023-02-12T08:00:00+00:00",
+      "published_date": "2023-02-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTBIbjlwblhwOEtOZEJ4X3pIUnIyel9iRUJiQTJLdlkzeWh2ZmFQRlFBeF9lZ3NvQks3WmxIajRwcGZFeFo4RHVtQXQxQndNOHh1Z29lSW9jc1pIMDF3ckt5ZEN2X2ZrQjhRYjlGLXc2SEk1aFdMbGc0WDlfN0pPYjVWUWpFQlJqLVUwV1B6S1BYb2llT1FoS180NDI?oc=5",
+      "title": "Cardi B and Offset Share Their Love in McDonald's Super Bowl Ad - and Announce Their New Meal",
+      "snippet": "People.com, 2023-02-12T08:00:00+00:00",
+      "publisher": "People.com",
+      "published": "2023-02-12T08:00:00+00:00",
+      "published_date": "2023-02-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.883,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000008/mcd-20230213.htm",
+      "title": "SEC 8-K filed 2023-02-15",
+      "snippet": "items 5.02",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 266.56 on 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-07",
+      "published_date": "2022-11-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000005/mcd-20230131.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003093/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003091/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003089/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003087/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003085/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003083/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003081/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000156761923003079/doc1.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2960570,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": 0.2,
+      "return_5d_pct": 1.42,
+      "dividend_last": {
+        "ex_date": "2022-11-30",
+        "amount": 1.52
+      },
+      "dividends_ttm": 5.66,
+      "dividend_yield_ttm_pct": 2.12
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 30,
+      "earnings_8k": {
+        "filing_date": "2023-01-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000005/mcd-20230131.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-07",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000055/mcd-20220930.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003093/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003091/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003089/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003087/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003085/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003083/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003081/doc1.xml",
+        "https://www.sec.gov/Archives/edgar/data/63908/000156761923003079/doc1.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2023-02-15",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 5872100000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:Revenues",
+        "ttm": 23265200000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1981600000,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5912800000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 2.7,
+        "latest_quarter_filed": "2022-11-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.99,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 732423892,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2828300000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34866200000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-07",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 195234912652,
+      "pe_ttm": 33.36
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

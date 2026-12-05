@@ -1,0 +1,247 @@
+{
+  "ticker": "WAB",
+  "date": "2023-03-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-13",
+  "news_cutoff": "2023-03-13T20:00:00Z",
+  "generated_at": "2026-12-05T00:48:46Z",
+  "collected_at": "2026-12-05T00:48:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Wabtec\" stock after:2023-03-09 before:2023-03-14",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WAB/history",
+      "title": "WAB daily price history (Yahoo Finance)",
+      "snippet": "close 98.82 on 2023-03-13",
+      "published_date": "2023-03-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943452.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000943452.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3743 Railroad Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828022027500/wab-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828023003675/wab-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828023003617/wab-20230215.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-15",
+      "published_date": "2023-02-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000068/wf-form4_167814589806216.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000066/wf-form4_167814580092761.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000064/wf-form4_167814569756932.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000062/wf-form4_167814556868251.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000060/wf-form4_167814545980994.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000058/wf-form4_167814535736824.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000056/wf-form4_167814526435141.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000094345223000054/wf-form4_167814513334387.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 992675,
+      "volume_vs_avg_20d": 1.08,
+      "return_20d_pct": -4.35,
+      "return_5d_pct": -7.63,
+      "dividend_last": {
+        "ex_date": "2023-02-23",
+        "amount": 0.17
+      },
+      "dividends_ttm": 0.62,
+      "dividend_yield_ttm_pct": 0.63
+    },
+    "company": {
+      "sic": "3743",
+      "industry": "Railroad Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000943452.json"
+    },
+    "filings": {
+      "form4_30d": 34,
+      "form4_90d": 34,
+      "10-K": {
+        "filing_date": "2023-02-15",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828023003675/wab-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-15",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828023003617/wab-20230215.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-01",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828022027500/wab-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000068/wf-form4_167814589806216.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000066/wf-form4_167814580092761.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000064/wf-form4_167814569756932.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000062/wf-form4_167814556868251.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000060/wf-form4_167814545980994.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000058/wf-form4_167814535736824.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000056/wf-form4_167814526435141.xml",
+        "https://www.sec.gov/Archives/edgar/data/943452/000094345223000054/wf-form4_167814513334387.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943452.json",
+      "point_in_time": "facts filed on or before 2023-03-13",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 2306000000,
+        "latest_quarter_filed": "2023-02-15",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 8362000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 159000000,
+        "latest_quarter_filed": "2023-02-15",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 641000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.86,
+        "latest_quarter_filed": "2023-02-15",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 3.46,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 180352300,
+        "as_of": "2023-02-10",
+        "filed": "2023-02-15",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 541000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-15",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3751000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-15",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 17822414286,
+      "pe_ttm": 28.56
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "tier": "sp500"
+    }
+  }
+}

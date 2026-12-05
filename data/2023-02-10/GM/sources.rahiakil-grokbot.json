@@ -1,0 +1,313 @@
+{
+  "ticker": "GM",
+  "date": "2023-02-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-02-10",
+  "news_cutoff": "2023-02-10T21:00:00Z",
+  "generated_at": "2026-12-05T04:51:14Z",
+  "collected_at": "2026-12-05T04:51:14Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2023-02-06 before:2023-02-11",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSE81NmIyLUtmSFBTU2hJc0JSdlRRMUlCdnFnUHNCMEdJYjBVVm1Sc1pJNWRZR1c2UGdYN3FFSWRIakgtSjNleGloc2JpTU1zamU2OWxGenRyWVA4SzJXeU9QLW9Ba0lydndJd2hDSFdpZ0JxYUZlRkREYlE0NWZ4TW9iODBhaWtIbDIwYlVtb1FpdFd6MUFnd1VfVktGTUlhYzNwQnBRVmhiZVVPYnhrcDln?oc=5",
+      "title": "New GM partnership gives automaker long-term supply of semiconductor chips",
+      "snippet": "Detroit Free Press, 2023-02-09T08:00:00+00:00",
+      "publisher": "Detroit Free Press",
+      "published": "2023-02-09T08:00:00+00:00",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVUlvcWxkeC1LSFRwX3BSbmpCTFJYQkU1R3lMdnBUT2tLeVZVcFJqZDVieGVpOGJPZENqS3JLMVAwalNIckRpMlkzdEVDNm1MZDBvUW05alpIX2VURzJ4QUdsNFFaSElBT3JidTBUZFFMcXo0cFZuZURMZUNrT2hPYll5SDJBS3gtV0FNLWVPQjVsTnVwUGpF?oc=5",
+      "title": "GlobalFoundries and GM sign semiconductor supply agreement",
+      "snippet": "General Motors, 2023-02-09T08:00:00+00:00",
+      "publisher": "General Motors",
+      "published": "2023-02-09T08:00:00+00:00",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZENVajRDWHlCWGZ4VGpFRGdzSzdsb3dHVUJ1V1luOXBZUnE1NkNZX3hVQmhlUmhXVlQ1ZzNlUmhlRnhNcFp2ZHRTT2ZFU3pWTHZ1MmdfVk1WdEtYVlBucTYwMVBkcWozdUdkT29Cc3U2dnAzWGExNWw4bGRTTUEtTFZab1RDVVpuQnhWOWQwbUw5Q2JJMkdLTkxsVThTVUlfXzR5U0JpSQ?oc=5",
+      "title": "General Motors Reaches Deal to Ensure Its Chip Supply (Published 2023)",
+      "snippet": "The New York Times, 2023-02-09T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2023-02-09T08:00:00+00:00",
+      "published_date": "2023-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzdqVng4SVY3bFhaZ21HSjgyUS1DVVlmN0hCS0xxQkFaS05oYTRfQmNmZXdTQWhmNDJmcU5wTl9HSnYyOUM5VVVmcW9wZkdGeHYyclhKN3pLUEpCcXlWa18zNjd4VTN1MkZHNE9aTlNEZWVKSTA1b1dPSzlORlM5WXpvdlVBdVpLUlNRWk1nODYtcmhiRjFKUVFzTQ?oc=5",
+      "title": "Q4 2022 Kelley Blue Book Brand Watch Non-Luxury Report: GMC, Chrysler and Trucks Shine",
+      "snippet": "Cox Automotive Inc., 2023-02-07T08:00:00+00:00",
+      "publisher": "Cox Automotive Inc.",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFota1E4NUNld1lMN1VodW94RVNMZnRQQmsyTWpIQUpGSDhmSXBLYlZYWHhxX1lVWVlRcGtRUEN1T09qQWMxU1JiNzNRYUxGTWRGYnp3bFAzSjI2b3RraUpJZVUzYnBvbUtfVllzZjRIaHdZZ053NXhsNC0wUG9ad2p5X082UHU2V3hyMVhjdUM4TlMzUl8wdWJvb0k3WlgyZ0pNUVJ1OTQ0dXNlWWlDRTRNSmpnUjU1U0pqcXpR?oc=5",
+      "title": "General Motors Parma Metal Center highlights $46 million in recent upgrades",
+      "snippet": "News 5 Cleveland WEWS, 2023-02-07T08:00:00+00:00",
+      "publisher": "News 5 Cleveland WEWS",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1o5eGJLRE16ZTJqWGp1TmZPZzlBQWVKeWFLU3I5bFBjclNRRFJBUVR6LXhjbXRCMmJXc0VjYlNvYnIyRlAzSXlJM0d4RmQ1bHZ5aDZrZXdrb0dPdVpYNF9kVjhoSzItV1Ywdy1Lc3N0UTB4dlhjcF9iek1lSHdIOEZhU1libndydDBkQ1BCenRxTHNUNzk3ZE9qWW9GS3Q2RGpybnlhVk5fOGo3RllFVGhpNHZxSzMzUHhxVE5udHV4YkRt?oc=5",
+      "title": "Director David Shane, the community Team On Netflix/General Motors' \"EVs on Screen\" Super Bowl Spot",
+      "snippet": "SHOOTonline, 2023-02-07T08:00:00+00:00",
+      "publisher": "SHOOTonline",
+      "published": "2023-02-07T08:00:00+00:00",
+      "published_date": "2023-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 41.35 on 2023-02-10",
+      "published_date": "2023-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-02-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000114/gm-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-25",
+      "published_date": "2022-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm",
+      "title": "SEC 10-K filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000027/gm-20230131.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-31",
+      "published_date": "2023-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000049/wf-form4_167598083828231.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000048/wf-form4_167598081839728.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000047/wf-form4_167598079353199.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000046/wf-form4_167598077352761.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000045/wf-form4_167598075073188.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000044/wf-form4_167598073121155.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000043/wf-form4_167598069378299.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000042/wf-form4_167598065336819.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18880840,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": 7.88,
+      "return_5d_pct": 0.53,
+      "dividend_last": {
+        "ex_date": "2022-12-01",
+        "amount": 0.09
+      },
+      "dividends_ttm": 0.18,
+      "dividend_yield_ttm_pct": 0.44
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 25,
+      "10-K": {
+        "filing_date": "2023-01-31",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000027/gm-20230131.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-10-25",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000114/gm-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000049/wf-form4_167598083828231.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000048/wf-form4_167598081839728.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000047/wf-form4_167598079353199.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000046/wf-form4_167598077352761.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000045/wf-form4_167598075073188.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000044/wf-form4_167598073121155.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000043/wf-form4_167598069378299.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000042/wf-form4_167598065336819.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2023-02-10",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 43108000000,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 156735000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1984000000,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 8915000000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2023-01-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 6.17,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1394637226,
+        "as_of": "2023-01-17",
+        "filed": "2023-01-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 21948000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-01-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 57668249295,
+      "pe_ttm": 6.7
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

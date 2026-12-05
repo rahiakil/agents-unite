@@ -1,0 +1,187 @@
+{
+  "ticker": "ORCL",
+  "date": "2023-01-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-13",
+  "news_cutoff": "2023-01-13T21:00:00Z",
+  "generated_at": "2026-12-05T07:33:53Z",
+  "collected_at": "2026-12-05T07:33:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Oracle\" stock after:2023-01-09 before:2023-01-14",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnF1SURTeXFEZll0ek9xdVI0ZnhHUDFKa1FpME1wN0lLdDJBcnB2dzhULW5yRmc4UjAzUVBrNU02TU9sMzZpNUU3eWQ1TUFGZ3ZydnlwUmNjRWlNdG00SGt0NVRVd3NxMTNFU3hFT0k4SHpwQWZtVFVaUzNGZDExY2xjbU80S1luMkEyNFFWeF9oa2M?oc=5",
+      "title": "Oracle CEO Safra Catz: In Cloud, \u2018We Basically Move In With You\u2019",
+      "snippet": "Cloud Wars, 2023-01-12T08:00:00+00:00",
+      "publisher": "Cloud Wars",
+      "published": "2023-01-12T08:00:00+00:00",
+      "published_date": "2023-01-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORCL/history",
+      "title": "ORCL daily price history (Yahoo Finance)",
+      "snippet": "close 89.2 on 2023-01-13",
+      "published_date": "2023-01-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039278/orcl-10q_20221130.htm",
+      "title": "SEC 10-Q filed 2022-12-13",
+      "published_date": "2022-12-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm",
+      "title": "SEC 10-K filed 2022-06-21",
+      "published_date": "2022-06-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039236/orcl-8k_20221212.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-12-12",
+      "published_date": "2022-12-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7452680,
+      "volume_vs_avg_20d": 0.68,
+      "return_20d_pct": 9.02,
+      "return_5d_pct": 4.13,
+      "dividend_last": {
+        "ex_date": "2023-01-09",
+        "amount": 0.32
+      },
+      "dividends_ttm": 1.28,
+      "dividend_yield_ttm_pct": 1.43
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001341439.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2022-12-13",
+        "report_date": "2022-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039278/orcl-10q_20221130.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-12-12",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022039236/orcl-8k_20221212.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-06-21",
+        "report_date": "2022-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "point_in_time": "facts filed on or before 2023-01-13",
+      "revenue": {
+        "latest_quarter_end": "2022-11-30",
+        "latest_quarter": 12275000000,
+        "latest_quarter_filed": "2022-12-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 46073000000,
+        "ttm_end": "2022-11-30",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-11-30 - YTD 2021-11-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-11-30",
+        "latest_quarter": 1741000000,
+        "latest_quarter_filed": "2022-12-13",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 8981000000,
+        "ttm_end": "2022-11-30",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-11-30 - YTD 2021-11-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-11-30",
+        "latest_quarter": 0.65,
+        "latest_quarter_filed": "2022-12-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.27,
+        "ttm_end": "2022-11-30",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-11-30 - YTD 2021-11-30"
+      },
+      "shares_outstanding": {
+        "value": 2696253000,
+        "as_of": "2022-12-07",
+        "filed": "2022-12-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6813000000,
+        "as_of": "2022-11-30",
+        "filed": "2022-12-13",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-05-31",
+        "filed": "2022-06-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 240505767600,
+      "pe_ttm": 27.28
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

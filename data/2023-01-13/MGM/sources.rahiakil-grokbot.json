@@ -1,0 +1,207 @@
+{
+  "ticker": "MGM",
+  "date": "2023-01-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-01-13",
+  "news_cutoff": "2023-01-13T21:00:00Z",
+  "generated_at": "2026-12-05T07:33:53Z",
+  "collected_at": "2026-12-05T07:33:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"MGM Resorts\" stock after:2023-01-09 before:2023-01-14",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnJSc1BMMmZHQkVnd09nOG5PRjFSUTRBcExwc1JLbVJ0Q0V0d2JXUmdkcDU0VWpFYVZmMV9uSEdyMzVTaUppNzE1NTdJWVlSQU1KOUt6dXNXOXNNODhRSXk2MUdoWVR5MVZzUm9iVXAteFVPaHFWZC1rZ0tObkRoUTU0cTFQd2hwSXpsZEQ4dFNPMy1MNE9aeTBiTVg2Ym81VEJEVWVtN2pGb3NwTkhES0RKVVQtVUXSAbwBQVVfeXFMT1R0OXRFQWVZWnhFMUQwajZ1QUtmdmFITnBpaE1wLVhfYV9NcXZ5RkhsNFoxSnowNkpValFuZF9VUV9oRGcxM1ZxTUtoZmhDNUZCMUoyWUFVT29acU0xRHIxSnRmMHJ2TGxXSUlzelZ4YTBoaDZFSFltVl9RYWNfNDU4Wjk0dVJyY3l1clByRWcyWVFLeFY5ZFRIckNRSmZuVlo2MkNJT2RmOTZ4NGg3NklubXZ6Zzg3dm0yZ2M?oc=5",
+      "title": "VICI Properties completes acquisition of MGM Grand Las Vegas & Mandalay Bay Resort - SBC Americas",
+      "snippet": "SBC Americas, 2023-01-10T08:00:00+00:00",
+      "publisher": "SBC Americas",
+      "published": "2023-01-10T08:00:00+00:00",
+      "published_date": "2023-01-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MGM/history",
+      "title": "MGM daily price history (Yahoo Finance)",
+      "snippet": "close 39.54 on 2023-01-13",
+      "published_date": "2023-01-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789570.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-01-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000789570.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7011 Hotels & Motels",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000038/mgm-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-02",
+      "published_date": "2022-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000005/mgm-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000036/mgm-20221102.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-02",
+      "published_date": "2022-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000112760223001233/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4101070,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": 7.07,
+      "return_5d_pct": 6.29,
+      "dividend_last": {
+        "ex_date": "2022-12-08",
+        "amount": 0.003
+      },
+      "dividends_ttm": 0.012,
+      "dividend_yield_ttm_pct": 0.03
+    },
+    "company": {
+      "sic": "7011",
+      "industry": "Hotels & Motels",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789570.json"
+    },
+    "filings": {
+      "form4_30d": 18,
+      "form4_90d": 28,
+      "10-Q": {
+        "filing_date": "2022-11-02",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000038/mgm-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000036/mgm-20221102.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957022000005/mgm-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 20000,
+      "value_bought": 0,
+      "value_sold": 740000,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/789570/000112760223001233/form4.xml"
+      ],
+      "net_shares": -20000,
+      "net_value": -740000,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789570.json",
+      "point_in_time": "facts filed on or before 2023-01-13",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3416072000,
+        "latest_quarter_filed": "2022-11-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12592161000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -568787000,
+        "latest_quarter_filed": "2022-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1282470000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -1.45,
+        "latest_quarter_filed": "2022-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.06,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 384020296,
+        "as_of": "2022-10-31",
+        "filed": "2022-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5295434000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7209837000,
+        "as_of": "2022-09-30",
+        "filed": "2022-11-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 15184162504,
+      "pe_ttm": 12.92
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Casinos & Gaming",
+      "tier": "sp500"
+    }
+  }
+}

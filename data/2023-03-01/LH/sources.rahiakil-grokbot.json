@@ -1,0 +1,207 @@
+{
+  "ticker": "LH",
+  "date": "2023-03-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-01",
+  "news_cutoff": "2023-03-01T21:00:00Z",
+  "generated_at": "2026-12-05T02:58:40Z",
+  "collected_at": "2026-12-05T02:58:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Labcorp\" stock after:2023-02-25 before:2023-03-02",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014823000017/lh-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-28",
+      "snippet": "10-K",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LH/history",
+      "title": "LH daily price history (Yahoo Finance)",
+      "snippet": "close 204.3643 on 2023-03-01",
+      "published_date": "2023-03-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000920148.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 8071 Services-Medical Laboratories",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014822000060/lh-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014823000017/lh-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-28",
+      "published_date": "2023-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014823000012/lh-20230216.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-02-16",
+      "published_date": "2023-02-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000112760223006642/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 869677,
+      "volume_vs_avg_20d": 0.52,
+      "return_20d_pct": -5.65,
+      "return_5d_pct": -1.86,
+      "dividend_last": {
+        "ex_date": "2023-02-22",
+        "amount": 0.6186
+      },
+      "dividends_ttm": 2.4742,
+      "dividend_yield_ttm_pct": 1.21
+    },
+    "company": {
+      "sic": "8071",
+      "industry": "Services-Medical Laboratories",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0000920148.json"
+    },
+    "filings": {
+      "form4_30d": 61,
+      "form4_90d": 62,
+      "10-K": {
+        "filing_date": "2023-02-28",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014823000017/lh-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-02-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014823000012/lh-20230216.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-01",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014822000060/lh-20220930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 8000,
+      "value_bought": 0,
+      "value_sold": 2004675,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/920148/000112760223006642/form4.xml"
+      ],
+      "net_shares": -8000,
+      "net_value": -2004675,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920148.json",
+      "point_in_time": "facts filed on or before 2023-03-01",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 3674200000,
+        "latest_quarter_filed": "2023-02-28",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 14876800000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 76400000,
+        "latest_quarter_filed": "2023-02-28",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1280600000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 0.96,
+        "latest_quarter_filed": "2023-02-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 14.05,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 88500000,
+        "as_of": "2023-02-27",
+        "filed": "2023-02-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 430000000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-28",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5038800000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 18086240550,
+      "pe_ttm": 14.55
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Services",
+      "tier": "sp500"
+    }
+  }
+}

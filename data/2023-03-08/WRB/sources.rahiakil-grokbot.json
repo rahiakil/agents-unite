@@ -1,0 +1,179 @@
+{
+  "ticker": "WRB",
+  "date": "2023-03-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2023-03-08",
+  "news_cutoff": "2023-03-08T21:00:00Z",
+  "generated_at": "2026-12-05T01:11:19Z",
+  "collected_at": "2026-12-05T01:11:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"W. R. Berkley\" stock after:2023-03-04 before:2023-03-09",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WRB/history",
+      "title": "WRB daily price history (Yahoo Finance)",
+      "snippet": "close 43.4067 on 2023-03-08",
+      "published_date": "2023-03-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000011544.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2023-03-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000011544.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154422000032/wrb-20220930.htm",
+      "title": "SEC 10-Q filed 2022-11-04",
+      "published_date": "2022-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154423000004/wrb-20221231.htm",
+      "title": "SEC 10-K filed 2023-02-24",
+      "published_date": "2023-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154423000002/wrb-20230126.htm",
+      "title": "SEC 8-K item 2.02 filed 2023-01-26",
+      "published_date": "2023-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1911750,
+      "volume_vs_avg_20d": 1.59,
+      "return_20d_pct": -6.55,
+      "return_5d_pct": -3.18,
+      "dividend_last": {
+        "ex_date": "2023-03-08",
+        "amount": 0.0667
+      },
+      "dividends_ttm": 0.9333,
+      "dividend_yield_ttm_pct": 2.15,
+      "split_last": {
+        "date": "2022-03-24",
+        "ratio": "3:2"
+      }
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000011544.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-K": {
+        "filing_date": "2023-02-24",
+        "report_date": "2022-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154423000004/wrb-20221231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2023-01-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154423000002/wrb-20230126.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-11-04",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154422000032/wrb-20220930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000011544.json",
+      "point_in_time": "facts filed on or before 2023-03-08",
+      "revenue": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 121280000,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 477437000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 381984000,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 1384954000,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-12-31",
+        "latest_quarter": 1.38,
+        "latest_quarter_filed": "2023-02-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-12-31 minus 9M to 2022-09-30",
+        "ttm": 4.99,
+        "ttm_end": "2022-12-31",
+        "ttm_basis": "FY ended 2022-12-31"
+      },
+      "shares_outstanding": {
+        "value": 263446321,
+        "as_of": "2023-02-15",
+        "filed": "2023-02-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1449346000,
+        "as_of": "2022-12-31",
+        "filed": "2023-02-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 11435335422,
+      "pe_ttm": 8.7
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

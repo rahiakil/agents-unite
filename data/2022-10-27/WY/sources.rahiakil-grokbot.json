@@ -1,0 +1,183 @@
+{
+  "ticker": "WY",
+  "date": "2022-10-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-27",
+  "news_cutoff": "2022-10-27T20:00:00Z",
+  "generated_at": "2026-12-06T14:33:01Z",
+  "collected_at": "2026-12-06T14:33:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Weyerhaeuser\" stock after:2022-10-23 before:2022-10-28",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022035454/wy-8k_20221027.htm",
+      "title": "SEC 8-K filed 2022-10-27",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WY/history",
+      "title": "WY daily price history (Yahoo Finance)",
+      "snippet": "close 31.01 on 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106535.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000106535.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022027102/wy-10q_20220630.htm",
+      "title": "SEC 10-Q filed 2022-07-29",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022005707/wy-10k_20211231.htm",
+      "title": "SEC 10-K filed 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022035454/wy-8k_20221027.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4795570,
+      "volume_vs_avg_20d": 0.86,
+      "return_20d_pct": 11.75,
+      "return_5d_pct": 7.15,
+      "dividend_last": {
+        "ex_date": "2022-09-01",
+        "amount": 0.18
+      },
+      "dividends_ttm": 2.16,
+      "dividend_yield_ttm_pct": 6.97
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000106535.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022035454/wy-8k_20221027.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-07-29",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022027102/wy-10q_20220630.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-18",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/106535/000156459022005707/wy-10k_20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000106535.json",
+      "point_in_time": "facts filed on or before 2022-10-27",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 2973000000,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 10636000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 788000000,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2457000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.06,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.29,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 740315000,
+        "as_of": "2022-07-25",
+        "filed": "2022-07-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1731000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5053000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 22957168150,
+      "pe_ttm": 9.43
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Timber REITs",
+      "tier": "sp500"
+    }
+  }
+}

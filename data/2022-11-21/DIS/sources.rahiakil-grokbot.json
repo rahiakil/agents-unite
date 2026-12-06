@@ -1,0 +1,273 @@
+{
+  "ticker": "DIS",
+  "date": "2022-11-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-21",
+  "news_cutoff": "2022-11-21T21:00:00Z",
+  "generated_at": "2026-12-06T07:10:38Z",
+  "collected_at": "2026-12-06T07:10:38Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2022-11-17 before:2022-11-22",
+  "news_stats": {
+    "raw": 31,
+    "no_date": 0,
+    "after_cutoff": 23,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYzdfUmVqNVZ5Wnk5RDVBeFVsdnU1X2JnRG9TQmJLV25wd0k0c2hkMXFyY2dhLTVuRmQ1SDZQaXo1X1M4V3U1MTJEMzhkRWVCTXFlZXlhMlVwRmFZMEQ3aEN1SmQ0dTJVTnVHNGFVVHJVODdnSkNmTlBlU0Q2X0lYcDhiQWQtelh4M2xN?oc=5",
+      "title": "Disney Shocker! Bob Iger Back As CEO, Bob Chapek Out",
+      "snippet": "Deadline, 2022-11-20T08:00:00+00:00",
+      "publisher": "Deadline",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.224,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KSmM0aFFaZ3lLY25VSDdObzVQUnZyYWNDUEt6dU9yaXptNUgzVXdNU1VUczdlNHpsazVoM1gxMWd2X1NIQWVKYW9FcGNaZHNCWXhMWWVHSFV3NWJaVVlfbUVlZzVFWG5oN3lmbU93c3NYNHpWY3c?oc=5",
+      "title": "Disney Brings Back Bob Iger After Ousting Chapek as C.E.O. (Published 2022)",
+      "snippet": "The New York Times, 2022-11-20T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzcTNmQ3BOdzNnLVVzSlk4dDItYnFQUU1hcTV0dFhyN3ZxRDRZc2xUSDYtN25xTndyZ3VqZ1Jqa2IyY05FUUFET2d1dGJiaVpVLUx2bVJOOUpqdDZOa1RyMGVHWGczMzNOUmlnb2xtaUV6Zw?oc=5",
+      "title": "Bob Iger to Replace Bob Chapek as Disney CEO Effective Immediately",
+      "snippet": "TheWrap, 2022-11-20T08:00:00+00:00",
+      "publisher": "TheWrap",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdThfeWdxc29sZkhQdE4xM1Z3bW9salJxNUJWQ21SNmQyYkd4ZldRMXpJQ2FZUUNZb1A0c3RBenplNE5aci0tNHVzZEotdEJlaFRIalBZSGgzQ203cXhqUGl4U2FXNWl5cFkyN2ZQcUVuYm1vSzZlUEcwV3RDZC1RUDR1bHNzaFdBeFFDRdIBkgFBVV95cUxORG9zNWxPclBnWVJjRDdETExKUXdxT0Y4dXZVU1p2RjlzSlNnUDBMamswaDlxNFAwbk4tWFFPa2ZncjZXX19YblZuaUZDNXhvMXZhVU9kLXJuZE5JMTlpUXFjSEphV1oxeWxjcXdtNDFlRG54Rm1aUlBVNGwxSXg1VkgtSHdWZlhpSldKbmN3dmJVZw?oc=5",
+      "title": "Bob Iger returns as Disney CEO, replacing Bob Chapek after a brief, tumultuous tenure",
+      "snippet": "CNBC, 2022-11-20T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmpYdjctNHNZT21keTcwcmJuMkN3cVRpa2pkOHdGbUsxN1BFaVJEekdSMDQyb2piX2FySTJzcDI1Ti1LNDA3eGZvcUx1S2ZVbk1yUkZMaFNiOTRGaXlVaDlUZFpBNWZsM1c4eGJFckRMNUpjTVpIbDVPd3llYlN6bWRfMEhfVmFD?oc=5",
+      "title": "Bob Iger named Disney CEO in shocking development",
+      "snippet": "WSVN, 2022-11-20T08:00:00+00:00",
+      "publisher": "WSVN",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGNWYi1zWGtrSmZvX0Yxc1VNYURSbVdhV19MUXFxSmppSFdLLWZUMXpPMmwtSTdTcVVNRDJJMU9zU20yN2pNNkpCLUpGaExCYjZRNHBIcUk0WEw3aTBHRDBVWERHNkYwWFNvWWJJcnUtVTItLXp2cGU3bVNBZ29zd3d6OEI4ZDduUnRfdmZtUWl1Y1UyWk9EbTlXcVNaaGREUElDRzJSZVM1VTdYUFpYV3VSblFzOXhSaVRuQTV3c29Bd1RzX1pfX2VpWmp0bURBY1R1dXR2QzUzVktpLTdYTjhOZmpFZW5QVzlOZXAwTmd2MDdT?oc=5",
+      "title": "Bob Iger named Disney CEO again, replacing Bob Chapek, in a shock to Hollywood",
+      "snippet": "WJRT ABC12, 2022-11-20T08:00:00+00:00",
+      "publisher": "WJRT ABC12",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDd4eE10OEV4QjJVT0dnbzhvY3MzUE5RUU9uYVI0OV82WlJIU2xGV044TFU1YnRWdndIcjVJVGtyelJ0VDRyWEJFWE1KV1VLbTZBei1NRng2VnVBNUhGc2FOOEN1UDRqdVktSksyamxtTE1wYVRFcjhZOHVVSHk5OUlXZXZzLXJsOWRN?oc=5",
+      "title": "Bob Iger Replaces Bob Chapek as Disney CEO",
+      "snippet": "Variety, 2022-11-20T08:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2022-11-20T08:00:00+00:00",
+      "published_date": "2022-11-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxc0RPRW1HaHRDeE42c05KbXE5WTROZXRIZEZTU2c1azN6amIyZzJzVm04WU9fc1pEdkg0eFBfcmp6TjNGZHlseHZSU2lJRHJwR3V1R3dBTldNVkI0RzZqcFVOX0hDang3NEUxQ19R?oc=5",
+      "title": "Former Disney Boss Is Reportedly Privately Disparaging His Replacement",
+      "snippet": "Comic Book Resources, 2022-11-19T08:00:00+00:00",
+      "publisher": "Comic Book Resources",
+      "published": "2022-11-19T08:00:00+00:00",
+      "published_date": "2022-11-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000200/dis-20221120.htm",
+      "title": "SEC 8-K filed 2022-11-21",
+      "snippet": "items 5.02,9.01",
+      "published_date": "2022-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 97.58 on 2022-11-21",
+      "published_date": "2022-11-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000161/dis-20220702.htm",
+      "title": "SEC 10-Q filed 2022-08-10",
+      "published_date": "2022-08-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm",
+      "title": "SEC 10-K filed 2021-11-24",
+      "published_date": "2021-11-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000192/dis-20221108.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-08",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15855875,
+      "volume_vs_avg_20d": 4.43,
+      "return_20d_pct": -4.07,
+      "return_5d_pct": 3.5
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 11,
+      "earnings_8k": {
+        "filing_date": "2022-11-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000192/dis-20221108.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-08-10",
+        "report_date": "2022-07-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000161/dis-20220702.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-11-24",
+        "report_date": "2021-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2022-11-21",
+      "revenue": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": 21504000000,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:Revenues",
+        "ttm": 81106000000,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-10-02 + YTD 2022-07-02 - YTD 2021-07-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": 1502000000,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3506000000,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-10-02 + YTD 2022-07-02 - YTD 2021-07-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": 0.77,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.73,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-10-02 + YTD 2022-07-02 - YTD 2021-07-03"
+      },
+      "shares_outstanding": {
+        "value": 1823057777,
+        "as_of": "2022-08-03",
+        "filed": "2022-08-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13004000000,
+        "as_of": "2022-07-02",
+        "filed": "2022-08-10",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 46022000000,
+        "as_of": "2022-07-02",
+        "filed": "2022-08-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 177893977880,
+      "pe_ttm": 56.4
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

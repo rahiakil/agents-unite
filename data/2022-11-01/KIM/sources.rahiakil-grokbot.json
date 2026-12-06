@@ -1,0 +1,173 @@
+{
+  "ticker": "KIM",
+  "date": "2022-11-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-01",
+  "news_cutoff": "2022-11-01T20:00:00Z",
+  "generated_at": "2026-12-06T14:08:49Z",
+  "collected_at": "2026-12-06T14:08:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Kimco Realty\" stock after:2022-10-28 before:2022-11-02",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KIM/history",
+      "title": "KIM daily price history (Yahoo Finance)",
+      "snippet": "close 21.52 on 2022-11-01",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879101.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000879101.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/879101/000143774922025020/kim20220930_10q.htm",
+      "title": "SEC 10-Q filed 2022-10-28",
+      "published_date": "2022-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/879101/000143774922004700/kim20211231_10k.htm",
+      "title": "SEC 10-K filed 2022-03-01",
+      "published_date": "2022-03-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/879101/000115752322001408/a52953626.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5904285,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": 11.27,
+      "return_5d_pct": 4.98,
+      "dividend_last": {
+        "ex_date": "2022-09-08",
+        "amount": 0.22
+      },
+      "dividends_ttm": 0.78,
+      "dividend_yield_ttm_pct": 3.62
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000879101.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2022-10-28",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/879101/000143774922025020/kim20220930_10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879101/000115752322001408/a52953626.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-01",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/879101/000143774922004700/kim20211231_10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000879101.json",
+      "point_in_time": "facts filed on or before 2022-11-01",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 4361000,
+        "latest_quarter_filed": "2022-10-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 17130000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 51647000,
+        "latest_quarter_filed": "2022-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 232171000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2020-12-31",
+        "latest_quarter": 0.46,
+        "latest_quarter_filed": "2021-02-23",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 618460829,
+        "as_of": "2022-10-19",
+        "filed": "2022-10-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 123531000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7027100000,
+        "as_of": "2021-12-31",
+        "filed": "2022-03-01",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 13309277040
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Retail REITs",
+      "tier": "sp500"
+    }
+  }
+}

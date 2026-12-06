@@ -1,0 +1,186 @@
+{
+  "ticker": "MCD",
+  "date": "2022-08-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-17",
+  "news_cutoff": "2022-08-17T20:00:00Z",
+  "generated_at": "2026-12-06T23:36:19Z",
+  "collected_at": "2026-12-06T23:36:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2022-08-13 before:2022-08-18",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 2,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFd5ZFlubGhMQjNrV1B6YmpCRVBJOWZjdElqWTN5SWUyckpxVlNjUzc3X09EWTM4NHBMU2RTQXJkb24tX0tDbFB6bmhQMk1TTmo5TjhiUXN3OHpQWEU3T05MWlZDTk1DcDJjaXFYVHFRdlRZZXJCM3phbzlCNzIwckVlT2k?oc=5",
+      "title": "Inside the world's largest McDonald's which has a custom menu and sells pizza and pasta",
+      "snippet": "UNILAD, 2022-08-15T07:00:00+00:00",
+      "publisher": "UNILAD",
+      "published": "2022-08-15T07:00:00+00:00",
+      "published_date": "2022-08-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 266.82 on 2022-08-17",
+      "published_date": "2022-08-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000041/mcd-20220630.htm",
+      "title": "SEC 10-Q filed 2022-08-04",
+      "published_date": "2022-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000034/mcd-20220726.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-26",
+      "published_date": "2022-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2451950,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": 4.81,
+      "return_5d_pct": 2.09,
+      "dividend_last": {
+        "ex_date": "2022-06-03",
+        "amount": 1.38
+      },
+      "dividends_ttm": 5.43,
+      "dividend_yield_ttm_pct": 2.04
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2022-08-04",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000041/mcd-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000034/mcd-20220726.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2022-08-17",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 5718400000,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:Revenues",
+        "ttm": 23594400000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1188000000,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 6081100000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.61,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.18,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 735717271,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1872500000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34576500000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 196304082248,
+      "pe_ttm": 32.62
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

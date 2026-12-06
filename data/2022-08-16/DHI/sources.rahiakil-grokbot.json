@@ -1,0 +1,168 @@
+{
+  "ticker": "DHI",
+  "date": "2022-08-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-16",
+  "news_cutoff": "2022-08-16T20:00:00Z",
+  "generated_at": "2026-12-06T23:44:21Z",
+  "collected_at": "2026-12-06T23:44:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"D. R. Horton\" stock after:2022-08-12 before:2022-08-17",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DHI/history",
+      "title": "DHI daily price history (Yahoo Finance)",
+      "snippet": "close 78.61 on 2022-08-16",
+      "published_date": "2022-08-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882184.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000882184.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1531 Operative Builders",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218422000152/dhi-20220630.htm",
+      "title": "SEC 10-Q filed 2022-07-22",
+      "published_date": "2022-07-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218421000190/dhi-20210930.htm",
+      "title": "SEC 10-K filed 2021-11-18",
+      "published_date": "2021-11-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218422000148/dhi-20220721.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-21",
+      "published_date": "2022-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3052100,
+      "volume_vs_avg_20d": 0.49,
+      "return_20d_pct": 5.83,
+      "return_5d_pct": 4.93,
+      "dividend_last": {
+        "ex_date": "2022-08-03",
+        "amount": 0.225
+      },
+      "dividends_ttm": 0.9,
+      "dividend_yield_ttm_pct": 1.14
+    },
+    "company": {
+      "sic": "1531",
+      "industry": "Operative Builders",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000882184.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2022-07-22",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218422000152/dhi-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218422000148/dhi-20220721.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-11-18",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218421000190/dhi-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882184.json",
+      "point_in_time": "facts filed on or before 2022-08-16",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 8788100000,
+        "latest_quarter_filed": "2022-07-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 31949900000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1659300000,
+        "latest_quarter_filed": "2022-07-22",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5592900000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 4.7,
+        "latest_quarter_filed": "2022-07-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.69,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 347481487,
+        "as_of": "2022-07-19",
+        "filed": "2022-07-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1684300000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 27315519693,
+      "pe_ttm": 5.01
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Homebuilding",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "ticker": "PNW",
+  "date": "2022-09-26",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-26",
+  "news_cutoff": "2022-09-26T20:00:00Z",
+  "generated_at": "2026-12-06T17:47:51Z",
+  "collected_at": "2026-12-06T17:47:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Pinnacle West Capital\" stock after:2022-09-22 before:2022-09-27",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PNW/history",
+      "title": "PNW daily price history (Yahoo Finance)",
+      "snippet": "close 69.67 on 2022-09-26",
+      "published_date": "2022-09-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764622.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-26",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000764622.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000066/pnw-20220630.htm",
+      "title": "SEC 10-Q filed 2022-08-03",
+      "published_date": "2022-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000014/pnw-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000064/pnw-20220803.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-08-03",
+      "published_date": "2022-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 661885,
+      "volume_vs_avg_20d": 1.12,
+      "return_20d_pct": -8.23,
+      "return_5d_pct": -6.72,
+      "dividend_last": {
+        "ex_date": "2022-07-29",
+        "amount": 0.85
+      },
+      "dividends_ttm": 3.4,
+      "dividend_yield_ttm_pct": 4.88
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "AZ",
+      "source_url": "https://data.sec.gov/submissions/CIK0000764622.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 1,
+      "10-Q": {
+        "filing_date": "2022-08-03",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000066/pnw-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-08-03",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000064/pnw-20220803.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/764622/000076462222000014/pnw-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764622.json",
+      "point_in_time": "facts filed on or before 2022-09-26",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1061669000,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3952311000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 164312000,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 548650000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.45,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.85,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 113043622,
+        "as_of": "2022-07-27",
+        "filed": "2022-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 29189000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7241295000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 7875749145,
+      "pe_ttm": 14.36
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

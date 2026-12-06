@@ -1,0 +1,161 @@
+{
+  "ticker": "GOOG",
+  "date": "2022-09-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-08",
+  "news_cutoff": "2022-09-08T20:00:00Z",
+  "generated_at": "2026-12-06T19:27:51Z",
+  "collected_at": "2026-12-06T19:27:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2022-09-04 before:2022-09-09",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0ZZdmlCOXBGWjdKYVZ5dEhlSHRyemx2WUN1YUx2eXVqMEY1bVZjbDUyTjVhaW13R0NTLXlTQVM3NVlxS2IxYzlRQ25iVllfdkJKNGt3Vkp5Q1Z4VFBPcHZYMlFBRVRBdTZlLXNLZHdsVGtIMFRVQnJMWVBhalZTenVIeERYQ1dFR1NiSkNZbDBUdUZteXlwSXVJUC1COXNQTlBPdDZNVkdWa0RaeDVsZmVSalUxbm51aTJN?oc=5",
+      "title": "Google CEO Sundar Pichai swears his company has real competition",
+      "snippet": "www.vox.com, 2022-09-06T07:00:00+00:00",
+      "publisher": "www.vox.com",
+      "published": "2022-09-06T07:00:00+00:00",
+      "published_date": "2022-09-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdWtKcVRhUjlGRW93SWRua0Qtb1FTQkdqQ0s3WU1QNS1VX2ZEUGd5ZkN3cGxkR1BDMnhINzFiaFJJWTB6aWljLTdENW5yUDF5QnNvRmlZRVQxYW41XzVlUEFNTFBKYkNqb0ZWWkF4MGVaQ294M0RiZHNQWE1tUkNvQ2owTkZJLXFYWjQxdlFRWW9iNGJaSmlrVG9Ubm9ubGNNMFB1Nkk1aVZOSWJVUkFjbWFMcklfaHdoVFJYVEtiQWtOZHBXM19GdU1vUFVDQlJ1bktrN0V2X1VTMTVSUnhXLWxIVlZHZ0YxSmwwNUJOaGNJMlJD?oc=5",
+      "title": "Alphabet retains top median employee salary, hits lowest CEO pay gap in tech",
+      "snippet": "S&P Global, 2022-09-06T07:00:00+00:00",
+      "publisher": "S&P Global",
+      "published": "2022-09-06T07:00:00+00:00",
+      "published_date": "2022-09-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOG/history",
+      "title": "GOOG daily price history (Yahoo Finance)",
+      "snippet": "close 109.42 on 2022-09-08",
+      "published_date": "2022-09-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19399375,
+      "volume_vs_avg_20d": 1.12,
+      "return_20d_pct": -9.31,
+      "return_5d_pct": 0.25,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2022-09-08",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 69685000000,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 278139000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 16002000000,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 72016000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.22,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 113.62,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 13078000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17936000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14734000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.96
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

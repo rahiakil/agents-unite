@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2022-11-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-11",
+  "news_cutoff": "2022-11-11T21:00:00Z",
+  "generated_at": "2026-12-06T07:58:03Z",
+  "collected_at": "2026-12-06T07:58:03Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-11-07 before:2022-11-12",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDFfdUI0cUZndWJRbGhqWXNXRlFkUXJaZVFCQWV4SkI3QTBNOVBlUUFNTTVOdWVSalpNS2tEdWRWYXlRN0pkUEJmODJzWk5BTzRkRXNRNjRkSVZxWVJvLXJFTXZnejdIZUxFZEphbDlHWEMyZVhXVXRQSmJTdktzckpmYlA0aEEtQk5fbFhFTm80Q0NVVHM2aDZ3QWEwUQ?oc=5",
+      "title": "Behind BlackRock's long road to embrace crypto, from internal employee forums to inking big deals",
+      "snippet": "Business Insider, 2022-11-08T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 774.75 on 2022-11-11",
+      "published_date": "2022-11-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 936370,
+      "volume_vs_avg_20d": 1.37,
+      "return_20d_pct": 40.62,
+      "return_5d_pct": 18.08,
+      "dividend_last": {
+        "ex_date": "2022-09-06",
+        "amount": 4.88
+      },
+      "dividends_ttm": 18.77,
+      "dividend_yield_ttm_pct": 2.42
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-11-11"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

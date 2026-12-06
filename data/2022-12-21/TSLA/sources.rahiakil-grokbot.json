@@ -1,0 +1,301 @@
+{
+  "ticker": "TSLA",
+  "date": "2022-12-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-21",
+  "news_cutoff": "2022-12-21T21:00:00Z",
+  "generated_at": "2026-12-06T04:19:00Z",
+  "collected_at": "2026-12-06T04:19:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2022-12-17 before:2022-12-22",
+  "news_stats": {
+    "raw": 35,
+    "no_date": 0,
+    "after_cutoff": 22,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdC1PcE9WbWxocUExbnUyMDF1RkJJRHAtUm9XblZDWGFfRXBfRzdXaFB2YXRoNElXUkltaThDU2x4OWloX3d1M2dDR3VZZUt3MkwzcGNuVTdJSHgteDAxUzNqc0FSa1FKWGpaS0NtZEtCaDNtNTBfR0hzdHpEd2xTaFktUF9sYTRKMUt3?oc=5",
+      "title": "Will Tesla\u2019s Next Gigafactory Be in Mexico?",
+      "snippet": "Autoweek, 2022-12-20T08:00:00+00:00",
+      "publisher": "Autoweek",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUFrS19HQ1p3RzQ2aFVsbmtVQkowbVpiMl9xMVpnNkp4bXZLc0o4Q3AxU1NBUWVwZnZRb3luUkFBLTl6WUt2dWQya3V6RXhxaWp4Zk1jMU9QUEw0UV9iOWhmamlhYTNfMWRLTmJwNnVDRmEzdWxLRW5vWkhpOFFtTFlaUXQwS2xPVTdNTEt5eURsdHRWT2FtTFN5RFlSVFMzTXkxZGk3M0xENEdLNDdLdWo3d0lwY1JlZi1IOV83dkVHaUtuNlhKR2x3?oc=5",
+      "title": "Tesla shares will come under 'tremendous pressure' soon, says GLJ Research's Gordon Johnson",
+      "snippet": "CNBC, 2022-12-20T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.075,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44eWhEZ3ZGc1dxYWp5blotd0JJd0h5MjBWb1EyV2xKZzlUYjU2T1NEU0hRR3dyT2hxa3JWZkU2eDJDX1ZaU3RUbGNZSWJUZGJmb1pUOUNNWXBUODNwWEVvbjlnVUhUN1dpMTBDR2VEaEszcVZjcERYTGpsX2Ztdw?oc=5",
+      "title": "Tesla Stock Down 50% On The Year: To Buy Or Not To Buy?",
+      "snippet": "InsideEVs, 2022-12-20T08:00:00+00:00",
+      "publisher": "InsideEVs",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXJxUVJ4WXdfUFRwalBLN3dEZUdkRlYwSVJQYXZES2plYVdxSmVscHhEOFVRQmhVTFhyMjU5bkM1c2FITC1rOG1VSE5ndVhqZlNLZGU5cGNTR2RzSnNiVjlvaV9TYjVLU1dTcHpqWkwwYjJfSDNqcjZFdjVFLUMzRVVGY1dIWm1DVUJQMTdpY1BIa252SnpCa3hVLW1SaUVOQU9QOXl3S2dDQ1A5WWdqMjBqNm90YVkwS0E?oc=5",
+      "title": "Tesla Heading Into Make-or-Break 2023 With Pandemic Shine Waning",
+      "snippet": "Bloomberg.com, 2022-12-20T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUsyaUpkNldtZDVCcENqSl9JdXdNc1YwRk51cUJuN1JQZ3hTNTdLZnJ3eHdKYi1yQnNJTHZoYk1nSXc0ZDltdTF1RElsT29STFRVTElyOEQ4VzNrbFVWVlk3Q2M5aF9lMGZSOXdFRV9FOW5hWm1sX2ZQRzFFZ2dNSzcxWlRaMjFuM1BSME5FQlhqZHB0TE5z0gGcAUFVX3lxTE80Zmtldzdza2JVcmtBRmVQNnNtRHFBTm5ESVhZTW5iT180NG91SHdwZkpxM1hzMWpSbVctdmM2NVlMWXBfS2Z0UUUtSFV2b015NkhTMVBOOUViWVllVFBVV01XbXJSSW10c0gzQzUtd1RuZk9aNlJjM3M3MUloNHhPQkF2dGdBdjc2MEhnWS1kT01ETUdMOUcteGNOYQ?oc=5",
+      "title": "Elon Musk tries to explain why Tesla shares are tanking",
+      "snippet": "CNBC, 2022-12-20T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZmdXWW8wczQzRWxBdktjSXRpTFkzZ0lEMi1rNi1lakRGUHV4azNPdGhpX0V6WmFwYWxLYmRVVHU3cVZnVnBtcEZmdG9BQUlnemZHYi1HdElldFFxYzBudzJ3d0J6Z3NrYmgycC1sTzAwWXNiRmRQQm5selg3eXBrMUlBUEJCelgxQy1wUFhKMG5TNHNjdnBhMXJ1X0FuQQ?oc=5",
+      "title": "Elon Musk lost a staggering $123 billion this year as Tesla's shares tanked. But he still has a lot of money left",
+      "snippet": "Fortune, 2022-12-20T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2022-12-20T08:00:00+00:00",
+      "published_date": "2022-12-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.013,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFpmWjU4ME9GRjlROFNVdHM0TlpLeklJWDQ0V1VvazVoYk05NEtqOThBcWI0QkIxREhpTlRkTEU1REdGUGo5N3hneDBOQ2FIRWlyQ1JHbWl1SThTbHY2MjFVQVNlQlJsVmhoRHJFU3pfYTBaOVhlaTF3bHRoa1pmVGRoMHJZZw?oc=5",
+      "title": "Tesla stock jumps at the results of Elon Musk's Twitter poll saying he should step away from the platform",
+      "snippet": "Fortune, 2022-12-19T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2022-12-19T08:00:00+00:00",
+      "published_date": "2022-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODZ3bjREdWtJcFZzLWtwSlM4N0oxSnVIM1lzUkNLZnNLdHFmOG5yZ09La1g0NFBXaDBnWUt0bHBOb05zd05fSGp2TGZnemVUQ0dPUG1RdS1fU0pDLWhZb0NXSkhaM3NBY3lKakF5b1JrUFQtaFJrSWdxd0NMdjdYM0FaS3I5ZlNac2dRRW43VGlCUQ?oc=5",
+      "title": "Elon Musk\u2019s time as Twitter CEO is likely over and it\u2019s great news for Tesla according to tech analyst Dan Ives",
+      "snippet": "Fortune, 2022-12-19T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2022-12-19T08:00:00+00:00",
+      "published_date": "2022-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0RaWlVzRE1Lb1FZSTZ2a3k5N29ETU9OUnAxeGE0Yjh5Sk5RSkE3ckdSanZXVW5QcUFEcVhNc1gyY3B2b3NET2x5b2MzYl9JNzJnUTQxdTVOdFA0UlIwbG1HbjBUTl8tVFFUaXpORV9pZmx2VnZZOUxCTjR4LW1LVDFOLXptcmY1MURF?oc=5",
+      "title": "Elon Musk may soon step down as Twitter CEO: buy Tesla stock?",
+      "snippet": "Invezz, 2022-12-19T08:00:00+00:00",
+      "publisher": "Invezz",
+      "published": "2022-12-19T08:00:00+00:00",
+      "published_date": "2022-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 137.57 on 2022-12-21",
+      "published_date": "2022-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-24",
+      "published_date": "2022-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022034639/tsla-8k_20221019.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-19",
+      "published_date": "2022-10-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000089924322038522/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 106822310,
+      "volume_vs_avg_20d": 1.36,
+      "return_20d_pct": -19.03,
+      "return_5d_pct": -12.26,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2022-10-24",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022034639/tsla-8k_20221019.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 29,
+      "shares_bought": 0,
+      "shares_sold": 21995000,
+      "value_bought": 0,
+      "value_sold": 3581065589,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000089924322038522/doc4.xml"
+      ],
+      "net_shares": -21995000,
+      "net_value": -3581065589,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2022-12-21",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 21454000000,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 74863000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3292000000,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 11187000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.05,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.35,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3157752449,
+        "as_of": "2022-10-18",
+        "filed": "2022-10-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19532000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 1418000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 434412004409,
+      "pe_ttm": 18.72
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

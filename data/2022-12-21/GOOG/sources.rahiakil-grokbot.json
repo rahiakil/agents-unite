@@ -1,0 +1,161 @@
+{
+  "ticker": "GOOG",
+  "date": "2022-12-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-21",
+  "news_cutoff": "2022-12-21T21:00:00Z",
+  "generated_at": "2026-12-06T04:19:00Z",
+  "collected_at": "2026-12-06T04:19:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2022-12-17 before:2022-12-22",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTRSMHhJNERrZ3R1cUZkT2Z4ZFJkUzZORTVWRnY4eEVJQk5rM2tCU1dBRFN1YTBFY2VoN0s3RHpGaE13MnZGWEd2UU5KeFhfYTVRaThfR2pVb3U5X2dCN2lReWVJS1M4cXlReTMxWkRyZ2ptZHpQYTVUR08xSW54VW83VzA4dnZGbTNHcFJEc0xXOGszeEE?oc=5",
+      "title": "Will Cloudflare Be Worth More Than Alphabet by 2030?",
+      "snippet": "The Motley Fool, 2022-12-19T08:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2022-12-19T08:00:00+00:00",
+      "published_date": "2022-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ta3gteWxsS253Y0tDVzFseDdyUmpoLXl3bEQzeVBMVzVTeDdqVEFERm1TSktLdzh1LUQ3TEcyaktiTnRXc2FBYUYzYkFwOGoxTVE?oc=5",
+      "title": "On Monday, Sundar Pichai, CEO of Google and Alphabet, met with Indian Prime Minister Narendra Modi and expressed his desire to support India's presidency of the G20 in promoting an open and inclusive ",
+      "snippet": "Instagram, 2022-12-19T08:00:00+00:00",
+      "publisher": "Instagram",
+      "published": "2022-12-19T08:00:00+00:00",
+      "published_date": "2022-12-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOG/history",
+      "title": "GOOG daily price history (Yahoo Finance)",
+      "snippet": "close 90.25 on 2022-12-21",
+      "published_date": "2022-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 24552230,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -7.27,
+      "return_5d_pct": -5.31,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2022-12-21",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 69092000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 282113000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 13910000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 66990000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.07,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 113.27,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 12971000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 21984000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14653000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.8
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "WMT",
+  "date": "2022-11-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-03",
+  "news_cutoff": "2022-11-03T20:00:00Z",
+  "generated_at": "2026-12-06T13:51:29Z",
+  "collected_at": "2026-12-06T13:51:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Walmart\" stock after:2022-10-30 before:2022-11-04",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcG51VjZqV2U1Z1VHNFJ0TThiaUFvdm5XQndFS3ZjekFFMkRuaGJGVnpXYjZYdlpqaWdmbTVtdm9CNWIxVEVqc2psVEo1SUQxZzljWk1jaml0SFhNOVE3cncxck1rVUJsWWZvcURFbFM1TEUyMnBtaTYwRzhJOXAyaFBJSEd5cTUwU2kyeUh3V0xTWjZfRFhPOC1kclNwU0lTeE5qb2pUcFY4dw?oc=5",
+      "title": "Walmart cuts the price of Walmart+ membership in half for holiday promotion",
+      "snippet": "Retail Dive, 2022-11-02T07:00:00+00:00",
+      "publisher": "Retail Dive",
+      "published": "2022-11-02T07:00:00+00:00",
+      "published_date": "2022-11-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1RsSHFFWHNwcVJpUHNobjYwaWgxRm5pOWVnTW5lVDFxQmM1bWJ6Y2FtUWE5aER3OXhaQWhZZ3RWRm43czBuMzFFQUw2V21RcW8yeVpKSE9MZzAtOXBpM0hlWFFXNnhoQ2tpU0liSmp2X1k5dHVfNl9zalVmajczOFNINlJ5dFFEaERWUHFHVGg0WDBqQlpmd1VvS2sxb3hoOGlQUUZOU2dwUXh1dUxUcEF30gG6AUFVX3lxTE9BWjRuYkpmRlVQZTdCNzR1ejR6Y2lxX2JZUHlnUk9nc1lHZTBpdVdVbkkyZEdJZEQxYkdLbk5xU3BNYVdEUFgyN2FOWF9zc0JicTBncE92OW5wUDItUVJoWE02MUYyZnd6WTU5TEZhYzlIamdZR1N4aUVmUkRadlBFVlpISU5xbW9HR3I0V2N4RVZ4eTFkeDBVRU56NzdTcFV6bExQRVcxOUlXWVFQREV0akFUN1BHQnEwdw?oc=5",
+      "title": "Walmart India's FY22 Loss Widens 1.5X to 300 Cr, Up 7% in Operating Revenue | Startup Story",
+      "snippet": "Startup Story, 2022-11-02T07:00:00+00:00",
+      "publisher": "Startup Story",
+      "published": "2022-11-02T07:00:00+00:00",
+      "published_date": "2022-11-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeXY3TzhoaGNMZzFjOUxzSXVSYlh2NkVfUkRpZ2ZYU0l2WXdES09hMXF3ZVBWRWRMQ0JibzFEMVZvUWRBeVM0aVlWMTktM3B0ZnFqWkdrUTdMVTFhRVJvLXRiaTJzTF82YVFIWVJrYzcwbG9Oa0VIbFYyRFdDMi1DUEdDcExsYl9JNmVrd1RLMzRCY0d5TGJPZGMxUkdxVUZnZFNWY2ZsaUlUMkJfaExhWDJLNGRCSGUwdWdqZExHT3pqMTNOYWRrN21NU0pEM1RKTEZqdkpmT280VGc?oc=5",
+      "title": "CVS, Walmart, Walgreens agree to pay $13.8 bln to settle U.S. opioid claims",
+      "snippet": "Reuters, 2022-11-02T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-11-02T07:00:00+00:00",
+      "published_date": "2022-11-02",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHZoeXZYRk9GTGdpR0FrMlBEQk9zMFduZXFHQkJxbUE3dHdJV3d0ZWJncEY0d0NYek5LYlpQVmNlZDNWLWRuWXg0RGFtRDROcTAtWFFHT2ZiUElYNXZmaVVPRWp2Mkx1VUtaYnJwSEwwdjdSR2doNmw1Sm9tTDJxUWhBRHN1YlRlWW5QaVU0LWoxTU5VbzgyN2Jn?oc=5",
+      "title": "Walmart is clearing out stock of the fourth-generation iPad Air",
+      "snippet": "The Verge, 2022-11-01T07:00:00+00:00",
+      "publisher": "The Verge",
+      "published": "2022-11-01T07:00:00+00:00",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWkFOMDhJSllnSzdhV1Jnb3M5SWlUekI1MndBOHBKdmltaHBvanJCMEptYTlnVHlER3pNUzVXSF9tQVczTmowOXZicDJZV3ZvRW94NVUwbW4wWlp5QWpUWEM2OXlESVdyNzNhS3M3dmw4bWdoQ0dvOG5oVjJFa21xdk9PbmM4UUUzcm9Ndm5nc3FGZ9IBlwFBVV95cUxOTDNobkNFTUlWX3ZSUWJWcndTdVZ6U3NydmZXa2NHWHFZbHBYektIdTZpS1h4VlBjenVWMXFWZzFBem1LeHkwckhhZkxfbV9DUjdBdG9qYzJIdHFVY2pqVEdQajhwc2RtLWNCYllDeTBDZmNVV1laLVFjMFJVOVA4c2ltS1VmeW5JME5uWlpkb3M1TzBiUTJR?oc=5",
+      "title": "Walmart Partners with FIS to Facilitate Pay with Points",
+      "snippet": "PaymentsJournal, 2022-11-01T07:00:00+00:00",
+      "publisher": "PaymentsJournal",
+      "published": "2022-11-01T07:00:00+00:00",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU92ckgxWEdaUWkwcVFGSXZ4QzV5UktDV2tRc2tGYWZKT1ctck52SlcwQ3YxeDlERkpPTWNXT3JvbFl5cnFQY2xUQVVZZnVlaVBEZVphSDd4OU56LWxIcmhmd25rb0FRRkhQWUJIOThLS1RUc195cEE5aUZTblBObjJRYVR0VDFDRE55WDNNSVZOZ3FBRVYxTlF5LWpQU1c4LUVFQXI5R3FuNVRDR3c?oc=5",
+      "title": "Riding through Illinois on Interstate 80 with Walmart trucker Carol Nixon",
+      "snippet": "The Boston Globe, 2022-11-01T07:00:00+00:00",
+      "publisher": "The Boston Globe",
+      "published": "2022-11-01T07:00:00+00:00",
+      "published_date": "2022-11-01",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/WMT/history",
+      "title": "WMT daily price history (Yahoo Finance)",
+      "snippet": "close 46.9067 on 2022-11-03",
+      "published_date": "2022-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000104169.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 16637910,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": 6.87,
+      "return_5d_pct": -0.01,
+      "dividend_last": {
+        "ex_date": "2022-08-11",
+        "amount": 0.1867
+      },
+      "dividends_ttm": 0.7433,
+      "dividend_yield_ttm_pct": 1.58
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000104169.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "point_in_time": "facts filed on or before 2022-11-03",
+      "revenue": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": 152859000000,
+        "latest_quarter_filed": "2022-09-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 587824000000,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": 5147000000,
+        "latest_quarter_filed": "2022-09-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 14015000000,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": 1.88,
+        "latest_quarter_filed": "2022-09-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.02,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "shares_outstanding": {
+        "value": 2714237937,
+        "as_of": "2022-08-31",
+        "filed": "2022-09-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13990000000,
+        "as_of": "2022-07-31",
+        "filed": "2022-09-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 29801000000,
+        "as_of": "2022-07-31",
+        "filed": "2022-09-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 127315944639,
+      "pe_ttm": 9.34
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

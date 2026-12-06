@@ -1,0 +1,214 @@
+{
+  "ticker": "NTAP",
+  "date": "2022-12-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-08",
+  "news_cutoff": "2022-12-08T21:00:00Z",
+  "generated_at": "2026-12-06T05:32:08Z",
+  "collected_at": "2026-12-06T05:32:08Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"NetApp\" stock after:2022-12-04 before:2022-12-09",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSV9tSnpkbXBYMy16SnJjS05wbk1fd3hLQUxhcXpLTC1wV3hRXy1jLU5icUd0TzFGTEtuVzZ0UkFpTC10S1FIc0doNURxbC1rRUpGb1pMRE9FVzY5ck9GZG9TMVNHcTJ2UHNhTGRhWkM3VndIRjk2UlExZm5yLVdlYnI5Y3Y3bjFuZTNQcW81WHJoZUF1dHNUc1kzUkJ2NUpBNl83MGVoLVBRb1BSSGo3aFEwbVFKNlo0MzVwaGtqRDlMRVFEaUR3b3Rxa0p0Y0hLU3pHOA?oc=5",
+      "title": "Oman Computer Services wins NetApp 2022 META partner excellence award in Netapp 2022 Partner summit",
+      "snippet": "Times of Oman, 2022-12-07T08:00:00+00:00",
+      "publisher": "Times of Oman",
+      "published": "2022-12-07T08:00:00+00:00",
+      "published_date": "2022-12-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.906,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NTAP/history",
+      "title": "NTAP daily price history (Yahoo Finance)",
+      "snippet": "close 63.92 on 2022-12-08",
+      "published_date": "2022-12-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001002047.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3572 Computer Storage Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022025960/ntap-20221028.htm",
+      "title": "SEC 10-Q filed 2022-12-01",
+      "published_date": "2022-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022011708/ntap-20220429.htm",
+      "title": "SEC 10-K filed 2022-06-16",
+      "published_date": "2022-06-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022025793/ntap-20221129.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-11-29",
+      "published_date": "2022-11-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000120919122060214/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000120919122060213/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1762960,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": -6.01,
+      "return_5d_pct": -6.1,
+      "dividend_last": {
+        "ex_date": "2022-10-06",
+        "amount": 0.5
+      },
+      "dividends_ttm": 2.0,
+      "dividend_yield_ttm_pct": 3.13
+    },
+    "company": {
+      "sic": "3572",
+      "industry": "Computer Storage Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0430",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001002047.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2022-12-01",
+        "report_date": "2022-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022025960/ntap-20221028.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-11-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022025793/ntap-20221129.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-06-16",
+        "report_date": "2022-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095017022011708/ntap-20220429.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 7207,
+      "value_bought": 0,
+      "value_sold": 467868,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1002047/000120919122060214/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1002047/000120919122060213/doc4.xml"
+      ],
+      "net_shares": -7207,
+      "net_value": -467868,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002047.json",
+      "point_in_time": "facts filed on or before 2022-12-08",
+      "revenue": {
+        "latest_quarter_end": "2022-10-28",
+        "latest_quarter": 1663000000,
+        "latest_quarter_filed": "2022-12-01",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6549000000,
+        "ttm_end": "2022-10-28",
+        "ttm_basis": "FY 2022-04-29 + YTD 2022-10-28 - YTD 2021-10-29"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-10-28",
+        "latest_quarter": 750000000,
+        "latest_quarter_filed": "2022-12-01",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1475000000,
+        "ttm_end": "2022-10-28",
+        "ttm_basis": "FY 2022-04-29 + YTD 2022-10-28 - YTD 2021-10-29"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-10-28",
+        "latest_quarter": 3.46,
+        "latest_quarter_filed": "2022-12-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.69,
+        "ttm_end": "2022-10-28",
+        "ttm_basis": "FY 2022-04-29 + YTD 2022-10-28 - YTD 2021-10-29"
+      },
+      "shares_outstanding": {
+        "value": 215573357,
+        "as_of": "2022-11-29",
+        "filed": "2022-12-01",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2676000000,
+        "as_of": "2022-10-28",
+        "filed": "2022-12-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2387000000,
+        "as_of": "2022-10-28",
+        "filed": "2022-12-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 13779448979,
+      "pe_ttm": 9.55
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

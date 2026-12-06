@@ -1,0 +1,161 @@
+{
+  "ticker": "GOOG",
+  "date": "2022-10-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-06",
+  "news_cutoff": "2022-10-06T20:00:00Z",
+  "generated_at": "2026-12-06T16:40:21Z",
+  "collected_at": "2026-12-06T16:40:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2022-10-02 before:2022-10-07",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTFlR3RvTEdhNlR3NFI3ODJEdjFZcURNeUZYNGxLQ2NkOHlEN19PZWhOWEl5eVBqd0t2T0NRZVFacGZKNUgwRE9OcUJ2REllaThDOEhhVWRFWjNhTWFfNmh6WXlaVklnWEJVN0hwd0JiMldKemZWWDZ6UnZyZ0w0Z2xVRWVYc0JIV2YyTk9IRERvMTk2UEVfQXhyYnB0alU?oc=5",
+      "title": "Google Settles Consumer Privacy Lawsuit For $85 Million",
+      "snippet": "Search Engine Journal, 2022-10-05T07:00:00+00:00",
+      "publisher": "Search Engine Journal",
+      "published": "2022-10-05T07:00:00+00:00",
+      "published_date": "2022-10-05",
+      "date_precision": "day",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0F6MkJRcGFCUHZtOVY0OGg4Z05FUWlXbjItdm05VTR2YXpKWVdrOGNwQ1ZsRnJVQkZjNXJmTENaWWhCc0R1ZUxiSm9YOHBsZHpycVFIRWplbVZET21vcWZCSUdYSXRMNzdXU0FhMkwyamRZc2h5amUzbFU5UkREc19SRk9zQjZUT3FvMkdfSWJLaW52Wkd4SFRQOXBDcmZDanlFeDJ2WTkwSVV6ZFl1Q1pITQ?oc=5",
+      "title": "Google wins bid to block questioning of CEO Pichai in privacy lawsuit",
+      "snippet": "Reuters, 2022-10-04T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-10-04T07:00:00+00:00",
+      "published_date": "2022-10-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOG/history",
+      "title": "GOOG daily price history (Yahoo Finance)",
+      "snippet": "close 102.24 on 2022-10-06",
+      "published_date": "2022-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 25596735,
+      "volume_vs_avg_20d": 0.67,
+      "return_20d_pct": -6.56,
+      "return_5d_pct": 4.23,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2022-10-06",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 69685000000,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 278139000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 16002000000,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 72016000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.22,
+        "latest_quarter_filed": "2022-07-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 113.62,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 13078000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17936000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14734000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.9
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

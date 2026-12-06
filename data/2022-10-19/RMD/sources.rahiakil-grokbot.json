@@ -1,0 +1,206 @@
+{
+  "ticker": "RMD",
+  "date": "2022-10-19",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-19",
+  "news_cutoff": "2022-10-19T20:00:00Z",
+  "generated_at": "2026-12-06T15:22:49Z",
+  "collected_at": "2026-12-06T15:22:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"ResMed\" stock after:2022-10-15 before:2022-10-20",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/RMD/history",
+      "title": "RMD daily price history (Yahoo Finance)",
+      "snippet": "close 215.3 on 2022-10-19",
+      "published_date": "2022-10-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-19",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000943819.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3841 Surgical & Medical Instruments & Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943819/000094381922000006/rmd-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943819/000094381922000010/rmd-20220630.htm",
+      "title": "SEC 10-K filed 2022-08-12",
+      "published_date": "2022-08-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943819/000119312522218522/d392713d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-08-11",
+      "published_date": "2022-08-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943819/000112760222024077/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/943819/000112760222023989/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 439010,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": -1.05,
+      "return_5d_pct": 2.46,
+      "dividend_last": {
+        "ex_date": "2022-08-17",
+        "amount": 0.44
+      },
+      "dividends_ttm": 1.7,
+      "dividend_yield_ttm_pct": 0.79
+    },
+    "company": {
+      "sic": "3841",
+      "industry": "Surgical & Medical Instruments & Apparatus",
+      "exchanges": [
+        "NYSE",
+        "OTC"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000943819.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 15,
+      "10-K": {
+        "filing_date": "2022-08-12",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/943819/000094381922000010/rmd-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-08-11",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/943819/000119312522218522/d392713d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-04-29",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/943819/000094381922000006/rmd-20220331.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 17030,
+      "value_bought": 0,
+      "value_sold": 3660021,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/943819/000112760222024077/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/943819/000112760222023989/form4.xml"
+      ],
+      "net_shares": -17030,
+      "net_value": -3660021,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json",
+      "point_in_time": "facts filed on or before 2022-10-19",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 914737000,
+        "latest_quarter_filed": "2022-08-12",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-06-30 minus 9M to 2022-03-31",
+        "ttm": 3578127000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY ended 2022-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 195061000,
+        "latest_quarter_filed": "2022-08-12",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2022-06-30 minus 9M to 2022-03-31",
+        "ttm": 779437000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY ended 2022-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.34,
+        "latest_quarter_filed": "2022-08-12",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-06-30 minus 9M to 2022-03-31",
+        "ttm": 5.34,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY ended 2022-06-30"
+      },
+      "shares_outstanding": {
+        "value": 146424981,
+        "as_of": "2022-08-08",
+        "filed": "2022-08-12",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 273710000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-12",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 765325000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-12",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 31525298409,
+      "pe_ttm": 40.32
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

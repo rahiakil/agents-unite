@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2022-08-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-25",
+  "news_cutoff": "2022-08-25T20:00:00Z",
+  "generated_at": "2026-12-06T22:46:31Z",
+  "collected_at": "2026-12-06T22:46:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-08-21 before:2022-08-26",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fMmg5V296aW9qLUdKRFhFQXR3QWwwOUZjWHZQWlcwcTdlQlhoMXhOWk1XaGNmTXoxQXh3bnY4YTFiWTIwa1BwNGtsTFpSSW90VzJ6MFh3cWlGa2VTVnhiZnBUZFpHck1fWGRIVw?oc=5",
+      "title": "Michael E Tennenbaum Net Worth (2026): BlackRock TCP Capital other: See remarks below",
+      "snippet": "GuruFocus, 2022-08-25T16:12:16+00:00",
+      "publisher": "GuruFocus",
+      "published": "2022-08-25T16:12:16+00:00",
+      "published_date": "2022-08-25",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRWJJYi1kR0tTODNUU08wamFKZG5BSGFDMHRZOV9CcmlNNl92Nm1jb3dGMVlKMWNxX1Z5YS1TZ0pCM0NtV3JDVHBmeE5zYjh1X0dsS1FseGN3V3RHdVlURWdFUDJaQ3FzVWg2Z0RMME4wRDBKcFRlc0ZJNklMV2lwQ3VJRU1HWHhIcWx2MjB4a1lCdw?oc=5",
+      "title": "BlackRock and RBC see growing demand for fixed-income ETFs as investors seek safe havens",
+      "snippet": "The Globe and Mail, 2022-08-23T07:00:00+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2022-08-23T07:00:00+00:00",
+      "published_date": "2022-08-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 710.6 on 2022-08-25",
+      "published_date": "2022-08-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 659275,
+      "volume_vs_avg_20d": 0.55,
+      "return_20d_pct": 7.67,
+      "return_5d_pct": -4.65,
+      "dividend_last": {
+        "ex_date": "2022-06-03",
+        "amount": 4.88
+      },
+      "dividends_ttm": 18.02,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-08-25"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

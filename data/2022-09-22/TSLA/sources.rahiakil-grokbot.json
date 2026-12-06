@@ -1,0 +1,232 @@
+{
+  "ticker": "TSLA",
+  "date": "2022-09-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-22",
+  "news_cutoff": "2022-09-22T20:00:00Z",
+  "generated_at": "2026-12-06T18:03:36Z",
+  "collected_at": "2026-12-06T18:03:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2022-09-18 before:2022-09-23",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45TkhDbVk0TE41V3VrdXNFX0d3YWRuZldadmtscUJzZVBFVWlmMUNHbWdWTGJ1OFYzUWYxSVdHYzZTbUIzRER6SXJZczJtb2NXWDJXWXVKeVp2SzQxRFNaOHdOSTc1VWtkY1BKWHFMTHFkaW8?oc=5",
+      "title": "XPeng\u2019s New SUV Is Here to Take On the Tesla Model Y",
+      "snippet": "Barron's, 2022-09-21T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2022-09-21T07:00:00+00:00",
+      "published_date": "2022-09-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0s4REJXOVBaMWJmSDExNExCR0hYRmdBOFlpSUdYX05pUjBGSFVIWDFOb0t1S1ktOHRza3FTM0Izb3R1TUV5OVpUT0ZfR1VlUm1HUl93Mm93eVI0c1E0T0V5Mjh3WnJmeW1JNW5GYUhSRG0tY2tpaEUwSV9VSmxsTEo3TkI3WVV2RzRoS2l3?oc=5",
+      "title": "Tesla is set to introduce its prime \u2018Optimus\u2019 robot",
+      "snippet": "Interesting Engineering, 2022-09-21T07:00:00+00:00",
+      "publisher": "Interesting Engineering",
+      "published": "2022-09-21T07:00:00+00:00",
+      "published_date": "2022-09-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFBKY1dvU2VqYm80aWY1R1hiUXdTZzFCbTAxZ1hydlVRS2g3ejg5ZWRIRk1GM19KUkE4LTQwZUZaV283R1dpTUdwcTYtYVlBZXRIS3lDaXBfUTJZdXFtak5lekFTY1U3Vmg4V0J5SWhMSFJ0QmNnZ09tWUozbHA1QTVMdWFXOHJ5cHh1N25nSFNuRVlldWZSLTQ1Y1RhcWwwU2dKbmVDWEtGbFczSjJIRGFFYzVFRUNLd1B2ZjZHSFhLNTZlYlN3?oc=5",
+      "title": "Focus: Elon Musk faces skeptics as Tesla gets ready to unveil 'Optimus' robot",
+      "snippet": "Reuters, 2022-09-20T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVZUQ2tadjZ3NHNjcnhnbDBsYmFxcFdjeHpyMjVoTHU3aVdSYU1fX2d5aGo2bDJ4dFpNdmJsLVhLTlBvSlpLeFJIOWxod1VhV1lmWWs4Z3I3YmZBMURTd2Qyd0YwcTh6V2ptcGp0Z0VOZUJPeVFnMEJ4MjFvbmhLUk93MGRBRFgyZkZhbUl6RXJrTFZScFVNTFE0ejREblp4Q1dmb09qc000Wmh3WkdITmlkYkNubEZkS2JpRVVn?oc=5",
+      "title": "\u2018How Many Women Were Abused to Make That Tesla?\u2019",
+      "snippet": "Rolling Stone, 2022-09-19T07:00:00+00:00",
+      "publisher": "Rolling Stone",
+      "published": "2022-09-19T07:00:00+00:00",
+      "published_date": "2022-09-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNWtkSXJ5dmhGRnhrZXhCYzZiQ091TnZwV2FxOC1BWlhVQk92U3NRdXdSUjFvb3RFM3NIRmduTGh5YWpTSTAtckt0cUN2MUZDQzA3Tlc2MEpRX29IRmtHa3lLS2pTSjNxMmRsV3cyREN0YndLQW0xVTVEQm1jN1NTX1VB?oc=5",
+      "title": "Lexus Dealer Uses Tesla Model 3 Interior In Safety Ad",
+      "snippet": "InsideEVs, 2022-09-19T07:00:00+00:00",
+      "publisher": "InsideEVs",
+      "published": "2022-09-19T07:00:00+00:00",
+      "published_date": "2022-09-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 288.59 on 2022-09-22",
+      "published_date": "2022-09-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022012936/tsla-20220630.htm",
+      "title": "SEC 10-Q filed 2022-07-25",
+      "published_date": "2022-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022026048/tsla-8k_20220720.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-20",
+      "published_date": "2022-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 57856530,
+      "volume_vs_avg_20d": 1.22,
+      "return_20d_pct": -2.86,
+      "return_5d_pct": -4.99,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2022-07-25",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022012936/tsla-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022026048/tsla-8k_20220720.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2022-09-22",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 16934000000,
+        "latest_quarter_filed": "2022-07-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 67166000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 2256000000,
+        "latest_quarter_filed": "2022-07-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 9513000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 2.18,
+        "latest_quarter_filed": "2022-07-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.34,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1044490015,
+        "as_of": "2022-07-19",
+        "filed": "2022-07-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 18324000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-25",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 2095000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-25",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 301429373429,
+      "pe_ttm": 30.9
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

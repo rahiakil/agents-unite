@@ -1,0 +1,113 @@
+{
+  "ticker": "GEHC",
+  "date": "2022-12-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-16",
+  "news_cutoff": "2022-12-16T21:00:00Z",
+  "generated_at": "2026-12-06T04:42:37Z",
+  "collected_at": "2026-12-06T04:42:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"GE HealthCare\" stock after:2022-12-12 before:2022-12-17",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVXJlV0hhamRyOUZoQkwxRzdYMUVNc2NOR3pSclZlOVBlNHRRQVpZSHNhX0ZPMTB4NmJBU3ZTcW1TN0lRX0xYMDNxYllGQnczZUFoUjgydTVObjBCSjZudU55azQ3dnlZWDFUazRYSnZVSDZfbERsMWNzOEVkbC1razB1WExNU1B1QzNGaHc4Smo2em5uNjVISWlBYmNhZjhVUmx0QXFlc19HSHVIakk0ZUtNckx1WDd2TzJfNE1PdzRfemtWQ2EyY2N1bHNrYVVtS1dBTjRyQXA?oc=5",
+      "title": "Siemens Healthineers, GE Healthcare eye Medtronic units - Bloomberg News",
+      "snippet": "Reuters, 2022-12-15T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-12-15T08:00:00+00:00",
+      "published_date": "2022-12-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0FvaTlOb1VBcDFGSy1JcXpmU1drSmYzQ3ROTDZSNm53WVBRUlMxY3pKV1luZUdGWjJZVWJqQTJ0eTNtdmdCV1I4ZFJBNkt5WHp1THE1djBxcWNwYkFOTXhWeTQ5Wm1ZZjJXU2MwLVJGeDdOV0didXVTYV9nS0F6V3VhQjRmRjg0VU9hR2dhQmI?oc=5",
+      "title": "Siemens Healthineers, GE HealthCare reportedly express interest in Medtronic units",
+      "snippet": "MassDevice, 2022-12-15T08:00:00+00:00",
+      "publisher": "MassDevice",
+      "published": "2022-12-15T08:00:00+00:00",
+      "published_date": "2022-12-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000119312522304900/d427605d8k.htm",
+      "title": "SEC 8-K filed 2022-12-14",
+      "snippet": "items 5.02",
+      "published_date": "2022-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GEHC/history",
+      "title": "GEHC daily price history (Yahoo Finance)",
+      "snippet": "close 56.74 on 2022-12-16",
+      "published_date": "2022-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001932393.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3844 X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1318200,
+      "volume_vs_avg_20d": 1.75
+    },
+    "company": {
+      "sic": "3844",
+      "industry": "X-Ray Apparatus & Tubes & Related Irradiation Apparatus",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001932393.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001932393.json",
+      "point_in_time": "facts filed on or before 2022-12-16"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Equipment",
+      "tier": "sp500"
+    }
+  }
+}

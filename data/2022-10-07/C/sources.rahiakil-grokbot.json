@@ -1,0 +1,149 @@
+{
+  "ticker": "C",
+  "date": "2022-10-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-07",
+  "news_cutoff": "2022-10-07T20:00:00Z",
+  "generated_at": "2026-12-06T16:29:10Z",
+  "collected_at": "2026-12-06T16:29:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Citigroup\" stock after:2022-10-03 before:2022-10-08",
+  "news_stats": {
+    "raw": 5,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmEya21rQURsbDFKU1BrWFA1NFFaejdha3RSZlc5cnZXb2RKMnVtZ1o3QlFIajRvdUl5V25NREZsVTlsV0VxNXptWjJiWkhnaDlxaFNxVDZWVk1Rd3Jlb0tZRGZvYWtYQjBMUW5NWlYyS2c4bnVZOFV0N09tNWZndDN1T0JPX3lodmJSTURMS3hIeG9W?oc=5",
+      "title": "Citigroup Director of Blockchain and Digital Assets to Leave for Six Digital Exchange",
+      "snippet": "Yahoo Finance, 2022-10-06T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2022-10-06T07:00:00+00:00",
+      "published_date": "2022-10-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/C/history",
+      "title": "C daily price history (Yahoo Finance)",
+      "snippet": "close 42.19 on 2022-10-07",
+      "published_date": "2022-10-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831001.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19992720,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -16.74,
+      "return_5d_pct": 1.25,
+      "dividend_last": {
+        "ex_date": "2022-07-29",
+        "amount": 0.51
+      },
+      "dividends_ttm": 2.04,
+      "dividend_yield_ttm_pct": 4.84
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831001.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json",
+      "point_in_time": "facts filed on or before 2022-10-07",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 15630000000,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 54259000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 4274000000,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 15551000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 2.2,
+        "latest_quarter_filed": "2022-08-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.92,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1936709623,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 284030000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 257425000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 81709778994,
+      "pe_ttm": 5.33
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

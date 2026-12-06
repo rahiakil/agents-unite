@@ -1,0 +1,187 @@
+{
+  "ticker": "CMCSA",
+  "date": "2022-12-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-02",
+  "news_cutoff": "2022-12-02T21:00:00Z",
+  "generated_at": "2026-12-06T06:04:43Z",
+  "collected_at": "2026-12-06T06:04:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Comcast\" stock after:2022-11-28 before:2022-12-03",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlItRUdYMFJUeHdINlVqRWYyYW1fNWhSX0EtaGJHSERJbW5LTkFoU3FIaEQ1TWxRdks0M3hwT2p4X3F5a3NURXFNUGs1OURCUkRjb0hFbV9DamItSmRBdS1zcGxhM0JjSUhhcmJBNl84aW9FZ0c4aGx0NGVTa3M3Rld3TTJzNWVmM1NMRWs0RDRfSjFza2FIY2l0VQ?oc=5",
+      "title": "Jes Ferreira named 2022 Comcast Community Champion of the Year",
+      "snippet": "NASCAR.com, 2022-11-30T08:00:00+00:00",
+      "publisher": "NASCAR.com",
+      "published": "2022-11-30T08:00:00+00:00",
+      "published_date": "2022-11-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CMCSA/history",
+      "title": "CMCSA daily price history (Yahoo Finance)",
+      "snippet": "close 33.6082 on 2022-12-02",
+      "published_date": "2022-12-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001166691.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4841 Cable & Other Pay Television Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000039/cmcsa-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000009/cmcsa-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-02",
+      "published_date": "2022-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000037/cmcsa-20221027.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-27",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 25222119,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": 18.04,
+      "return_5d_pct": 0.59,
+      "dividend_last": {
+        "ex_date": "2022-10-04",
+        "amount": 0.253
+      },
+      "dividends_ttm": 0.9934,
+      "dividend_yield_ttm_pct": 2.96
+    },
+    "company": {
+      "sic": "4841",
+      "industry": "Cable & Other Pay Television Services",
+      "exchanges": [
+        "Nasdaq",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "PA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001166691.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2022-10-27",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000039/cmcsa-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000037/cmcsa-20221027.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-02",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000116669122000009/cmcsa-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+      "point_in_time": "facts filed on or before 2022-12-02",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 29849000000,
+        "latest_quarter_filed": "2022-10-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 121210000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -4665000000,
+        "latest_quarter_filed": "2022-10-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5031000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": -1.05,
+        "latest_quarter_filed": "2022-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.2,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2063073161,
+        "as_of": "2009-12-31",
+        "filed": "2010-02-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5729000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 90404000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 69336175410,
+      "pe_ttm": 28.01
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Cable & Satellite",
+      "tier": "sp500"
+    }
+  }
+}

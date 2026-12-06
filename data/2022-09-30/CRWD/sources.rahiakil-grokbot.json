@@ -1,0 +1,224 @@
+{
+  "ticker": "CRWD",
+  "date": "2022-09-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-30",
+  "news_cutoff": "2022-09-30T20:00:00Z",
+  "generated_at": "2026-12-06T17:13:10Z",
+  "collected_at": "2026-12-06T17:13:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"CrowdStrike\" stock after:2022-09-26 before:2022-10-01",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CRWD/history",
+      "title": "CRWD daily price history (Yahoo Finance)",
+      "snippet": "close 41.2025 on 2022-09-30",
+      "published_date": "2022-09-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001535527.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000018/crwd-20220731.htm",
+      "title": "SEC 10-Q filed 2022-08-31",
+      "published_date": "2022-08-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000006/crwd-20220131.htm",
+      "title": "SEC 10-K filed 2022-03-16",
+      "published_date": "2022-03-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000016/crwd-20220830.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-08-30",
+      "published_date": "2022-08-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016932/dp181627_4-gandhi.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016362/dp181047_4-saha.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016361/dp181046_4-austin.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016360/dp181045_4-henry.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016359/dp181044_4-podbere.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016358/dp181043_4-kurtz.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13185220,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -4.72,
+      "return_5d_pct": 2.76
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0131",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001535527.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2022-08-31",
+        "report_date": "2022-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000018/crwd-20220731.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-08-30",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000016/crwd-20220830.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-16",
+        "report_date": "2022-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552722000006/crwd-20220131.htm"
+      }
+    },
+    "insider": {
+      "filings": 6,
+      "buys": 1,
+      "sells": 10,
+      "shares_bought": 81,
+      "shares_sold": 96011,
+      "value_bought": 14006,
+      "value_sold": 16610659,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016932/dp181627_4-gandhi.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016362/dp181047_4-saha.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016361/dp181046_4-austin.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016360/dp181045_4-henry.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016359/dp181044_4-podbere.xml",
+        "https://www.sec.gov/Archives/edgar/data/1535527/000095010322016358/dp181043_4-kurtz.xml"
+      ],
+      "net_shares": -95930,
+      "net_value": -16596653,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json",
+      "point_in_time": "facts filed on or before 2022-09-30",
+      "revenue": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": 535153000,
+        "latest_quarter_filed": "2022-08-31",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 1834048000,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": -48313000,
+        "latest_quarter_filed": "2022-08-31",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -170911000,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-31",
+        "latest_quarter": -0.21,
+        "latest_quarter_filed": "2022-08-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.75,
+        "ttm_end": "2022-07-31",
+        "ttm_basis": "FY 2022-01-31 + YTD 2022-07-31 - YTD 2021-07-31"
+      },
+      "shares_outstanding": {
+        "value": 0,
+        "as_of": "2020-01-31",
+        "filed": "2020-03-23",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2320394000,
+        "as_of": "2022-07-31",
+        "filed": "2022-08-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 740261000,
+        "as_of": "2022-07-31",
+        "filed": "2022-08-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Systems Software",
+      "tier": "sp500"
+    }
+  }
+}

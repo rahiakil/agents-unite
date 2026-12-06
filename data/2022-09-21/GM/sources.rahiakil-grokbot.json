@@ -1,0 +1,276 @@
+{
+  "ticker": "GM",
+  "date": "2022-09-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-21",
+  "news_cutoff": "2022-09-21T20:00:00Z",
+  "generated_at": "2026-12-06T18:11:19Z",
+  "collected_at": "2026-12-06T18:11:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2022-09-17 before:2022-09-22",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORHo2LURWQ1lPUnBKWkN6MlJYSnRsamRXQXkxNXNya1VWRE9EMW5TRktPVEFMRXBpcDJ4TGVVcnM0RWdHdkdBdHNrQkx2UHFDV2EwMVc0NlJDV1kxa0ItQ3VSMnZRWFZCXzlkSWJUQ2YzOGVEOTdxZjc3amlmUE9vcGJGU0YycjJETGZsWmNDVjVQNWxDMVE00gGcAUFVX3lxTE5XRVpfcDB0d29JZVFGWkplQlZ3VV9mbV9GcHprdVd2azc2NXk5cHBRdmhVNjZpYVpDcDNGd0ZXekVGUEtMUGdCM0tBZS1wU1ZNWVNycklxTW9zTVp1RVdxNl9hZTBmdHhiQzJrUHdhVWl2YlpCYm9OQXZMUXJNcGxyb2Zmak91RHdpYTIwMjk1Smd4aFhMeTFLNXJQQw?oc=5",
+      "title": "Hertz to order 175K electric vehicles from General Motors through 2027",
+      "snippet": "Fox Business, 2022-09-20T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlpvalBhUUFuYnVSSDFYNGFEMmk1ZUM1Y3dkTU9vY2NTLXdUTGgzTkNwNFY4OXRoNzFpOVFXY1NpRTdTOXVna01WQVllUS0yaW8zUUI1R0U0UnlENUZTRzF1SUlkQ2Fsc2pUWDZRZDktcW1UZ2dsZTJRMndPYVZXNlpyQjMxR25iOExoQk5lV2dlYWNrOUVuQnJrUHBwMnVHNF9xX0lR?oc=5",
+      "title": "Hertz Will Order Up to 175,000 EVs Made by General Motors",
+      "snippet": "autoevolution, 2022-09-20T07:00:00+00:00",
+      "publisher": "autoevolution",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXRLQVJYWHNpRXNhR0lfeHFrMlJuamFqdEJDSS1mZ3BvX3FLU0E4SV80V1JhYjM2Z0JvU0std2lRWVpPci1SaG1DSVJhMFQtRFcyWHNHay1fNEdGaG0wdnNHWk9HRE5hNElVUjc0YnloeGlEWkRvTG5zY0tISXYxNml6YjFMRV9EU2pqUmlIbjFwZk4wRTdyMjlUNFg1SldZcVVnQlRDT0wzbjM3LWFnaVM1NA?oc=5",
+      "title": "Hertz Plans to Buy 175,000 Electric Vehicles From GM Over Five Years",
+      "snippet": "Bloomberg.com, 2022-09-20T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjNfZ2taR2d2cG9hSXROT2g0X2VEVXlpMEtobmwxT2JwaXdrU0FFTy1xQno3UjRjdi1ZZUl5dVpnWXluRUt1RXdGUmJ1TzRBalB4UFZ4MWZMRXNNUExGMm1BYWJlM1FOX0Q0SDl2c1hjbXY5R1d5NTZPQ2hrM1N2ZWNYTzllTTBjbHNVRElmOWgwNEdIS0HSAZsBQVVfeXFMUHVwUXRzRS1Gbnd1NXBFYjdMeXBZYnRZUkFiQTQ5VndEVXFXeTR5S2k2ZmdfVDI0NFMzTFV1MV9sVnFmMHIwQ1oxbkpFeXZvWFd5Q05GYUlqR0p4M3RPYmtYdW0yRDBEOVNPY1p5S3pkOUV3WnJmVlBGMzgxX2poWlVqM2haTDQtV0NIUUVULVYtU1p2SjljSF9MNDQ?oc=5",
+      "title": "General Motors and Kroger launching electric grocery cart",
+      "snippet": "Fox Business, 2022-09-20T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2FveXBvZ18zb0FPY3o5Q1dsSUl4a2JwakhITS1sMXRqX2R3blBoQTJmUVpSSzhWZ1AzSWJ4U1gtNWUySTdLNGdSeUZQTDJqSHdrdWdScUU3RGZXU1YtSzZ6WU9TSlRyOVA1WTI0MW96RUQ4ejZTVkdjV29FQUJGb1JFN2REc29GM0x2ZGxZYVdoMzFIZnBUSQ?oc=5",
+      "title": "General Motors 5% Lower as It Hitches Ride to Crosstown Rival",
+      "snippet": "The Motley Fool, 2022-09-20T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLW5TZWJyNVRLX3NYZEp0TDJmU1FUc2NMYThOMFNhcFlTOEFoTHlJVTVrQWMtZkNXeF9INF9OWlZFejlVZ3dUWXFHODE4RFdRUkVUQkI1OHJxSGZ6Tnh4MHVKMWVZUmYzbENkUUNQczBwOFBiajYzZVNwOUN0X1hna0I4SVJyN2NBdWtVSUZfMXQtSTBSU2ZWVUt0VnZuekoyRlHSAacBQVVfeXFMUGdjLXVLMDVITm5oNjNqcDVveTNlT2x5dW1QdTRrMFlNVndvYnNFYVFXYTcxU05IZzZqTEtBaFR1cXRDSnNmcUdBR3VfRm5BQ3F0WDhRaUY2amF5dFh3TnR2dGh3VjVyNngxODYtWHNiR0ZJMW9hZlBvWl9wUk0yWFZaNm5ydDVHZ1NxVXZWYWt6RFliSlg5WU9jMUptZjB2MVBTWmpTS2M?oc=5",
+      "title": "GM to sell up to 175,000 electric vehicles to Hertz through 2027",
+      "snippet": "CNBC, 2022-09-20T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ybFVXTWo3N0hYYkZwWXc4RlZqOFlqRnpHX2dpSXVUbXJjc1Vjdm1GWkNXb1ZJTHBHRFZtb095R24wRHRCdWhFal95VFRMUThHOExqQ1pOOWxNMzJsS1d0T2tn?oc=5",
+      "title": "A former GM plant in St. Catharines is leaking toxic chemicals",
+      "snippet": "The Narwhal, 2022-09-20T07:00:00+00:00",
+      "publisher": "The Narwhal",
+      "published": "2022-09-20T07:00:00+00:00",
+      "published_date": "2022-09-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVB6OGpJdjJwOGhGZGEwRGVSN0JnM0NxWDRFV1lUWExydmIzQ2VoX2dqNVVJclRZRFBZdG1tbVJuYTFxcmRCcGJQMmljMDJtRUZDZjMyeG5DdmJ1V2tmX1B3RWVVZHRYWXlIdjRxU2ZScEFPS3pyUDk0NEd4SHlDUFM1TVhRRU1hXzhBc29EQ044UUw5NGc?oc=5",
+      "title": "General Motors invests in stamping, new press lines for EV manufacturing",
+      "snippet": "Teslarati, 2022-09-19T07:00:00+00:00",
+      "publisher": "Teslarati",
+      "published": "2022-09-19T07:00:00+00:00",
+      "published_date": "2022-09-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemlHN1VwaEp4TkVsaUcxeFFtRG03TEU3dENqc05NVXlyVl9WREZ5cEd1cW83LXJBREhVdk9LSDlnNTlvMXJNN1FGeXFNZ29GSG5aOUE3bmNQdXh6UU1VZDVOR1BqeEc0d0tMRWZUaUhFQk1OcnBOYTFxMGRrT1F3eU5lWTB2ZkJaWFhJZndTdmU?oc=5",
+      "title": "General Motors invests $491 million in Marion plant for EV push",
+      "snippet": "CBT News, 2022-09-19T07:00:00+00:00",
+      "publisher": "CBT News",
+      "published": "2022-09-19T07:00:00+00:00",
+      "published_date": "2022-09-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 37.68 on 2022-09-21",
+      "published_date": "2022-09-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000094/gm-20220630.htm",
+      "title": "SEC 10-Q filed 2022-07-26",
+      "published_date": "2022-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-02",
+      "published_date": "2022-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000091/gm-20220726.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-26",
+      "published_date": "2022-07-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 15550545,
+      "volume_vs_avg_20d": 1.32,
+      "return_20d_pct": -2.28,
+      "return_5d_pct": -7.24,
+      "dividend_last": {
+        "ex_date": "2022-08-30",
+        "amount": 0.09
+      },
+      "dividends_ttm": 0.09,
+      "dividend_yield_ttm_pct": 0.24
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2022-07-26",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000094/gm-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000091/gm-20220726.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-02",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2022-09-21",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 35759000000,
+        "latest_quarter_filed": "2022-07-26",
+        "concept": "us-gaap:Revenues",
+        "ttm": 132101000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1666000000,
+        "latest_quarter_filed": "2022-07-26",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7723000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.14,
+        "latest_quarter_filed": "2022-07-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.31,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 1458048958,
+        "as_of": "2022-07-13",
+        "filed": "2022-07-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19715000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 54939284737,
+      "pe_ttm": 7.1
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

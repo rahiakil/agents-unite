@@ -1,0 +1,294 @@
+{
+  "ticker": "COST",
+  "date": "2022-09-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-29",
+  "news_cutoff": "2022-09-29T20:00:00Z",
+  "generated_at": "2026-12-06T17:21:44Z",
+  "collected_at": "2026-12-06T17:21:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Costco\" stock after:2022-09-25 before:2022-09-30",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTFlfR3lubUloRkdsTHhKVndrdDRPLUR1Uk1aVGpfR1BlM01OWkg4TXJzYmtRd0tDclkyRW1mNHFubVNfdXZXVWRWSll2NGw3VnVuRWxxZWpQVzByY0lVekxpZUc4Q0k2bUw0WTByRGZaSWFUaS11ZlhaNkRoMDh1NmZmS2E4X0h1a2xqcFowZ28tanRwUUZFZk1kS2FvT3ZDaENjX0N0R2FKY2xMV3FrQnRMQkRTakxfYTdyQm1idzk4Uk01WjNCcFBTVG16TWNiUk9ZT25rb2QtNXk2dTlPUQ?oc=5",
+      "title": "Wellington and Christchurch are next in line for a Costco, followed by another in Auckland, but where else?",
+      "snippet": "Stuff, 2022-09-28T07:00:00+00:00",
+      "publisher": "Stuff",
+      "published": "2022-09-28T07:00:00+00:00",
+      "published_date": "2022-09-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQkJPeUhVek1qaWdPLUJRLXF3QzJRVUx2TG00QlNSTDJJcjFiMWZfU01RRWJSd2taTHpGOF9CTnliQTN6MTNDSU9DM0hpMnp2OVpQTGYybHlqQm03RnhqZHU4bkVTdHZ5SUVYbC0xR3l5aGFNeElWU0FGRE03Vkg4aVpxQ2tETjlGUE5fTDB4OTVOaXZ3cWhHZDNHdw?oc=5",
+      "title": "Retailer Costco Opens its First Warehouse in New Zealand",
+      "snippet": "Real Commercial, 2022-09-28T07:00:00+00:00",
+      "publisher": "Real Commercial",
+      "published": "2022-09-28T07:00:00+00:00",
+      "published_date": "2022-09-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONU5TUXBzcGpjcGNodFRXNXdldEJrQ0FFVjN6TTR2eUdPOEtQSnNxSjNnN2JqSlpISm9fN0hJbHJVYi1XZ0hCaUFmSVR5cXUtWlJCbkowazczUzVtRnZtNDl3cTFlZGV0bTlveVZVd3ZYcUoxS3lESmUzcVNXMjlDUVFOQU1SVnVadHdVR09B?oc=5",
+      "title": "I live on the road full-time in a 27-foot RV. Here are the 15 things I always get at Costco.",
+      "snippet": "Business Insider, 2022-09-28T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-09-28T07:00:00+00:00",
+      "published_date": "2022-09-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zRkhPdEI4WVV0NTNUUTVGX3hUSDBIVFpoQ2FMaUdJWlVJcHdEUUNBa1BZU2pSNmtpQ0hBVVBKMXV0cy1nQlY2cEhKdDFpLVZfTDZlMHFiOW1HeXRw?oc=5",
+      "title": "Experts Share How a Recession Might Affect Costco Stock",
+      "snippet": "Cheapism, 2022-09-28T07:00:00+00:00",
+      "publisher": "Cheapism",
+      "published": "2022-09-28T07:00:00+00:00",
+      "published_date": "2022-09-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXhKVDY3TzgxU2dCV1l4bXJMRXR1VmlBQ0stX2lycU1jSy1QVzQzNXFsa0hQWHU3TlBLTVhOLUtRUmJtc0V4eDItcHZxdDNCc1RnVWxxekpfbFNNVFpuMkJMdXJWaktUb1B1ZGFWQkh6WnNpTjZUcTNoaTZTRTBYZ0hLTVlUeENFRWdDaXl2NEZrc044S2ZfenBRZkxaTmxNcFFfdGRpdUFBcUR0UUozYUE0VEd1SFZtZEtLRnMxMTJlZw?oc=5",
+      "title": "What's in your Costco trolley: Shoppers share their opening day haul",
+      "snippet": "NZ Herald, 2022-09-27T07:00:00+00:00",
+      "publisher": "NZ Herald",
+      "published": "2022-09-27T07:00:00+00:00",
+      "published_date": "2022-09-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzJqdGlnTGpNSGVKTmc0QmJjcU82eDNoM3R0UXNGMFhTQjBTMlhJLWVQUkRMa2JjVEs3QUJmazhZd3B1YVljeUpGU05wSXhDYXY2SXh1ekJpTlNuX0pCd0NfN0JSXzRGWGZLV2JBOWRfNkxnNzBCOVFLRjZHUEw3eV9DMUFMMXBTcE94ZDNzLWJ2a1ItOHhWYnQ1SzJMR1lBTnNKZXlwa1hRUFFNbmJ2cQ?oc=5",
+      "title": "Shoppers get first taste of Costco in New Zealand - but is it cheaper?",
+      "snippet": "Stuff, 2022-09-27T07:00:00+00:00",
+      "publisher": "Stuff",
+      "published": "2022-09-27T07:00:00+00:00",
+      "published_date": "2022-09-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnVYVmFyRTI2Y05BTVNHMlkwbk1tbHZMcUw0UTR4cTQzQzE1NF92bk81aThEVkRoZ0tGSFhnaVpHMk5oTjBob0kwd0dIeWcydGFtV1VwWUZKWlo1LU5fcktudVMzcWZDOGVGQl9xcHotZHFFa2lXS3EwMnlvVnNvVkV6LTlGa29DT21YX1plWlZjQWREZ2dCSC1GQ2hCWUFnZnc?oc=5",
+      "title": "The New Zealand brands for sale at Costco's Auckland store",
+      "snippet": "Stuff, 2022-09-26T07:00:00+00:00",
+      "publisher": "Stuff",
+      "published": "2022-09-26T07:00:00+00:00",
+      "published_date": "2022-09-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnZwNGplRTNqME5QT0VQWGNFTVdVdE9rRk5uV0FXSjNHejNuTTE2N3YzRWx0NVJLbHJKMnJzZEU5bHdwc0RqampscG5LMzhPWVh3Vk9TMS1ES1dQNWdWNU5zaUZ4dWFOVUhyTDZOYl9PQTc3b3Q2MzhLU1FNRl9jbGpFMk1EMXlzNkRuamRXUk0tbDUzUHRXdkE3MlJBWVFZajE0dVN6cUZ0RkVG?oc=5",
+      "title": "Frankfurter Wars: Sam\u2019s Club Undercuts Costco With $1.38 Hot Dog Combo",
+      "snippet": "WSJ, 2022-09-26T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2022-09-26T07:00:00+00:00",
+      "published_date": "2022-09-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnBPTzFsQkd4RWo2TWJsbjd2aVZFcFY0UzVUMmg5dTl6R0plT2VqZTVsdUlLR1UxWXdjbzBCTVotcDlCRmxaQVBIODRhbFo2UkdQV1VWTW1aN2ZHWXNFdFR1UTl6VGVqdkdIb1ZBQ1VOam5pVXRjQnQyOFNTQlVRbm80OWhDdV9QWi00ODVISjItZS1tamc?oc=5",
+      "title": "By the numbers: Costco's grand opening in Auckland",
+      "snippet": "Stuff, 2022-09-26T07:00:00+00:00",
+      "publisher": "Stuff",
+      "published": "2022-09-26T07:00:00+00:00",
+      "published_date": "2022-09-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWkI5RGIwajJMVzZYM2Zla0JnemM0WjZ3ckptZXVLdlg1NGZqdF81ampPd3ZXSERMd3FDRHJyVHNBSHM4YTlNOEFTN2pWN1BBYXpacXl4eE12cmIxWFkzQlpNQ0ZZdjRaUTdkbDZnV2xsNkc4bFQ4eEpsMzFJNkllWERFOFhkVTNDQnlJd01QNVB5MzZCLTFoS1YzeUFROC1Kc0YyQUM0SDZ5LTQ5OXE4ZUZ5MFNtUjN4YkVwbnpodlRlRUpMT1ZNTjc5OF9SaFU4UjVBdmY0ZlBaNEE?oc=5",
+      "title": "An ode to Gilmours: Costco has work to do if it\u2019s to win a place in this bulk-buyer\u2019s heart",
+      "snippet": "Stuff, 2022-09-26T07:00:00+00:00",
+      "publisher": "Stuff",
+      "published": "2022-09-26T07:00:00+00:00",
+      "published_date": "2022-09-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.84,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COST/history",
+      "title": "COST daily price history (Yahoo Finance)",
+      "snippet": "close 478.98 on 2022-09-29",
+      "published_date": "2022-09-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000014/cost-20220508.htm",
+      "title": "SEC 10-Q filed 2022-06-02",
+      "published_date": "2022-06-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/cost-20210829.htm",
+      "title": "SEC 10-K filed 2021-10-06",
+      "published_date": "2021-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522249988/d327884d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-09-23",
+      "published_date": "2022-09-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2376615,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -8.26,
+      "return_5d_pct": -1.68,
+      "dividend_last": {
+        "ex_date": "2022-07-28",
+        "amount": 0.9
+      },
+      "dividends_ttm": 3.38,
+      "dividend_yield_ttm_pct": 0.71
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0830",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000909832.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 10,
+      "earnings_8k": {
+        "filing_date": "2022-09-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522249988/d327884d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-06-02",
+        "report_date": "2022-05-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000014/cost-20220508.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-10-06",
+        "report_date": "2021-08-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/cost-20210829.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "point_in_time": "facts filed on or before 2022-09-29",
+      "revenue": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 52596000000,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 217538000000,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 1372000000,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5731000000,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 3.05,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.73,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "shares_outstanding": {
+        "value": 442962949,
+        "as_of": "2022-05-25",
+        "filed": "2022-06-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11193000000,
+        "as_of": "2022-05-08",
+        "filed": "2022-06-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6507000000,
+        "as_of": "2022-05-08",
+        "filed": "2022-06-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 212170393312,
+      "pe_ttm": 37.63
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

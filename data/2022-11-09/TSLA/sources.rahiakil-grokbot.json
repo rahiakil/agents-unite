@@ -1,0 +1,334 @@
+{
+  "ticker": "TSLA",
+  "date": "2022-11-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-09",
+  "news_cutoff": "2022-11-09T21:00:00Z",
+  "generated_at": "2026-12-06T08:14:35Z",
+  "collected_at": "2026-12-06T08:14:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2022-11-05 before:2022-11-10",
+  "news_stats": {
+    "raw": 45,
+    "no_date": 0,
+    "after_cutoff": 29,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTBnZU5wV3VrQ082NWxWeVcycUwzYkFjUXFZb2pZc2J4R19sOC1SbHdrWThuWDgwSDBwbWZfOVNZcWs5RFlubi1idXFmWFZ1TUctdE4wdGtMUzdYZG5DaEEzeDNVcl9OSTVrRG1pLWtiS19Cc3hacjFEMURqX2dpVVFERi1jQ3NDbnJuUUF1SGVNcDhOUFlfdTdjbl9icnJzWkMzLXJyU1h2ZWJzRTlhZ2k1OGozSldP?oc=5",
+      "title": "Tesla Stock at Two Year Low As Musk\u2019s Twitter Project Devolves into Hourly Chaos",
+      "snippet": "Showbiz411, 2022-11-08T08:00:00+00:00",
+      "publisher": "Showbiz411",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwaXFFMm9OWXZlRlRuT3ZMRjF5eHl2dFRjOUd6NlcxMEdzSnI1Z3h0bkdyalh3YzdkRzNGdGhxNHRPMUlmSTVkWVIxek9lTEZKRS1uRFVlTGtMc0hsbnlWWmtKRXc2Q0ZVRUFlVUlPV0tFUQ?oc=5",
+      "title": "If You Invested $1,000 in Tesla 5 Years Ago, What Would It Be Worth Now?",
+      "snippet": "SmartAsset.com, 2022-11-08T08:00:00+00:00",
+      "publisher": "SmartAsset.com",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDRfVENJenRJYWliZkc0VWVmZ2VER0p5STRpcEdLVUhWc3ZUMm9wYVhFdVAzaXI5MzBuYWo3NHhfZDd1YXlJUVJ6WDFfb2JaaG5UMk5xRDNqSWg2cU91akVWWE5PWTl2SVdvQnU2bjdPa3h6dFNDTW1jVlpxTzhXR0FheENwam9PRkM5V2dUVEtHRUxWQnFJUGJpXzQtZWJoY2Qya0J1Q3NESi1tcVZsanNPMHRxT2tWeElj?oc=5",
+      "title": "Elon Musk\u2019s Fortune Falls Below $200 Billion As Tesla Hits 52-Week Low",
+      "snippet": "Forbes, 2022-11-08T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDJhZEhnNDE5MEhlT3NsRDJad2RKaDJwSUN6a1NndXp4dUlCc1VueVgzbGhJSGZQRGoyNWpWTGVscXFkeVVTYjhGakJCNVdrTTdKX1p2cG95ZklnRklFUVNfcU1MNi1McE9Qc0pSMmc3dE5LUzhNbTRCOEMtTlNCZ0ZhdmtPWnVvellYTW1XQ3JLMHUtOHdUZ0FqbjdTUm1aeDVFUFFGQnlUTzZHUUY4?oc=5",
+      "title": "Elon Musk's net worth slips below $200 billion as Tesla shares waver",
+      "snippet": "Reuters, 2022-11-08T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaDJSQ0s4SGZiWHZkOWNBdU9TR29ZcWhsSklzd2hfNV9QYlltNjBTVFFlZHJ2QmwtWmRLd1RMemMwNDlnY1l5aVdTZTNuNmw0TDgtN1FvMHpIMkt3dWw1X0p4cDQ3WEY2b2wyYk1nS1dBeXZnZk43c3hmd0hCWnY5WV80Mk82VHRUR0IzdXU5U1ZrS0FqMERDeXB0RFRJUdIBowFBVV95cUxOeDNFNUo3N0M4Q2xROXhRMEhRbjBFOEItUHRkU1A3MU9nY2VKbUZhUWR3OThfVzVoVUcxQTM5cEg3aTVxVVFNWFluOVh1YjNtS0M0SFJWNjBTTW5sYmhkMmM2a05PRmhNRFBTUnpTTUZzb3lhNkVIM3JDMC1RT1ZkUWZfeVVTVTdvWEtsdDlieGhGMTZ4aXRuNWdOa2pUWVRVR3h3?oc=5",
+      "title": "Elon Musk's net worth dips below $200B as Tesla shares drop",
+      "snippet": "Fox Business, 2022-11-08T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUpiaHVkdzJKLXoyZFdKUWZIT2RiTGltUkg0cmg2elcweFdtY010dXVYUWpiU2tkNGdaWHY3SWx2NkhLVlhBcHR5WkdwVzZVa0ltcEZFQzVHdExJQkQ0NVZKX0ZtS3pzMUFzakMxNEJ3NTlnOFVxLWF1aXNkUVpLZTRCcGJ1ODl1Y2x1TExaa0pldzVTYk1mQzJ4Q3JVVE9SWEZYWNIBqgFBVV95cUxOYVRRNncydVlWWUtHbU5rQ0FNeU9nQU1SZklYemtKQ2dDRFo2YzN2cTNWWDM2eEdvSWtxUGJFZmRNczY2SnV1SzZaZUc4SkZxSVBXVHpiX3ZmN0U4MFhhdDljVDRFTlFTMWJ2a1dGMVJZTWNCYmgtMFBHUmZtNnpJeFhCQVlCd0g0ZkZCVUpQaXRYWXI1ajV4YzZDSWppLWlISEQwSXh3ekpVUQ?oc=5",
+      "title": "Elon Musk sold almost $4B of Tesla shares in Twitter takeover",
+      "snippet": "Fox Business, 2022-11-08T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjl2a1NBRlY3Y24xcVVQdjd2bERfd2cyVVJ4ZXJsaFBTTTFYbjY3Qk1RaDVoMXVaVU5TT2RpUjNFYmUzTEJSc0NHWElhU3ZKS0pDYk9VMzVBcWFwaHprLU5YQlJFQTVTb0hHdmJDaE1TUG9hVGVHcTZ2MHZySXdPRm40R2FZdlItUWpja3NyN20tYmsyR0dubXVkSUdPR3V1UWfSAacBQVVfeXFMUExfWnlkXzQtRTdxNU1SdUNWX0Q1WG1IQXlNaTZwbTVNemRQOVJMRWl4am1SVERxUzJqV3ZhS1hzYlBOMGpydndXTmdrcTVaSHlMemE5V0dVa3RRcG9QTUJHbG1QQWNkZDZrb3RMRlZaNm9IdDk0OHVLeUR3OF96WVUtNGlQQ190SGRINzB6SXZQdm0xZUJqS2NyQ1F1ajlrUUlVSDh3Vzg?oc=5",
+      "title": "Elon Musk sells at least $3.95 billion worth of Tesla shares after Twitter deal",
+      "snippet": "CNBC, 2022-11-08T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbTJnUW5xdjYzLURXVzZvUjBiMS1GTGlLbndHb19MdWRYQ2ZJLW1MaHZMTjVVc243ZGx2ZGtjTEkxNUJVZkxhSlJvaVVYeXAxaHdTYVd1eUJyWFYyYnBIbExpeXZoQnozcEhaS2wyb0RhQ0Jqd1dJZXBMdWthVC1rX3Z5dndKcHdjTVhUYU5pVUlWV1U?oc=5",
+      "title": "Elon Musk sells Tesla shares worth $4bn",
+      "snippet": "The Guardian, 2022-11-08T08:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNHlwQ0dvYUo2bkZJWllXa1ZBQUZvcE1CVFlrdEdwcjd3MXd0b1ZfbGZ1TFk0akZvWG5OVnRiVVNaSV93V3VvdDZCMy03NDlzTW5YSmNUV0drb2FRUEJ2SVRuZnN5NXNSNXpvcUFTQzRhTTdKZ2JIRmIyV3dhUGJseEFPXzZIbmRlNGxWZmdn?oc=5",
+      "title": "Elon Musk has sold $3.95 billion of Tesla shares since Twitter takeover",
+      "snippet": "Axios, 2022-11-08T08:00:00+00:00",
+      "publisher": "Axios",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGpMWEVVTTFfZzRQVVdRdGtyOHM4WVZqV1dsVU5OYTlKajB4MTEwNlhLeTFNTlJSQ3NMN0J1VjVGUVpmZ21BanBZTDVqUlJyaWo2WU5IQ0RKMXBZMjhDc3lNa2NpWUJwaUl3R2w1dnZxLUtBMUE3V3NfWkY5MkRuQUpxXy1FeTZGVXRwMDBPbFJ0LVh2Mi1fUVB3QllwOVhqcnJQV2lqU1NMbVk?oc=5",
+      "title": "Elon Musk Sells Nearly $4B In Tesla Stock After Committing To Buy Twitter For $44B",
+      "snippet": "Deadline, 2022-11-08T08:00:00+00:00",
+      "publisher": "Deadline",
+      "published": "2022-11-08T08:00:00+00:00",
+      "published_date": "2022-11-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 177.59 on 2022-11-09",
+      "published_date": "2022-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-24",
+      "published_date": "2022-10-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022034639/tsla-8k_20221019.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-19",
+      "published_date": "2022-10-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035394/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035393/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035390/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000177136422000009/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 82291250,
+      "volume_vs_avg_20d": 1.54,
+      "return_20d_pct": -18.25,
+      "return_5d_pct": -17.39,
+      "split_last": {
+        "date": "2022-08-25",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2022-10-24",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022019867/tsla-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-19",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022034639/tsla-8k_20221019.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 39,
+      "shares_bought": 0,
+      "shares_sold": 19503751,
+      "value_bought": 0,
+      "value_sold": 3949921937,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035394/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035393/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000089924322035390/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000177136422000009/edgardoc.xml"
+      ],
+      "net_shares": -19503751,
+      "net_value": -3949921937,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2022-11-09",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 21454000000,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:Revenues",
+        "ttm": 74863000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3292000000,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 11187000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.05,
+        "latest_quarter_filed": "2022-10-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.35,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3157752449,
+        "as_of": "2022-10-18",
+        "filed": "2022-10-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 19532000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-24",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 1418000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 560785257418,
+      "pe_ttm": 24.16
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

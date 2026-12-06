@@ -1,0 +1,175 @@
+{
+  "ticker": "HAL",
+  "date": "2022-12-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-05",
+  "news_cutoff": "2022-12-05T21:00:00Z",
+  "generated_at": "2026-12-06T05:55:21Z",
+  "collected_at": "2026-12-06T05:55:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Halliburton\" stock after:2022-12-01 before:2022-12-06",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HAL/history",
+      "title": "HAL daily price history (Yahoo Finance)",
+      "snippet": "close 36.82 on 2022-12-05",
+      "published_date": "2022-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000045012.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000045012.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1389 Oil & Gas Field Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000067/hal-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-26",
+      "published_date": "2022-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000013/hal-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-04",
+      "published_date": "2022-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000065/hal-20221025.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-25",
+      "published_date": "2022-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8999835,
+      "volume_vs_avg_20d": 1.2,
+      "return_20d_pct": -4.31,
+      "return_5d_pct": 2.62,
+      "dividend_last": {
+        "ex_date": "2022-09-06",
+        "amount": 0.12
+      },
+      "dividends_ttm": 0.405,
+      "dividend_yield_ttm_pct": 1.1
+    },
+    "company": {
+      "sic": "1389",
+      "industry": "Oil & Gas Field Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000045012.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2022-10-26",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000067/hal-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-25",
+        "items": "2.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000065/hal-20221025.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-04",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000013/hal-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000045012.json",
+      "point_in_time": "facts filed on or before 2022-12-05",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 5357000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 18992000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 549000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1757000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 600000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 300001.63,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 908046777,
+        "as_of": "2022-10-19",
+        "filed": "2022-10-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1977000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7927000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.0
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "tier": "sp500"
+    }
+  }
+}

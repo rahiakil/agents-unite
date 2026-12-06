@@ -1,0 +1,161 @@
+{
+  "ticker": "GOOG",
+  "date": "2022-12-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-12-05",
+  "news_cutoff": "2022-12-05T21:00:00Z",
+  "generated_at": "2026-12-06T05:55:21Z",
+  "collected_at": "2026-12-06T05:55:21Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Alphabet\" stock after:2022-12-01 before:2022-12-06",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFNzN0RRZm41MHhqUWlKdkEtWGcxc21qaHZQVUplQ2dVc0Q2b3RuR2pmVlc1alEyOGRXUUp4QVR6TldUR3I5V2xRb3JORTBJa2ZiWmFnU3FHeHMzSDJxVE1SUWNuOWx2cFlhTldaYWNKekNscEtsZjdPWUo1cndMMWlfTTNTa0wzdmZLU0lRczhsT2tvUlFMMGVOV0pJRUxjSEEwejBibW8zdVhVWFlEZHBlbw?oc=5",
+      "title": "New Zealand plans law to require Facebook, Google to pay for news",
+      "snippet": "Reuters, 2022-12-04T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-12-04T08:00:00+00:00",
+      "published_date": "2022-12-04",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDgtdnM0SVNYVmxBV3RUYnp6dTU3WVV5Q2FSTGlrWWlPNTF4MDRvWG9yWmNIcENIckI3OTVQUWFEU1lpUlhpTVhONjAwbjNXWDctXy1acTZndm5zdlBxOE9tbXdGYTkwLWdOak50aG5YZlItakJtdHVDUGZCUHNXQUQydDVnWjZ0TTlWX2hIdlRvNEwzNU41WjRodHRidjlWbFozeHRXQWhLQ0JEQXAwOWlaSTFOQVAydWc?oc=5",
+      "title": "Google hires law firm Perkins Coie to fight RNC's spam filter lawsuit",
+      "snippet": "Reuters, 2022-12-02T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-12-02T08:00:00+00:00",
+      "published_date": "2022-12-02",
+      "date_precision": "day",
+      "lexicon_compound": -0.784,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GOOG/history",
+      "title": "GOOG daily price history (Yahoo Finance)",
+      "snippet": "close 99.87 on 2022-12-05",
+      "published_date": "2022-12-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-12-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 25437870,
+      "volume_vs_avg_20d": 0.78,
+      "return_20d_pct": 15.19,
+      "return_5d_pct": 3.76,
+      "split_last": {
+        "date": "2022-07-18",
+        "ratio": "20:1"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "point_in_time": "facts filed on or before 2022-12-05",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 69092000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 282113000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 13910000000,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 66990000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 1.07,
+        "latest_quarter_filed": "2022-10-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 113.27,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 12971000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 21984000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14653000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-26",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.88
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

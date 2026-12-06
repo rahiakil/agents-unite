@@ -1,0 +1,180 @@
+{
+  "ticker": "DLTR",
+  "date": "2022-09-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-07",
+  "news_cutoff": "2022-09-07T20:00:00Z",
+  "generated_at": "2026-12-06T19:36:01Z",
+  "collected_at": "2026-12-06T19:36:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar Tree\" stock after:2022-09-03 before:2022-09-08",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNEp0S0J6WFpMelNHbzZHTzMxYWVlUVI2QUFrYTM5SGVNQ1RLWk1SRlBPemFmUFlwa2R0aGZ2OVAyeXJpU01LTlBPdnM2TTlRdGotelpMc01ZRFpTSWxkYm11Qjg1YzZuaDRucGh5Yy0zRjh1VXhJQ1piNm5RYjNyS2lmb19rend6R2VuX1pFN1JVaXVLZVd3Q3dNR3MzdHZaLVNLT0xQQnduVklSXzBickxxd3RQY3hCSnZFaERHbl9mVmRmcTVTaNIBzgFBVV95cUxOMUxTRUd6S1N3Sk4wQ25JN3ZlbGYwRVBYY0RpdmNzM0ZiYnVIV2xVbU9PVVVDRE14N3Y3bndKN3p6YUFtRk9adVcxNU1TNjFNRlF6Yy11RXAycFNmd3pXRzFTekdBdC1CczRUdTlYWUwxQ1BpVXV6NjhkRTFWdGdrdGFBWWdMLVgyQUQyYUU1RTNneTctUWF4TkstaWlJc2tFRjVORi02QzlueW1VMWhOVlh5TnJseFY4M0RMdFItcnRKbEJpcUg4S1FtbGVUdw?oc=5",
+      "title": "Woman behind bars after crash at Dollar Tree",
+      "snippet": "Eyewitness News (WEHT/WTVW), 2022-09-06T07:00:00+00:00",
+      "publisher": "Eyewitness News (WEHT/WTVW)",
+      "published": "2022-09-06T07:00:00+00:00",
+      "published_date": "2022-09-06",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DLTR/history",
+      "title": "DLTR daily price history (Yahoo Finance)",
+      "snippet": "close 143.12 on 2022-09-07",
+      "published_date": "2022-09-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000935703.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000062/dltr-20220730.htm",
+      "title": "SEC 10-Q filed 2022-08-25",
+      "published_date": "2022-08-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000020/dltr-20220129.htm",
+      "title": "SEC 10-K filed 2022-03-15",
+      "published_date": "2022-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000059/dltr-20220825.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-08-25",
+      "published_date": "2022-08-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3068575,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": -15.29,
+      "return_5d_pct": 3.73
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000935703.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2022-08-25",
+        "report_date": "2022-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000062/dltr-20220730.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-08-25",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000059/dltr-20220825.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-15",
+        "report_date": "2022-01-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570322000020/dltr-20220129.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935703.json",
+      "point_in_time": "facts filed on or before 2022-09-07",
+      "revenue": {
+        "latest_quarter_end": "2022-07-30",
+        "latest_quarter": 6768500000,
+        "latest_quarter_filed": "2022-08-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 27169400000,
+        "ttm_end": "2022-07-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-07-30 - YTD 2021-07-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-30",
+        "latest_quarter": 359900000,
+        "latest_quarter_filed": "2022-08-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1567300000,
+        "ttm_end": "2022-07-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-07-30 - YTD 2021-07-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-30",
+        "latest_quarter": 1.61,
+        "latest_quarter_filed": "2022-08-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.98,
+        "ttm_end": "2022-07-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-07-30 - YTD 2021-07-31"
+      },
+      "shares_outstanding": {
+        "value": 223936965,
+        "as_of": "2022-08-23",
+        "filed": "2022-08-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 742400000,
+        "as_of": "2022-07-30",
+        "filed": "2022-08-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3419300000,
+        "as_of": "2022-07-30",
+        "filed": "2022-08-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 32049858431,
+      "pe_ttm": 20.5
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

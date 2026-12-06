@@ -1,0 +1,209 @@
+{
+  "ticker": "L",
+  "date": "2022-11-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-11-30",
+  "news_cutoff": "2022-11-30T21:00:00Z",
+  "generated_at": "2026-12-06T06:20:18Z",
+  "collected_at": "2026-12-06T06:20:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Loews\" stock after:2022-11-26 before:2022-12-01",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/L/history",
+      "title": "L daily price history (Yahoo Finance)",
+      "snippet": "close 58.15 on 2022-11-30",
+      "published_date": "2022-11-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060086.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-11-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000060086.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000109/l-20220930.htm",
+      "title": "SEC 10-Q filed 2022-10-31",
+      "published_date": "2022-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000007/l-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-08",
+      "published_date": "2022-02-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000104/l-20221031.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-31",
+      "published_date": "2022-10-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000120/wf-form4_166967191688611.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000121/wf-form4_166967194318867.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000119/wf-form4_166967189309088.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 644335,
+      "volume_vs_avg_20d": 4.13,
+      "return_20d_pct": 2.94,
+      "return_5d_pct": 1.84,
+      "dividend_last": {
+        "ex_date": "2022-11-22",
+        "amount": 0.063
+      },
+      "dividends_ttm": 0.252,
+      "dividend_yield_ttm_pct": 0.43
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000060086.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2022-10-31",
+        "report_date": "2022-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000109/l-20220930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-10-31",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000104/l-20221031.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-08",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008622000007/l-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/60086/000006008622000120/wf-form4_166967191688611.xml",
+        "https://www.sec.gov/Archives/edgar/data/60086/000006008622000121/wf-form4_166967194318867.xml",
+        "https://www.sec.gov/Archives/edgar/data/60086/000006008622000119/wf-form4_166967189309088.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000060086.json",
+      "point_in_time": "facts filed on or before 2022-11-30",
+      "revenue": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 3461000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 13912000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 143000000,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1086000000,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-09-30",
+        "latest_quarter": 0.54,
+        "latest_quarter_filed": "2022-10-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.02,
+        "ttm_end": "2022-09-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-09-30 - YTD 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 237427052,
+        "as_of": "2022-10-28",
+        "filed": "2022-10-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 886000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8475000000,
+        "as_of": "2022-09-30",
+        "filed": "2022-10-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 13806383074,
+      "pe_ttm": 14.47
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-line Insurance",
+      "tier": "sp500"
+    }
+  }
+}

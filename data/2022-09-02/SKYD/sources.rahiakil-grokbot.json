@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2022-09-02",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-09-02",
+  "news_cutoff": "2022-09-02T20:00:00Z",
+  "generated_at": "2026-12-06T21:57:40Z",
+  "collected_at": "2026-12-06T21:57:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2022-08-29 before:2022-09-03",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGpwTElocmEzTlJQYmZLVVdpNGFYVFc1X0QwZzJyS0tEallvMl9PSnJZZ3B3VTR6VERyb2JXRVNDeVlDZWJWdUVUTFJIeUw2dVlnN2ZOZmNKR2IyWmFFU1VXWHNadGYzWlAzMEJ0czhXUm9nbVJEMzBzTU5OYnBpZ0dHelBjUGp3Qk45YV9GVHVaTTdXX0xHclY2X2hLRlE3cm42VUk4RFNxVEl5cDktTi14QVc?oc=5",
+      "title": "Celebrate the Visionary Women Behind 'Luck,' the Animated Feature Film from Apple Original Films by Skydance Animation",
+      "snippet": "No Film School, 2022-08-31T07:00:00+00:00",
+      "publisher": "No Film School",
+      "published": "2022-08-31T07:00:00+00:00",
+      "published_date": "2022-08-31",
+      "date_precision": "day",
+      "lexicon_compound": 0.908,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 23.12 on 2022-09-02",
+      "published_date": "2022-09-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-09-02",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9428220,
+      "volume_vs_avg_20d": 1.07,
+      "return_20d_pct": -4.7,
+      "return_5d_pct": -7.15,
+      "dividend_last": {
+        "ex_date": "2022-06-14",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.96,
+      "dividend_yield_ttm_pct": 4.15
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2022-09-02"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "INTC",
+  "date": "2022-08-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-18",
+  "news_cutoff": "2022-08-18T20:00:00Z",
+  "generated_at": "2026-12-06T23:28:04Z",
+  "collected_at": "2026-12-06T23:28:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intel\" stock after:2022-08-14 before:2022-08-19",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VMDJBTmV2bmFTYVBubW1pelctb1BGV09YWFdZMGItSUZuTlA1MW9OeFV4ME42RWpTdUx5NzBfc0JuV3Vfc0NQRnM3blhDc1RIQ1JBNGk3RV9LR3dHYkRMeUlGTzF3dTRKMGl5X0pzRm9nZm9Lbm5GYWp2dw?oc=5",
+      "title": "Asus offers Intel-based GPU workstation",
+      "snippet": "Jon Peddie, 2022-08-15T07:00:00+00:00",
+      "publisher": "Jon Peddie",
+      "published": "2022-08-15T07:00:00+00:00",
+      "published_date": "2022-08-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTC/history",
+      "title": "INTC daily price history (Yahoo Finance)",
+      "snippet": "close 36.2 on 2022-08-18",
+      "published_date": "2022-08-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000030/intc-20220702.htm",
+      "title": "SEC 10-Q filed 2022-07-29",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/intc-20211225.htm",
+      "title": "SEC 10-K filed 2022-01-27",
+      "published_date": "2022-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000029/intc-20220728.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-28",
+      "published_date": "2022-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000112760222021238/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 45436825,
+      "volume_vs_avg_20d": 0.54,
+      "return_20d_pct": -10.86,
+      "return_5d_pct": 1.71,
+      "dividend_last": {
+        "ex_date": "2022-08-04",
+        "amount": 0.365
+      },
+      "dividends_ttm": 1.443,
+      "dividend_yield_ttm_pct": 3.99
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000050863.json"
+    },
+    "filings": {
+      "form4_30d": 8,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2022-07-29",
+        "report_date": "2022-07-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000030/intc-20220702.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-28",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000029/intc-20220728.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-01-27",
+        "report_date": "2021-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/intc-20211225.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/50863/000112760222021238/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
+      "point_in_time": "facts filed on or before 2022-08-18",
+      "revenue": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": 15321000000,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 73394000000,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-07-02 - YTD 2021-06-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": -454000000,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 19105000000,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-07-02 - YTD 2021-06-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-02",
+        "latest_quarter": -0.11,
+        "latest_quarter_filed": "2022-07-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.68,
+        "ttm_end": "2022-07-02",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-07-02 - YTD 2021-06-26"
+      },
+      "shares_outstanding": {
+        "value": 4106000000,
+        "as_of": "2022-07-02",
+        "filed": "2022-07-29",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4390000000,
+        "as_of": "2022-07-02",
+        "filed": "2022-07-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 32548000000,
+        "as_of": "2022-07-02",
+        "filed": "2022-07-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 148637200000,
+      "pe_ttm": 7.74
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

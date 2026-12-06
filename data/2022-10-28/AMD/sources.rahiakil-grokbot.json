@@ -1,0 +1,192 @@
+{
+  "ticker": "AMD",
+  "date": "2022-10-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-28",
+  "news_cutoff": "2022-10-28T20:00:00Z",
+  "generated_at": "2026-12-06T14:24:41Z",
+  "collected_at": "2026-12-06T14:24:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AMD\" stock after:2022-10-24 before:2022-10-29",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTdWd3YwWTJnRmxJS3RxYzI4aEt0REZLYzNJdjR6WTZxc25mTVl3ODMybUFPQ0xZZ0JxQm5uaHlyVWNnX1IycGU1bEdLTGdjVzVxQWdqaVlPejgyTVNWME5PM1hScHVMcVBKUWZYTDYtWnZLQkhseHhuUkZMOWdtX1haWnM3Skkwbno2M3RLQlN0WUNDNWVCb0I2ODg?oc=5",
+      "title": "AMD earnings preview: expectations and outlook",
+      "snippet": "IG, 2022-10-27T07:00:00+00:00",
+      "publisher": "IG",
+      "published": "2022-10-27T07:00:00+00:00",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzZNZW1yMV9Mc2dpQlcteHB4U2ptWWQyNlFBUnEwR2ZhUTJsV3lXOHhBbVVfTlhjVGRoU2hZbjhUdFZRRVhZekZPMzFxTFNBcE0wcjZoWUk2YzhJWlFReDY0djUtdWpuVTNKMFN3MjVadnIyVFVEUkd1emc4d1p6amVCUV9vWVNMUVFxejB3eXhJVWlKSDJLQmVUTjBvQmR0Ym5GTmdwOHBKSk93VVNBWVBoNWlHeFZaaUVjMkdQU3o?oc=5",
+      "title": "AMD Instinct MI100 with Arcturus GPU pictured without cooler, beautiful card",
+      "snippet": "TweakTown, 2022-10-25T07:00:00+00:00",
+      "publisher": "TweakTown",
+      "published": "2022-10-25T07:00:00+00:00",
+      "published_date": "2022-10-25",
+      "date_precision": "day",
+      "lexicon_compound": -0.485,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMD/history",
+      "title": "AMD daily price history (Yahoo Finance)",
+      "snippet": "close 62.01 on 2022-10-28",
+      "published_date": "2022-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000002488.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm",
+      "title": "SEC 10-Q filed 2022-08-03",
+      "published_date": "2022-08-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm",
+      "title": "SEC 10-K filed 2022-02-03",
+      "published_date": "2022-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000163/amd-20221006.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-10-06",
+      "published_date": "2022-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 94584595,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": -2.13,
+      "return_5d_pct": 5.42
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000002488.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 19,
+      "earnings_8k": {
+        "filing_date": "2022-10-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000163/amd-20221006.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-08-03",
+        "report_date": "2022-06-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-03",
+        "report_date": "2021-12-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "point_in_time": "facts filed on or before 2022-10-28",
+      "revenue": {
+        "latest_quarter_end": "2022-06-25",
+        "latest_quarter": 6550000000,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 21576000000,
+        "ttm_end": "2022-06-25",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-06-25 - YTD 2021-06-26"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-25",
+        "latest_quarter": 447000000,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 3130000000,
+        "ttm_end": "2022-06-25",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-06-25 - YTD 2021-06-26"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-25",
+        "latest_quarter": 0.28,
+        "latest_quarter_filed": "2022-08-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.39,
+        "ttm_end": "2022-06-25",
+        "ttm_basis": "FY 2021-12-25 + YTD 2022-06-25 - YTD 2021-06-26"
+      },
+      "shares_outstanding": {
+        "value": 1614320900,
+        "as_of": "2022-07-28",
+        "filed": "2022-08-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4964000000,
+        "as_of": "2022-06-25",
+        "filed": "2022-08-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2465000000,
+        "as_of": "2022-06-25",
+        "filed": "2022-08-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 100104039009,
+      "pe_ttm": 25.95
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "ticker": "ORCL",
+  "date": "2022-10-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-10-28",
+  "news_cutoff": "2022-10-28T20:00:00Z",
+  "generated_at": "2026-12-06T14:24:41Z",
+  "collected_at": "2026-12-06T14:24:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Oracle\" stock after:2022-10-24 before:2022-10-29",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3NISkVobFgyLXc1ZU40bjVySk9qVUhjM2RWMWk3OTFGNlhMb1hqcldYanBsd0c2ZjJDZllhbGh3X0VvRXp4VldrSGk5OFF5YkZSYkV6U3BtZ0w4eVBPLVBYemdxOFFKVVZsWFhxbGJTb3ZTM3Fub2s3VWd2YzM2MndhVGU2bzd0ZkRhM1FrcjR3NFNNaWsyR2owdzY5YXB1azZaYmRESllFRlNDaGpF?oc=5",
+      "title": "Oracle Salaries: See How Much It Pays Engineers, Developers, and More",
+      "snippet": "Business Insider, 2022-10-27T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-10-27T07:00:00+00:00",
+      "published_date": "2022-10-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU25pcWhTWEV4UFF5VnVkOEtpODNVVFZjTkNJNWU2dldySHdRekhyN1hVVTc0OFhycGhCQUpuVGRqVUY3UjMxZ25tQURNWFI1YkxTeFpwQ2dNRUdSUzVKbWlJLVJVbFdpcXBDOFI5LXRHTEo3Vi1QVDlzVzdoSjZOcUhaYWQ0RXE2bnFGT0RhRzE5R2VpVWJJMnBZZUpUMzJ1dGc?oc=5",
+      "title": "Is Oracle Scaling Back Hiring in Tech Hubs Such as Silicon Valley?",
+      "snippet": "Dice, 2022-10-26T07:00:00+00:00",
+      "publisher": "Dice",
+      "published": "2022-10-26T07:00:00+00:00",
+      "published_date": "2022-10-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ORCL/history",
+      "title": "ORCL daily price history (Yahoo Finance)",
+      "snippet": "close 77.36 on 2022-10-28",
+      "published_date": "2022-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-10-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001341439.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022031545/orcl-10q_20220831.htm",
+      "title": "SEC 10-Q filed 2022-09-13",
+      "published_date": "2022-09-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm",
+      "title": "SEC 10-K filed 2022-06-21",
+      "published_date": "2022-06-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022031466/orcl-8k_20220912.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-09-12",
+      "published_date": "2022-09-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000112760222024442/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9442695,
+      "volume_vs_avg_20d": 0.93,
+      "return_20d_pct": 26.67,
+      "return_5d_pct": 6.41,
+      "dividend_last": {
+        "ex_date": "2022-10-11",
+        "amount": 0.32
+      },
+      "dividends_ttm": 1.28,
+      "dividend_yield_ttm_pct": 1.65
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001341439.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2022-09-13",
+        "report_date": "2022-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022031545/orcl-10q_20220831.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-09-12",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022031466/orcl-8k_20220912.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-06-21",
+        "report_date": "2022-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 200000,
+      "value_bought": 0,
+      "value_sold": 14979200,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1341439/000112760222024442/form4.xml"
+      ],
+      "net_shares": -200000,
+      "net_value": -14979200,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "point_in_time": "facts filed on or before 2022-10-28",
+      "revenue": {
+        "latest_quarter_end": "2022-08-31",
+        "latest_quarter": 11445000000,
+        "latest_quarter_filed": "2022-09-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 44157000000,
+        "ttm_end": "2022-08-31",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-08-31 - YTD 2021-08-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-08-31",
+        "latest_quarter": 1548000000,
+        "latest_quarter_filed": "2022-09-13",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5992000000,
+        "ttm_end": "2022-08-31",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-08-31 - YTD 2021-08-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-08-31",
+        "latest_quarter": 0.58,
+        "latest_quarter_filed": "2022-09-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.18,
+        "ttm_end": "2022-08-31",
+        "ttm_basis": "FY 2022-05-31 + YTD 2022-08-31 - YTD 2021-08-31"
+      },
+      "shares_outstanding": {
+        "value": 2695653000,
+        "as_of": "2022-09-08",
+        "filed": "2022-09-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10448000000,
+        "as_of": "2022-08-31",
+        "filed": "2022-09-13",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-05-31",
+        "filed": "2022-06-21",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 208535716080,
+      "pe_ttm": 35.49
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2022-03-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-08",
+  "news_cutoff": "2022-03-08T21:00:00Z",
+  "generated_at": "2026-12-07T17:36:57Z",
+  "collected_at": "2026-12-07T17:36:57Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-03-04 before:2022-03-09",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CemZubmkzRXRxcld3bm9nTXdjb3VBT1hwcV9KaDJITjQ5Xzc2RjA4M0k1cTc4Y1BDYXU5VlFZUTJqSzI0dDdKa3dXMXNjX0pOTlNlX3R5czRib1c4SmpJbnBoRFdIdERSdnhQaUNqTTZmOHJsaHNIdw?oc=5",
+      "title": "How BlackRock, Vanguard, and UBS Are Screwing the World",
+      "snippet": "The New Republic, 2022-03-07T08:00:00+00:00",
+      "publisher": "The New Republic",
+      "published": "2022-03-07T08:00:00+00:00",
+      "published_date": "2022-03-07",
+      "date_precision": "day",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45QXdobHl3OS1NcWdDcjZUUWVuSjNlMmZORWlhM1lMa19wcHZFV3BwTDQ3OWZNa3c4c3h2VlBVSWs1X25sU2NQMEZQNFF1V2ZGc3dwQllEZDVnUzdYNm42N0pvUFFnd0dMaHJyaFktM2xYbWhxdVlrcQ?oc=5",
+      "title": "\u20ac1.2 million Cork home in 'Blackrock Triangle' to go jingle-jangle",
+      "snippet": "Irish Examiner, 2022-03-05T08:00:00+00:00",
+      "publisher": "Irish Examiner",
+      "published": "2022-03-05T08:00:00+00:00",
+      "published_date": "2022-03-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 662.87 on 2022-03-08",
+      "published_date": "2022-03-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 959210,
+      "volume_vs_avg_20d": 1.23,
+      "return_20d_pct": -18.86,
+      "return_5d_pct": -7.27,
+      "dividend_last": {
+        "ex_date": "2022-03-04",
+        "amount": 4.88
+      },
+      "dividends_ttm": 17.27,
+      "dividend_yield_ttm_pct": 2.61
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-03-08"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

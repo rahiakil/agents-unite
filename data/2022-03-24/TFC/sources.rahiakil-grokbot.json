@@ -1,0 +1,250 @@
+{
+  "ticker": "TFC",
+  "date": "2022-03-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-24",
+  "news_cutoff": "2022-03-24T20:00:00Z",
+  "generated_at": "2026-12-07T16:04:55Z",
+  "collected_at": "2026-12-07T16:04:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Truist Financial\" stock after:2022-03-20 before:2022-03-25",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TFC/history",
+      "title": "TFC daily price history (Yahoo Finance)",
+      "snippet": "close 58.79 on 2022-03-24",
+      "published_date": "2022-03-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000092230.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223021000078/tfc-20210930.htm",
+      "title": "SEC 10-Q filed 2021-11-02",
+      "published_date": "2021-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223022000008/tfc-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-23",
+      "published_date": "2022-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223022000003/tfc-20220118.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-01-18",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000224/f4_a1e2k00000rxlgtual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000222/f4_a1e2k00000rxlavual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000220/f4_a1e2k00000rxlaqual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000218/f4_a1e2k00000rxlb0ual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000216/f4_a1e2k00000rxlalual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000214/f4_a1e2k00000rxlagual-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000212/f4_a1e2k00000rxlawua1-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000166427222000210/f4_a1e2k00000rxlarua1-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7480765,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -0.71,
+      "return_5d_pct": -0.08,
+      "dividend_last": {
+        "ex_date": "2022-02-10",
+        "amount": 0.48
+      },
+      "dividends_ttm": 1.89,
+      "dividend_yield_ttm_pct": 3.21
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NC",
+      "source_url": "https://data.sec.gov/submissions/CIK0000092230.json"
+    },
+    "filings": {
+      "form4_30d": 52,
+      "form4_90d": 65,
+      "10-K": {
+        "filing_date": "2022-02-23",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223022000008/tfc-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-01-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223022000003/tfc-20220118.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-11-02",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223021000078/tfc-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000224/f4_a1e2k00000rxlgtual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000222/f4_a1e2k00000rxlavual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000220/f4_a1e2k00000rxlaqual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000218/f4_a1e2k00000rxlb0ual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000216/f4_a1e2k00000rxlalual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000214/f4_a1e2k00000rxlagual-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000212/f4_a1e2k00000rxlawua1-live.xml",
+        "https://www.sec.gov/Archives/edgar/data/92230/000166427222000210/f4_a1e2k00000rxlarua1-live.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "point_in_time": "facts filed on or before 2022-03-24",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 3411000000,
+        "latest_quarter_filed": "2022-02-23",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 13774000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1524000000,
+        "latest_quarter_filed": "2022-02-23",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 6033000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1.14,
+        "latest_quarter_filed": "2022-02-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 4.51,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1328120453,
+        "as_of": "2022-01-31",
+        "filed": "2022-02-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 20295000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-23",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 35913000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-23",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 78080201432,
+      "pe_ttm": 13.04
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

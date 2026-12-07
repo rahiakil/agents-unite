@@ -1,0 +1,137 @@
+{
+  "ticker": "COIN",
+  "date": "2022-04-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-04",
+  "news_cutoff": "2022-04-04T20:00:00Z",
+  "generated_at": "2026-12-07T12:13:29Z",
+  "collected_at": "2026-12-07T12:13:29Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coinbase\" stock after:2022-03-31 before:2022-04-05",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYU9pQUlCQUlfOGI5TFdGN1Y2ZzBYRnZwaklaaktzcXhfMnJPRTREaVpidjBOUHgxLVR6eV9WR3kwZC0yQjhNMjBKUTh1eHgtaXdBSE1SY0JsdjJHaTJyN0duWmJiUXAwWENfWFVmYjBiR1FzSFlhQ3VzTFdTNXJ1M1ZPMEhzMDc5QVdIYThtcElRVnBIZEVMVXhTdE0wZFI0d0JITkJZcTFzVzY2Y0loSnJVUFZybkJBcGc?oc=5",
+      "title": "Coinbase and MetaMask Warn Over Privacy as Global Crypto Rules Take Shape",
+      "snippet": "Barron's, 2022-04-01T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2022-04-01T07:00:00+00:00",
+      "published_date": "2022-04-01",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COIN/history",
+      "title": "COIN daily price history (Yahoo Finance)",
+      "snippet": "close 191.65 on 2022-04-04",
+      "published_date": "2022-04-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4047785,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": 18.93,
+      "return_5d_pct": -4.85
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001679788.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "point_in_time": "facts filed on or before 2022-04-04",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2498463000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 7839444000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 855168000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 3096958000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 3.89,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 17.47,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "cash": {
+        "value": 17680662000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3384795000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 10.97
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

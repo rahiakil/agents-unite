@@ -1,0 +1,249 @@
+{
+  "ticker": "NFLX",
+  "date": "2022-04-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-22",
+  "news_cutoff": "2022-04-22T20:00:00Z",
+  "generated_at": "2026-12-07T10:39:27Z",
+  "collected_at": "2026-12-07T10:39:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2022-04-18 before:2022-04-23",
+  "news_stats": {
+    "raw": 75,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XXzBBeXdqVVRlQS03SkVzTXZJdmt3ZEE1UnRpN0luaTlQcENxOVVJVHFHQXBoMDh2WDRjaWRyU1VhU0ZqZUg3RmQ3MHd4TlgyeGlWQ1ZkU2VZWkNZS3pBR2RTTFdrdW9vcGc?oc=5",
+      "title": "Netflix\u2019s Rivals Grow Share of U.S. Streaming App Usage to 61% in Q1 2022",
+      "snippet": "Sensor Tower, 2022-04-21T16:14:48+00:00",
+      "publisher": "Sensor Tower",
+      "published": "2022-04-21T16:14:48+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR1BDUUZWWVVxVUZOcTJpOHJfbUxvd2VMRTB0M0RDLV8xZmZMUDdOdGR3anJ5NXkyNE83cTM3WTQ2SXZWTFljd0xDOG9mcWZaQlY2Wnk5ZDBFOWNjQnNiYUI1VTVodHl4Z0NJQlJCVkZVZ1BOVTVuU2dXNlVfWlRHd1VYSTRmaVppM2ZwSVZDa0pDNlBRV3dIQmR1ck41Wmg5OEtmYkpWR19xdFpGNTMzLTNZeGV0ZkE?oc=5",
+      "title": "US hedge fund billionaire sells Netflix stake at huge loss",
+      "snippet": "The Guardian, 2022-04-21T07:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHNKNF9mTVNLbEdhMEQ5ODJURl9tamUyOTBnblJhWDJVa0lvYk5xb241Mk16WTE3bmNfWHF4OTRka0lMMV9INjYySmdGQlNWQ2FkNlU3dTZOX1Z2LWNIY2hxOU51UlBvWTNfT2lkb1FqZ1FWSmJkdVVmLWxTZU5NbzVsX1k?oc=5",
+      "title": "Trevor Noah: \u2018Without Netflix, there\u2019s no Netflix and chill\u2019",
+      "snippet": "The Guardian, 2022-04-21T07:00:00+00:00",
+      "publisher": "The Guardian",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FUjF2YzVwZjU4YUM3VTB3Uk5TTTNtWjF0NmxOejdhSGNjWXBRVHpyNDYyWGZYbzhOdFBSVzZXc3p2X0gtMGZOaFE3VHF1dHloc0M1TjNBM3dKQzhfLTBuVmd0SFVPX0hWaTZ6dVZuQQ?oc=5",
+      "title": "People Are Upset With Netflix, Near-Term Stock Forecast Looks Cloudy",
+      "snippet": "Market Realist, 2022-04-21T07:00:00+00:00",
+      "publisher": "Market Realist",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnJfUWJMaVZfV2o1TFN3aWM1SzVZNklHdThDVHFSa2NTSjBhb0lpY0M2UVV5dThaTmZub0ZiMUlpNXZKOFlFb1FaNEJhc002VG1QODRnNUF0UnQ5TFRUbmphUEtVTHBWRGt4SFN2MDY1ZkNiRUlKaVhtWDA4YmtyUVlHX1pCcHYtSHRVcExkZ3NsY2plb3lESXVNMWQxRXVSM0lEZ1FUelFnQXlmcHo2NW1pLVA1UEJzY1dyTFpzbjFOZzRZTzlJTHZiejE?oc=5",
+      "title": "Now streaming commercials: Netflix\u2019s 180-degree turn stuns advertisers",
+      "snippet": "SMH.com.au, 2022-04-21T07:00:00+00:00",
+      "publisher": "SMH.com.au",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXVWLWRFQlZRNTlrLXRMQlpXVmhEclVwNXlBSnZBS0REM2YwcDZKeEUzTG45bTFDclc5aXJvR01BVGYtSjNCV2VaUlNwX0ZveWIwTlN1SXFSdHQtMVJ2cDRHNkdhZWRRNkhlQS1ieWNuV3BmQkViQzdyaW9valNnR3NwYnN5SGJa?oc=5",
+      "title": "Netflix\u2019s Bad Habits Have Caught Up With It",
+      "snippet": "Vulture, 2022-04-21T07:00:00+00:00",
+      "publisher": "Vulture",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZV95OTBCZkVwSDRnYVFnaXgzNGZrWWNQQzF2NEdIc2NzcEJSU1ctclA1c2RKZTFIS052M21LeFgtZlBxOF81Qk9idFdNX1FIbkRJMG1SZHBTamtYOHZ6Sk5ISXdna3dTdGNzQ29GcUJzc2N1TmgwUXZtZ0ZkaHZLemJXbFpndkI3cnRzLXR4STgwYlNxUHZEc0lxQVpvd2dldDhHeEFrUWRLNzJ5YjQ0UENxYnlDU3N2SEE1RTFlV0pGU1hZWEpVb1lYTmZXQ1B2QVQwZ2JSMFR0LVMydktrcUhn?oc=5",
+      "title": "Netflix, Facing Reality Check, Vows to Curb Its Profligate Ways",
+      "snippet": "WSJ, 2022-04-21T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaZWNyYXU0SVVNY3Njd2xHR2dlT0Jqems5dFFCV0ptVXdSblVyRHlBNklyZW5POVIxdGNNUk9nZ05aQTBNdllnNFpyMWwtMTdaakMxWG5TU0VOeElDcFI2MEhITUgzQThSYjJSa2VzTkp3YU5ZNUtGNXl0dw?oc=5",
+      "title": "Netflix's Huge Subscriber Loss Is Only The Beginning",
+      "snippet": "ScreenRant, 2022-04-21T07:00:00+00:00",
+      "publisher": "ScreenRant",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGVOT054TkwxdDdWaWhfNEIxT3NKRXdXMmF4MmFQSzUyT2dIUDBRZHp4eUFrSExhWVdsLU1Ja1FyT21BalBjUGtfd1htejM2VG1lSWJ0MnFDWG5SUDc0cC0xRXJIZ3RuLUJTODJCNzhBYkhZeTA0d01HdjlZOGVNN3FhTVNsbUk?oc=5",
+      "title": "Netflix Stock Crashes as Streak of Subscriber Growth Ends",
+      "snippet": "The Motley Fool, 2022-04-21T07:00:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDJhVEpzdGZUbW1ScjhGX2dyd0VJOERmVDA0M0hPWW1lOVpDeTVNWklGMmVxak0tVHVsaHNCYy1wSkFrNktBdGEtckFHLThjVE9FRXh6QmhOeVkzLTFhb0ZMZjgtRTNCRktod1BPOVlqVm5Ja1FpYXRpTGtNNWRYU0Nod0pBU0FWSTBIQmZMcw?oc=5",
+      "title": "Hedge Fund Manager Bill Ackman Sells Entire Netflix Stake, Taking $400 Million Loss",
+      "snippet": "Variety, 2022-04-21T07:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 21.552 on 2022-04-22",
+      "published_date": "2022-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 141555900,
+      "volume_vs_avg_20d": 2.65,
+      "return_20d_pct": -42.64,
+      "return_5d_pct": -36.82
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2022-04-22",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 7867767000,
+        "latest_quarter_filed": "2022-04-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 30402329000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1597447000,
+        "latest_quarter_filed": "2022-04-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 5006960000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3.6,
+        "latest_quarter_filed": "2022-04-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.3,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 444273850,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-21",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6034501000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14534561000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 9574990015,
+      "pe_ttm": 1.91
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

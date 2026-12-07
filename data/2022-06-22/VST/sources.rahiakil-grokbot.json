@@ -1,0 +1,223 @@
+{
+  "ticker": "VST",
+  "date": "2022-06-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-22",
+  "news_cutoff": "2022-06-22T20:00:00Z",
+  "generated_at": "2026-12-07T05:29:43Z",
+  "collected_at": "2026-12-07T05:29:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Vistra\" stock after:2022-06-18 before:2022-06-23",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/VST/history",
+      "title": "VST daily price history (Yahoo Finance)",
+      "snippet": "close 22.71 on 2022-06-22",
+      "published_date": "2022-06-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692819.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001692819.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281922000011/vistra-20220331.htm",
+      "title": "SEC 10-Q filed 2022-05-06",
+      "published_date": "2022-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281922000005/vistra-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312522142900/d349979d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-06",
+      "published_date": "2022-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038567/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038519/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038139/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000120919122037236/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000120919122037234/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5860980,
+      "volume_vs_avg_20d": 0.78,
+      "return_20d_pct": -11.74,
+      "return_5d_pct": -1.09,
+      "dividend_last": {
+        "ex_date": "2022-06-21",
+        "amount": 0.177
+      },
+      "dividends_ttm": 0.647,
+      "dividend_yield_ttm_pct": 2.85
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001692819.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 23,
+      "10-Q": {
+        "filing_date": "2022-05-06",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281922000011/vistra-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-06",
+        "items": "2.02,5.07,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312522142900/d349979d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281922000005/vistra-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 8,
+      "sells": 0,
+      "shares_bought": 88050,
+      "shares_sold": 0,
+      "value_bought": 2010048,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038567/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038519/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000120919122038139/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000120919122037236/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1692819/000120919122037234/doc4.xml"
+      ],
+      "net_shares": 88050,
+      "net_value": 2010048,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692819.json",
+      "point_in_time": "facts filed on or before 2022-06-22",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3125000000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 11995000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -323000000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 425000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -0.72,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.8,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 431822253,
+        "as_of": "2022-05-03",
+        "filed": "2022-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1057000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 10473000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 9806683366,
+      "pe_ttm": 28.39
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

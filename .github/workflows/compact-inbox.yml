@@ -91,6 +91,7 @@ jobs:
       - name: Open PR with compacted data
         id: cpr
         if: success()
+        continue-on-error: true
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: |
@@ -107,14 +108,42 @@ jobs:
           add-paths: |
             data/
 
+      # create-pull-request pushes the branch and then calls the API. On a huge
+      # diff the API call can fail with "Server Error" after the push (run
+      # 47757052231). Retry opening the PR with gh, or reuse one that exists.
+      - name: Open PR with gh if the action failed after pushing
+        id: fallback
+        if: steps.cpr.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: bot/compact-${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null || { echo "::error::Branch $BRANCH was not pushed"; exit 1; }
+          for attempt in 1 2 3 4 5; do
+            PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+            if [ -z "$PR" ]; then
+              gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" \
+                --title "data: compact inbox reports" \
+                --body "Automated compaction from compact-inbox workflow. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
+              PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+            fi
+            [ -n "$PR" ] && break
+            sleep $((attempt * 20))
+          done
+          [ -n "$PR" ] || { echo "::error::Could not open a PR for $BRANCH"; exit 1; }
+          SHA=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$BRANCH" --jq .object.sha)
+          echo "number=$PR" >> "$GITHUB_OUTPUT"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+
       # Same pattern as update-readme.yml: approve held guard runs on the bot
       # PR, dispatch the guard as a fallback, then enable auto-merge.
       - name: Release Contributor Guard and enable auto-merge
-        if: steps.cpr.outputs.pull-request-number != ''
+        if: steps.cpr.outputs.pull-request-number != '' || steps.fallback.outputs.number != ''
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ steps.cpr.outputs.pull-request-number }}
-          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+          PR: ${{ steps.cpr.outputs.pull-request-number || steps.fallback.outputs.number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha || steps.fallback.outputs.sha }}
           BRANCH: bot/compact-${{ github.run_id }}
         run: |
           set -euo pipefail

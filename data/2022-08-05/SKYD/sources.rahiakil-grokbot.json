@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2022-08-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-05",
+  "news_cutoff": "2022-08-05T20:00:00Z",
+  "generated_at": "2026-12-07T00:43:25Z",
+  "collected_at": "2026-12-07T00:43:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2022-08-01 before:2022-08-06",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTm5qckQ1eVliTVB1cVA5THN3aUpWS2pfTERRUEJWcWtyUWdEOUNxa3dJMGhVMU81eDNmNG1PT2g3cGtWM1Y5RXF6Umc1VkV3OE43bmowanJtS3lqUXNzVXVUanphTVRfWHBKamNCaTNqN3V6OHVYOFhEQVhOV3RNXzZ5Y01NczcyRGhiaU1fdTFSOVNhRG5lMFVodngzbVk?oc=5",
+      "title": "'Luck' Reviews Roundup: Skydance Animation's First Film Is Unlucky With Critics",
+      "snippet": "Cartoon Brew, 2022-08-04T07:00:00+00:00",
+      "publisher": "Cartoon Brew",
+      "published": "2022-08-04T07:00:00+00:00",
+      "published_date": "2022-08-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 24.26 on 2022-08-05",
+      "published_date": "2022-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8878300,
+      "volume_vs_avg_20d": 1.64,
+      "return_20d_pct": -5.09,
+      "return_5d_pct": 2.58,
+      "dividend_last": {
+        "ex_date": "2022-06-14",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.96,
+      "dividend_yield_ttm_pct": 3.96
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2022-08-05"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "ticker": "PAYX",
+  "date": "2022-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-14",
+  "news_cutoff": "2022-07-14T20:00:00Z",
+  "generated_at": "2026-12-07T03:20:20Z",
+  "collected_at": "2026-12-07T03:20:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Paychex\" stock after:2022-07-10 before:2022-07-15",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PAYX/history",
+      "title": "PAYX daily price history (Yahoo Finance)",
+      "snippet": "close 113.14 on 2022-07-14",
+      "published_date": "2022-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000723531.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 8700 Services-Engineering, Accounting, Research, Management",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000095017022005198/payx-20220228.htm",
+      "title": "SEC 10-Q filed 2022-03-31",
+      "published_date": "2022-03-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353121000035/payx-20210531x10k.htm",
+      "title": "SEC 10-K filed 2021-07-16",
+      "published_date": "2021-07-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000095017022012296/payx-20220629.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-06-29",
+      "published_date": "2022-06-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041887/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041886/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041885/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041884/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041882/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041881/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041880/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/723531/000120919122041513/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2030820,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": -3.69,
+      "return_5d_pct": -2.9,
+      "dividend_last": {
+        "ex_date": "2022-05-11",
+        "amount": 0.79
+      },
+      "dividends_ttm": 2.77,
+      "dividend_yield_ttm_pct": 2.45
+    },
+    "company": {
+      "sic": "8700",
+      "industry": "Services-Engineering, Accounting, Research, Management",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000723531.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 11,
+      "earnings_8k": {
+        "filing_date": "2022-06-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/723531/000095017022012296/payx-20220629.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-03-31",
+        "report_date": "2022-02-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/723531/000095017022005198/payx-20220228.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-07-16",
+        "report_date": "2021-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353121000035/payx-20210531x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 8,
+      "shares_bought": 0,
+      "shares_sold": 39037,
+      "value_bought": 0,
+      "value_sold": 4560761,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041887/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041886/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041885/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041884/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041882/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041881/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041880/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/723531/000120919122041513/doc4.xml"
+      ],
+      "net_shares": -39037,
+      "net_value": -4560761,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json",
+      "point_in_time": "facts filed on or before 2022-07-14",
+      "revenue": {
+        "latest_quarter_end": "2022-02-28",
+        "latest_quarter": 1276000000,
+        "latest_quarter_filed": "2022-03-31",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4496600000,
+        "ttm_end": "2022-02-28",
+        "ttm_basis": "FY 2021-05-31 + YTD 2022-02-28 - YTD 2021-02-28"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-02-28",
+        "latest_quarter": 430700000,
+        "latest_quarter_filed": "2022-03-31",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1359400000,
+        "ttm_end": "2022-02-28",
+        "ttm_basis": "FY 2021-05-31 + YTD 2022-02-28 - YTD 2021-02-28"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-02-28",
+        "latest_quarter": 1.19,
+        "latest_quarter_filed": "2022-03-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.77,
+        "ttm_end": "2022-02-28",
+        "ttm_basis": "FY 2021-05-31 + YTD 2022-02-28 - YTD 2021-02-28"
+      },
+      "shares_outstanding": {
+        "value": 361000000,
+        "as_of": "2022-02-28",
+        "filed": "2022-03-31",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1789900000,
+        "as_of": "2022-02-28",
+        "filed": "2022-03-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 797600000,
+        "as_of": "2022-02-28",
+        "filed": "2022-03-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 40843540000,
+      "pe_ttm": 30.01
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Human Resource & Employment Services",
+      "tier": "sp500"
+    }
+  }
+}

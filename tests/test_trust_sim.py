@@ -19,6 +19,9 @@ from consensus import aggregate, mad_filter, weighted_median  # noqa: E402
 from leader_election import elect_leader, publication_matches, shard_key  # noqa: E402
 from reputation import Ledger  # noqa: E402
 from validate_contributor_scope import (  # noqa: E402
+    approve_permission_errors,
+    bot_auto_merge_errors,
+    load_workflow_texts,
     simulated_partition_errors,
     user_hash8,
     validate_scope,
@@ -278,6 +281,66 @@ class ScopeTests(unittest.TestCase):
 
     def test_workflow_integrity(self) -> None:
         self.assertEqual(verify_workflows(), [])
+
+    def test_approve_step_requires_actions_write(self) -> None:
+        texts = load_workflow_texts()
+        chart = texts["daily-chart.yml"]
+        self.assertIn("\n  actions: write\n", chart)
+        texts["daily-chart.yml"] = chart.replace("\n  actions: write\n", "\n", 1)
+        errors = bot_auto_merge_errors(texts)
+        self.assertTrue(any("daily-chart.yml" in error and "actions: write" in error for error in errors))
+
+    def test_job_permissions_override_workflow_permissions(self) -> None:
+        granted = """name: Example
+on: workflow_dispatch
+jobs:
+  release:
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve"
+"""
+        self.assertEqual(approve_permission_errors({"example.yml": granted}), [])
+        overridden = """name: Example
+on: workflow_dispatch
+permissions:
+  actions: write
+jobs:
+  release:
+    permissions:
+      contents: write
+    steps:
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve"
+"""
+        errors = approve_permission_errors({"example.yml": overridden})
+        self.assertTrue(any("actions: write" in error for error in errors))
+
+    def test_dispatch_allowlist_rejects_an_extra_branch(self) -> None:
+        texts = load_workflow_texts()
+        guard = texts["contributor-guard.yml"]
+        needle = "            bot/readme-refresh) ;;\n"
+        self.assertIn(needle, guard)
+        texts["contributor-guard.yml"] = guard.replace(
+            needle, needle + "            bot/evil) ;;\n", 1
+        )
+        errors = bot_auto_merge_errors(texts)
+        self.assertTrue(any("bot/evil" in error for error in errors))
+
+    def test_daily_chart_branch_must_stay_allowlisted(self) -> None:
+        texts = load_workflow_texts()
+        guard = texts["contributor-guard.yml"]
+        self.assertIn("bot/daily-chart)", guard)
+        texts["contributor-guard.yml"] = guard.replace("bot/daily-chart)", "bot/not-the-chart)", 1)
+        errors = bot_auto_merge_errors(texts)
+        self.assertTrue(errors)
+
+    def test_chart_add_paths_must_stay_inside_guard_globs(self) -> None:
+        texts = load_workflow_texts()
+        chart = texts["daily-chart.yml"]
+        self.assertIn("docs/charts/**", chart)
+        texts["daily-chart.yml"] = chart.replace("docs/charts/**", "docs/**", 1)
+        errors = bot_auto_merge_errors(texts)
+        self.assertTrue(any("docs/**" in error for error in errors))
 
 
 class ConsensusMathTests(unittest.TestCase):

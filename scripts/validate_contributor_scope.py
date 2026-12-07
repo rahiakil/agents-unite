@@ -74,6 +74,18 @@ REQUIRED_WORKFLOW_CHECKS = {
     ),
 }
 
+# Closed set of maintenance branches that may dispatch Contributor Guard.
+# readme-refresh and compact-* were the original allowlist. daily-chart and
+# accuracy-scorecard follow the same rule: a fixed bot branch (or the
+# compact run-id prefix) plus the paths that bot's PR is allowed to touch.
+# Bash case globs: * matches slashes, same as the guard's case statement.
+MAINTENANCE_BOT_SCOPES = {
+    "bot/readme-refresh": ("README.md", "data/_index/*"),
+    "bot/daily-chart": ("docs/charts/*",),
+    "bot/accuracy-scorecard": ("api/v1/accuracy.json", "api/v1/accuracy.html"),
+    "bot/compact-*": ("data/*",),
+}
+
 
 def parse_weekly_branch(branch: str) -> tuple[str, str, str] | None:
     """Parse weekly/patterns|findings/DATE-HASH8 → (role, date, hash8)."""
@@ -395,6 +407,360 @@ def validate_scope(
     return errors
 
 
+def _indent_of(line: str) -> int:
+    return len(line) - len(line.lstrip(" "))
+
+
+def _mapping_under(lines: list[str], header_index: int) -> dict[str, str]:
+    """Parse a YAML mapping that is the child of the header line."""
+    indent = _indent_of(lines[header_index])
+    mapping: dict[str, str] = {}
+    for line in lines[header_index + 1 :]:
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if _indent_of(line) <= indent:
+            break
+        body = line.split("#", 1)[0].strip()
+        match = re.match(r"([A-Za-z0-9-]+)\s*:\s*(\S+)\s*$", body)
+        if match:
+            mapping[match.group(1)] = match.group(2)
+    return mapping
+
+
+def _effective_permissions(text: str, at_line: int) -> dict[str, str] | None:
+    """Permissions that apply to a step line.
+
+    A job-level permissions block replaces the workflow block for that job.
+    """
+    lines = text.splitlines()
+    jobs_at = None
+    for index in range(at_line, -1, -1):
+        if lines[index].strip() == "jobs:" and _indent_of(lines[index]) == 0:
+            jobs_at = index
+            break
+    if jobs_at is not None:
+        job_header = None
+        for index in range(jobs_at + 1, at_line + 1):
+            line = lines[index]
+            if not line.strip() or line.lstrip().startswith("#"):
+                continue
+            if _indent_of(line) == 2 and re.match(r"[A-Za-z0-9_-]+:\s*$", line.strip()):
+                job_header = index
+        if job_header is not None:
+            for index in range(job_header + 1, at_line + 1):
+                if lines[index].strip() == "steps:" and _indent_of(lines[index]) == 4:
+                    break
+                if lines[index].strip() == "permissions:" and _indent_of(lines[index]) == 4:
+                    return _mapping_under(lines, index)
+    workflow_perms = None
+    limit = jobs_at if jobs_at is not None else at_line
+    for index in range(limit):
+        if lines[index].strip() == "permissions:" and _indent_of(lines[index]) == 0:
+            workflow_perms = _mapping_under(lines, index)
+    return workflow_perms
+
+
+def _line_needs_actions_write(line: str) -> bool:
+    """Approve and workflow_dispatch both 403 without actions: write."""
+    if line.lstrip().startswith("#"):
+        return False
+    if "gh workflow run" in line:
+        return True
+    return "/approve" in line and "actions/runs/" in line
+
+
+def approve_permission_errors(workflows: dict[str, str]) -> list[str]:
+    """Workflows that approve runs or dispatch workflows must set actions: write."""
+    errors: list[str] = []
+    for name in sorted(workflows):
+        text = workflows[name]
+        for index, line in enumerate(text.splitlines()):
+            if not _line_needs_actions_write(line):
+                continue
+            perms = _effective_permissions(text, index)
+            if perms and perms.get("actions") == "write":
+                continue
+            errors.append(
+                f"{name}: approves or dispatches workflow runs but the job "
+                "permissions omit actions: write"
+            )
+            break
+    return errors
+
+
+def _step_script(workflow: str, step_name_prefix: str) -> str:
+    """Return the run script of the first step whose name starts with prefix."""
+    lines = workflow.splitlines()
+    start = None
+    for index, line in enumerate(lines):
+        match = re.match(r"\s*- name:\s+(.*)$", line)
+        if match and match.group(1).startswith(step_name_prefix):
+            start = index
+            break
+    if start is None:
+        return ""
+    script: list[str] = []
+    in_run = False
+    run_indent = 0
+    for line in lines[start + 1 :]:
+        if not in_run and re.match(r"\s*- name:", line):
+            break
+        if not in_run:
+            match = re.match(r"(\s+)run:\s*\|\s*$", line)
+            if match:
+                in_run = True
+                run_indent = len(match.group(1))
+            continue
+        if line.strip() and _indent_of(line) <= run_indent:
+            break
+        script.append(line)
+    return "\n".join(script)
+
+
+def _file_globs_in_script(script: str) -> list[tuple[str, ...]]:
+    """Allow-globs from each `case "$f"` block. The `*)` arm is the reject arm."""
+    found: list[tuple[str, ...]] = []
+    lines = script.splitlines()
+    index = 0
+    while index < len(lines):
+        if 'case "$f" in' not in lines[index]:
+            index += 1
+            continue
+        index += 1
+        globs: list[str] = []
+        while index < len(lines) and lines[index].strip() != "esac":
+            match = re.match(r"^\s+(.+?)\)\s*;;\s*$", lines[index])
+            if match and not match.group(1).startswith("*"):
+                globs.extend(part.strip() for part in match.group(1).split("|") if part.strip())
+            index += 1
+        found.append(tuple(globs))
+        index += 1
+    return found
+
+
+def _branch_case_arms(script: str) -> tuple[dict[str, str], str]:
+    """Split the dispatch `case` on the branch. Returns arms and the script after esac."""
+    lines = script.splitlines()
+    start = None
+    case_indent = 0
+    for index, line in enumerate(lines):
+        stripped = line.strip()
+        if stripped.startswith("case ") and "branch" in stripped and stripped.endswith(" in"):
+            start = index
+            case_indent = _indent_of(line)
+            break
+    if start is None:
+        return {}, script
+    arms: dict[str, str] = {}
+    current_name: str | None = None
+    current_lines: list[str] = []
+    end = len(lines)
+    for index in range(start + 1, len(lines)):
+        line = lines[index]
+        if not line.strip():
+            if current_name is not None:
+                current_lines.append(line)
+            continue
+        indent = _indent_of(line)
+        stripped = line.strip()
+        if indent == case_indent and stripped == "esac":
+            if current_name is not None:
+                arms[current_name] = "\n".join(current_lines)
+            end = index + 1
+            break
+        if indent == case_indent + 2 and ")" in stripped:
+            name = stripped.split(")", 1)[0]
+            if name.startswith("bot/") or name == "*":
+                if current_name is not None:
+                    arms[current_name] = "\n".join(current_lines)
+                rest = stripped.split(")", 1)[1].strip()
+                current_name = name
+                current_lines = [rest] if rest else []
+                continue
+        if current_name is not None:
+            current_lines.append(line)
+    return arms, "\n".join(lines[end:])
+
+
+def maintenance_dispatch_scopes(guard_text: str) -> dict[str, tuple[str, ...]]:
+    """Branch pattern to file globs parsed from the Contributor Guard dispatch step.
+
+    bot/readme-refresh falls through to the file check under the case.
+    bot/compact-* exits early; its file check lives on the compaction step.
+    """
+    script = _step_script(guard_text, "Restrict maintenance dispatch")
+    arms, after = _branch_case_arms(script)
+    post = _file_globs_in_script(after)
+    post_globs = post[0] if post else ()
+    compact_globs_list = _file_globs_in_script(
+        _step_script(guard_text, "Allow bot compaction PRs")
+    )
+    compact_globs = compact_globs_list[0] if compact_globs_list else ()
+    scopes: dict[str, tuple[str, ...]] = {}
+    for name, body in arms.items():
+        if not name.startswith("bot/"):
+            continue
+        globs = _file_globs_in_script(body)
+        if globs:
+            scopes[name] = globs[0]
+        elif body.strip() in {"", ";;"}:
+            scopes[name] = post_globs
+        elif name.endswith("*") and "exit 0" in body:
+            scopes[name] = compact_globs
+        else:
+            scopes[name] = ()
+    return scopes
+
+
+def _bash_case_match(pattern: str, value: str) -> bool:
+    regex = re.escape(pattern).replace(r"\*", ".*").replace(r"\?", ".")
+    return re.fullmatch(regex, value) is not None
+
+
+def _glob_prefix(pattern: str) -> str:
+    for suffix in ("/**", "/*"):
+        if pattern.endswith(suffix):
+            return pattern[: -len(suffix)]
+    return pattern.rstrip("/")
+
+
+def add_path_covered(add_path: str, patterns: tuple[str, ...]) -> bool:
+    """True when an add-paths entry stays inside the guard's bash case globs."""
+    add_path = add_path.strip()
+    if not add_path:
+        return False
+    is_tree = add_path.endswith("/") or "*" in add_path
+    if not is_tree:
+        return any(_bash_case_match(pattern, add_path) for pattern in patterns)
+    prefix = _glob_prefix(add_path)
+    for pattern in patterns:
+        if "*" not in pattern and not pattern.endswith("/"):
+            continue
+        pattern_prefix = _glob_prefix(pattern)
+        if prefix == pattern_prefix or prefix.startswith(pattern_prefix + "/"):
+            return True
+    return False
+
+
+def _allowlist_hit(branch: str, pattern: str) -> bool:
+    if pattern.endswith("*"):
+        prefix = pattern[:-1]
+        return branch.startswith(prefix) and len(branch) > len(prefix)
+    return branch == pattern
+
+
+def _pr_branch_paths(workflow: str) -> list[tuple[str, tuple[str, ...]]]:
+    """(branch, add-paths) from create-pull-request steps that target bot/*."""
+    lines = workflow.splitlines()
+    found: list[tuple[str, tuple[str, ...]]] = []
+    for index, line in enumerate(lines):
+        match = re.match(r"\s+branch:\s*(\S.*?)\s*$", line)
+        if not match or not match.group(1).startswith("bot/"):
+            continue
+        branch = match.group(1)
+        paths: list[str] = []
+        for follow_index, follow in enumerate(lines[index + 1 : index + 20], start=index + 1):
+            if re.match(r"\s+add-paths:\s*\|\s*$", follow):
+                base = _indent_of(follow)
+                for path_line in lines[follow_index + 1 :]:
+                    if not path_line.strip():
+                        continue
+                    if _indent_of(path_line) <= base:
+                        break
+                    paths.append(path_line.strip())
+                break
+            if re.match(r"\s+- name:", follow) or re.match(r"\s+branch:", follow):
+                break
+        found.append((branch, tuple(paths)))
+    return found
+
+
+def _guard_dispatch_refs(workflow: str) -> list[str]:
+    """Branch refs passed to `gh workflow run contributor-guard.yml`."""
+    refs: list[str] = []
+    ref_re = re.compile(r'--ref\s+("([^"]+)"|\'([^\']+)\'|(\$\w+)|(\S+))')
+    for line in workflow.splitlines():
+        if line.lstrip().startswith("#") or "gh workflow run contributor-guard.yml" not in line:
+            continue
+        match = ref_re.search(line)
+        if not match:
+            refs.append("")
+            continue
+        token = next(group for group in match.groups()[1:] if group is not None)
+        if token.startswith("$") and not token.startswith("${{"):
+            var = token[1:]
+            assigns = re.findall(rf"(?m)^[ \t]*{re.escape(var)}:[ \t]*(\S.*?)\s*$", workflow)
+            unique = list(dict.fromkeys(assigns))
+            refs.append(unique[0] if len(unique) == 1 else token)
+        else:
+            refs.append(token)
+    return refs
+
+
+def maintenance_dispatch_errors(workflows: dict[str, str]) -> list[str]:
+    """Allowlist, file globs, and bot PR paths must stay the closed maintenance set."""
+    errors: list[str] = []
+    guard = workflows.get("contributor-guard.yml", "")
+    if not guard:
+        return ["contributor-guard.yml: missing, cannot check the dispatch allowlist"]
+    script = _step_script(guard, "Restrict maintenance dispatch")
+    arms, _after = _branch_case_arms(script)
+    default_arm = arms.get("*", "")
+    if "exit 1" not in default_arm:
+        errors.append(
+            "contributor-guard.yml: maintenance dispatch must reject branches outside the allowlist"
+        )
+    scopes = maintenance_dispatch_scopes(guard)
+    if scopes != MAINTENANCE_BOT_SCOPES:
+        errors.append(
+            "contributor-guard.yml: dispatch allowlist is "
+            f"{scopes!r}, expected {MAINTENANCE_BOT_SCOPES!r}"
+        )
+    dispatched: dict[str, list[str]] = {pattern: [] for pattern in MAINTENANCE_BOT_SCOPES}
+    for name in sorted(workflows):
+        for ref in _guard_dispatch_refs(workflows[name]):
+            matched = [pattern for pattern in MAINTENANCE_BOT_SCOPES if _allowlist_hit(ref, pattern)]
+            if len(matched) != 1:
+                errors.append(
+                    f"{name}: dispatches Contributor Guard on {ref!r}, "
+                    "which is outside the maintenance bot allowlist"
+                )
+                continue
+            dispatched[matched[0]].append(ref)
+        for branch, paths in _pr_branch_paths(workflows[name]):
+            matched = [pattern for pattern in MAINTENANCE_BOT_SCOPES if _allowlist_hit(branch, pattern)]
+            if len(matched) != 1:
+                continue
+            pattern = matched[0]
+            expected = MAINTENANCE_BOT_SCOPES[pattern]
+            for path in paths:
+                if not add_path_covered(path, expected):
+                    errors.append(
+                        f"{name}: {branch} add-path {path!r} is outside the "
+                        f"Contributor Guard globs {expected}"
+                    )
+    for pattern, refs in dispatched.items():
+        if not refs:
+            errors.append(
+                f"allowlisted branch {pattern} is not dispatched by any workflow"
+            )
+    return errors
+
+
+def load_workflow_texts() -> dict[str, str]:
+    root = REPO_ROOT / ".github" / "workflows"
+    return {
+        path.name: path.read_text(encoding="utf-8")
+        for path in sorted(root.glob("*.yml"))
+    }
+
+
+def bot_auto_merge_errors(workflows: dict[str, str] | None = None) -> list[str]:
+    """Lint bot PR workflows that approve held runs and dispatch the guard."""
+    texts = load_workflow_texts() if workflows is None else workflows
+    return approve_permission_errors(texts) + maintenance_dispatch_errors(texts)
+
+
 def verify_workflows() -> list[str]:
     """Ensure required CI workflows exist and still call guard scripts."""
     errors: list[str] = []
@@ -407,6 +773,7 @@ def verify_workflows() -> list[str]:
         for needle in needles:
             if needle not in text:
                 errors.append(f"{rel_path}: missing required check {needle!r}")
+    errors.extend(bot_auto_merge_errors())
     return errors
 
 

@@ -1,0 +1,174 @@
+{
+  "ticker": "CL",
+  "date": "2022-07-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-28",
+  "news_cutoff": "2022-07-28T20:00:00Z",
+  "generated_at": "2026-12-07T01:55:25Z",
+  "collected_at": "2026-12-07T01:55:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Colgate-Palmolive\" stock after:2022-07-24 before:2022-07-29",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CL/history",
+      "title": "CL daily price history (Yahoo Finance)",
+      "snippet": "close 79.19 on 2022-07-28",
+      "published_date": "2022-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021665.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000021665.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2844 Perfumes, Cosmetics & Other Toilet Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166522000010/cl-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166522000003/cl-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-17",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752322000509/a52701060.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3788910,
+      "volume_vs_avg_20d": 1.34,
+      "return_20d_pct": -0.6,
+      "return_5d_pct": 3.98,
+      "dividend_last": {
+        "ex_date": "2022-07-20",
+        "amount": 0.47
+      },
+      "dividends_ttm": 1.84,
+      "dividend_yield_ttm_pct": 2.32
+    },
+    "company": {
+      "sic": "2844",
+      "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000021665.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2022-04-29",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166522000010/cl-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752322000509/a52701060.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-17",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166522000003/cl-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021665.json",
+      "point_in_time": "facts filed on or before 2022-07-28",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 4399000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 17476000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 559000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2044000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 0.67,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.43,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 837941870,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 877000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7588000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 66356616685,
+      "pe_ttm": 32.59
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Household Products",
+      "tier": "sp500"
+    }
+  }
+}

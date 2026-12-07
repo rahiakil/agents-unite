@@ -1,0 +1,165 @@
+{
+  "ticker": "CDNS",
+  "date": "2022-04-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-06",
+  "news_cutoff": "2022-04-06T20:00:00Z",
+  "generated_at": "2026-12-07T11:59:01Z",
+  "collected_at": "2026-12-07T11:59:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Cadence Design Systems\" stock after:2022-04-02 before:2022-04-07",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CDNS/history",
+      "title": "CDNS daily price history (Yahoo Finance)",
+      "snippet": "close 161.85 on 2022-04-06",
+      "published_date": "2022-04-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813672.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000813672.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367221000037/cdns-20211002.htm",
+      "title": "SEC 10-Q filed 2021-10-25",
+      "published_date": "2021-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367222000012/cdns-20220101.htm",
+      "title": "SEC 10-K filed 2022-02-22",
+      "published_date": "2022-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367222000010/cdns-20220222.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-22",
+      "published_date": "2022-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1678255,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": 7.26,
+      "return_5d_pct": -0.89
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000813672.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 43,
+      "10-K": {
+        "filing_date": "2022-02-22",
+        "report_date": "2022-01-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367222000012/cdns-20220101.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367222000010/cdns-20220222.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-25",
+        "report_date": "2021-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367221000037/cdns-20211002.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000813672.json",
+      "point_in_time": "facts filed on or before 2022-04-06",
+      "revenue": {
+        "latest_quarter_end": "2022-01-01",
+        "latest_quarter": 773036000,
+        "latest_quarter_filed": "2022-02-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2022-01-01 minus 9M to 2021-10-02",
+        "ttm": 2988244000,
+        "ttm_end": "2022-01-01",
+        "ttm_basis": "FY ended 2022-01-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-01-01",
+        "latest_quarter": 176579000,
+        "latest_quarter_filed": "2022-02-22",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2022-01-01 minus 9M to 2021-10-02",
+        "ttm": 695955000,
+        "ttm_end": "2022-01-01",
+        "ttm_basis": "FY ended 2022-01-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-01-01",
+        "latest_quarter": 0.64,
+        "latest_quarter_filed": "2022-02-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2022-01-01 minus 9M to 2021-10-02",
+        "ttm": 2.54,
+        "ttm_end": "2022-01-01",
+        "ttm_basis": "FY ended 2022-01-01"
+      },
+      "shares_outstanding": {
+        "value": 277336000,
+        "as_of": "2022-02-05",
+        "filed": "2022-02-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1088940000,
+        "as_of": "2022-01-01",
+        "filed": "2022-02-22",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "market_cap": 44886831600,
+      "pe_ttm": 63.72
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

@@ -25,6 +25,16 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+# Import ledger format utilities
+try:
+    from ledger_format import iter_all_reports, parse_frontmatter
+except ImportError:
+    # Try relative import if running as script
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from ledger_format import iter_all_reports, parse_frontmatter
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 API_DIR = REPO_ROOT / "api" / "v1"
@@ -46,73 +56,44 @@ def load_universe_sectors() -> dict[str, str]:
     return sectors
 
 
-def parse_frontmatter(text: str) -> dict[str, str]:
-    """Extract YAML frontmatter from markdown text."""
-    if not text.startswith("---"):
-        return {}
-    parts = text.split("---", 2)
-    if len(parts) < 3:
-        return {}
-    fm: dict[str, str] = {}
-    for line in parts[1].splitlines():
-        if ":" in line:
-            k, _, v = line.partition(":")
-            fm[k.strip()] = v.strip().strip('"').strip("'")
-    return fm
+# parse_frontmatter is now imported from ledger_format
 
 
 def build_price_history() -> dict[str, dict[str, float]]:
     """Build ticker -> date -> close_price mapping from all reports.
     
     Only extracts close prices, ignoring other data for speed.
+    Uses ledger_format to read from both JSONL files and inbox.
     """
     history: dict[str, dict[str, float]] = defaultdict(dict)
     
-    print("Building price history from sources.json files...")
+    print("Building price history from all reports...")
     processed = 0
     
-    for date_dir in sorted(DATA_DIR.iterdir()):
-        if not date_dir.is_dir() or date_dir.name.count('-') != 2 or date_dir.name.startswith('_'):
-            continue
-        
-        date = date_dir.name
+    # Use iter_all_reports to read from both JSONL and inbox
+    for date, ticker, user, report_md, sources_dict in iter_all_reports():
         processed += 1
         
-        if processed % 100 == 0:
-            print(f"  Processed {processed} dates, {len(history)} tickers...")
+        if processed % 10000 == 0:
+            print(f"  Processed {processed} reports, {len(history)} tickers...")
         
-        for ticker_dir in date_dir.iterdir():
-            if not ticker_dir.is_dir():
-                continue
-            
-            ticker = ticker_dir.name
-            
-            # Find any sources file for this ticker/date
-            sources_files = list(ticker_dir.glob("sources.*.json"))
-            if not sources_files:
-                continue
-            
-            try:
-                sources = json.load(sources_files[0].open())
-                
-                # Look for close price in sources array
-                for source in sources.get("sources", []):
-                    if "yahoo" in source.get("url", "").lower():
-                        snippet = source.get("snippet", "")
-                        if "close" in snippet.lower():
-                            # Parse "close 233.0 on 2024-09-30" format
-                            parts = snippet.split()
-                            for i, part in enumerate(parts):
-                                if part.lower() == "close" and i + 1 < len(parts):
-                                    try:
-                                        close_price = float(parts[i + 1])
-                                        history[ticker][date] = close_price
-                                        break
-                                    except ValueError:
-                                        pass
-                            break
-            except Exception:
-                continue
+        # Look for close price in sources array
+        sources_list = sources_dict.get("sources", [])
+        for source in sources_list:
+            if "yahoo" in source.get("url", "").lower():
+                snippet = source.get("snippet", "")
+                if "close" in snippet.lower():
+                    # Parse "close 233.0 on 2024-09-30" format
+                    parts = snippet.split()
+                    for i, part in enumerate(parts):
+                        if part.lower() == "close" and i + 1 < len(parts):
+                            try:
+                                close_price = float(parts[i + 1])
+                                history[ticker][date] = close_price
+                                break
+                            except ValueError:
+                                pass
+                    break
     
     print(f"Built price history: {len(history)} tickers, {sum(len(dates) for dates in history.values())} data points")
     return history
@@ -146,53 +127,40 @@ def get_forward_return(ticker: str, date: str, days: int, price_history: dict) -
 
 
 def collect_all_reports() -> list[dict]:
-    """Collect all reports with sentiment scores and metadata."""
-    reports = []
+    """Collect all reports with sentiment scores and metadata.
     
-    if not DATA_DIR.is_dir():
-        return reports
+    Uses ledger_format to read from both JSONL files and inbox.
+    """
+    reports = []
     
     print("Collecting all reports...")
     processed = 0
     
-    for date_dir in sorted(DATA_DIR.iterdir()):
-        if not date_dir.is_dir() or date_dir.name.count('-') != 2 or date_dir.name.startswith('_'):
-            continue
-        
-        date = date_dir.name
+    # Use iter_all_reports to read from both JSONL and inbox
+    for date, ticker, user, report_md, sources_dict in iter_all_reports():
         processed += 1
         
-        if processed % 100 == 0:
-            print(f"  Processed {processed} dates, found {len(reports)} reports...")
+        if processed % 10000 == 0:
+            print(f"  Processed {processed} reports, found {len(reports)} reports...")
         
-        for ticker_dir in date_dir.iterdir():
-            if not ticker_dir.is_dir():
+        try:
+            fm = parse_frontmatter(report_md)
+            
+            if "sentiment_score" not in fm:
                 continue
             
-            ticker = ticker_dir.name
+            sentiment_score = float(fm.get("sentiment_score", "0"))
             
-            for report_path in ticker_dir.glob("report.*.md"):
-                user = report_path.name[len("report."):-len(".md")]
-                
-                try:
-                    text = report_path.read_text(encoding="utf-8", errors="replace")
-                    fm = parse_frontmatter(text)
-                    
-                    if "sentiment_score" not in fm:
-                        continue
-                    
-                    sentiment_score = float(fm.get("sentiment_score", "0"))
-                    
-                    reports.append({
-                        "date": date,
-                        "ticker": ticker,
-                        "user": user,
-                        "sentiment_score": sentiment_score,
-                        "frontmatter": fm
-                    })
-                
-                except Exception:
-                    continue
+            reports.append({
+                "date": date,
+                "ticker": ticker,
+                "user": user,
+                "sentiment_score": sentiment_score,
+                "frontmatter": fm
+            })
+        
+        except Exception:
+            continue
     
     print(f"Collected {len(reports)} reports")
     return reports

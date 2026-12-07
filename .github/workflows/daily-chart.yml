@@ -2,7 +2,7 @@ name: Daily Chart
 
 on:
   schedule:
-    - cron: "45 7 * * *"
+    - cron: "30 8 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             scripts
-            tickers
+            api/universe.csv
             data
             docs/charts
 

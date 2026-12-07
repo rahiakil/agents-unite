@@ -2,7 +2,7 @@ name: Accuracy Scorecard
 
 on:
   schedule:
-    - cron: "50 7 * * *"
+    - cron: "45 8 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,9 +22,8 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             scripts
-            tickers
+            api
             data
-            api/v1
 
       - uses: actions/setup-python@v6
         with:

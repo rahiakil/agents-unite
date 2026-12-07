@@ -1,0 +1,221 @@
+{
+  "ticker": "CSCO",
+  "date": "2022-06-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-16",
+  "news_cutoff": "2022-06-16T20:00:00Z",
+  "generated_at": "2026-12-07T05:57:09Z",
+  "collected_at": "2026-12-07T05:57:09Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Cisco\" stock after:2022-06-12 before:2022-06-17",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc184SFZYbFRldGkzUkw3N1BObjBYWEw3TGhXbXRVaXZLQzV2bjhNQ2ZrcDhYeEVndHhBRjdRX1NFZVFTejFNbmVwQlVubkdTNVN3UnFLLS1oQmZSS1NHLXJVSzhZdjVjNG5kaEtfU21fLUY3ZUhjdVBjV1pDX3NOWlhHS1lKS3JtaFRLRldaVVBBQQ?oc=5",
+      "title": "Cisco Nexus 9000 adds 400G and 800G Options",
+      "snippet": "ServeTheHome, 2022-06-14T07:00:00+00:00",
+      "publisher": "ServeTheHome",
+      "published": "2022-06-14T07:00:00+00:00",
+      "published_date": "2022-06-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CSCO/history",
+      "title": "CSCO daily price history (Yahoo Finance)",
+      "snippet": "close 43.32 on 2022-06-16",
+      "published_date": "2022-06-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000858877.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3576 Computer Communications Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000009/csco-20220430.htm",
+      "title": "SEC 10-Q filed 2022-05-25",
+      "published_date": "2022-05-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887721000013/csco-20210731.htm",
+      "title": "SEC 10-K filed 2021-09-09",
+      "published_date": "2021-09-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522154039/d354715d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-18",
+      "published_date": "2022-05-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000120919122036719/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000120919122036709/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000120919122036553/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 29995345,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": -10.42,
+      "return_5d_pct": -2.12,
+      "dividend_last": {
+        "ex_date": "2022-04-05",
+        "amount": 0.38
+      },
+      "dividends_ttm": 1.49,
+      "dividend_yield_ttm_pct": 3.44
+    },
+    "company": {
+      "sic": "3576",
+      "industry": "Computer Communications Equipment",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0731",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000858877.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 11,
+      "10-Q": {
+        "filing_date": "2022-05-25",
+        "report_date": "2022-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000009/csco-20220430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522154039/d354715d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-09-09",
+        "report_date": "2021-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887721000013/csco-20210731.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 5281,
+      "value_bought": 0,
+      "value_sold": 228698,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/858877/000120919122036719/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/858877/000120919122036709/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/858877/000120919122036553/doc4.xml"
+      ],
+      "net_shares": -5281,
+      "net_value": -228698,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json",
+      "point_in_time": "facts filed on or before 2022-06-16",
+      "revenue": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": 12835000000,
+        "latest_quarter_filed": "2022-05-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 51581000000,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2021-07-31 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": 3044000000,
+        "latest_quarter_filed": "2022-05-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 12006000000,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2021-07-31 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": 0.73,
+        "latest_quarter_filed": "2022-05-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.87,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2021-07-31 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "shares_outstanding": {
+        "value": 4140964037,
+        "as_of": "2022-05-19",
+        "filed": "2022-05-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7709000000,
+        "as_of": "2022-04-30",
+        "filed": "2022-05-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8418000000,
+        "as_of": "2022-04-30",
+        "filed": "2022-05-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 179386562083,
+      "pe_ttm": 15.09
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

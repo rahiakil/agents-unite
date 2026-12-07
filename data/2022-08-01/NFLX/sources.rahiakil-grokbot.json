@@ -1,0 +1,165 @@
+{
+  "ticker": "NFLX",
+  "date": "2022-08-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-01",
+  "news_cutoff": "2022-08-01T20:00:00Z",
+  "generated_at": "2026-12-07T01:18:33Z",
+  "collected_at": "2026-12-07T01:18:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2022-07-28 before:2022-08-02",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 5,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXlaVDVaMF9OVnhqX0N2WWUtYnpYa3NZV2RObV90ZzNOYUJNMEl5cVk0TkFOWnYxb0E5THFLb1V3TUR4UkxySW5VT3daQ3BXNEFBN1V5NHA3YlNPRVQxeE9vcy1pd1NVUlRzTTZJQ3F6WHpoRnZSSHJSQUMyak1pV3c2LXJ2MEF3azF2aWdjcHM3cmdkS1E?oc=5",
+      "title": "Partner Track: Netflix Shares Premiere Date and Trailer for Arden Cho Legal Drama",
+      "snippet": "TV Fanatic, 2022-07-29T07:00:00+00:00",
+      "publisher": "TV Fanatic",
+      "published": "2022-07-29T07:00:00+00:00",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONmxmRTUxRlYtajJIT1Z4NEczV1Q5blJXQUloUl9EaHIxdzNnMm50Z2VtVFJybFRLNHdrc01Sdm1SSW1RR3E5WG93QXVlVjVldWtDdTVzbmk4dS01bmVCNWdoellpZXV1R3lVVFFGNEtpVUVoMEt0NV9vSzB4cVdHY0hyZi1kSDhuQW9ZZ3NvSWpHbElHVzFrclROSFBPYmpfN3I1S2xEZ0l1WUk2TWdlZTE0VkJNcnItOWdFN2JWQmZKcFRkRk1JRg?oc=5",
+      "title": "Netflix\u2019s \u2018Purple Hearts\u2019 is a love story with a wounded premise",
+      "snippet": "Military Times, 2022-07-29T07:00:00+00:00",
+      "publisher": "Military Times",
+      "published": "2022-07-29T07:00:00+00:00",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZk4tSnltWEc0Yi10SnlDbnR4MmdSd05lSU55MG9tMWxwMGtCWVQtYnhrbGsxbjU1cjhzRlBIT2I4UzBpUkJLZHBUOFNoYXhreGV6eFp4ODIwbHRzMjFaZk9RaERMdlNTS2FWZTdNRmdlUmtzc19zdndMT1V5dVc2TWUwUmdxaER5b0E?oc=5",
+      "title": "Is Blonde On Netflix Now? From Premiere Date To The Official Trailer, Here's Everything You Need To Know",
+      "snippet": "Harper's Bazaar Arabia, 2022-07-29T07:00:00+00:00",
+      "publisher": "Harper's Bazaar Arabia",
+      "published": "2022-07-29T07:00:00+00:00",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 22.621 on 2022-08-01",
+      "published_date": "2022-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 135041850,
+      "volume_vs_avg_20d": 0.41,
+      "return_20d_pct": 25.71,
+      "return_5d_pct": 3.52
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2022-08-01",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 7970141000,
+        "latest_quarter_filed": "2022-07-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 31030693000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1440951000,
+        "latest_quarter_filed": "2022-07-21",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 5094898000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 3.24,
+        "latest_quarter_filed": "2022-07-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.49,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 444705591,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-21",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 5844409000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14233303000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 10059685174,
+      "pe_ttm": 1.97
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

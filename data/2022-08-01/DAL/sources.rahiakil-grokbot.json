@@ -1,0 +1,180 @@
+{
+  "ticker": "DAL",
+  "date": "2022-08-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-01",
+  "news_cutoff": "2022-08-01T20:00:00Z",
+  "generated_at": "2026-12-07T01:18:33Z",
+  "collected_at": "2026-12-07T01:18:33Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Delta Air Lines\" stock after:2022-07-28 before:2022-08-02",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzk0VXFmUDlBRHhkV1U4RWV3T2Nfa2pCWFBOYmk0cXJIXzZzcXVKQ0xpUHZNVGs1MUwzS0VSb2pJVlBET3I1bnB4c3k2dGJXZ05mN096emJVTmlLNlN0RmhEVld5RzlYakd6WmUwV3FJZEVnRjAxRjB3bXVveVJZUEJBdWw0Z3FhekNfRUw4WVd6QVZJZHQ4b2tTOWsyU2JPY0lkdHlR?oc=5",
+      "title": "A Delta Air Lines flight had to make a U-turn over the Atlantic and return to New York because of a fuel problem",
+      "snippet": "Business Insider, 2022-07-29T07:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-07-29T07:00:00+00:00",
+      "published_date": "2022-07-29",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DAL/history",
+      "title": "DAL daily price history (Yahoo Finance)",
+      "snippet": "close 32.23 on 2022-08-01",
+      "published_date": "2022-08-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000027904.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790422000010/dal-20220630.htm",
+      "title": "SEC 10-Q filed 2022-07-13",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790422000003/dal-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-11",
+      "published_date": "2022-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000168316822004923/delta_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-13",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14194890,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 9.18,
+      "return_5d_pct": 2.61
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000027904.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2022-07-13",
+        "report_date": "2022-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790422000010/dal-20220630.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-13",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000168316822004923/delta_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-11",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790422000003/dal-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+      "point_in_time": "facts filed on or before 2022-08-01",
+      "revenue": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 13824000000,
+        "latest_quarter_filed": "2022-07-13",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 41796000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 735000000,
+        "latest_quarter_filed": "2022-07-13",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 600000000,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-06-30",
+        "latest_quarter": 1.15,
+        "latest_quarter_filed": "2022-07-13",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.94,
+        "ttm_end": "2022-06-30",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-06-30 - YTD 2021-06-30"
+      },
+      "shares_outstanding": {
+        "value": 641197918,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9552000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-13",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 22903000000,
+        "as_of": "2022-06-30",
+        "filed": "2022-07-13",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 20665808897,
+      "pe_ttm": 34.29
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

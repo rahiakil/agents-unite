@@ -45,14 +45,14 @@ jobs:
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             HEAD="${{ github.event.pull_request.head.sha }}"
             BASE=$(git merge-base "${{ github.event.pull_request.base.sha }}" "$HEAD")
-            CHANGED=$(git diff --name-only "$BASE" "$HEAD" -- "${REPORT_GLOBS[@]}" || true)
+            CHANGED=$(git diff --name-only --diff-filter=d "$BASE" "$HEAD" -- "${REPORT_GLOBS[@]}" || true)
           elif [ "${{ github.event_name }}" = "push" ]; then
             BEFORE="${{ github.event.before }}"
             HEAD="${{ github.sha }}"
             if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
               CHANGED=$(git ls-files "${REPORT_GLOBS[@]}" || true)
             else
-              CHANGED=$(git diff --name-only "$BEFORE" "$HEAD" -- "${REPORT_GLOBS[@]}" || true)
+              CHANGED=$(git diff --name-only --diff-filter=d "$BEFORE" "$HEAD" -- "${REPORT_GLOBS[@]}" || true)
             fi
           else
             # workflow_dispatch: full audit of all report dirs on main

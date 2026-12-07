@@ -1,0 +1,195 @@
+{
+  "ticker": "ES",
+  "date": "2022-07-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-05",
+  "news_cutoff": "2022-07-05T20:00:00Z",
+  "generated_at": "2026-12-07T04:21:25Z",
+  "collected_at": "2026-12-07T04:21:25Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Eversource Energy\" stock after:2022-07-01 before:2022-07-06",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ES/history",
+      "title": "ES daily price history (Yahoo Finance)",
+      "snippet": "close 83.37 on 2022-07-05",
+      "published_date": "2022-07-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072741.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000072741.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000007274122000019/es-20220331.htm",
+      "title": "SEC 10-Q filed 2022-05-06",
+      "published_date": "2022-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000007274122000015/es-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-17",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000110465922055901/tm2214420d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-04",
+      "published_date": "2022-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000112760222018193/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1591525,
+      "volume_vs_avg_20d": 1.14,
+      "return_20d_pct": -9.67,
+      "return_5d_pct": -0.86,
+      "dividend_last": {
+        "ex_date": "2022-05-18",
+        "amount": 0.638
+      },
+      "dividends_ttm": 2.482,
+      "dividend_yield_ttm_pct": 2.98
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000072741.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2022-05-06",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/72741/000007274122000019/es-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-04",
+        "items": "2.02,5.02,5.07,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/72741/000110465922055901/tm2214420d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-17",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/72741/000007274122000015/es-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/72741/000112760222018193/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072741.json",
+      "point_in_time": "facts filed on or before 2022-07-05",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3452000000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 10495300000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 443446000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1297830000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1.28,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.76,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 344878136,
+        "as_of": "2022-04-30",
+        "filed": "2022-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 46175000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 17912462000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 28752490198,
+      "pe_ttm": 22.17
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

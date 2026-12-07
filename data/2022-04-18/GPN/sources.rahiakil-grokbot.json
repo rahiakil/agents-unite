@@ -1,0 +1,177 @@
+{
+  "ticker": "GPN",
+  "date": "2022-04-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-18",
+  "news_cutoff": "2022-04-18T20:00:00Z",
+  "generated_at": "2026-12-07T11:08:19Z",
+  "collected_at": "2026-12-07T11:08:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Global Payments\" stock after:2022-04-14 before:2022-04-19",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GPN/history",
+      "title": "GPN daily price history (Yahoo Finance)",
+      "snippet": "close 140.21 on 2022-04-18",
+      "published_date": "2022-04-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001123360.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001123360.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336021000032/gpn-20210930.htm",
+      "title": "SEC 10-Q filed 2021-11-02",
+      "published_date": "2021-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336022000007/gpn-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336022000003/gpn-20220210.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-10",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1749650,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 3.86,
+      "return_5d_pct": 3.93,
+      "dividend_last": {
+        "ex_date": "2022-03-10",
+        "amount": 0.25
+      },
+      "dividends_ttm": 0.945,
+      "dividend_yield_ttm_pct": 0.67
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "GA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001123360.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 17,
+      "10-K": {
+        "filing_date": "2022-02-18",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336022000007/gpn-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-10",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336022000003/gpn-20220210.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-11-02",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336021000032/gpn-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001123360.json",
+      "point_in_time": "facts filed on or before 2022-04-18",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2193981000,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 8523762000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 217178000,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 987864000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 0.73,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 3.3,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 281968006,
+        "as_of": "2022-02-15",
+        "filed": "2022-02-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 894600000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-18",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 11414809000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-18",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 39534734121,
+      "pe_ttm": 42.49
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

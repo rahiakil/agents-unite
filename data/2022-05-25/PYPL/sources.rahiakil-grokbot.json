@@ -1,0 +1,177 @@
+{
+  "ticker": "PYPL",
+  "date": "2022-05-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-25",
+  "news_cutoff": "2022-05-25T20:00:00Z",
+  "generated_at": "2026-12-07T07:51:40Z",
+  "collected_at": "2026-12-07T07:51:40Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"PayPal\" stock after:2022-05-21 before:2022-05-26",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000119312522157463/d307111d8k.htm",
+      "title": "SEC 8-K filed 2022-05-23",
+      "snippet": "items 1.01,8.01,9.01",
+      "published_date": "2022-05-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PYPL/history",
+      "title": "PYPL daily price history (Yahoo Finance)",
+      "snippet": "close 80.12 on 2022-05-25",
+      "published_date": "2022-05-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001633917.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000088/pypl-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-28",
+      "published_date": "2022-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000027/pypl-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-03",
+      "published_date": "2022-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000086/pypl-20220427.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-27",
+      "published_date": "2022-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 20223320,
+      "volume_vs_avg_20d": 0.7,
+      "return_20d_pct": -3.01,
+      "return_5d_pct": 3.81
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001633917.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 14,
+      "10-Q": {
+        "filing_date": "2022-04-28",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000088/pypl-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000086/pypl-20220427.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-03",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000027/pypl-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "point_in_time": "facts filed on or before 2022-05-25",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 6483000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:Revenues",
+        "ttm": 25821000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 509000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3581000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 0.44,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.05,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1158039929,
+        "as_of": "2022-04-22",
+        "filed": "2022-04-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4400000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 8222000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 92782159111,
+      "pe_ttm": 26.27
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

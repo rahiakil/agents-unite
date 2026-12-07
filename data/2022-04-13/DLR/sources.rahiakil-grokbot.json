@@ -1,0 +1,189 @@
+{
+  "ticker": "DLR",
+  "date": "2022-04-13",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-13",
+  "news_cutoff": "2022-04-13T20:00:00Z",
+  "generated_at": "2026-12-07T11:21:47Z",
+  "collected_at": "2026-12-07T11:21:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Digital Realty\" stock after:2022-04-09 before:2022-04-14",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837022005287/dlr-20220405x8k.htm",
+      "title": "SEC 8-K filed 2022-04-11",
+      "snippet": "items 1.01,2.03",
+      "published_date": "2022-04-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DLR/history",
+      "title": "DLR daily price history (Yahoo Finance)",
+      "snippet": "close 147.15 on 2022-04-13",
+      "published_date": "2022-04-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-13",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001297996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837021014831/dlr-20210930x10q.htm",
+      "title": "SEC 10-Q filed 2021-11-05",
+      "published_date": "2021-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837022002195/dlr-20211231x10k.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837022001343/dlr-20220217x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-17",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1209240,
+      "volume_vs_avg_20d": 0.99,
+      "return_20d_pct": 8.14,
+      "return_5d_pct": -1.29,
+      "dividend_last": {
+        "ex_date": "2022-03-14",
+        "amount": 1.22
+      },
+      "dividends_ttm": 4.7,
+      "dividend_yield_ttm_pct": 3.19
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0001297996.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 19,
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837022002195/dlr-20211231x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-17",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837022001343/dlr-20220217x8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-11-05",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1297996/000155837021014831/dlr-20210930x10q.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json",
+      "point_in_time": "facts filed on or before 2022-04-13",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1111167000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 4427882000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1057629000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 1681498000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 3.74,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 5.95,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 284469103,
+        "as_of": "2022-02-22",
+        "filed": "2022-02-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 151485000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3271848000,
+        "as_of": "2012-03-31",
+        "filed": "2012-05-07",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 41859628506,
+      "pe_ttm": 24.73
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Data Center REITs",
+      "tier": "sp500"
+    }
+  }
+}

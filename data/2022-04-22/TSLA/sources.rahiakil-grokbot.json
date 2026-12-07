@@ -1,0 +1,276 @@
+{
+  "ticker": "TSLA",
+  "date": "2022-04-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-22",
+  "news_cutoff": "2022-04-22T20:00:00Z",
+  "generated_at": "2026-12-07T10:39:27Z",
+  "collected_at": "2026-12-07T10:39:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2022-04-18 before:2022-04-23",
+  "news_stats": {
+    "raw": 28,
+    "no_date": 0,
+    "after_cutoff": 13,
+    "before_window": 1,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUNLWmwzYnp3eUVJcVZNQmtpUHQ4bE5fRmZSeXp4eVVQdk1BUUs0dEQ0dk5na2kwX1BEWWV1c29MUzdudUtJcVkzbE1UcVZOV09ZMHpPdHFmWjV1VUtLYW41c3h1TDZ6QXRuNXVDM1RGSnFJNm1ma1laaVlULWQyUEMtTERhbHF3?oc=5",
+      "title": "This Is What Tesla CEO Elon Musk\u2019s Other Company Is Worth",
+      "snippet": "Barron's, 2022-04-21T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HQ1JBbU9HUms0eUdlWjZybThsQWstck4yY3JpOTF6RU5wRi1wOFVodGw1YjRuN2R1Y3JNdWZJUDZyZGNiOU4zcG02Y1M5eUZaTlp1UE5rRDA2bHhVUld6bW9pdzFtelnSAWxBVV95cUxOdnZ5dWlwQURFdVNYR2FVS0JWZ2xaWG53dkFqQi1ZeGJ4Ui1hblo4VEJVZGtMb2hOM0ZwNmFIQXdKdDBnRk5MaU1MRmxoeTNkMi1XMVlSWGt6dFAyU0x4dmQ2blAzLUlLeHNVYUQ?oc=5",
+      "title": "Tesla stock pops on record quarter, 81% annual revenue jump",
+      "snippet": "Fox Business, 2022-04-21T07:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzVfMlN1Zi1obFcwX0JOR3EyWjh4R0VMdmUzSkM5bE00V3hPbmhrYW1laXY2YjV5WmI5NzZjNDJIeEtYa2F6UFh1MXhua2prQzlQbUF2OWNHV0JGbDdTR0d1SEN2eDRxZ2F1djBkLVhXSUtyZF9kU0lQdnhmWkpiWGFFcTRKd19WVW85MXlZUkgyeFltaUQ5X2dLOTlFekQ5VVBxMjgtMTYtOVdzdlRQNXhNcEFoQQ?oc=5",
+      "title": "Tesla posts record profit, Q1 sales jump 81% despite supply-chain disruptions",
+      "snippet": "MarketWatch, 2022-04-21T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.838,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUJEQms2UlQxdDBNTmlPbjZCQ0ZTSmZ5SVFKM3R2R3VmUXVwMzB0LXQ3b0JiVVBVWFhleVczNXRuT2FHVEFmeGxHT01sMDRDc1BTQVJvTjdlZlByeWgzWjJMTklfWU1GZFk4M1FPbnhya1JrdUdLZ28zcGh6N3M5WWxuRjRrWnczc25TbWZBSFRmellDZGlXd0V3?oc=5",
+      "title": "Elon Musk's Tesla races ahead of rising costs with price hikes",
+      "snippet": "Reuters, 2022-04-21T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkJCLW1fWXhHZXE4M3B1VUxZamxWbzg2TkdZbWY4T1h5WGRDR1RTbTRHdGJFQnc4bkNFSnZ1anJDRTRiaFczc2UxNmZOekFhZU1rRm8wdm14UHZSMjZ3Nk9SSm41d0YxYVZRSlJMbTdCN01Ibm84bTkzZFRkRDhUNFNNaWpWX0pjcVo5ekVqeFFvZ01xZW1yd2dpc0k1Qkp3UHB6S0pQMWVObHU3Q1FJVXdISGxQWDRNUFptaWtsQWE?oc=5",
+      "title": "Elon Musk just unlocked $23 billion worth of Tesla stock options - but he can't sell the shares for 5 years",
+      "snippet": "markets.businessinsider.com, 2022-04-21T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2022-04-21T07:00:00+00:00",
+      "published_date": "2022-04-21",
+      "date_precision": "day",
+      "lexicon_compound": -0.222,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnMyb1NiNERUeS1XN1BvZU9MTFprNWxlcHFBSzdCdE5VS1F3NjAyVGRtR003eHNFVTJuZ21yajJVR0gxTXVMVjlNMW5mclNWd3NRNFJUUTA3VGY2d0M0M3dkNHc2MGFLdWRwRm9LTmQwVG9wWklSd3VQbWFHS3hxTF9HdmhzYjZlNVVtaDk0cGd4WnpNUU9ONzJzOXVpSWZ1MC0xVEVZcTN3bUhI0gGyAUFVX3lxTE5BUk1udjNZdHZJV3QyNTNtcDRTZGFwSjVLekhfdzZqYWtaaGpmQWVZeGVrTld6SVU3cTNqWDlScElFM0V6a0t0UVUza082Tzk5MjhtcGZjN0x0MzBzNm5rNWFNMVpRSHhGN2NRdHQtY1U1cmZ2d1JqVFRPeWkySUVOOVF3NnN2RS1UaW1RNGlsR2ZWdDdMcUNod1Fpc2lTZWxVbHEyaEdTNHJ0VmMxMG1RUXc?oc=5",
+      "title": "Tesla profits surge as EV maker races past rising material costs",
+      "snippet": "Al Jazeera, 2022-04-20T07:00:00+00:00",
+      "publisher": "Al Jazeera",
+      "published": "2022-04-20T07:00:00+00:00",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWFSTWdtaGx3dmwzSEZIME9penNZbS1OZGNYelJuMGZteHRxdkg1X0FORFhSSjV6c3VyV1pubGRySGEzWktjWG9kYzFENFBBSWNDem9ySS00R2tUV09ueDhXVzNYbWc2SWxwYmtTQkxsNG9TRmJnUEZtWWRucWdiSmVnTEpOeS1CRDE5d2V2ZXRPVzdLZlh5VXhBeFM0WUVvamVqQ3JWNDNQLWpmZEF2WG5WYjhHUQ?oc=5",
+      "title": "Elon Musk scores hat trick of Tesla compensation goals worth $23 billion",
+      "snippet": "Reuters, 2022-04-20T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-04-20T07:00:00+00:00",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3hqcWxTQVBTRURYNW1Jd2IyZ1hxd3pCN1lXNkdzVFBrVGdWM2ZZd1BQQVdyOGFSbDduQi1GSHpLUHMxbklSM2NmdGlCSmd6M1pnNnBLb3MyWUZYWXhiNTF2WVYydkoyREYzVTQzUktzMmd0eW5kZHJQTGFfbjBhbFpnSE1aY21JMFVXQUFvWHVnLTcyamxwNS1vdzUtN3lDdkgzVGpsSDlIN0RkUzRhSnFSeE5BZ3d6S0ZKNA?oc=5",
+      "title": "'Big Short' Michael Burry Warns Tesla, Like Netflix, Faces Competition",
+      "snippet": "markets.businessinsider.com, 2022-04-20T07:00:00+00:00",
+      "publisher": "markets.businessinsider.com",
+      "published": "2022-04-20T07:00:00+00:00",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-8k_20220420.htm",
+      "title": "SEC 8-K filed 2022-04-20",
+      "snippet": "items 2.02,9.01",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 335.0167 on 2022-04-22",
+      "published_date": "2022-04-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017021002253/tsla-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-25",
+      "published_date": "2021-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-8k_20220420.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-20",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 68634075,
+      "volume_vs_avg_20d": 1.02,
+      "return_20d_pct": -0.87,
+      "return_5d_pct": 2.04
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 11,
+      "earnings_8k": {
+        "filing_date": "2022-04-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-8k_20220420.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-25",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017021002253/tsla-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2022-04-22",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 17719000000,
+        "latest_quarter_filed": "2022-02-07",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 53823000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2326000000,
+        "latest_quarter_filed": "2022-02-07",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 5524000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2.33,
+        "latest_quarter_filed": "2022-02-07",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 5.6,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1033507611,
+        "as_of": "2022-01-31",
+        "filed": "2022-02-07",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17576000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-07",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 4254000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-07",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 346242309262,
+      "pe_ttm": 59.82
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "ticker": "TSLA",
+  "date": "2022-06-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-23",
+  "news_cutoff": "2022-06-23T20:00:00Z",
+  "generated_at": "2026-12-07T05:20:57Z",
+  "collected_at": "2026-12-07T05:20:57Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Tesla\" stock after:2022-06-19 before:2022-06-24",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NY0hWTnNZcDZJYktJdzlWZW5qU2ljVWFaNEFqOWlZZkUxZnpka2M5VmYwbExzcWdhbC1JbGRhXzl4U0F4a3ZQSUtYR3ZsNHV4LVI1c18xV0Nyd0pfUmlXQ19JV3YwU2ZsWTJFWTZWWTlpclXSAXhBVV95cUxQNEJsQk9hb0VLMk1aWVB4amY4SmxoWmVzRnBuTjRieWp0VWpEYzR6TU1xZm0zcGtqUlNrT2hzOGlydEZHUDJkSFlJQXBUdThUeFUyR29FS3RXMGUyZ2RpOFhDODVMcjMtYk0wX2JVNy16OV96eDNybHU?oc=5",
+      "title": "Tech Workers Are Disillusioned With Elon Musk, and That Means Trouble for SpaceX and Tesla",
+      "snippet": "Observer, 2022-06-22T07:00:00+00:00",
+      "publisher": "Observer",
+      "published": "2022-06-22T07:00:00+00:00",
+      "published_date": "2022-06-22",
+      "date_precision": "day",
+      "lexicon_compound": -0.681,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TSLA/history",
+      "title": "TSLA daily price history (Yahoo Finance)",
+      "snippet": "close 235.07 on 2022-06-23",
+      "published_date": "2022-06-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022006034/tsla-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-25",
+      "published_date": "2022-04-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-8k_20220420.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-20",
+      "published_date": "2022-04-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 96631590,
+      "volume_vs_avg_20d": 1.08,
+      "return_20d_pct": 12.27,
+      "return_5d_pct": 0.89
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001318605.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 21,
+      "10-Q": {
+        "filing_date": "2022-04-25",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022006034/tsla-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022014917/tsla-8k_20220420.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-07",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "point_in_time": "facts filed on or before 2022-06-23",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 18756000000,
+        "latest_quarter_filed": "2022-04-25",
+        "concept": "us-gaap:Revenues",
+        "ttm": 62190000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3313000000,
+        "latest_quarter_filed": "2022-04-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8399000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3.2,
+        "latest_quarter_filed": "2022-04-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.34,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 1036009925,
+        "as_of": "2022-04-19",
+        "filed": "2022-04-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 17505000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-25",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 2253000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-25",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 243534853070,
+      "pe_ttm": 28.19
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

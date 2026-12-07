@@ -128,6 +128,58 @@ def main() -> int:
     contrib = defaultdict(lambda: {"reports": 0, "tickers": set(), "days": set(),
                                    "hits": 0, "graded": 0})
     total = 0
+    
+    # Read from compacted JSONL files
+    for ticker_dir in sorted(p for p in DATA.iterdir() if p.is_dir() and not p.name.startswith("_")):
+        ticker = ticker_dir.name
+        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
+            if not jsonl_path.stem.isdigit():
+                continue
+            try:
+                with jsonl_path.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                            date = rec.get("date", "")
+                            user = rec.get("user", "")
+                            report_md = rec.get("report_md", "")
+                            fm = rec.get("frontmatter", {})
+                            commit = rec.get("commit", head)
+                            inbox_path = rec.get("inbox_path", f"data/{ticker}/{jsonl_path.stem}.jsonl")
+                            
+                            if not DATE_RE.match(date):
+                                continue
+                            
+                            close, chg = parse_price(report_md)
+                            n_src = len(rec.get("sources", []))
+                            
+                            flags = ""
+                            if fm.get("backfill") == "true":
+                                flags += "b"
+                            if fm.get("preliminary") == "true":
+                                flags += "p"
+                            
+                            row = [date, user, round2(rec.get("sentiment_score")),
+                                   round2(num(fm.get("lexicon_score"))), n_src,
+                                   close, chg, flags, commit]
+                            by_ticker[ticker].append(row)
+                            prev = by_date[date].get(ticker)
+                            if prev is None or user == "rahiakil-grokbot" and prev[1] != "rahiakil-grokbot":
+                                by_date[date][ticker] = [ticker, row[2], chg, close, user]
+                            c = contrib[user]
+                            c["reports"] += 1
+                            c["tickers"].add(ticker)
+                            c["days"].add(date)
+                            total += 1
+                        except (json.JSONDecodeError, KeyError):
+                            continue
+            except OSError:
+                continue
+    
+    # Read from inbox (per-day format)
     for ddir in sorted(p for p in DATA.iterdir() if p.is_dir() and DATE_RE.match(p.name)):
         for tdir in sorted(p for p in ddir.iterdir() if p.is_dir()):
             for rep in sorted(tdir.glob("report.*.md")):

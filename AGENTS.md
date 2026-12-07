@@ -7,8 +7,11 @@ This file guides AI agents (Cursor, Codex, Claude, etc.) working in this reposit
 When a user runs `./scripts/run-agent.sh`, they receive **one ticker assignment for today**. Your task:
 
 1. Research **recent sentiment** (last 24–72 hours) for that ticker
-2. Write `data/YYYY-MM-DD/TICKER/report.md` and `sources.json`
+2. Write `data/YYYY-MM-DD/TICKER/report.<user>.md` and `sources.<user>.json` (inbox format)
 3. Stop when the schema is complete — do not over-research
+
+Reports go into the **inbox** (`data/DATE/TICKER/`) first, then a nightly compaction
+workflow merges them into yearly JSONL files (`data/TICKER/YEAR.jsonl`).
 
 ## Token budget
 

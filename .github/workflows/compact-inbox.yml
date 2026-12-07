@@ -1,0 +1,43 @@
+name: Compact Inbox
+
+on:
+  # Run daily after report collection
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compact-inbox
+  cancel-in-progress: false
+
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Compact inbox reports
+        run: python3 scripts/compact_inbox.py
+
+      - name: Commit compacted ledger
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "data: compact inbox reports to yearly files"
+            git push
+            echo "Compaction committed and pushed"
+          else
+            echo "No changes to commit"
+          fi

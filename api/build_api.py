@@ -192,6 +192,55 @@ def read_report(rep: Path) -> tuple[str, list, dict]:
     return user, row, extra
 
 
+def read_report_from_jsonl_record(rec: dict) -> tuple[str, list, dict]:
+    """Read a report from a compacted JSONL record."""
+    user = rec.get("user", "")
+    fm = rec.get("frontmatter", {})
+    report_md = rec.get("report_md", "")
+    sources = rec.get("sources", [])
+    
+    # Extract price data from report markdown
+    px = price_table(report_md)
+    
+    # Count news sources
+    news = sum(1 for s in sources if s.get("type") == "news")
+    
+    # Extract filings
+    filings = []
+    for s in sources:
+        import re
+        m = re.match(r"SEC (\S+) filed (\d{4}-\d{2}-\d{2})", s.get("title") or "")
+        if m and m.group(1) in ("8-K", "8-K/A", "10-Q", "10-K", "10-K/A"):
+            filings.append(f"{m.group(1)} {m.group(2)}")
+    
+    # Build market_data-like structure from sources
+    md = {}
+    for s in sources:
+        if "market_data" in s:
+            md = s.get("market_data", {})
+            break
+    
+    fu = md.get("fundamentals") or {}
+    pe = md.get("price") or {}
+    fi = md.get("filings") or {}
+    ins = md.get("insider") or {}
+    
+    flags = ("b" if fm.get("backfill") == "true" else "") + ("p" if fm.get("preliminary") == "true" else "")
+    vol_ratio = pe.get("volume_vs_avg_20d", px.get("vol_ratio"))
+    
+    row = [None, r(num(rec.get("sentiment_score"))), news, px.get("close"), px.get("chg"),
+           int(px["volume"]) if px.get("volume") else None, vol_ratio, r(px.get("pos52"), 1),
+           fu.get("market_cap"), fu.get("pe_ttm"), (fu.get("revenue") or {}).get("ttm"),
+           (fu.get("net_income") or {}).get("ttm"), (fu.get("eps_diluted") or {}).get("ttm"),
+           fi.get("form4_30d"), ins.get("net_shares") if ins.get("filings") else None,
+           sorted(set(filings)) or None, flags, user]
+    
+    extra = {"sector_sic": (md.get("company") or {}).get("industry"),
+             "sector": (md.get("universe") or {}).get("sector")}
+    
+    return user, row, extra
+
+
 def main() -> int:
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "website" / "_site" / "api" / "v1"
     if out.exists():
@@ -205,6 +254,57 @@ def main() -> int:
     personas: dict = defaultdict(list)    # ticker -> [date, user, score]
     by_d: dict = defaultdict(dict)
     total = 0
+    
+    # Read from compacted JSONL files
+    for ticker_dir in sorted(p for p in DATA.iterdir() if p.is_dir() and not p.name.startswith("_")):
+        ticker = ticker_dir.name
+        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
+            if not jsonl_path.stem.isdigit():
+                continue
+            try:
+                with jsonl_path.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                            date = rec.get("date", "")
+                            if not DATE_RE.match(date):
+                                continue
+                            
+                            user, row, extra = read_report_from_jsonl_record(rec)
+                            row[0] = date
+                            
+                            commit = rec.get("commit", head)
+                            inbox_path = rec.get("inbox_path", f"data/{ticker}/{jsonl_path.stem}.jsonl")
+                            verify_url = f"https://github.com/{REPO}/blob/{commit}/{inbox_path}"
+                            row += [commit, verify_url]
+                            
+                            # Group by date for this ticker
+                            if ticker not in by_t:
+                                by_t[ticker] = {}
+                            if date not in by_t[ticker]:
+                                by_t[ticker][date] = row
+                            elif user == PRIMARY:
+                                by_t[ticker][date] = row
+                            
+                            if date not in by_d:
+                                by_d[date] = {}
+                            by_d[date][ticker] = row
+                            
+                            total += 1
+                            
+                            if extra.get("sector") and ticker not in uni:
+                                uni[ticker] = {"name": "", "sector": extra["sector"], "tier": ""}
+                            if extra.get("sector_sic"):
+                                uni.setdefault(ticker, {"name": "", "sector": "", "tier": ""})["sic_industry"] = extra["sector_sic"]
+                        except (json.JSONDecodeError, KeyError):
+                            continue
+            except OSError:
+                continue
+    
+    # Read from inbox (per-day format)
     for ddir in sorted(p for p in DATA.iterdir() if p.is_dir() and DATE_RE.match(p.name)):
         for tdir in sorted(p for p in ddir.iterdir() if p.is_dir()):
             reps = sorted(tdir.glob("report.*.md"))

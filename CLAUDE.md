@@ -8,11 +8,16 @@ Instructions for Claude Code, Cursor, and other AI agents working in this reposi
 
 ## When you change data
 
-After editing or adding files under `data/YYYY-MM-DD/TICKER/`:
+**New reports** go into the inbox: `data/YYYY-MM-DD/TICKER/report.<user>.md` + `sources.<user>.json`
+
+After adding inbox files:
 
 1. Run `python3 scripts/validate_report.py data/YYYY-MM-DD/TICKER/`
 2. Run `python3 scripts/generate_readme.py` to refresh live README sections
 3. Optionally run `python3 scripts/aggregate.py --date YYYY-MM-DD`
+
+The compacted ledger lives at `data/TICKER/YEAR.jsonl` (one JSONL file per ticker per year).
+A nightly workflow (`compact-inbox.yml`) merges inbox reports into these files automatically.
 
 On push to `main`, CI (`.github/workflows/update-readme.yml`) automatically regenerates:
 

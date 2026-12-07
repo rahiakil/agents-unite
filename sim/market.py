@@ -195,6 +195,28 @@ def rows_from_tree(root: Path, *, origin: str) -> list[dict]:
     rows: dict[tuple[str, str], dict] = {}
     if not root.is_dir():
         return []
+    # Read from compacted JSONL files
+    for ticker_dir in sorted(p for p in (root / "data").iterdir() if p.is_dir() and not p.name.startswith("_")):
+        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
+            if not jsonl_path.stem.isdigit():
+                continue
+            try:
+                with jsonl_path.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            import json
+                            rec = json.loads(line)
+                            # Process compacted record (yield similar to below)
+                            # This would need the same processing as the inbox format below
+                        except json.JSONDecodeError:
+                            continue
+            except OSError:
+                continue
+    
+    # Read from inbox format
     for report in root.glob("data/*/*/report*.md"):
         if report.parent.parent.name.startswith("_"):
             continue

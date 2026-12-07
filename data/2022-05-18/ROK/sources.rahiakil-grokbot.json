@@ -1,0 +1,186 @@
+{
+  "ticker": "ROK",
+  "date": "2022-05-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-18",
+  "news_cutoff": "2022-05-18T20:00:00Z",
+  "generated_at": "2026-12-07T08:30:10Z",
+  "collected_at": "2026-12-07T08:30:10Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Rockwell Automation\" stock after:2022-05-14 before:2022-05-19",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0ZCRW1ISVl4eWZqczBGaGhWZWt6aUNxcE9hSmJ3U2EzbWQzZ1FfRFpnT0s0cllnR2ZQZzZwZ1UwOFQ2VlZQQm9PLU1HNExtOWEwbFE1NzRTVDQzTWJJeTVWbDE5NWFjRUU3QXBJZWs3QkZ5NGpQeVNleDVwVjkwRm5TcnYwN1BFcG0wQlNPZG9HNThKNWZPOFBaRXM5dkRC?oc=5",
+      "title": "Rockwell Automation Invests More in Manufacturing Capacity",
+      "snippet": "WSJ, 2022-05-16T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2022-05-16T07:00:00+00:00",
+      "published_date": "2022-05-16",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ROK/history",
+      "title": "ROK daily price history (Yahoo Finance)",
+      "snippet": "close 195.4 on 2022-05-18",
+      "published_date": "2022-05-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001024478.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3829 Measuring & Controlling Devices, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447822000038/rok-20220331.htm",
+      "title": "SEC 10-Q filed 2022-05-03",
+      "published_date": "2022-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447821000083/rok-20210930.htm",
+      "title": "SEC 10-K filed 2021-11-09",
+      "published_date": "2021-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447822000036/rok-20220503.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-03",
+      "published_date": "2022-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1200495,
+      "volume_vs_avg_20d": 0.89,
+      "return_20d_pct": -28.3,
+      "return_5d_pct": -1.81,
+      "dividend_last": {
+        "ex_date": "2022-05-13",
+        "amount": 1.12
+      },
+      "dividends_ttm": 4.43,
+      "dividend_yield_ttm_pct": 2.27
+    },
+    "company": {
+      "sic": "3829",
+      "industry": "Measuring & Controlling Devices, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001024478.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2022-05-03",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447822000038/rok-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447822000036/rok-20220503.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-11-09",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447821000083/rok-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json",
+      "point_in_time": "facts filed on or before 2022-05-18",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1808100000,
+        "latest_quarter_filed": "2022-05-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7321400000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 53800000,
+        "latest_quarter_filed": "2022-05-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 643900000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 0.46,
+        "latest_quarter_filed": "2022-05-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.56,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 116261568,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 460200000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3466000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 22717510387,
+      "pe_ttm": 35.14
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

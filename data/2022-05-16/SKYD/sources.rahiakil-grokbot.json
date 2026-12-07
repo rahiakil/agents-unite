@@ -1,0 +1,101 @@
+{
+  "ticker": "SKYD",
+  "date": "2022-05-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-16",
+  "news_cutoff": "2022-05-16T20:00:00Z",
+  "generated_at": "2026-12-07T08:44:28Z",
+  "collected_at": "2026-12-07T08:44:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Skydance\" stock after:2022-05-12 before:2022-05-17",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VbWozZXVwVENKWmpBWHJ3REhNYVdUcFYtRTdLYl9hSXBjZ2xqcnNmN1E0d2JCSEktcWRBaEZ0alB3R0FFUU1ySFNaOTYwb0Y3YU82T2lsOHIzbW15ZUZjd2lHSU4tSm5wU0dCckF1cDhDbkVPd1p0Rw?oc=5",
+      "title": "Skydance Animation Drops \u2018Luck\u2019 Teaser Trailer",
+      "snippet": "Animation World Network, 2022-05-13T07:00:00+00:00",
+      "publisher": "Animation World Network",
+      "published": "2022-05-13T07:00:00+00:00",
+      "published_date": "2022-05-13",
+      "date_precision": "day",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SKYD/history",
+      "title": "SKYD daily price history (Yahoo Finance)",
+      "snippet": "close 28.02 on 2022-05-16",
+      "published_date": "2022-05-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4833 Television Broadcasting Stations",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9863400,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -22.1,
+      "return_5d_pct": 2.11,
+      "dividend_last": {
+        "ex_date": "2022-03-14",
+        "amount": 0.24
+      },
+      "dividends_ttm": 0.96,
+      "dividend_yield_ttm_pct": 3.43
+    },
+    "company": {
+      "sic": "4833",
+      "industry": "Television Broadcasting Stations",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002041610.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002041610.json",
+      "point_in_time": "facts filed on or before 2022-05-16"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

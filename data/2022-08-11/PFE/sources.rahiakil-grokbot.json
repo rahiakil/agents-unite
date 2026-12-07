@@ -1,0 +1,267 @@
+{
+  "ticker": "PFE",
+  "date": "2022-08-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-11",
+  "news_cutoff": "2022-08-11T20:00:00Z",
+  "generated_at": "2026-12-07T00:10:20Z",
+  "collected_at": "2026-12-07T00:10:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Pfizer\" stock after:2022-08-07 before:2022-08-12",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS0hmY2txcVl2MEpONnBZYUE3Q2ZNcXR3dzl4Z0JobjNXNkJLUGNyM21lWmdZcVB6TGRVbEVpdXJMQkExbUVrSlNCb3dOem56Y3YzUkhidHhDQzlhZVMta1JOcXM5SUMwb0syd0RaMGxpd0J1UkpkeTI0aFltZUpPci12VDVFbG15djRiTlJyTDJNdlpEajJuX3IwN19YSkNnNzFZSFNDcGQ0NVVSOWpz?oc=5",
+      "title": "Pfizer to buy Global Blood Therapeutics in $5.4 billion deal",
+      "snippet": "The Japan Times, 2022-08-09T07:00:00+00:00",
+      "publisher": "The Japan Times",
+      "published": "2022-08-09T07:00:00+00:00",
+      "published_date": "2022-08-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmtCZ2ZSWlNSQURjYVMtMGZaSEpFejhqWjQzX3M1azVSWnFSd21kYWplVVJxQjhRTGVBMU9kMHpmUTBSTjlValZkUzRzNkVRQWNfNmE5cHI3Q25rM2RZZ2NwaURBNGFVSC1wQVJZSTJKcTZNT3drYlhaNjExV0QyQl9BYjMzM2h5N09RbTRUaEs0aERBQVBkTW93VVVRb2VDd2xyZzhlUnZZX1hrZ3ZIcVln?oc=5",
+      "title": "Pfizer, riding high on COVID windfall, strikes $5.4B buyout of Global Blood Therapeutics",
+      "snippet": "Fierce Pharma, 2022-08-08T07:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNkZ0UW1yd2ExRUlKQU1USFRuLWxNb25wbFBWWkM0QVNmdGNlTnI1SXU2ZS13SHJyM1lwQkJTSXZ0dHctQWU2NnhnVHh4czFRMmRWUnl2V1R4aEZPdzZfQWdsQTFqU3dIXzdMRzdZY1I1NUs2VU5DbVhBNWN4MEl6UE1BcU9peWt6WGhxNjhsMlY2aGlZY0dyZmZFWm05VXJJUWRvcEpyQ0Z1dXI5YkhaRWNUSjVFb3FzUTNDRjdrMjRtc2taVWVvMFpxR3FSM2xxMWhrbzdVb0Y0TGx3MTFjc1hlYlc3ZzVsR3lKbjE3VQ?oc=5",
+      "title": "Pfizer to Acquire Global Blood Therapeutics for $5.4 Billion to Enhance Presence in Rare Hematology",
+      "snippet": "Business Wire, 2022-08-08T07:00:00+00:00",
+      "publisher": "Business Wire",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2R2Mk9RcjdYV3VubmxLR1RzT3loOTVmMFFhWW5mSnMyVC1EYWp5ZFY5ZFk3YUtKR0lqTGM5SnlOZWtsbUFlY3gtTXJXRWFCdV9pcVdyaFpHeFl3YUdUTHRUamY4N0prUzBUcE9obEt3MFA4NGRSUk1MZGljZnRKUWcxVEpDOTBhT0dZN3o0Q3AyejFtWmdERjAtOWRZNURtZ1p5NXEzN3Ewczl4dFoyNjR5THdwcTjSAbwBQVVfeXFMUHlpOEExdDVLTElPSzY2c3QzQmdYWjBmOGxwLTd4eEVtMlFqN2JNYUZhUXlCQmJEVFMtYjA3a2xtVXBmcTl3LXlIVkVhMDRMSGhjTzNGMVdFNHpyTkJWY3MtOFRNWXZ1NnBWX2xiR3MzSGo0cmx3Y2ZfUkxXVlNHbUFMd050eHQwMHJSVVozeEhQVW1iQjlTLXpyRmloYTJEdmNuUHlaV0RPdi1mTGg4Zm5TRkFaeUQwR2g5SW8?oc=5",
+      "title": "Pfizer continues pandemic-revenue buying spree with $5.4 billion hematology deal",
+      "snippet": "PBS, 2022-08-08T07:00:00+00:00",
+      "publisher": "PBS",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2hTTkdocmR6OGVVaGdVeTNkYzlHR1NzdHdKaUl6Q0NRakRXQnRIZ2k2eVNhX3JmaF93OUxSMmtQUk8tWWM1RnRicnp0TXJjbTVTbF93bGhLQkY0ZXItcVo4SklzS1JpVUR0QnFVTjA4Tmpsb3phUXNLVXNpbExyT09oX3FTVXhYVmVrNkRMVWRJeWFJaGhzNW5B?oc=5",
+      "title": "Pfizer buys sickle cell drugmaker Global Blood for $5.4B",
+      "snippet": "BioPharma Dive, 2022-08-08T07:00:00+00:00",
+      "publisher": "BioPharma Dive",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFI0eFFXR1h4Tk9scFVya3pQZ0VJd2hXOTNUVUw1U0Z6dmZlUVcySmMxdWdHVXpQU3JPNnA4NnJnQXY2QXJtVVdrMVZ6TkJkaERfRHNWN3ZzdHpSdzFYSUtyNDJjalNzQ3dZTkozbmw5VVptOWk2ajJDcVNpc3BmRTBpbkh2NEV4RHNrVUNRT0VyaF9uQW05Nm1wWHNTYXBrbWV2ag?oc=5",
+      "title": "Pfizer Agrees to $5.4 Billion Deal for Global Blood Therapeutics",
+      "snippet": "WSJ, 2022-08-08T07:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQUM5UXd0TWhla0hzeE9CUE9rcVVYTzVxcWNjdXROTGV4TVFWMEtoUjB0bHZqNGxpd1RIUE1XZmF1TS14TlBhT2gzUndRcUhBRVdQMmp3Sm1PR0NlWnppenBvU3dyTGllcDFMbE8zekNpRFZBOHM0OVN5cXkzX2trQ2diWExLTnd5NFNsRXVObHRwWXR3cVFtZW40QmNTNmhfYzNkMDNUS1pRdU4tZEFPUkRMTDhNbm9xRnhBbw?oc=5",
+      "title": "Flush with cash, Pfizer buys Global Blood Therapeutics in $5.4 billion deal",
+      "snippet": "Reuters, 2022-08-08T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-08-08T07:00:00+00:00",
+      "published_date": "2022-08-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000094/pfe-20220703.htm",
+      "title": "SEC 10-Q filed 2022-08-10",
+      "snippet": "10-Q",
+      "published_date": "2022-08-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PFE/history",
+      "title": "PFE daily price history (Yahoo Finance)",
+      "snippet": "close 48.29 on 2022-08-11",
+      "published_date": "2022-08-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000078003.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2834 Pharmaceutical Preparations",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000094/pfe-20220703.htm",
+      "title": "SEC 10-Q filed 2022-08-10",
+      "published_date": "2022-08-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000091/pfe-20220728.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-28",
+      "published_date": "2022-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 17382840,
+      "volume_vs_avg_20d": 2.53,
+      "return_20d_pct": -6.03,
+      "return_5d_pct": -3.15,
+      "dividend_last": {
+        "ex_date": "2022-07-28",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.59,
+      "dividend_yield_ttm_pct": 3.29
+    },
+    "company": {
+      "sic": "2834",
+      "industry": "Pharmaceutical Preparations",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000078003.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 30,
+      "10-Q": {
+        "filing_date": "2022-08-10",
+        "report_date": "2022-07-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000094/pfe-20220703.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-07-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000091/pfe-20220728.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800322000027/pfe-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json",
+      "point_in_time": "facts filed on or before 2022-08-11",
+      "revenue": {
+        "latest_quarter_end": "2022-07-03",
+        "latest_quarter": 27742000000,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 101275000000,
+        "ttm_end": "2022-07-03",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-07-03 - YTD 2021-07-04"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-07-03",
+        "latest_quarter": 9906000000,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 29308000000,
+        "ttm_end": "2022-07-03",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-07-03 - YTD 2021-07-04"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-07-03",
+        "latest_quarter": 1.77,
+        "latest_quarter_filed": "2022-08-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.22,
+        "ttm_end": "2022-07-03",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-07-03 - YTD 2021-07-04"
+      },
+      "shares_outstanding": {
+        "value": 5612351809,
+        "as_of": "2022-08-05",
+        "filed": "2022-08-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1824000000,
+        "as_of": "2022-07-03",
+        "filed": "2022-08-10",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 34294000000,
+        "as_of": "2022-07-03",
+        "filed": "2022-08-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 271020468857,
+      "pe_ttm": 9.25
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Pharmaceuticals",
+      "tier": "sp500"
+    }
+  }
+}

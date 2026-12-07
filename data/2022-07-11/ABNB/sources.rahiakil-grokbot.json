@@ -1,0 +1,124 @@
+{
+  "ticker": "ABNB",
+  "date": "2022-07-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-11",
+  "news_cutoff": "2022-07-11T20:00:00Z",
+  "generated_at": "2026-12-07T03:46:06Z",
+  "collected_at": "2026-12-07T03:46:06Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Airbnb\" stock after:2022-07-07 before:2022-07-12",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUV1VTlwN29OSmQwRld4NDdCVlVLU1h2Q1NZaXlwOXlQd3FpTThTNkduZE1SaEhfQmdNMUJ0eWNLTG12dWl5RXI1QWFzQXBCZWpJMjZwbkJPNjJpMnYwTzB2TlVjR281OGZnZ0dLQ0ktTURFM1FmcUR4YVhpSlRMWE9QMU40dThDak1oNFd6dEpXZV80VkROeFllVkZrMGtBSlJMM0dMMkZTNEJuR2dUTFNIcDU2Nzg5bUdVdkd4REhRSUVNVXhZ?oc=5",
+      "title": "Mixed reactions after Buckhead apartment complex opens doors to Airbnb",
+      "snippet": "11Alive.com, 2022-07-08T07:00:00+00:00",
+      "publisher": "11Alive.com",
+      "published": "2022-07-08T07:00:00+00:00",
+      "published_date": "2022-07-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ABNB/history",
+      "title": "ABNB daily price history (Yahoo Finance)",
+      "snippet": "close 95.1 on 2022-07-11",
+      "published_date": "2022-07-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001559720.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7340 Services-To Dwellings & Other Buildings",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8726250,
+      "volume_vs_avg_20d": 0.69,
+      "return_20d_pct": -17.82,
+      "return_5d_pct": 4.04
+    },
+    "company": {
+      "sic": "7340",
+      "industry": "Services-To Dwellings & Other Buildings",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001559720.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "point_in_time": "facts filed on or before 2022-07-11",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1508937000,
+        "latest_quarter_filed": "2022-05-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 6613761000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -18792000,
+        "latest_quarter_filed": "2022-05-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 801385000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "cash": {
+        "value": 12939228000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1983578000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

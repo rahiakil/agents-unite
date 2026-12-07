@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2022-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-06",
+  "news_cutoff": "2022-07-06T20:00:00Z",
+  "generated_at": "2026-12-07T04:12:46Z",
+  "collected_at": "2026-12-07T04:12:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-07-02 before:2022-07-07",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWZDd19hS3E5ekN5QmdaS29XR3A4WlFPNFZSd2RnLXZ5dWFFTVV3STVGT1UtenA0YWhoQ2FMdVh5ZFNVUUM1aTRFNGp5QWRoOG1UbnR1aTlJbE5KYjJZVkY5SV9ya0tfWUVYX3BSa0p6Y0lhVzd5eWNmSWN0TXh5QTJ1ZWF4ZERETGhrcjZxQ0U2Z9IBkgFBVV95cUxPYWZDd19hS3E5ekN5QmdaS29XR3A4WlFPNFZSd2RnLXZ5dWFFTVV3STVGT1UtenA0YWhoQ2FMdVh5ZFNVUUM1aTRFNGp5QWRoOG1UbnR1aTlJbE5KYjJZVkY5SV9ya0tfWUVYX3BSa0p6Y0lhVzd5eWNmSWN0TXh5QTJ1ZWF4ZERETGhrcjZxQ0U2Zw?oc=5",
+      "title": "Human error exposes 20,000 BlackRock\u2019s financial advisers\u2019 information",
+      "snippet": "CISO Mag, 2022-07-06T05:28:28+00:00",
+      "publisher": "CISO Mag",
+      "published": "2022-07-06T05:28:28+00:00",
+      "published_date": "2022-07-06",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFltcmRZaXo0dDNlYi1HNElqUjR1N1o3QzJoMGdlZ0ZxWG5mQU9HdE5IaWRKQmpaUTd4X1dtMUN6amZIZDkyWnNLY0VheVhsdU5Bbk5uanNrbnltUjQzckphbkNPajhlRmtSSWd5czFHVFJxNFA1UWdZYlpiZEZlckd4bVI?oc=5",
+      "title": "Doug McNeely, a Top Black Executive With BlackRock, Leaves To Work With Carlyle\u2019s Major Clients",
+      "snippet": "Yahoo Finance, 2022-07-05T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2022-07-05T07:00:00+00:00",
+      "published_date": "2022-07-05",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 614.74 on 2022-07-06",
+      "published_date": "2022-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 825895,
+      "volume_vs_avg_20d": 0.62,
+      "return_20d_pct": -8.97,
+      "return_5d_pct": -2.29,
+      "dividend_last": {
+        "ex_date": "2022-06-03",
+        "amount": 4.88
+      },
+      "dividends_ttm": 18.02,
+      "dividend_yield_ttm_pct": 2.93
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-07-06"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

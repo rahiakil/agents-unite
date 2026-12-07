@@ -1,0 +1,175 @@
+{
+  "ticker": "MRVL",
+  "date": "2022-07-06",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-06",
+  "news_cutoff": "2022-07-06T20:00:00Z",
+  "generated_at": "2026-12-07T04:12:46Z",
+  "collected_at": "2026-12-07T04:12:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Marvell Technology\" stock after:2022-07-02 before:2022-07-07",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRVL/history",
+      "title": "MRVL daily price history (Yahoo Finance)",
+      "snippet": "close 43.82 on 2022-07-06",
+      "published_date": "2022-07-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-06",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001835632.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000028/mrvl-20220430.htm",
+      "title": "SEC 10-Q filed 2022-05-27",
+      "published_date": "2022-05-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000016/mrvl-20220129.htm",
+      "title": "SEC 10-K filed 2022-03-10",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000021/mrvl-20220526.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-26",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10188750,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -26.65,
+      "return_5d_pct": -3.31,
+      "dividend_last": {
+        "ex_date": "2022-04-07",
+        "amount": 0.06
+      },
+      "dividends_ttm": 0.24,
+      "dividend_yield_ttm_pct": 0.55
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0130",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001835632.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 36,
+      "10-Q": {
+        "filing_date": "2022-05-27",
+        "report_date": "2022-04-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000028/mrvl-20220430.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000021/mrvl-20220526.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-03-10",
+        "report_date": "2022-01-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563222000016/mrvl-20220129.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
+      "point_in_time": "facts filed on or before 2022-07-06",
+      "revenue": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": 1446900000,
+        "latest_quarter_filed": "2022-05-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5076983000,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": -165700000,
+        "latest_quarter_filed": "2022-05-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -498534000,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-04-30",
+        "latest_quarter": -0.2,
+        "latest_quarter_filed": "2022-05-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.6,
+        "ttm_end": "2022-04-30",
+        "ttm_basis": "FY 2022-01-29 + YTD 2022-04-30 - YTD 2021-05-01"
+      },
+      "shares_outstanding": {
+        "value": 849900000,
+        "as_of": "2022-05-20",
+        "filed": "2022-05-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 465000000,
+        "as_of": "2022-04-30",
+        "filed": "2022-05-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4465300000,
+        "as_of": "2022-04-30",
+        "filed": "2022-05-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 37242618000,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

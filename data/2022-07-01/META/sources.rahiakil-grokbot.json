@@ -1,0 +1,147 @@
+{
+  "ticker": "META",
+  "date": "2022-07-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-01",
+  "news_cutoff": "2022-07-01T20:00:00Z",
+  "generated_at": "2026-12-07T04:29:59Z",
+  "collected_at": "2026-12-07T04:29:59Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Meta Platforms\" stock after:2022-06-27 before:2022-07-02",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFFreFdGY2VUR2tOcjNmUXpMS0cyU29YNkVnb3lxVkxXbzB6bXlpSURLQlA2bXQ2WkhPR0FXZU80Q0IzSV8zd3g5dzFtdmZFNVhnUW5GRVQtaVBPa3RuVWRhMmNFeVhRbHJESk54c3JRZlJkQ1RkR002bFVkb1ZsdTNMVWdrc2dwTjNxRElnVTdJcUtkZjhVajNfb1N5SUREeGNoSjZybVdaZ0I3OGozWFNOYVVUSGxxQmhtT2t5VndFSnQ0cUE?oc=5",
+      "title": "EXCLUSIVE Meta CEO Zuckerberg: engineering hiring target for 2022 reduced to around 6,000-7,000 -employee Q&A",
+      "snippet": "Reuters, 2022-06-30T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-06-30T07:00:00+00:00",
+      "published_date": "2022-06-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.303,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqTVhVQ1VCNFFNNnV6Znl0Y3BlOXp0WW5UQUMzdFpYSUdjZVNlQ3lsa19STUdqWV8wcjZDbGFibmU2ZExpZ01YeG5lbWFGSmQ3SExiaHVoOGpuNUYycGs4MjZKajlCUW9uU3d3S1ZKRGQtVUd2aFVubkVWVmk?oc=5",
+      "title": "Meta Has a New Problem. Profit Forecasts Now Look Too High, Says Analyst.",
+      "snippet": "Barron's, 2022-06-29T07:00:00+00:00",
+      "publisher": "Barron's",
+      "published": "2022-06-29T07:00:00+00:00",
+      "published_date": "2022-06-29",
+      "date_precision": "day",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/META/history",
+      "title": "META daily price history (Yahoo Finance)",
+      "snippet": "close 160.03 on 2022-07-01",
+      "published_date": "2022-07-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 32467605,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": -19.53,
+      "return_5d_pct": -5.95
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326801.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "point_in_time": "facts filed on or before 2022-07-01",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 27908000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 119666000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 7465000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 37338000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 2.74,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 13.39,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "cash": {
+        "value": 15353000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2013-12-31",
+        "filed": "2014-01-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 11.95
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp500"
+    }
+  }
+}

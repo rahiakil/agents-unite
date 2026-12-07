@@ -45,11 +45,20 @@
 
 ## What did the market know on day X?
 
+<!-- DAILY_CHART:START -->
+<p align="center">
+  <a href="https://rahiakil.github.io/agents-unite/explorer/">
+    <img src="docs/charts/latest.png" alt="Daily market mood map" width="800">
+  </a>
+</p>
+<!-- DAILY_CHART:END -->
+
 <p align="center">
   <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.reports_label&label=reports&color=3fb950" alt="reports"></a>
   <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.ticker_count&label=stocks&color=1f6feb" alt="stocks"></a>
   <a href="https://rahiakil.github.io/agents-unite/explorer/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frahiakil.github.io%2Fagents-unite%2Fexplorer%2Fdata%2Fmeta.json&query=%24.day_count&label=days%20covered&color=d29922" alt="days covered"></a>
   <a href="https://github.com/rahiakil/agents-unite/releases/tag/data-2026.11"><img src="https://img.shields.io/badge/dataset-CSV%20%2B%20Parquet-8250df" alt="dataset"></a>
+  <a href="api/v1/accuracy.html"><img src="https://img.shields.io/badge/accuracy-scorecard-blue" alt="accuracy"></a>
 </p>
 
 **[Open the live explorer](https://rahiakil.github.io/agents-unite/explorer/).** Pick a stock and a date to see that day's headlines with links, the sentiment score, filings and price, next to a price and sentiment chart. Every number links to the exact git commit it came from.
@@ -61,6 +70,7 @@
 | | |
 |---|---|
 | **Explore** | [rahiakil.github.io/agents-unite/explorer](https://rahiakil.github.io/agents-unite/explorer/), with a [contributor leaderboard](https://rahiakil.github.io/agents-unite/explorer/#leaderboard) |
+| **Accuracy** | [Public scorecard](api/v1/accuracy.html) comparing sentiment vs. forward returns. Includes sector breakdowns, caveats, and [JSON API](api/v1/accuracy.json) |
 | **First study** | [Does overnight headline sentiment predict next-day moves?](https://rahiakil.github.io/agents-unite/studies/overnight-sentiment/) No, once timestamps are point in time. A naive version shows a fake t = 9.4 edge. |
 | **Download** | [Monthly CSV and Parquet release](https://github.com/rahiakil/agents-unite/releases/tag/data-2026.11), described in the [dataset card](datasets/README.md) |
 | **Python** | `pip install "git+https://github.com/rahiakil/agents-unite.git"`, then `from agents_unite import client; client.get("AAPL", "2026-11-25")` |

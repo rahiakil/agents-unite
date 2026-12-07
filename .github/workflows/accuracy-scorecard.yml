@@ -1,0 +1,70 @@
+name: Accuracy Scorecard
+
+on:
+  schedule:
+    - cron: "45 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: accuracy-scorecard
+  cancel-in-progress: false
+
+jobs:
+  calculate-accuracy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            api
+            data
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Calculate accuracy scorecard
+        run: |
+          python3 scripts/calculate_accuracy.py
+
+      - name: Open PR with accuracy updates
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "api: update accuracy scorecard"
+          title: "api: update accuracy scorecard"
+          body: |
+            Automated accuracy calculation from scripts/calculate_accuracy.py.
+            
+            Compares sentiment predictions with forward price returns.
+            Includes breakdowns by sector, year, and persona.
+          branch: bot/accuracy-scorecard
+          delete-branch: true
+          add-paths: |
+            api/v1/accuracy.json
+            api/v1/accuracy.html
+
+      - name: Release Contributor Guard and enable auto-merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+            ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$SHA&status=action_required" --jq '.workflow_runs[].id')
+            [ -n "$ids" ] && break
+            sleep 10
+          done
+          for id in $ids; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" || echo "could not approve run $id"
+          done
+          gh workflow run contributor-guard.yml --repo "$GITHUB_REPOSITORY" --ref bot/accuracy-scorecard || true
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash

@@ -1,0 +1,284 @@
+{
+  "ticker": "MRNA",
+  "date": "2022-03-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-11",
+  "news_cutoff": "2022-03-11T21:00:00Z",
+  "generated_at": "2026-12-07T17:15:45Z",
+  "collected_at": "2026-12-07T17:15:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moderna\" stock after:2022-03-07 before:2022-03-12",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 1,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEpzOW5mc0xPR1F2a0NuT3dRcHQtNXFqdENUUlNseVhxTUdwQjJjbk9tZVBQNjRieUtLNzVRN2JEN3I4WnBvek1QUFlrVUdBdHpxdVF3NjNBTXpHaHdXZWpvU0lzelpkTkNJTW1xT3J3cU8wMlRoMWNWTjlMdklHWFRWTlloaVlRSDVfMmpNZ2M5SWlINV94eXZWenZWWG8?oc=5",
+      "title": "Moderna's CEO pay rose 41% last year to $18.2M",
+      "snippet": "The Business Journals, 2022-03-10T08:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2022-03-10T08:00:00+00:00",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMms2T2RRX05Wc0xFb21JM0RvWEhrSEJVZHhoYWVWeDdfVkpQRHZoSWJfbHozNmV4YzM3MU5jZ3phQ1VxWEpTdU5SYTA3WkJsWnRSRE1vS0R4MzdtVW1LOTlkU3VmMHktaWUzbUNMem4xeEtXVFpJT2VnN3hVYk1IMjc3bEhDLWlWME5ocHhDQ3VyWFZwUjJKTERpeF9XTVRxN2tfdWRSX1VWVklpLVA3b25NWU44YURLTnNzQXhkUjF1MjZKNFHSAcsBQVVfeXFMTnc2SjFhd0lWajRyb25SLU1lbUEyZTJIUThQR1ZrN3RSdjZwLXNQVVhkb3YxQl9EbThaWTBPZWdrR1BYVTVEV2oyRXdKU0hYaXUwdHpzVW1vUHl2ZmhzSm0wOUphNk5vRFI5TXFnSWVHcERaUkJHbEt4WElSaHd0SUhQZ0VMa1FUMU1wMWVhWHdjdmJlZTFkNzdROUdPa0g0dUp5MmVta3FjVm9hT0NSaHVZU05haER6aGFKVzVickJrQWVoR3d0WDFVejQ?oc=5",
+      "title": "Moderna approves golden parachute for CEO worth more than $926 MILLION in the event he's replaced",
+      "snippet": "Daily Mail, 2022-03-10T08:00:00+00:00",
+      "publisher": "Daily Mail",
+      "published": "2022-03-10T08:00:00+00:00",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ05DNEo0dF9CZVFCX1JXWWl5LWVzTVctMzNuWVpMd3lNV2t0UUZjd0Z0bG9WMWdqdEt4a2o5MjBWb2M4b0ZnZmtpOGJRV0xqTUJTaUdBNFdMZm0wZXRMQ3cxSlNFbnB3MVNidExkV1BXb2NMYXF4WXl6NEhMVnFvMjQyc2xNcW1VWk9LaE15R2laNFFqYktWMTI4TG8yc0hZenQzTXphYl85dW1rX3d3UXBjVEprbTR3T2c?oc=5",
+      "title": "Moderna CEO\u2019s pay jumps 41% to $18.2M as COVID vaccine giant expands globally",
+      "snippet": "Fierce Pharma, 2022-03-10T08:00:00+00:00",
+      "publisher": "Fierce Pharma",
+      "published": "2022-03-10T08:00:00+00:00",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTV5Nm9tUUcwUFVYa0diTzA3eWR5NnRIX0JxaHFsM2JVTFp1MnM0LTI1WUZZM1N0VlZreGpocFdqMi1mbHlTMWFROF92bHBvMnAyU1JjTjZ0M2RHQ1BZVkl1TjVOZjRlZVJwZ0NMeUoyWElUMkkxMy1GVklFMEJlWnNMb1EyZnhfUkdPZXZicTJjdWllQXVQcjVyOTBlSmVXRHF0YXJLa3dZckU4MGpkOFpuNUZFUdIBuwFBVV95cUxPRnRwdmxhaHpzVVdlQ3poQzdCcnVDVzRpM1VDMHA1TDFGTV9HU05ENHBLRks2NXRtM3RlSmVVQmYxRWRIcU9zSS1HLWdrMW11Y253Tm5rcDQ3MWdzTFdWOUJseWt0aTJjcXN0T0NPZFJxbUg4bGFSeTg4Nm1XaTF5RC1WQjhFb3d6REdQeVV1X094Yll4eGF2VU93Z2V0T2tkYVdkREZvcTd6cW9sUm9wTW02QkZWTXh0Slow?oc=5",
+      "title": "Moderna CEO Bancel's golden parachute soared by hundreds of millions over the pandemic",
+      "snippet": "CNBC, 2022-03-10T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-03-10T08:00:00+00:00",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TzJUUFd2UXNkYmhXNUtnQzV0S2hlSVIxOEpXZHJpclpCWDRlNWhPaEpPWU9oRHZKWWFYWWZpVkZ2SmozZXo4WGpCb0Rad2FhUWVEazZhZktCb25Wa2s2ZEkxRGNPODZy?oc=5",
+      "title": "Moderna Won't Enforce COVID-19 Vaccine Patent in Some Places",
+      "snippet": "Time Magazine, 2022-03-09T08:00:00+00:00",
+      "publisher": "Time Magazine",
+      "published": "2022-03-09T08:00:00+00:00",
+      "published_date": "2022-03-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZklLVmlWTVdQRGRMeWFRQWFrWG5DcnBiRDNBNUtPWEJjUmp1cnl6WVp2ZGVCbEh5dVg4X25oY1ZQRUVpYUZPVkYtX19kVFo1NVQzbUNIWUxxMnFhNDhsb05pdGgxRzF0SkNvdlhwQkRxVzF1QV9lenJTbUNycFVKUXlPdDlsd1hzQTQ5QTNVb0JQVjhJSVJFall3WGQ?oc=5",
+      "title": "New Zoster Vaccine Candidates Highlight Moderna mRNA Pipeline",
+      "snippet": "Pharmacy Times, 2022-03-08T08:00:00+00:00",
+      "publisher": "Pharmacy Times",
+      "published": "2022-03-08T08:00:00+00:00",
+      "published_date": "2022-03-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUdRZzVZNmpFQ19SY1JlNk44bkx5Y1Q1RDEzMWpuUG1feUFNNFF6NzVqOEJPVEczd25fR01ySlAxN3dXNFZjUlFiQnh1N0ItdHp6Q1pNVGF4UEs2Qy1DcXhQT0hwNTRXdGNFak41UktUZTF1QU1iaDVKbXJEV3Y0cTJGTjB6MkgxM1lpRGFIbGRRY3R4RHBaTzNHcTlTbnlqb3BTeHo4amtRYjRnSGc4?oc=5",
+      "title": "Moderna Waives Its COVID Patents Permanently - But Won't Share Tech With South African MRNA Hub",
+      "snippet": "Health Policy Watch, 2022-03-08T08:00:00+00:00",
+      "publisher": "Health Policy Watch",
+      "published": "2022-03-08T08:00:00+00:00",
+      "published_date": "2022-03-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.325,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRNA/history",
+      "title": "MRNA daily price history (Yahoo Finance)",
+      "snippet": "close 138.2 on 2022-03-11",
+      "published_date": "2022-03-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001682852.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285221000027/mrna-20210930.htm",
+      "title": "SEC 10-Q filed 2021-11-04",
+      "published_date": "2021-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000012/mrna-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760222009016/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760222008260/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000112760222008257/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7527065,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": -13.85,
+      "return_5d_pct": 1.28
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001682852.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 45,
+      "10-K": {
+        "filing_date": "2022-02-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000012/mrna-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-11-04",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285221000027/mrna-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 39000,
+      "value_bought": 0,
+      "value_sold": 5541850,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760222009016/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760222008260/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1682852/000112760222008257/form4.xml"
+      ],
+      "net_shares": -39000,
+      "net_value": -5541850,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "point_in_time": "facts filed on or before 2022-03-11",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 7211000000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 18471000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 4868000000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 12202000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 12.06,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 30.31,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 402872986,
+        "as_of": "2022-02-18",
+        "filed": "2022-02-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6860000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 55677046665,
+      "pe_ttm": 4.56
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

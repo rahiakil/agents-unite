@@ -214,11 +214,7 @@ def read_report_from_jsonl_record(rec: dict) -> tuple[str, list, dict]:
             filings.append(f"{m.group(1)} {m.group(2)}")
     
     # Build market_data-like structure from sources
-    md = {}
-    for s in sources:
-        if "market_data" in s:
-            md = s.get("market_data", {})
-            break
+    md = (rec.get("sources_meta") or {}).get("market_data") or {}
     
     fu = md.get("fundamentals") or {}
     pe = md.get("price") or {}

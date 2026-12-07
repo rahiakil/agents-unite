@@ -97,9 +97,11 @@ def snapshot(data_dir: Path = DATA_DIR) -> dict:
     recorded_cost = 0.0
     recorded_cost_n = 0
 
-    for path in iter_report_paths(data_dir):
+    from ledger_format import iter_report_texts
+
+    # Both layouts: compacted data/TICKER/YEAR.jsonl and the daily inbox.
+    for _date, _ticker, _user, text, _path in iter_report_texts(data_dir):
         reports += 1
-        text = path.read_text(encoding="utf-8", errors="replace")
         fm = parse_frontmatter(text[:4000] if text.startswith("---") else text[:4000])
         src = (fm.get("score_source") or "").strip() or "unspecified"
         method = (fm.get("method") or "").strip() or "unspecified"

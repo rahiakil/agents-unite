@@ -35,7 +35,9 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 from ledger_format import (  # noqa: E402
     DATA_DIR,
     DATE_RE,
+    merge_records_idempotent,
     parse_frontmatter,
+    read_jsonl_records,
     record_key,
     write_jsonl_records,
 )
@@ -103,15 +105,36 @@ def git_pr_number_for_commit(commit: str) -> str | None:
     return match.group(1) if match else None
 
 
-def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:
+PART_SUFFIX = ".jsonl.part"
+
+
+def part_path(ticker: str, year: int) -> Path:
+    return DATA_DIR / ticker / f"{year}{PART_SUFFIX}"
+
+
+def _safe_score(fm: dict) -> float | None:
+    raw = fm.get("sentiment_score")
+    if not raw:
+        return None
+    try:
+        return float(raw)
+    except (TypeError, ValueError):
+        return None
+
+
+def collect_all_inbox_reports(write_parts: bool = False) -> dict[tuple[str, int], int]:
     """Collect all inbox reports grouped by (ticker, year).
-    
-    Returns: {(ticker, year): [records]}
+
+    Streams records to data/TICKER/YEAR.jsonl.part files when write_parts is
+    set, so the full ledger (several GB of text) is never held in memory.
+
+    Returns: {(ticker, year): record count}
     """
-    grouped: dict[tuple[str, int], list[dict]] = defaultdict(list)
+    grouped: dict[tuple[str, int], int] = defaultdict(int)
     
     if not DATA_DIR.is_dir():
         return grouped
+    started: set[tuple[str, int]] = set()
     
     # Build commits cache once upfront
     print("Building git commits cache...", file=sys.stderr)
@@ -148,12 +171,21 @@ def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:
                 
                 # Read sources
                 sources = []
+                sources_meta: dict = {}
+                sources_raw = None
                 if sources_path.is_file():
+                    raw = sources_path.read_text(encoding="utf-8", errors="replace")
                     try:
-                        sources_data = json.loads(sources_path.read_text(encoding="utf-8"))
-                        sources = sources_data.get("sources", [])
+                        sources_data = json.loads(raw)
+                        if isinstance(sources_data, dict):
+                            sources = sources_data.get("sources", []) or []
+                            # Keep every other field (market_data, news_stats, llm_tokens,
+                            # collected_at, ...) so deleting the inbox loses nothing.
+                            sources_meta = {k: v for k, v in sources_data.items() if k != "sources"}
+                        else:
+                            sources_raw = raw
                     except json.JSONDecodeError:
-                        pass
+                        sources_raw = raw
                 
                 # Get git provenance
                 rel_path = report_path.relative_to(REPO_ROOT).as_posix()
@@ -167,17 +199,31 @@ def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:
                     "user": user,
                     "report_md": report_md,
                     "sources": sources,
-                    "sentiment_score": float(fm.get("sentiment_score", 0.0)) if fm.get("sentiment_score") else None,
+                    "sources_meta": sources_meta,
+                    "sentiment_score": _safe_score(fm),
                     "frontmatter": fm,
                     "commit": commit or "",
                     "inbox_path": rel_path,
                     "compacted_at": datetime.now(timezone.utc).isoformat(),
                 }
                 
+                if sources_raw is not None:
+                    record["sources_raw"] = sources_raw
                 if pr_number:
                     record["pr_number"] = pr_number
                 
-                grouped[(ticker, year)].append(record)
+                if write_parts:
+                    key = (ticker, year)
+                    pp = part_path(ticker, year)
+                    if key not in started:
+                        pp.parent.mkdir(parents=True, exist_ok=True)
+                        mode = "w"
+                        started.add(key)
+                    else:
+                        mode = "a"
+                    with pp.open(mode, encoding="utf-8") as fh:
+                        fh.write(json.dumps(record, separators=(",", ":"), ensure_ascii=False) + "\n")
+                grouped[(ticker, year)] += 1
                 total += 1
                 
                 if total % 10000 == 0:
@@ -187,22 +233,25 @@ def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:
     return grouped
 
 
-def write_compacted_files(grouped: dict[tuple[str, int], list[dict]]) -> int:
-    """Write all compacted JSONL files.
-    
-    Returns: number of records written
+def write_compacted_files(grouped: dict[tuple[str, int], int]) -> int:
+    """Turn each .jsonl.part file into a sorted, deduplicated YEAR.jsonl.
+
+    Records already in an existing YEAR.jsonl are kept (merge, inbox wins on
+    the same date/ticker/user). Returns the number of records written.
     """
     total_written = 0
     
-    for (ticker, year), records in sorted(grouped.items()):
-        # Deduplicate by (date, ticker, user) - shouldn't happen but be safe
-        by_key: dict[tuple, dict] = {}
-        for rec in records:
-            key = record_key(rec)
-            by_key[key] = rec
-        
-        unique_records = list(by_key.values())
+    for (ticker, year) in sorted(grouped):
+        pp = part_path(ticker, year)
+        new_records: list[dict] = []
+        with pp.open("r", encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    new_records.append(json.loads(line))
+        existing = read_jsonl_records(ticker, year)
+        unique_records = merge_records_idempotent(existing, new_records)
         write_jsonl_records(ticker, year, unique_records)
+        pp.unlink()
         total_written += len(unique_records)
         
         print(f"  Wrote {ticker}/{year}.jsonl ({len(unique_records)} records)", file=sys.stderr)
@@ -294,8 +343,9 @@ def main() -> int:
     
     # Step 1: Collect all inbox reports
     print("Step 1: Collecting all reports from per-day structure...")
-    grouped = collect_all_inbox_reports()
-    inbox_count = sum(len(records) for records in grouped.values())
+    grouped = collect_all_inbox_reports(write_parts=args.migrate)
+    inbox_count = sum(grouped.values())
+    existing_count = count_jsonl_records()
     
     print()
     print(f"Found {inbox_count} reports across {len(grouped)} ticker/year combinations")
@@ -316,12 +366,15 @@ def main() -> int:
         # Step 3: Verify counts match
         print("Step 3: Verifying record counts...")
         jsonl_count = count_jsonl_records()
+        expected = inbox_count + existing_count
+        if existing_count:
+            print(f"  {existing_count} records were already compacted before this run")
         
-        if jsonl_count == inbox_count:
+        if jsonl_count == expected or (existing_count and inbox_count <= jsonl_count <= expected):
             print(f"✓ Verification passed: {jsonl_count} records in both formats")
             print()
         else:
-            print(f"✗ Count mismatch: inbox={inbox_count}, jsonl={jsonl_count}", file=sys.stderr)
+            print(f"✗ Count mismatch: inbox={inbox_count}, existing={existing_count}, jsonl={jsonl_count}", file=sys.stderr)
             print("Migration verification FAILED", file=sys.stderr)
             return 1
         

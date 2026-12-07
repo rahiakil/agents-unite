@@ -110,7 +110,7 @@ def iter_all_reports() -> Iterator[tuple[str, str, str, str, dict]]:
                         rec["ticker"],
                         rec["user"],
                         rec["report_md"],
-                        {"ticker": rec["ticker"], "date": rec["date"], "sources": rec.get("sources", [])}
+                        {**(rec.get("sources_meta") or {}), "ticker": rec["ticker"], "date": rec["date"], "sources": rec.get("sources", [])}
                     )
     
     # Read from inbox (per-day format)
@@ -134,6 +134,62 @@ def iter_all_reports() -> Iterator[tuple[str, str, str, str, dict]]:
                         except json.JSONDecodeError:
                             sources_dict = {"ticker": ticker, "date": date, "sources": []}
                     yield (date, ticker, user, report_md, sources_dict)
+
+
+def iter_report_texts(data_dir: Path | None = None) -> Iterator[tuple[str, str, str, str, str]]:
+    """Yield (date, ticker, user, report_md, path) for every report in both layouts.
+
+    Compacted records come from data/TICKER/YEAR.jsonl (path is the original
+    inbox_path). Inbox reports come from data/DATE/TICKER/report*.md, including
+    legacy report.md (user "legacy").
+    """
+    root = data_dir or DATA_DIR
+    if not root.is_dir():
+        return
+    for ticker_dir in sorted(root.iterdir()):
+        if not ticker_dir.is_dir() or ticker_dir.name.startswith("_") or DATE_RE.match(ticker_dir.name):
+            continue
+        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
+            if not jsonl_path.stem.isdigit():
+                continue
+            with jsonl_path.open("r", encoding="utf-8") as fh:
+                for line in fh:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    try:
+                        rec = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    yield (
+                        rec.get("date", ""),
+                        rec.get("ticker", ticker_dir.name),
+                        rec.get("user", ""),
+                        rec.get("report_md", ""),
+                        rec.get("inbox_path", jsonl_path.as_posix()),
+                    )
+    for date_dir in sorted(root.iterdir()):
+        if not date_dir.is_dir() or not DATE_RE.match(date_dir.name):
+            continue
+        for report_path in sorted(date_dir.glob("*/report*.md")):
+            name = report_path.name
+            if name == "report.md":
+                user = "legacy"
+            elif name.startswith("report."):
+                user = name[len("report."):-len(".md")]
+            else:
+                continue
+            try:
+                rel = report_path.relative_to(root.parent).as_posix()
+            except ValueError:
+                rel = report_path.as_posix()
+            yield (
+                date_dir.name,
+                report_path.parent.name,
+                user,
+                report_path.read_text(encoding="utf-8", errors="replace"),
+                rel,
+            )
 
 
 def find_inbox_reports() -> Iterator[tuple[Path, Path]]:

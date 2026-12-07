@@ -28,19 +28,14 @@ MARKER_END = "<!-- LIVE:{name}:END -->"
 
 
 def discover_reports() -> list[tuple[str, str, float | None]]:
+    """Every report in both layouts (compacted JSONL and the daily inbox)."""
+    from ledger_format import iter_report_texts
+
     rows: list[tuple[str, str, float | None]] = []
-    if not DATA_DIR.is_dir():
-        return rows
-    for report_path in sorted(DATA_DIR.glob("*/*/report*.md")):
-        if report_path.parent.parent.name.startswith("_"):
-            continue
-        if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
-            continue
-        date = report_path.parent.parent.name
-        ticker = report_path.parent.name
-        text = report_path.read_text(encoding="utf-8")
+    for date, ticker, _user, text, _path in iter_report_texts(DATA_DIR):
         score, _ = parse_report_sentiment(text)
         rows.append((date, ticker, score))
+    rows.sort(key=lambda r: (r[0], r[1]))
     return rows
 
 

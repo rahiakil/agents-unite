@@ -126,12 +126,21 @@ def build_record(
     fm = parse_frontmatter(report_md)
     
     sources = []
-    if sources_path:
+    sources_meta: dict = {}
+    sources_raw = None
+    if sources_path and sources_path.is_file():
+        raw = sources_path.read_text(encoding="utf-8", errors="replace")
         try:
-            sources_data = json.loads(sources_path.read_text(encoding="utf-8"))
-            sources = sources_data.get("sources", [])
+            sources_data = json.loads(raw)
+            if isinstance(sources_data, dict):
+                sources = sources_data.get("sources", []) or []
+                # Keep every other field (market_data, news_stats, llm_tokens,
+                # collected_at, ...) so deleting the inbox loses nothing.
+                sources_meta = {k: v for k, v in sources_data.items() if k != "sources"}
+            else:
+                sources_raw = raw
         except json.JSONDecodeError:
-            pass
+            sources_raw = raw
     
     rel_path = report_path.relative_to(REPO_ROOT).as_posix()
     commit = git_file_commit(rel_path)
@@ -143,6 +152,7 @@ def build_record(
         "user": user,
         "report_md": report_md,
         "sources": sources,
+        "sources_meta": sources_meta,
         "sentiment_score": float(fm.get("sentiment_score", 0.0)) if fm.get("sentiment_score") else None,
         "frontmatter": fm,
         "commit": commit or "",
@@ -150,6 +160,8 @@ def build_record(
         "compacted_at": datetime.now(timezone.utc).isoformat(),
     }
     
+    if sources_raw is not None:
+        record["sources_raw"] = sources_raw
     if pr_number:
         record["pr_number"] = pr_number
     

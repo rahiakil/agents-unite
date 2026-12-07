@@ -17,19 +17,52 @@ from validate_report import DATA_DIR, parse_report_sentiment  # noqa: E402
 INDEX_DIR = DATA_DIR / "_index"
 
 
+def collect_all_reports() -> dict[str, list[tuple[str, float | None]]]:
+    """Every report in both layouts, grouped by date (one pass over data/)."""
+    from ledger_format import iter_report_texts
+
+    by_date: dict[str, list[tuple[str, float | None]]] = {}
+    for date, ticker, _user, text, _path in iter_report_texts(DATA_DIR):
+        score, _ = parse_report_sentiment(text)
+        by_date.setdefault(date, []).append((ticker, score))
+    for rows in by_date.values():
+        rows.sort(key=lambda r: r[0])
+    return by_date
+
+
 def collect_day_reports(investigation_date: str) -> list[tuple[str, float | None]]:
-    day_dir = DATA_DIR / investigation_date
-    if not day_dir.is_dir():
-        return []
+    """Reports for one date: the inbox folder plus that date's compacted records."""
+    from ledger_format import DATE_RE
 
     rows: list[tuple[str, float | None]] = []
-    for report_path in sorted(day_dir.glob("*/report*.md")):
-        if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
-            continue
-        ticker = report_path.parent.name
-        text = report_path.read_text(encoding="utf-8")
-        score, _ = parse_report_sentiment(text)
-        rows.append((ticker, score))
+    day_dir = DATA_DIR / investigation_date
+    if day_dir.is_dir():
+        for report_path in sorted(day_dir.glob("*/report*.md")):
+            if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
+                continue
+            text = report_path.read_text(encoding="utf-8")
+            score, _ = parse_report_sentiment(text)
+            rows.append((report_path.parent.name, score))
+    year = investigation_date[:4]
+    if DATE_RE.match(investigation_date) and DATA_DIR.is_dir():
+        import json
+
+        for jsonl_path in sorted(DATA_DIR.glob(f"*/{year}.jsonl")):
+            if jsonl_path.parent.name.startswith("_"):
+                continue
+            with jsonl_path.open("r", encoding="utf-8") as fh:
+                for line in fh:
+                    if f'"date":"{investigation_date}"' not in line:
+                        continue
+                    try:
+                        rec = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if rec.get("date") != investigation_date:
+                        continue
+                    score, _ = parse_report_sentiment(rec.get("report_md", ""))
+                    rows.append((rec.get("ticker", jsonl_path.parent.name), score))
+    rows.sort(key=lambda r: r[0])
     return rows
 
 
@@ -115,11 +148,8 @@ def main() -> int:
         if not DATA_DIR.is_dir():
             print("No data/ directory found.", file=sys.stderr)
             return 1
-        dates = sorted(
-            p.name
-            for p in DATA_DIR.iterdir()
-            if p.is_dir() and not p.name.startswith("_")
-        )
+        all_rows = collect_all_reports()
+        dates = sorted(d for d in all_rows if d)
     elif args.date:
         dates = [args.date]
     else:
@@ -128,7 +158,10 @@ def main() -> int:
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
 
     for investigation_date in dates:
-        rows = collect_day_reports(investigation_date)
+        if args.all:
+            rows = all_rows.get(investigation_date, [])
+        else:
+            rows = collect_day_reports(investigation_date)
         summary = render_summary(investigation_date, rows)
         out_path = INDEX_DIR / f"summary-{investigation_date}.md"
         out_path.write_text(summary, encoding="utf-8")

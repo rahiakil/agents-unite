@@ -41,22 +41,31 @@ from ledger_format import (  # noqa: E402
 )
 
 
+_SUBJECTS: dict[str, str] = {}
+
+
 def build_commits_cache() -> dict[str, str]:
-    """Build a cache of all file commits with a single git log call."""
+    """Build a cache of all file commits with a single git log call.
+
+    Also caches each commit subject so PR numbers need no extra git calls
+    (one subprocess per report would be about 500k calls).
+    """
     cache: dict[str, str] = {}
     try:
         result = subprocess.run(
-            ["git", "log", "--format=C %H", "--name-only", "--", "data/"],
+            ["git", "log", "--no-renames", "--format=C %H %s", "--name-only", "--", "data/"],
             cwd=REPO_ROOT,
             capture_output=True,
             text=True,
-            timeout=300,
+            timeout=3600,
             check=True,
         )
         current_commit = ""
         for line in result.stdout.splitlines():
             if line.startswith("C "):
-                current_commit = line[2:].strip()
+                parts = line[2:].strip().split(" ", 1)
+                current_commit = parts[0]
+                _SUBJECTS[current_commit] = parts[1] if len(parts) > 1 else ""
             elif line and line not in cache:
                 cache[line] = current_commit
         print(f"  Built commits cache with {len(cache)} entries", file=sys.stderr)
@@ -71,25 +80,27 @@ def git_file_commit(rel_path: str, commits_cache: dict[str, str]) -> str:
 
 
 def git_pr_number_for_commit(commit: str) -> str | None:
-    """Try to extract PR number from commit message."""
+    """Extract a PR number like "(#123)" from the cached commit subject."""
     if not commit:
         return None
-    try:
-        result = subprocess.run(
-            ["git", "log", "-1", "--format=%s", commit],
-            cwd=REPO_ROOT,
-            capture_output=True,
-            text=True,
-            timeout=5,
-            check=True,
-        )
-        subject = result.stdout.strip()
-        # Look for patterns like "Merge pull request #123" or "(#123)"
-        import re
-        match = re.search(r"#(\d+)", subject)
-        return match.group(1) if match else None
-    except (subprocess.SubprocessError, subprocess.TimeoutExpired):
-        return None
+    import re
+    subject = _SUBJECTS.get(commit)
+    if subject is None:
+        try:
+            result = subprocess.run(
+                ["git", "log", "-1", "--format=%s", commit],
+                cwd=REPO_ROOT,
+                capture_output=True,
+                text=True,
+                timeout=5,
+                check=True,
+            )
+            subject = result.stdout.strip()
+        except (subprocess.SubprocessError, subprocess.TimeoutExpired):
+            subject = ""
+        _SUBJECTS[commit] = subject
+    match = re.search(r"#(\d+)", subject)
+    return match.group(1) if match else None
 
 
 def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:

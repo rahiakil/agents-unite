@@ -17,6 +17,8 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
+  actions: write
 
 concurrency:
   group: compact-inbox
@@ -106,14 +108,28 @@ jobs:
           add-paths: |
             data/
 
-      - name: Enable auto-merge on compaction PR
+      # Same pattern as update-readme.yml: approve held guard runs on the bot
+      # PR, dispatch the guard as a fallback, then enable auto-merge.
+      - name: Release Contributor Guard and enable auto-merge
         if: steps.cpr.outputs.pull-request-number != ''
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.cpr.outputs.pull-request-number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+          BRANCH: bot/compact-${{ github.run_id }}
         run: |
           set -euo pipefail
-          gh pr merge "$PR" --auto --squash || echo "Auto-merge not available"
+          ids=""
+          for attempt in 1 2 3 4 5 6; do
+            ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$SHA&status=action_required" --jq '.workflow_runs[].id')
+            [ -n "$ids" ] && break
+            sleep 10
+          done
+          for id in $ids; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" || echo "could not approve run $id"
+          done
+          gh workflow run contributor-guard.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH" || true
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash || echo "Auto-merge not available"
 
       - name: Final disk usage
         if: always()

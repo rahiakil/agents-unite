@@ -1,0 +1,147 @@
+{
+  "ticker": "PG",
+  "date": "2022-05-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-10",
+  "news_cutoff": "2022-05-10T20:00:00Z",
+  "generated_at": "2026-12-07T09:15:27Z",
+  "collected_at": "2026-12-07T09:15:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Procter\" stock after:2022-05-06 before:2022-05-11",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONEpadDcyRjBWNVVjM29jeU5sT2NoVlpsZUF3dzNTeU0xeDR6YXFtTGJBYTlWdE9XWlVtMVI4bGc3UUF0RUNlZU9KZ3NYQUY1dzdSQ2h4NXpwTmVNVE5CWGwyZXdSR1NRRjA0RG5IS0NDcmlNdnVZOWgwVW1HUUhwWVpEeFF6MXNnejAzQ0YtN3ptamo5eXhhalQ2d1diODlEUWNreWc4bU56TElVY1dqUkdFakF6QzR6X2U1YUZSOTN1NWVWSDQ5dEJHQzRoNjdkSXg4TFQ3SEJEdWVGbkhpVUl3UXFpQQ?oc=5",
+      "title": "One person dead after accident at Procter and Gamble facility in Greensboro",
+      "snippet": "wfmynews2.com, 2022-05-08T07:00:00+00:00",
+      "publisher": "wfmynews2.com",
+      "published": "2022-05-08T07:00:00+00:00",
+      "published_date": "2022-05-08",
+      "date_precision": "day",
+      "lexicon_compound": -0.813,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PG/history",
+      "title": "PG daily price history (Yahoo Finance)",
+      "snippet": "close 154.79 on 2022-05-10",
+      "published_date": "2022-05-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000080424.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2840 Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8165315,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -2.95,
+      "return_5d_pct": -0.91,
+      "dividend_last": {
+        "ex_date": "2022-04-21",
+        "amount": 0.913
+      },
+      "dividends_ttm": 3.523,
+      "dividend_yield_ttm_pct": 2.28
+    },
+    "company": {
+      "sic": "2840",
+      "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0630",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000080424.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json",
+      "point_in_time": "facts filed on or before 2022-05-10",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 19381000000,
+        "latest_quarter_filed": "2022-04-20",
+        "concept": "us-gaap:Revenues",
+        "ttm": 79618000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-06-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3287000000,
+        "latest_quarter_filed": "2022-04-20",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 14314000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-06-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1.37,
+        "latest_quarter_filed": "2022-04-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.92,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-06-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 2399296841,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8526000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 23767000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 371387158018,
+      "pe_ttm": 26.15
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Personal Care Products",
+      "tier": "sp500"
+    }
+  }
+}

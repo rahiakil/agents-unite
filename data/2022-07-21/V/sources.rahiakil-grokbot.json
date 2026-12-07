@@ -1,0 +1,197 @@
+{
+  "ticker": "V",
+  "date": "2022-07-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-21",
+  "news_cutoff": "2022-07-21T20:00:00Z",
+  "generated_at": "2026-12-07T02:37:19Z",
+  "collected_at": "2026-12-07T02:37:19Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Visa\" stock after:2022-07-17 before:2022-07-22",
+  "news_stats": {
+    "raw": 15,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 8,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFY1c3A2b1I5TjUwODk5cllsUGNGVk4tNUxDN2l6WFVWa3R5LVQ4aGpaRUY1YlgtTzBjOUFhZFU3RmwzcG1xbE1TTjduRHhWY0xIWW5oTVpqVEw3X1N0NkxDTlpyT044V2NuUUVZVjBPd1dDRHB5R3FtVk5CbnFaU3JwMkRDei1ucFVwbndwTS01NUdaMnVsaXJSTU1nMERVV0dPT3cwRGdfR2M?oc=5",
+      "title": "Kazakhstan: Visa-Free Travel for Iranian, Chinese and Indian Nationals",
+      "snippet": "Fragomen, 2022-07-19T07:00:00+00:00",
+      "publisher": "Fragomen",
+      "published": "2022-07-19T07:00:00+00:00",
+      "published_date": "2022-07-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/V/history",
+      "title": "V daily price history (Yahoo Finance)",
+      "snippet": "close 216.19 on 2022-07-21",
+      "published_date": "2022-07-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001403161.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000027/v-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-28",
+      "published_date": "2022-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316121000060/v-20210930.htm",
+      "title": "SEC 10-K filed 2021-11-18",
+      "published_date": "2021-11-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000023/v-20220422.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-26",
+      "published_date": "2022-04-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000112760222019488/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5336745,
+      "volume_vs_avg_20d": 0.9,
+      "return_20d_pct": 11.54,
+      "return_5d_pct": 4.99,
+      "dividend_last": {
+        "ex_date": "2022-05-12",
+        "amount": 0.375
+      },
+      "dividends_ttm": 1.445,
+      "dividend_yield_ttm_pct": 0.67
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001403161.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2022-04-28",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000027/v-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-26",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000023/v-20220422.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-11-18",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316121000060/v-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1403161/000112760222019488/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "point_in_time": "facts filed on or before 2022-07-21",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 7189000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 26937000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3647000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 13765000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 469280842,
+        "as_of": "2010-01-27",
+        "filed": "2010-02-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16516000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 17479000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 101453825232
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

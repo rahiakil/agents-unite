@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2022-06-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-27",
+  "news_cutoff": "2022-06-27T20:00:00Z",
+  "generated_at": "2026-12-07T05:03:58Z",
+  "collected_at": "2026-12-07T05:03:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-06-23 before:2022-06-28",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUphVnl2Q0J1NldLU1dpem5BUEQyZXpycWFoMHdZWi12NjlOZExSMFVDVVVVN2dkSzJENzNGa2JYYW5nMmh1ZXZVemFGdlFyS2xNa1ZMbmdMdDRmNnQ4d29XMUhsRlExUVRoVHpOc01HbTdmZ1RWLW9lT3Vib0VIdkI1ZjdtZmVYTVlOTUh2TW1uam0yblFUVUVjeVJraXhoT3kwZHJpSnd1Q3E2Wl9RMkR6aHdXR053UEZN?oc=5",
+      "title": "BlackRock Said Expanding Singapore Footprint",
+      "snippet": "Mingtiandi, 2022-06-25T07:00:00+00:00",
+      "publisher": "Mingtiandi",
+      "published": "2022-06-25T07:00:00+00:00",
+      "published_date": "2022-06-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 636.92 on 2022-06-27",
+      "published_date": "2022-06-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1042235,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": -2.38,
+      "return_5d_pct": 9.39,
+      "dividend_last": {
+        "ex_date": "2022-06-03",
+        "amount": 4.88
+      },
+      "dividends_ttm": 18.02,
+      "dividend_yield_ttm_pct": 2.83
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-06-27"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

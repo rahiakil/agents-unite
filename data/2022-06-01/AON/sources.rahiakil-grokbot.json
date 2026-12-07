@@ -1,0 +1,174 @@
+{
+  "ticker": "AON",
+  "date": "2022-06-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-01",
+  "news_cutoff": "2022-06-01T20:00:00Z",
+  "generated_at": "2026-12-07T07:20:54Z",
+  "collected_at": "2026-12-07T07:20:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Aon\" stock after:2022-05-28 before:2022-06-02",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AON/history",
+      "title": "AON daily price history (Yahoo Finance)",
+      "snippet": "close 270.59 on 2022-06-01",
+      "published_date": "2022-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000315293.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6411 Insurance Agents, Brokers & Service",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022011520/aon-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022003180/aon-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022011254/aon-20220429.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1087550,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": -4.91,
+      "return_5d_pct": 0.91,
+      "dividend_last": {
+        "ex_date": "2022-04-29",
+        "amount": 0.56
+      },
+      "dividends_ttm": 2.09,
+      "dividend_yield_ttm_pct": 0.77
+    },
+    "company": {
+      "sic": "6411",
+      "industry": "Insurance Agents, Brokers & Service",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "L2",
+      "source_url": "https://data.sec.gov/submissions/CIK0000315293.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2022-04-29",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022011520/aon-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022011254/aon-20220429.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-18",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/315293/000162828022003180/aon-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315293.json",
+      "point_in_time": "facts filed on or before 2022-06-01",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3670000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12338000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1048000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1423000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 4.75,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.32,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 212383902,
+        "as_of": "2022-04-28",
+        "filed": "2022-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 595000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 9685000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 57468960042,
+      "pe_ttm": 42.81
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Insurance Brokers",
+      "tier": "sp500"
+    }
+  }
+}

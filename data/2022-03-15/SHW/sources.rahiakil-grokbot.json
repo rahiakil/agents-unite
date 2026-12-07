@@ -1,0 +1,199 @@
+{
+  "ticker": "SHW",
+  "date": "2022-03-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-15",
+  "news_cutoff": "2022-03-15T20:00:00Z",
+  "generated_at": "2026-12-07T17:01:51Z",
+  "collected_at": "2026-12-07T17:01:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Sherwin-Williams\" stock after:2022-03-11 before:2022-03-16",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SHW/history",
+      "title": "SHW daily price history (Yahoo Finance)",
+      "snippet": "close 242.44 on 2022-03-15",
+      "published_date": "2022-03-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000089800.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000089800.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5200 Retail-Building Materials, Hardware, Garden Supply",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980021000032/shw-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-26",
+      "published_date": "2021-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980022000007/shw-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-17",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980022000003/shw-20220127.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-01-27",
+      "published_date": "2022-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000120919122018426/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1609350,
+      "volume_vs_avg_20d": 1.09,
+      "return_20d_pct": -10.37,
+      "return_5d_pct": 1.08,
+      "dividend_last": {
+        "ex_date": "2022-02-25",
+        "amount": 0.6
+      },
+      "dividends_ttm": 2.25,
+      "dividend_yield_ttm_pct": 0.93,
+      "split_last": {
+        "date": "2021-04-01",
+        "ratio": "3:1"
+      }
+    },
+    "company": {
+      "sic": "5200",
+      "industry": "Retail-Building Materials, Hardware, Garden Supply",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "OH",
+      "source_url": "https://data.sec.gov/submissions/CIK0000089800.json"
+    },
+    "filings": {
+      "form4_30d": 24,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2022-02-17",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980022000007/shw-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-01-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980022000003/shw-20220127.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-26",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980021000032/shw-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/89800/000120919122018426/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000089800.json",
+      "point_in_time": "facts filed on or before 2022-03-15",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 4762100000,
+        "latest_quarter_filed": "2022-02-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 19944600000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 304000000,
+        "latest_quarter_filed": "2022-02-17",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1864400000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1.17,
+        "latest_quarter_filed": "2022-02-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.1,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 260373774,
+        "as_of": "2022-01-31",
+        "filed": "2022-02-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 165700000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 8590900000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-17",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 63125017769,
+      "pe_ttm": 34.15
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Specialty Chemicals",
+      "tier": "sp500"
+    }
+  }
+}

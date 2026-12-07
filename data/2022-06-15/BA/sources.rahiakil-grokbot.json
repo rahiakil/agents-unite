@@ -1,0 +1,194 @@
+{
+  "ticker": "BA",
+  "date": "2022-06-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-15",
+  "news_cutoff": "2022-06-15T20:00:00Z",
+  "generated_at": "2026-12-07T06:06:28Z",
+  "collected_at": "2026-12-07T06:06:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2022-06-11 before:2022-06-16",
+  "news_stats": {
+    "raw": 14,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakxta19Sa2xoZ0Noek9aT0V5QU1IdWllQjB0eXdFUElJTC1RS0ZLbngtNTZDcDlWVmFLWFl4bmswTzdSNjlXN1djU0lnMGxsRVJuUHpaaHpKWkxYdTdIdWhkQmJlWENUTkMxOG11NXBLVFRCTzRUQkJoa2N1cXRVRkhVRFhORTZwYy1kNXBMY3gxM29DSkp2T24xbERGdVlTdzg5Q09FV0JlSzltRUg3YkV2QWZ5QQ?oc=5",
+      "title": "European, U.S. regulators to hold meeting with Boeing on 777X",
+      "snippet": "Reuters, 2022-06-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-06-14T07:00:00+00:00",
+      "published_date": "2022-06-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemFkR3VsRnlFc3M0c3VKdjZVRVRqN1FZdmMwN2VDR2xSSFE5SDJaNUVqOEhTVENPNHpuUnNreDlBQVBXMkpFNFlNWHQ3MWRiNVRUcWJmWklpcUFMVXloejVaWV96U1M3SlpOWnZnUzNYTzZsc3ZBTHJCNmk4TEZUXy1wTHRMWnN0UUhLcTVIN1dVWHhDS3Y3UGtIX1RfVkFNclV1cWJaUnFpU184cUlrUVRteHFzbkVaeVVEbDR1V04?oc=5",
+      "title": "Boeing delivered 29 737 MAX jets in May, notches widebody orders",
+      "snippet": "Reuters, 2022-06-14T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-06-14T07:00:00+00:00",
+      "published_date": "2022-06-14",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 133.72 on 2022-06-15",
+      "published_date": "2022-06-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000022/ba-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-27",
+      "published_date": "2022-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm",
+      "title": "SEC 10-K filed 2022-01-31",
+      "published_date": "2022-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000019/ba-20220427.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-27",
+      "published_date": "2022-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9845240,
+      "volume_vs_avg_20d": 2.64,
+      "return_20d_pct": 1.26,
+      "return_5d_pct": -4.23
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2022-04-27",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000022/ba-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000019/ba-20220427.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-01-31",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2022-06-15",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 13991000000,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 61060000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -1242000000,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -4971000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -2.06,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -8.29,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 591635833,
+        "as_of": "2022-04-20",
+        "filed": "2022-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7454000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 55150000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 79113543589,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

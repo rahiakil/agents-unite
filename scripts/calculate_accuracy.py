@@ -4,11 +4,17 @@
 Compares stated sentiment scores with forward price returns over 1 and 5 trading days.
 Publishes results to api/v1/accuracy.json with breakdowns by:
 - Sector
-- Contributor persona
+- Contributor persona  
 - Time period
 - Overall statistics
 
 Includes clear caveats about look-ahead bias, survivorship bias, and limitations.
+
+Accuracy calculation:
+- Bullish sentiment (> +0.05): correct if forward return > 0
+- Bearish sentiment (< -0.05): correct if forward return < 0
+- Neutral sentiment (-0.05 to +0.05): excluded from accuracy calculation
+- Only samples with valid forward returns are included
 """
 
 from __future__ import annotations
@@ -16,20 +22,28 @@ from __future__ import annotations
 import json
 import sys
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
 API_DIR = REPO_ROOT / "api" / "v1"
-UNIVERSE_PATH = REPO_ROOT / "tickers" / "universe.json"
+UNIVERSE_CSV = REPO_ROOT / "api" / "universe.csv"
+
+# Sentiment thresholds
+BULLISH_THRESHOLD = 0.05
+BEARISH_THRESHOLD = -0.05
 
 
-def load_universe() -> dict[str, dict]:
-    """Load ticker universe with sector information."""
-    with open(UNIVERSE_PATH) as f:
-        data = json.load(f)
-    return {t["ticker"]: t for t in data.get("tickers", [])}
+def load_universe_sectors() -> dict[str, str]:
+    """Load ticker to sector mapping from CSV."""
+    import csv
+    sectors = {}
+    with open(UNIVERSE_CSV) as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            sectors[row["ticker"]] = row["sector"]
+    return sectors
 
 
 def parse_frontmatter(text: str) -> dict[str, str]:
@@ -47,31 +61,109 @@ def parse_frontmatter(text: str) -> dict[str, str]:
     return fm
 
 
-def collect_all_reports() -> list[dict]:
-    """Collect all reports with sentiment scores and metadata.
+def build_price_history() -> dict[str, dict[str, float]]:
+    """Build ticker -> date -> close_price mapping from all reports.
     
-    Optimized version that samples data for faster execution.
+    Only extracts close prices, ignoring other data for speed.
     """
+    history: dict[str, dict[str, float]] = defaultdict(dict)
+    
+    print("Building price history from sources.json files...")
+    processed = 0
+    
+    for date_dir in sorted(DATA_DIR.iterdir()):
+        if not date_dir.is_dir() or date_dir.name.count('-') != 2 or date_dir.name.startswith('_'):
+            continue
+        
+        date = date_dir.name
+        processed += 1
+        
+        if processed % 100 == 0:
+            print(f"  Processed {processed} dates, {len(history)} tickers...")
+        
+        for ticker_dir in date_dir.iterdir():
+            if not ticker_dir.is_dir():
+                continue
+            
+            ticker = ticker_dir.name
+            
+            # Find any sources file for this ticker/date
+            sources_files = list(ticker_dir.glob("sources.*.json"))
+            if not sources_files:
+                continue
+            
+            try:
+                sources = json.load(sources_files[0].open())
+                
+                # Look for close price in sources array
+                for source in sources.get("sources", []):
+                    if "yahoo" in source.get("url", "").lower():
+                        snippet = source.get("snippet", "")
+                        if "close" in snippet.lower():
+                            # Parse "close 233.0 on 2024-09-30" format
+                            parts = snippet.split()
+                            for i, part in enumerate(parts):
+                                if part.lower() == "close" and i + 1 < len(parts):
+                                    try:
+                                        close_price = float(parts[i + 1])
+                                        history[ticker][date] = close_price
+                                        break
+                                    except ValueError:
+                                        pass
+                            break
+            except Exception:
+                continue
+    
+    print(f"Built price history: {len(history)} tickers, {sum(len(dates) for dates in history.values())} data points")
+    return history
+
+
+def get_forward_return(ticker: str, date: str, days: int, price_history: dict) -> float | None:
+    """Calculate forward return over N trading days.
+    
+    Returns None if data is not available (which excludes this sample from accuracy calculation).
+    """
+    if ticker not in price_history or date not in price_history[ticker]:
+        return None
+    
+    start_price = price_history[ticker][date]
+    
+    # Find the date N trading days later
+    all_dates = sorted(price_history[ticker].keys())
+    if date not in all_dates:
+        return None
+    
+    start_idx = all_dates.index(date)
+    end_idx = start_idx + days
+    
+    if end_idx >= len(all_dates):
+        return None
+    
+    end_date = all_dates[end_idx]
+    end_price = price_history[ticker][end_date]
+    
+    return (end_price - start_price) / start_price
+
+
+def collect_all_reports() -> list[dict]:
+    """Collect all reports with sentiment scores and metadata."""
     reports = []
     
     if not DATA_DIR.is_dir():
         return reports
     
-    # Get all date directories
-    date_dirs = sorted([d for d in DATA_DIR.iterdir() 
-                       if d.is_dir() and d.name.count('-') == 2 and not d.name.startswith('_')])
+    print("Collecting all reports...")
+    processed = 0
     
-    # Sample dates for faster processing: take every 5th date
-    # This gives us a representative sample without processing all 1000+ days
-    sampled_dates = date_dirs[::5]
-    
-    print(f"Processing {len(sampled_dates)} of {len(date_dirs)} dates (sample for speed)...")
-    
-    for i, date_dir in enumerate(sampled_dates):
-        if i % 10 == 0:
-            print(f"  Processed {i}/{len(sampled_dates)} dates, found {len(reports)} reports...")
+    for date_dir in sorted(DATA_DIR.iterdir()):
+        if not date_dir.is_dir() or date_dir.name.count('-') != 2 or date_dir.name.startswith('_'):
+            continue
         
         date = date_dir.name
+        processed += 1
+        
+        if processed % 100 == 0:
+            print(f"  Processed {processed} dates, found {len(reports)} reports...")
         
         for ticker_dir in date_dir.iterdir():
             if not ticker_dir.is_dir():
@@ -102,141 +194,75 @@ def collect_all_reports() -> list[dict]:
                 except Exception:
                     continue
     
-    print(f"Collected {len(reports)} reports from sample")
+    print(f"Collected {len(reports)} reports")
     return reports
 
 
-def build_price_history(dates_to_process: list[str]) -> dict[str, dict[str, dict]]:
-    """Build a ticker -> date -> price_info mapping from sampled reports.
+def calculate_accuracy_metrics(reports: list[dict], price_history: dict, sectors: dict) -> dict:
+    """Calculate accuracy metrics with breakdowns.
     
-    Only processes dates that are in our sample to save time.
+    Accuracy definition:
+    - Bullish (> +0.05): correct if return > 0
+    - Bearish (< -0.05): correct if return < 0
+    - Neutral: excluded from calculation
+    - Missing returns: excluded from calculation
     """
-    history: dict[str, dict[str, dict]] = defaultdict(lambda: defaultdict(dict))
-    dates_set = set(dates_to_process)
-    
-    print(f"Building price history for {len(dates_set)} dates...")
-    processed = 0
-    
-    for date_dir in sorted(DATA_DIR.iterdir()):
-        if not date_dir.is_dir() or date_dir.name.count('-') != 2 or date_dir.name.startswith('_'):
-            continue
-        
-        date = date_dir.name
-        
-        # Only process dates in our sample, plus a few days after each for forward returns
-        if date not in dates_set:
-            # Check if this date is within 10 days after any sampled date
-            include = False
-            for sampled_date in dates_set:
-                try:
-                    d1 = datetime.fromisoformat(sampled_date)
-                    d2 = datetime.fromisoformat(date)
-                    if 0 < (d2 - d1).days <= 10:
-                        include = True
-                        break
-                except:
-                    pass
-            if not include:
-                continue
-        
-        processed += 1
-        if processed % 50 == 0:
-            print(f"  Processed {processed} dates, {len(history)} tickers...")
-        
-        for ticker_dir in date_dir.iterdir():
-            if not ticker_dir.is_dir():
-                continue
-            
-            ticker = ticker_dir.name
-            
-            # Find any sources file for this ticker/date
-            sources_files = list(ticker_dir.glob("sources.*.json"))
-            if not sources_files:
-                continue
-            
-            try:
-                sources = json.load(sources_files[0].open())
-                
-                # Look for close price in sources array
-                close_price = None
-                for source in sources.get("sources", []):
-                    if "yahoo" in source.get("url", "").lower() and "close" in source.get("snippet", "").lower():
-                        snippet = source.get("snippet", "")
-                        if "close" in snippet:
-                            parts = snippet.split()
-                            for i, part in enumerate(parts):
-                                if part == "close" and i + 1 < len(parts):
-                                    try:
-                                        close_price = float(parts[i + 1])
-                                        break
-                                    except ValueError:
-                                        pass
-                
-                if close_price:
-                    history[ticker][date] = {"close": close_price}
-            
-            except Exception:
-                continue
-    
-    print(f"Built price history: {len(history)} tickers")
-    return history
-
-
-def get_forward_return(ticker: str, date: str, days: int, price_history: dict) -> float | None:
-    """Calculate forward return over N trading days."""
-    if ticker not in price_history or date not in price_history[ticker]:
-        return None
-    
-    start_price = price_history[ticker][date].get("close")
-    if not start_price:
-        return None
-    
-    # Find the date N trading days later
-    all_dates = sorted(price_history[ticker].keys())
-    if date not in all_dates:
-        return None
-    
-    start_idx = all_dates.index(date)
-    end_idx = start_idx + days
-    
-    if end_idx >= len(all_dates):
-        return None
-    
-    end_date = all_dates[end_idx]
-    end_price = price_history[ticker][end_date].get("close")
-    
-    if not end_price:
-        return None
-    
-    return (end_price - start_price) / start_price
-
-
-def calculate_accuracy_metrics(reports: list[dict], price_history: dict, universe: dict) -> dict:
-    """Calculate accuracy metrics with breakdowns."""
     
     # Overall stats
-    total_predictions = 0
+    total_1d = 0
     correct_1d = 0
+    total_5d = 0
     correct_5d = 0
     
+    # Always-bullish baseline
+    bullish_baseline_1d = 0
+    bullish_baseline_5d = 0
+    
+    # Excluded counts
+    neutral_excluded = 0
+    missing_1d_return = 0
+    missing_5d_return = 0
+    
     # By sector
-    by_sector: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct_1d": 0, "correct_5d": 0})
+    by_sector_1d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
+    by_sector_5d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
     
     # By persona
-    by_persona: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct_1d": 0, "correct_5d": 0})
+    by_persona_1d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
+    by_persona_5d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
     
     # By year
-    by_year: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct_1d": 0, "correct_5d": 0})
+    by_year_1d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
+    by_year_5d: dict[str, dict] = defaultdict(lambda: {"total": 0, "correct": 0})
     
-    for report in reports:
+    print("Calculating accuracy metrics...")
+    
+    for i, report in enumerate(reports):
+        if i % 10000 == 0 and i > 0:
+            print(f"  Processed {i}/{len(reports)} reports...")
+        
         ticker = report["ticker"]
         date = report["date"]
         user = report["user"]
         sentiment = report["sentiment_score"]
         
         # Get sector
-        sector = universe.get(ticker, {}).get("sector", "Unknown")
+        sector = sectors.get(ticker, "Unknown")
         year = date[:4]
+        
+        # Classify sentiment
+        if sentiment > BULLISH_THRESHOLD:
+            is_bullish = True
+            is_bearish = False
+            is_neutral = False
+        elif sentiment < BEARISH_THRESHOLD:
+            is_bullish = False
+            is_bearish = True
+            is_neutral = False
+        else:
+            # Neutral: exclude from accuracy calculation
+            neutral_excluded += 1
+            continue
         
         # Calculate forward returns
         return_1d = get_forward_return(ticker, date, 1, price_history)
@@ -244,80 +270,147 @@ def calculate_accuracy_metrics(reports: list[dict], price_history: dict, univers
         
         # Check 1-day accuracy
         if return_1d is not None:
-            total_predictions += 1
-            by_sector[sector]["total"] += 1
-            by_persona[user]["total"] += 1
-            by_year[year]["total"] += 1
+            total_1d += 1
+            by_sector_1d[sector]["total"] += 1
+            by_persona_1d[user]["total"] += 1
+            by_year_1d[year]["total"] += 1
             
-            # Correct if sentiment direction matches return direction
-            if (sentiment > 0 and return_1d > 0) or (sentiment < 0 and return_1d < 0) or (abs(sentiment) < 0.01 and abs(return_1d) < 0.01):
+            # Always-bullish baseline (assume all stocks go up)
+            if return_1d > 0:
+                bullish_baseline_1d += 1
+            
+            # Check if prediction was correct
+            prediction_correct = False
+            if is_bullish and return_1d > 0:
+                prediction_correct = True
+            elif is_bearish and return_1d < 0:
+                prediction_correct = True
+            
+            if prediction_correct:
                 correct_1d += 1
-                by_sector[sector]["correct_1d"] += 1
-                by_persona[user]["correct_1d"] += 1
-                by_year[year]["correct_1d"] += 1
+                by_sector_1d[sector]["correct"] += 1
+                by_persona_1d[user]["correct"] += 1
+                by_year_1d[year]["correct"] += 1
+        else:
+            missing_1d_return += 1
         
         # Check 5-day accuracy
         if return_5d is not None:
-            if (sentiment > 0 and return_5d > 0) or (sentiment < 0 and return_5d < 0) or (abs(sentiment) < 0.01 and abs(return_5d) < 0.01):
+            total_5d += 1
+            by_sector_5d[sector]["total"] += 1
+            by_persona_5d[user]["total"] += 1
+            by_year_5d[year]["total"] += 1
+            
+            # Always-bullish baseline
+            if return_5d > 0:
+                bullish_baseline_5d += 1
+            
+            # Check if prediction was correct
+            prediction_correct = False
+            if is_bullish and return_5d > 0:
+                prediction_correct = True
+            elif is_bearish and return_5d < 0:
+                prediction_correct = True
+            
+            if prediction_correct:
                 correct_5d += 1
-                by_sector[sector]["correct_5d"] += 1
-                by_persona[user]["correct_5d"] += 1
-                by_year[year]["correct_5d"] += 1
+                by_sector_5d[sector]["correct"] += 1
+                by_persona_5d[user]["correct"] += 1
+                by_year_5d[year]["correct"] += 1
+        else:
+            missing_5d_return += 1
     
     # Calculate rates
-    overall_1d_rate = correct_1d / total_predictions if total_predictions > 0 else 0
-    overall_5d_rate = correct_5d / total_predictions if total_predictions > 0 else 0
+    overall_1d_rate = correct_1d / total_1d if total_1d > 0 else 0
+    overall_5d_rate = correct_5d / total_5d if total_5d > 0 else 0
+    baseline_1d_rate = bullish_baseline_1d / total_1d if total_1d > 0 else 0
+    baseline_5d_rate = bullish_baseline_5d / total_5d if total_5d > 0 else 0
     
     # Build output
     result = {
-        "generated_at": datetime.utcnow().isoformat() + "Z",
+        "generated_at": datetime.now(timezone.utc).isoformat(),
         "method": "directional_accuracy",
-        "description": "Percentage of reports where sentiment direction matches forward return direction",
+        "description": "Percentage of non-neutral predictions where sentiment direction matches forward return direction",
+        "neutral_handling": f"Sentiment between {BEARISH_THRESHOLD} and {BULLISH_THRESHOLD} excluded from accuracy calculation",
         "overall": {
-            "sample_size": total_predictions,
+            "sample_size_1d": total_1d,
+            "sample_size_5d": total_5d,
             "accuracy_1d": round(overall_1d_rate, 4),
-            "accuracy_5d": round(overall_5d_rate, 4)
+            "accuracy_5d": round(overall_5d_rate, 4),
+            "always_bullish_baseline_1d": round(baseline_1d_rate, 4),
+            "always_bullish_baseline_5d": round(baseline_5d_rate, 4)
         },
-        "by_sector": {},
-        "by_persona": {},
-        "by_year": {},
+        "exclusions": {
+            "neutral_sentiment": neutral_excluded,
+            "missing_1d_return": missing_1d_return,
+            "missing_5d_return": missing_5d_return,
+            "explanation": "Neutral sentiment and missing price data excluded from accuracy calculation"
+        },
+        "by_sector_1d": {},
+        "by_sector_5d": {},
+        "by_persona_1d": {},
+        "by_persona_5d": {},
+        "by_year_1d": {},
+        "by_year_5d": {},
         "caveats": [
             "LOOK-AHEAD BIAS: This analysis uses all available data including future prices. Real-world usage cannot access future data.",
             "SURVIVORSHIP BIAS: Analysis only includes tickers that have both sentiment reports and price data. Delisted or missing tickers are excluded.",
             "SAMPLE SELECTION: Accuracy measured only on dates where both sentiment and forward price data exist.",
+            "NEUTRAL EXCLUDED: Sentiment scores between -0.05 and +0.05 are excluded from accuracy calculation.",
             "CORRELATION NOT CAUSATION: Any observed accuracy does not imply that sentiment causes price movements.",
             "NO TRADING ADVICE: These statistics are for research purposes only and do not constitute investment advice.",
-            "BASELINE: Random guessing (50/50 up or down) would yield approximately 50% accuracy.",
+            "BASELINE: Always-bullish strategy (predict all stocks go up) is included for comparison.",
             "TIMING: Sentiment reports are collected after market close. 1-day forward return uses next trading day's close.",
             "LIMITATIONS: Does not account for transaction costs, slippage, market impact, or feasibility of execution."
         ]
     }
     
-    # Sector breakdown
-    for sector, stats in by_sector.items():
-        if stats["total"] > 0:
-            result["by_sector"][sector] = {
+    # Sector breakdown (1-day)
+    for sector, stats in by_sector_1d.items():
+        if stats["total"] >= 10:  # Minimum sample size
+            result["by_sector_1d"][sector] = {
                 "sample_size": stats["total"],
-                "accuracy_1d": round(stats["correct_1d"] / stats["total"], 4),
-                "accuracy_5d": round(stats["correct_5d"] / stats["total"], 4)
+                "accuracy": round(stats["correct"] / stats["total"], 4)
             }
     
-    # Persona breakdown (only include personas with 10+ predictions)
-    for persona, stats in by_persona.items():
+    # Sector breakdown (5-day)
+    for sector, stats in by_sector_5d.items():
         if stats["total"] >= 10:
-            result["by_persona"][persona] = {
+            result["by_sector_5d"][sector] = {
                 "sample_size": stats["total"],
-                "accuracy_1d": round(stats["correct_1d"] / stats["total"], 4),
-                "accuracy_5d": round(stats["correct_5d"] / stats["total"], 4)
+                "accuracy": round(stats["correct"] / stats["total"], 4)
             }
     
-    # Year breakdown
-    for year, stats in by_year.items():
-        if stats["total"] > 0:
-            result["by_year"][year] = {
+    # Persona breakdown (1-day, only >= 100 predictions)
+    for persona, stats in by_persona_1d.items():
+        if stats["total"] >= 100:
+            result["by_persona_1d"][persona] = {
                 "sample_size": stats["total"],
-                "accuracy_1d": round(stats["correct_1d"] / stats["total"], 4),
-                "accuracy_5d": round(stats["correct_5d"] / stats["total"], 4)
+                "accuracy": round(stats["correct"] / stats["total"], 4)
+            }
+    
+    # Persona breakdown (5-day)
+    for persona, stats in by_persona_5d.items():
+        if stats["total"] >= 100:
+            result["by_persona_5d"][persona] = {
+                "sample_size": stats["total"],
+                "accuracy": round(stats["correct"] / stats["total"], 4)
+            }
+    
+    # Year breakdown (1-day)
+    for year, stats in by_year_1d.items():
+        if stats["total"] > 0:
+            result["by_year_1d"][year] = {
+                "sample_size": stats["total"],
+                "accuracy": round(stats["correct"] / stats["total"], 4)
+            }
+    
+    # Year breakdown (5-day)
+    for year, stats in by_year_5d.items():
+        if stats["total"] > 0:
+            result["by_year_5d"][year] = {
+                "sample_size": stats["total"],
+                "accuracy": round(stats["correct"] / stats["total"], 4)
             }
     
     return result
@@ -371,6 +464,10 @@ def generate_html_report(accuracy_data: dict) -> str:
             font-weight: 600;
             color: #0066cc;
         }}
+        .baseline {{
+            color: #999;
+            font-size: 0.9em;
+        }}
         .caveats {{
             background: #fff3cd;
             border-left: 4px solid #ffc107;
@@ -412,6 +509,13 @@ def generate_html_report(accuracy_data: dict) -> str:
             color: #6c757d;
             font-size: 14px;
         }}
+        .excluded {{
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+            font-size: 0.9em;
+        }}
     </style>
 </head>
 <body>
@@ -419,6 +523,7 @@ def generate_html_report(accuracy_data: dict) -> str:
         <h1>Agents Unite Accuracy Scorecard</h1>
         <p>Comparison of sentiment predictions vs. actual price movements</p>
         <p><small>Generated: {accuracy_data['generated_at']}</small></p>
+        <p><small>{accuracy_data['neutral_handling']}</small></p>
     </div>
     
     <div class="caveats">
@@ -429,53 +534,70 @@ def generate_html_report(accuracy_data: dict) -> str:
     for caveat in accuracy_data["caveats"]:
         html += f"            <li>{caveat}</li>\n"
     
-    html += """        </ul>
+    overall = accuracy_data["overall"]
+    exclusions = accuracy_data["exclusions"]
+    
+    html += f"""        </ul>
     </div>
     
     <div class="metric-box">
         <h2>Overall Performance</h2>
         <div class="stat-row">
-            <span class="stat-label">Total Predictions Measured</span>
-            <span class="stat-value">{:,}</span>
+            <span class="stat-label">Sample Size (1-day)</span>
+            <span class="stat-value">{overall['sample_size_1d']:,}</span>
         </div>
         <div class="stat-row">
             <span class="stat-label">1-Day Directional Accuracy</span>
-            <span class="stat-value">{:.1%}</span>
+            <span class="stat-value">{overall['accuracy_1d']:.1%}</span>
+        </div>
+        <div class="stat-row baseline">
+            <span class="stat-label">Always-Bullish Baseline (1-day)</span>
+            <span class="stat-value">{overall['always_bullish_baseline_1d']:.1%}</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Sample Size (5-day)</span>
+            <span class="stat-value">{overall['sample_size_5d']:,}</span>
         </div>
         <div class="stat-row">
             <span class="stat-label">5-Day Directional Accuracy</span>
-            <span class="stat-value">{:.1%}</span>
+            <span class="stat-value">{overall['accuracy_5d']:.1%}</span>
+        </div>
+        <div class="stat-row baseline">
+            <span class="stat-label">Always-Bullish Baseline (5-day)</span>
+            <span class="stat-value">{overall['always_bullish_baseline_5d']:.1%}</span>
         </div>
     </div>
-""".format(
-        accuracy_data["overall"]["sample_size"],
-        accuracy_data["overall"]["accuracy_1d"],
-        accuracy_data["overall"]["accuracy_5d"]
-    )
     
-    # By sector
-    if accuracy_data["by_sector"]:
+    <div class="metric-box excluded">
+        <h3>Exclusions</h3>
+        <p><strong>Neutral sentiment:</strong> {exclusions['neutral_sentiment']:,} reports excluded (sentiment between -0.05 and +0.05)</p>
+        <p><strong>Missing 1-day return:</strong> {exclusions['missing_1d_return']:,} reports excluded (no price data available)</p>
+        <p><strong>Missing 5-day return:</strong> {exclusions['missing_5d_return']:,} reports excluded (no price data available)</p>
+        <p><em>{exclusions['explanation']}</em></p>
+    </div>
+"""
+    
+    # By sector (1-day)
+    if accuracy_data["by_sector_1d"]:
         html += """
     <div class="metric-box">
-        <h2>Accuracy by Sector</h2>
+        <h2>Accuracy by Sector (1-Day)</h2>
         <table>
             <thead>
                 <tr>
                     <th>Sector</th>
                     <th>Sample Size</th>
-                    <th>1-Day Accuracy</th>
-                    <th>5-Day Accuracy</th>
+                    <th>Accuracy</th>
                 </tr>
             </thead>
             <tbody>
 """
         
-        for sector, stats in sorted(accuracy_data["by_sector"].items()):
+        for sector, stats in sorted(accuracy_data["by_sector_1d"].items(), key=lambda x: x[1]['accuracy'], reverse=True):
             html += f"""                <tr>
                     <td>{sector}</td>
                     <td>{stats['sample_size']:,}</td>
-                    <td>{stats['accuracy_1d']:.1%}</td>
-                    <td>{stats['accuracy_5d']:.1%}</td>
+                    <td>{stats['accuracy']:.1%}</td>
                 </tr>
 """
         
@@ -484,29 +606,27 @@ def generate_html_report(accuracy_data: dict) -> str:
     </div>
 """
     
-    # By year
-    if accuracy_data["by_year"]:
+    # By year (1-day)
+    if accuracy_data["by_year_1d"]:
         html += """
     <div class="metric-box">
-        <h2>Accuracy Over Time</h2>
+        <h2>Accuracy Over Time (1-Day)</h2>
         <table>
             <thead>
                 <tr>
                     <th>Year</th>
                     <th>Sample Size</th>
-                    <th>1-Day Accuracy</th>
-                    <th>5-Day Accuracy</th>
+                    <th>Accuracy</th>
                 </tr>
             </thead>
             <tbody>
 """
         
-        for year, stats in sorted(accuracy_data["by_year"].items()):
+        for year, stats in sorted(accuracy_data["by_year_1d"].items()):
             html += f"""                <tr>
                     <td>{year}</td>
                     <td>{stats['sample_size']:,}</td>
-                    <td>{stats['accuracy_1d']:.1%}</td>
-                    <td>{stats['accuracy_5d']:.1%}</td>
+                    <td>{stats['accuracy']:.1%}</td>
                 </tr>
 """
         
@@ -527,31 +647,73 @@ def generate_html_report(accuracy_data: dict) -> str:
     return html
 
 
-def main():
-    print("Loading ticker universe...")
-    universe = load_universe()
+def run_tests():
+    """Run tests with hand-computed fixtures."""
+    print("\nRunning accuracy calculation tests...")
     
-    print("Collecting sample of reports...")
+    # Test fixture: 3 predictions
+    test_reports = [
+        {"date": "2024-01-01", "ticker": "TEST1", "user": "test", "sentiment_score": 0.3, "frontmatter": {}},  # Bullish
+        {"date": "2024-01-01", "ticker": "TEST2", "user": "test", "sentiment_score": -0.2, "frontmatter": {}},  # Bearish
+        {"date": "2024-01-01", "ticker": "TEST3", "user": "test", "sentiment_score": 0.02, "frontmatter": {}},  # Neutral (excluded)
+    ]
+    
+    test_price_history = {
+        "TEST1": {
+            "2024-01-01": 100.0, "2024-01-02": 105.0, "2024-01-03": 106.0,
+            "2024-01-04": 107.0, "2024-01-05": 108.0, "2024-01-08": 110.0
+        },  # Up 5% 1-day, 10% 5-day
+        "TEST2": {
+            "2024-01-01": 100.0, "2024-01-02": 95.0, "2024-01-03": 94.0,
+            "2024-01-04": 93.0, "2024-01-05": 92.0, "2024-01-08": 90.0
+        },  # Down 5% 1-day, 10% 5-day
+        "TEST3": {
+            "2024-01-01": 100.0, "2024-01-02": 102.0, "2024-01-03": 101.5,
+            "2024-01-04": 101.0, "2024-01-05": 100.5, "2024-01-08": 101.0
+        },  # Up but neutral excluded
+    }
+    
+    test_sectors = {"TEST1": "Technology", "TEST2": "Energy", "TEST3": "Utilities"}
+    
+    # Expected results:
+    # TEST1: Bullish (0.3 > 0.05), return_1d = +5%, return_5d = +10% -> Correct on both
+    # TEST2: Bearish (-0.2 < -0.05), return_1d = -5%, return_5d = -10% -> Correct on both
+    # TEST3: Neutral (excluded from calculation)
+    # Expected: 2/2 = 100% accuracy on 1-day and 5-day
+    # Always-bullish baseline: 1/2 = 50% (TEST1 correct, TEST2 wrong)
+    
+    result = calculate_accuracy_metrics(test_reports, test_price_history, test_sectors)
+    
+    assert result["overall"]["sample_size_1d"] == 2, f"Expected 2 samples (1d), got {result['overall']['sample_size_1d']}"
+    assert result["overall"]["sample_size_5d"] == 2, f"Expected 2 samples (5d), got {result['overall']['sample_size_5d']}"
+    assert result["overall"]["accuracy_1d"] == 1.0, f"Expected 100% accuracy (1d), got {result['overall']['accuracy_1d']}"
+    assert result["overall"]["accuracy_5d"] == 1.0, f"Expected 100% accuracy (5d), got {result['overall']['accuracy_5d']}"
+    assert result["overall"]["always_bullish_baseline_1d"] == 0.5, f"Expected 50% baseline (1d), got {result['overall']['always_bullish_baseline_1d']}"
+    assert result["exclusions"]["neutral_sentiment"] == 1, f"Expected 1 neutral exclusion, got {result['exclusions']['neutral_sentiment']}"
+    
+    print("✓ All tests passed!")
+
+
+def main():
+    # Run tests first
+    run_tests()
+    
+    print("\nLoading sector mapping...")
+    sectors = load_universe_sectors()
+    print(f"Loaded {len(sectors)} ticker sectors")
+    
+    print("\nCollecting all reports...")
     reports = collect_all_reports()
-    print(f"Found {len(reports)} reports in sample")
     
     if not reports:
         print("No reports found", file=sys.stderr)
         sys.exit(1)
     
-    # Extract unique dates from reports
-    unique_dates = sorted(set(r["date"] for r in reports))
-    print(f"Unique dates in sample: {len(unique_dates)}")
+    print("\nBuilding price history...")
+    price_history = build_price_history()
     
-    print("Building price history for sampled dates...")
-    price_history = build_price_history(unique_dates)
-    print(f"Price history for {len(price_history)} tickers")
-    
-    print("Calculating accuracy metrics...")
-    accuracy_data = calculate_accuracy_metrics(reports, price_history, universe)
-    
-    # Add note about sampling
-    accuracy_data["note"] = "Statistics calculated on a sample of approximately 20% of dates for computational efficiency. Full population analysis available on request."
+    print("\nCalculating accuracy metrics...")
+    accuracy_data = calculate_accuracy_metrics(reports, price_history, sectors)
     
     # Ensure output directory exists
     API_DIR.mkdir(parents=True, exist_ok=True)
@@ -560,7 +722,7 @@ def main():
     json_path = API_DIR / "accuracy.json"
     with open(json_path, "w") as f:
         json.dump(accuracy_data, f, indent=2)
-    print(f"Wrote {json_path}")
+    print(f"\nWrote {json_path}")
     
     # Write HTML
     html_path = API_DIR / "accuracy.html"
@@ -572,10 +734,21 @@ def main():
     print("\n" + "=" * 60)
     print("ACCURACY SCORECARD SUMMARY")
     print("=" * 60)
-    print(f"Sample size: {accuracy_data['overall']['sample_size']:,} predictions")
-    print(f"1-day directional accuracy: {accuracy_data['overall']['accuracy_1d']:.1%}")
-    print(f"5-day directional accuracy: {accuracy_data['overall']['accuracy_5d']:.1%}")
-    print("\nBaseline (random): ~50%")
+    overall = accuracy_data['overall']
+    print(f"Sample size (1-day): {overall['sample_size_1d']:,} predictions")
+    print(f"Sample size (5-day): {overall['sample_size_5d']:,} predictions")
+    print(f"1-day directional accuracy: {overall['accuracy_1d']:.1%}")
+    print(f"5-day directional accuracy: {overall['accuracy_5d']:.1%}")
+    print(f"\nBaseline (always-bullish):")
+    print(f"  1-day: {overall['always_bullish_baseline_1d']:.1%}")
+    print(f"  5-day: {overall['always_bullish_baseline_5d']:.1%}")
+    
+    exclusions = accuracy_data['exclusions']
+    print(f"\nExclusions:")
+    print(f"  Neutral sentiment: {exclusions['neutral_sentiment']:,}")
+    print(f"  Missing 1-day return: {exclusions['missing_1d_return']:,}")
+    print(f"  Missing 5-day return: {exclusions['missing_5d_return']:,}")
+    
     print(f"\nFull report: {html_path}")
     print(f"JSON API: {json_path}")
 

@@ -43,6 +43,10 @@
             font-weight: 600;
             color: #0066cc;
         }
+        .baseline {
+            color: #999;
+            font-size: 0.9em;
+        }
         .caveats {
             background: #fff3cd;
             border-left: 4px solid #ffc107;
@@ -84,13 +88,21 @@
             color: #6c757d;
             font-size: 14px;
         }
+        .excluded {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+            font-size: 0.9em;
+        }
     </style>
 </head>
 <body>
     <div class="header">
         <h1>Agents Unite Accuracy Scorecard</h1>
         <p>Comparison of sentiment predictions vs. actual price movements</p>
-        <p><small>Generated: 2026-12-07T04:46:25.732433Z</small></p>
+        <p><small>Generated: 2026-12-07T04:55:38.419454+00:00</small></p>
+        <p><small>Sentiment between -0.05 and 0.05 excluded from accuracy calculation</small></p>
     </div>
     
     <div class="caveats">
@@ -99,9 +111,10 @@
             <li>LOOK-AHEAD BIAS: This analysis uses all available data including future prices. Real-world usage cannot access future data.</li>
             <li>SURVIVORSHIP BIAS: Analysis only includes tickers that have both sentiment reports and price data. Delisted or missing tickers are excluded.</li>
             <li>SAMPLE SELECTION: Accuracy measured only on dates where both sentiment and forward price data exist.</li>
+            <li>NEUTRAL EXCLUDED: Sentiment scores between -0.05 and +0.05 are excluded from accuracy calculation.</li>
             <li>CORRELATION NOT CAUSATION: Any observed accuracy does not imply that sentiment causes price movements.</li>
             <li>NO TRADING ADVICE: These statistics are for research purposes only and do not constitute investment advice.</li>
-            <li>BASELINE: Random guessing (50/50 up or down) would yield approximately 50% accuracy.</li>
+            <li>BASELINE: Always-bullish strategy (predict all stocks go up) is included for comparison.</li>
             <li>TIMING: Sentiment reports are collected after market close. 1-day forward return uses next trading day's close.</li>
             <li>LIMITATIONS: Does not account for transaction costs, slippage, market impact, or feasibility of execution.</li>
         </ul>
@@ -110,148 +123,149 @@
     <div class="metric-box">
         <h2>Overall Performance</h2>
         <div class="stat-row">
-            <span class="stat-label">Total Predictions Measured</span>
-            <span class="stat-value">112,799</span>
+            <span class="stat-label">Sample Size (1-day)</span>
+            <span class="stat-value">103,783</span>
         </div>
         <div class="stat-row">
             <span class="stat-label">1-Day Directional Accuracy</span>
-            <span class="stat-value">52.2%</span>
+            <span class="stat-value">51.0%</span>
+        </div>
+        <div class="stat-row baseline">
+            <span class="stat-label">Always-Bullish Baseline (1-day)</span>
+            <span class="stat-value">51.4%</span>
+        </div>
+        <div class="stat-row">
+            <span class="stat-label">Sample Size (5-day)</span>
+            <span class="stat-value">100,022</span>
         </div>
         <div class="stat-row">
             <span class="stat-label">5-Day Directional Accuracy</span>
-            <span class="stat-value">29.3%</span>
+            <span class="stat-value">51.7%</span>
         </div>
+        <div class="stat-row baseline">
+            <span class="stat-label">Always-Bullish Baseline (5-day)</span>
+            <span class="stat-value">52.6%</span>
+        </div>
+    </div>
+    
+    <div class="metric-box excluded">
+        <h3>Exclusions</h3>
+        <p><strong>Neutral sentiment:</strong> 453,175 reports excluded (sentiment between -0.05 and +0.05)</p>
+        <p><strong>Missing 1-day return:</strong> 1,055 reports excluded (no price data available)</p>
+        <p><strong>Missing 5-day return:</strong> 4,816 reports excluded (no price data available)</p>
+        <p><em>Neutral sentiment and missing price data excluded from accuracy calculation</em></p>
     </div>
 
     <div class="metric-box">
-        <h2>Accuracy by Sector</h2>
+        <h2>Accuracy by Sector (1-Day)</h2>
         <table>
             <thead>
                 <tr>
                     <th>Sector</th>
                     <th>Sample Size</th>
-                    <th>1-Day Accuracy</th>
-                    <th>5-Day Accuracy</th>
+                    <th>Accuracy</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td>Communication Services</td>
-                    <td>1,925</td>
-                    <td>51.4%</td>
-                    <td>38.9%</td>
+                    <td>Industrials</td>
+                    <td>15,393</td>
+                    <td>51.9%</td>
                 </tr>
                 <tr>
-                    <td>Consumer Discretionary</td>
-                    <td>5,365</td>
-                    <td>48.4%</td>
-                    <td>34.2%</td>
+                    <td>Information Technology</td>
+                    <td>18,510</td>
+                    <td>51.4%</td>
+                </tr>
+                <tr>
+                    <td>Communication Services</td>
+                    <td>6,546</td>
+                    <td>51.3%</td>
                 </tr>
                 <tr>
                     <td>Consumer Staples</td>
-                    <td>2,008</td>
-                    <td>62.4%</td>
-                    <td>41.1%</td>
+                    <td>8,667</td>
+                    <td>51.1%</td>
                 </tr>
                 <tr>
                     <td>Energy</td>
-                    <td>1,785</td>
-                    <td>47.5%</td>
-                    <td>27.8%</td>
-                </tr>
-                <tr>
-                    <td>Financials</td>
-                    <td>6,694</td>
-                    <td>53.0%</td>
-                    <td>35.5%</td>
+                    <td>4,136</td>
+                    <td>51.0%</td>
                 </tr>
                 <tr>
                     <td>Health Care</td>
-                    <td>5,358</td>
-                    <td>53.3%</td>
-                    <td>31.2%</td>
+                    <td>10,137</td>
+                    <td>51.0%</td>
                 </tr>
                 <tr>
-                    <td>Industrials</td>
-                    <td>5,136</td>
-                    <td>55.4%</td>
-                    <td>36.2%</td>
-                </tr>
-                <tr>
-                    <td>Materials</td>
-                    <td>1,115</td>
-                    <td>47.1%</td>
-                    <td>24.3%</td>
+                    <td>Financials</td>
+                    <td>17,097</td>
+                    <td>50.8%</td>
                 </tr>
                 <tr>
                     <td>Real Estate</td>
-                    <td>1,115</td>
-                    <td>53.0%</td>
-                    <td>30.9%</td>
+                    <td>2,726</td>
+                    <td>50.8%</td>
                 </tr>
                 <tr>
-                    <td>Technology</td>
-                    <td>8,054</td>
-                    <td>46.1%</td>
-                    <td>29.7%</td>
-                </tr>
-                <tr>
-                    <td>Unknown</td>
-                    <td>72,906</td>
-                    <td>52.6%</td>
-                    <td>27.2%</td>
+                    <td>Materials</td>
+                    <td>2,787</td>
+                    <td>50.5%</td>
                 </tr>
                 <tr>
                     <td>Utilities</td>
-                    <td>1,338</td>
-                    <td>52.2%</td>
-                    <td>33.6%</td>
+                    <td>3,551</td>
+                    <td>50.1%</td>
+                </tr>
+                <tr>
+                    <td>Consumer Discretionary</td>
+                    <td>14,174</td>
+                    <td>49.9%</td>
+                </tr>
+                <tr>
+                    <td>Technology</td>
+                    <td>50</td>
+                    <td>44.0%</td>
                 </tr>
             </tbody>
         </table>
     </div>
 
     <div class="metric-box">
-        <h2>Accuracy Over Time</h2>
+        <h2>Accuracy Over Time (1-Day)</h2>
         <table>
             <thead>
                 <tr>
                     <th>Year</th>
                     <th>Sample Size</th>
-                    <th>1-Day Accuracy</th>
-                    <th>5-Day Accuracy</th>
+                    <th>Accuracy</th>
                 </tr>
             </thead>
             <tbody>
                 <tr>
                     <td>2022</td>
-                    <td>12,277</td>
-                    <td>44.1%</td>
-                    <td>22.0%</td>
+                    <td>5,361</td>
+                    <td>49.2%</td>
                 </tr>
                 <tr>
                     <td>2023</td>
-                    <td>24,622</td>
-                    <td>55.9%</td>
-                    <td>27.7%</td>
+                    <td>12,338</td>
+                    <td>52.0%</td>
                 </tr>
                 <tr>
                     <td>2024</td>
-                    <td>25,362</td>
-                    <td>57.1%</td>
-                    <td>30.7%</td>
+                    <td>16,270</td>
+                    <td>52.0%</td>
                 </tr>
                 <tr>
                     <td>2025</td>
-                    <td>24,953</td>
-                    <td>51.3%</td>
-                    <td>28.8%</td>
+                    <td>20,385</td>
+                    <td>51.6%</td>
                 </tr>
                 <tr>
                     <td>2026</td>
-                    <td>25,585</td>
-                    <td>48.3%</td>
-                    <td>33.6%</td>
+                    <td>49,429</td>
+                    <td>50.4%</td>
                 </tr>
             </tbody>
         </table>

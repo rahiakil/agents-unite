@@ -1,117 +1,187 @@
 {
-  "generated_at": "2026-12-07T04:46:25.732433Z",
+  "generated_at": "2026-12-07T04:55:38.419454+00:00",
   "method": "directional_accuracy",
-  "description": "Percentage of reports where sentiment direction matches forward return direction",
+  "description": "Percentage of non-neutral predictions where sentiment direction matches forward return direction",
+  "neutral_handling": "Sentiment between -0.05 and 0.05 excluded from accuracy calculation",
   "overall": {
-    "sample_size": 112799,
-    "accuracy_1d": 0.5216,
-    "accuracy_5d": 0.2933
+    "sample_size_1d": 103783,
+    "sample_size_5d": 100022,
+    "accuracy_1d": 0.51,
+    "accuracy_5d": 0.5169,
+    "always_bullish_baseline_1d": 0.5137,
+    "always_bullish_baseline_5d": 0.5263
   },
-  "by_sector": {
-    "Health Care": {
-      "sample_size": 5358,
-      "accuracy_1d": 0.5334,
-      "accuracy_5d": 0.3121
-    },
-    "Technology": {
-      "sample_size": 8054,
-      "accuracy_1d": 0.4609,
-      "accuracy_5d": 0.2972
-    },
-    "Unknown": {
-      "sample_size": 72906,
-      "accuracy_1d": 0.5263,
-      "accuracy_5d": 0.2717
-    },
-    "Energy": {
-      "sample_size": 1785,
-      "accuracy_1d": 0.4751,
-      "accuracy_5d": 0.2784
-    },
-    "Consumer Staples": {
-      "sample_size": 2008,
-      "accuracy_1d": 0.624,
-      "accuracy_5d": 0.4114
-    },
-    "Financials": {
-      "sample_size": 6694,
-      "accuracy_1d": 0.5297,
-      "accuracy_5d": 0.3554
-    },
-    "Real Estate": {
-      "sample_size": 1115,
-      "accuracy_1d": 0.53,
-      "accuracy_5d": 0.3094
-    },
+  "exclusions": {
+    "neutral_sentiment": 453175,
+    "missing_1d_return": 1055,
+    "missing_5d_return": 4816,
+    "explanation": "Neutral sentiment and missing price data excluded from accuracy calculation"
+  },
+  "by_sector_1d": {
     "Communication Services": {
-      "sample_size": 1925,
-      "accuracy_1d": 0.5143,
-      "accuracy_5d": 0.3891
+      "sample_size": 6546,
+      "accuracy": 0.5128
     },
     "Industrials": {
-      "sample_size": 5136,
-      "accuracy_1d": 0.5539,
-      "accuracy_5d": 0.362
+      "sample_size": 15393,
+      "accuracy": 0.5186
+    },
+    "Consumer Staples": {
+      "sample_size": 8667,
+      "accuracy": 0.5108
+    },
+    "Financials": {
+      "sample_size": 17097,
+      "accuracy": 0.5084
+    },
+    "Information Technology": {
+      "sample_size": 18510,
+      "accuracy": 0.5142
+    },
+    "Energy": {
+      "sample_size": 4136,
+      "accuracy": 0.5102
     },
     "Consumer Discretionary": {
-      "sample_size": 5365,
-      "accuracy_1d": 0.4839,
-      "accuracy_5d": 0.3424
+      "sample_size": 14174,
+      "accuracy": 0.4992
     },
-    "Materials": {
-      "sample_size": 1115,
-      "accuracy_1d": 0.4709,
-      "accuracy_5d": 0.243
+    "Health Care": {
+      "sample_size": 10137,
+      "accuracy": 0.51
     },
     "Utilities": {
-      "sample_size": 1338,
-      "accuracy_1d": 0.5224,
-      "accuracy_5d": 0.3363
+      "sample_size": 3551,
+      "accuracy": 0.5007
+    },
+    "Materials": {
+      "sample_size": 2787,
+      "accuracy": 0.5052
+    },
+    "Real Estate": {
+      "sample_size": 2726,
+      "accuracy": 0.5081
+    },
+    "Technology": {
+      "sample_size": 50,
+      "accuracy": 0.44
     }
   },
-  "by_persona": {
+  "by_sector_5d": {
+    "Communication Services": {
+      "sample_size": 6415,
+      "accuracy": 0.5214
+    },
+    "Industrials": {
+      "sample_size": 14749,
+      "accuracy": 0.5128
+    },
+    "Consumer Staples": {
+      "sample_size": 8477,
+      "accuracy": 0.5178
+    },
+    "Financials": {
+      "sample_size": 16523,
+      "accuracy": 0.5193
+    },
+    "Information Technology": {
+      "sample_size": 17965,
+      "accuracy": 0.525
+    },
+    "Energy": {
+      "sample_size": 3944,
+      "accuracy": 0.52
+    },
+    "Consumer Discretionary": {
+      "sample_size": 13720,
+      "accuracy": 0.5048
+    },
+    "Health Care": {
+      "sample_size": 9727,
+      "accuracy": 0.517
+    },
+    "Utilities": {
+      "sample_size": 3407,
+      "accuracy": 0.5351
+    },
+    "Materials": {
+      "sample_size": 2601,
+      "accuracy": 0.5271
+    },
+    "Real Estate": {
+      "sample_size": 2474,
+      "accuracy": 0.479
+    },
+    "Technology": {
+      "sample_size": 18,
+      "accuracy": 0.2222
+    }
+  },
+  "by_persona_1d": {
     "rahiakil-grokbot": {
-      "sample_size": 112774,
-      "accuracy_1d": 0.5216,
-      "accuracy_5d": 0.2933
+      "sample_size": 103692,
+      "accuracy": 0.51
     }
   },
-  "by_year": {
+  "by_persona_5d": {
+    "rahiakil-grokbot": {
+      "sample_size": 99975,
+      "accuracy": 0.5168
+    }
+  },
+  "by_year_1d": {
     "2022": {
-      "sample_size": 12277,
-      "accuracy_1d": 0.4408,
-      "accuracy_5d": 0.2202
+      "sample_size": 5361,
+      "accuracy": 0.4923
     },
     "2023": {
-      "sample_size": 24622,
-      "accuracy_1d": 0.5593,
-      "accuracy_5d": 0.2767
+      "sample_size": 12338,
+      "accuracy": 0.5204
     },
     "2024": {
-      "sample_size": 25362,
-      "accuracy_1d": 0.571,
-      "accuracy_5d": 0.3067
+      "sample_size": 16270,
+      "accuracy": 0.5199
     },
     "2025": {
-      "sample_size": 24953,
-      "accuracy_1d": 0.5135,
-      "accuracy_5d": 0.2884
+      "sample_size": 20385,
+      "accuracy": 0.5158
     },
     "2026": {
-      "sample_size": 25585,
-      "accuracy_1d": 0.4829,
-      "accuracy_5d": 0.3359
+      "sample_size": 49429,
+      "accuracy": 0.5037
+    }
+  },
+  "by_year_5d": {
+    "2022": {
+      "sample_size": 5361,
+      "accuracy": 0.5165
+    },
+    "2023": {
+      "sample_size": 12338,
+      "accuracy": 0.516
+    },
+    "2024": {
+      "sample_size": 16270,
+      "accuracy": 0.5289
+    },
+    "2025": {
+      "sample_size": 20385,
+      "accuracy": 0.5239
+    },
+    "2026": {
+      "sample_size": 45668,
+      "accuracy": 0.5097
     }
   },
   "caveats": [
     "LOOK-AHEAD BIAS: This analysis uses all available data including future prices. Real-world usage cannot access future data.",
     "SURVIVORSHIP BIAS: Analysis only includes tickers that have both sentiment reports and price data. Delisted or missing tickers are excluded.",
     "SAMPLE SELECTION: Accuracy measured only on dates where both sentiment and forward price data exist.",
+    "NEUTRAL EXCLUDED: Sentiment scores between -0.05 and +0.05 are excluded from accuracy calculation.",
     "CORRELATION NOT CAUSATION: Any observed accuracy does not imply that sentiment causes price movements.",
     "NO TRADING ADVICE: These statistics are for research purposes only and do not constitute investment advice.",
-    "BASELINE: Random guessing (50/50 up or down) would yield approximately 50% accuracy.",
+    "BASELINE: Always-bullish strategy (predict all stocks go up) is included for comparison.",
     "TIMING: Sentiment reports are collected after market close. 1-day forward return uses next trading day's close.",
     "LIMITATIONS: Does not account for transaction costs, slippage, market impact, or feasibility of execution."
-  ],
-  "note": "Statistics calculated on a sample of approximately 20% of dates for computational efficiency. Full population analysis available on request."
+  ]
 }

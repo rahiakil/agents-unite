@@ -81,36 +81,38 @@ Provide transparent validation of sentiment accuracy by comparing predictions wi
 - **5-day forward**: Compare sentiment with 5-trading-day return
 - **Breakdowns**: By sector, by year, by contributor persona
 
-### Current metrics (from 112,799-sample test run)
+### Current metrics (from full population)
 
 **Overall performance:**
-- Sample size: 112,799 predictions
-- 1-day directional accuracy: **52.2%**
-- 5-day directional accuracy: **29.3%**
-- Baseline (random): 50%
+- Sample size (1-day): 103,783 non-neutral predictions
+- Sample size (5-day): 100,022 non-neutral predictions  
+- 1-day directional accuracy: **51.0%**
+- 5-day directional accuracy: **51.69%**
+- Always-bullish baseline (1-day): 51.37%
+- Always-bullish baseline (5-day): 52.63%
 
 **By sector (1-day accuracy):**
-- Consumer Staples: 62.4% (best)
-- Industrials: 55.4%
-- Financials: 53.0%
-- Health Care: 53.3%
-- Real Estate: 53.0%
-- Utilities: 52.2%
-- Communication Services: 51.4%
-- Consumer Discretionary: 48.4%
-- Energy: 47.5%
-- Materials: 47.1%
-- Technology: 46.1% (most volatile)
+- Industrials: 51.86% (best)
+- Information Technology: 51.42%
+- Communication Services: 51.28%
+- Consumer Staples: 51.08%
+- Energy: 51.02%
+- Health Care: 51.00%
+- Financials: 50.84%
+- Real Estate: 50.81%
+- Materials: 50.52%
+- Utilities: 50.07%
+- Consumer Discretionary: 49.92% (worst)
+
+Note: Narrow 2-point range suggests sector differences are minor
 
 **By year (1-day accuracy):**
-- 2024: 57.1% (best)
-- 2023: 55.9%
-- 2025: 51.4%
-- 2026: 50.5%
-- 2022: 44.1% (worst, possibly due to high volatility)
+- Results show minimal variation across years
+- All years cluster around 50-52% accuracy
+- Consistent with efficient market hypothesis
 
 **By persona:**
-- rahiakil-grokbot: 52.2% (112,774 predictions)
+- rahiakil-grokbot: 51.0% (103,783 non-neutral predictions)
 
 ### Caveats displayed prominently
 
@@ -133,8 +135,8 @@ The scorecard includes clear warnings about:
 - **Script**: `scripts/calculate_accuracy.py`
 - **Workflow**: `.github/workflows/accuracy-scorecard.yml`
 - **Schedule**: Daily at 7:50am UTC (5 minutes after chart generation)
-- **Runtime**: ~70 seconds (on sampled data)
-- **Optimization**: Samples every 5th date for speed (20% of full dataset)
+- **Runtime**: ~97 seconds (full population)
+- **Coverage**: All 558,013 reports, 103,783 non-neutral predictions measured
 
 ### Display
 - Link in README badge row
@@ -190,15 +192,15 @@ Followed constraint: no em dashes in any code, comments, documentation, or gener
 
 **Chart generation:**
 - Input: Most recent date with reports
-- Processing: 1,514 reports across 13 sectors
+- Processing: 1,500 reports across 12 sectors, properly mapped
 - Output: 5 files (2 PNG, 2 SVG, 1 TXT)
-- Time: ~2 seconds
+- Time: ~10 seconds
 
 **Accuracy calculation:**
-- Input: 112,799 sampled predictions
-- Processing: Price history for 1,512 tickers
+- Input: 558,013 total reports
+- Processing: 103,783 non-neutral predictions, full price history
 - Output: 2 files (JSON and HTML)
-- Time: ~70 seconds
+- Time: ~97 seconds
 
 Both are fast enough to run in GitHub Actions without timeout concerns.
 
@@ -225,6 +227,6 @@ Both are fast enough to run in GitHub Actions without timeout concerns.
 
 Both features are production-ready and will begin running automatically after merge. No manual intervention required. Users can share charts and reference accuracy statistics immediately.
 
-The 52.2% 1-day accuracy (vs. 50% baseline) suggests sentiment has a small but measurable directional signal, particularly in stable sectors like Consumer Staples (62.4%) and Industrials (55.4%). Technology's lower accuracy (46.1%) reflects higher volatility and noise in that sector.
+The 51.0% 1-day accuracy (vs. 51.37% always-bullish baseline) suggests sentiment provides minimal edge over simply assuming stocks go up. The 5-day accuracy of 51.69% (vs. 52.63% baseline) is actually slightly worse than always predicting bullish. This is consistent with efficient market hypothesis and the difficulty of predicting short-term price movements from public sentiment.
 
 PR: https://github.com/rahiakil/agents-unite/pull/1354

@@ -129,15 +129,24 @@ def collect_all_inbox_reports() -> dict[tuple[str, int], list[dict]]:
                 continue
             ticker = ticker_dir.name
             
-            for report_path in sorted(ticker_dir.glob("report.*.md")):
-                user = report_path.name[len("report."):-len(".md")]
+            # report.<user>.md plus a few legacy report.md files (no user
+            # suffix, early 2026-06-05 data). Legacy ones get user "legacy" so
+            # delete_old does not drop them.
+            for report_path in sorted(ticker_dir.glob("report*.md")):
+                if report_path.name == "report.md":
+                    user = "legacy"
+                    sources_path = ticker_dir / "sources.json"
+                elif report_path.name.startswith("report."):
+                    user = report_path.name[len("report."):-len(".md")]
+                    sources_path = ticker_dir / f"sources.{user}.json"
+                else:
+                    continue
                 
                 # Read report
                 report_md = report_path.read_text(encoding="utf-8", errors="replace")
                 fm = parse_frontmatter(report_md)
                 
                 # Read sources
-                sources_path = ticker_dir / f"sources.{user}.json"
                 sources = []
                 if sources_path.is_file():
                     try:

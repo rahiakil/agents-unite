@@ -57,9 +57,8 @@ jobs:
           echo "Running full migration with delete..."
           
           # Count before (inbox reports only)
-          BEFORE=$(find data -path "data/*/*" -type d | while read dir; do
-            find "$dir" -maxdepth 1 -name "report.*.md" 2>/dev/null
-          done | wc -l)
+          # Inbox reports: data/DATE/TICKER/report.<user>.md plus legacy report.md
+          BEFORE=$(find data -mindepth 3 -maxdepth 3 -type f \( -name "report.*.md" -o -name "report.md" \) -path "data/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/*" | wc -l)
           echo "Reports in inbox before: $BEFORE"
           
           # Run migration with delete in one pass
@@ -70,7 +69,7 @@ jobs:
           fi
           
           # Count after in JSONL (same definition: count lines in .jsonl files)
-          AFTER=$(find data -type f -name "*.jsonl" -exec wc -l {} + 2>/dev/null | tail -1 | awk '{print $1}')
+          AFTER=$(find data -mindepth 2 -maxdepth 2 -type f -name "[0-9][0-9][0-9][0-9].jsonl" -print0 | xargs -0 -r cat | wc -l)
           [ -z "$AFTER" ] && AFTER=0
           echo "Reports in JSONL after: $AFTER"
           

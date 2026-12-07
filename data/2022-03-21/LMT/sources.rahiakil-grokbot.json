@@ -1,0 +1,189 @@
+{
+  "ticker": "LMT",
+  "date": "2022-03-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-21",
+  "news_cutoff": "2022-03-21T20:00:00Z",
+  "generated_at": "2026-12-07T16:31:54Z",
+  "collected_at": "2026-12-07T16:31:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Lockheed\" stock after:2022-03-17 before:2022-03-22",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aVEZnd1d6aVp1Zlk1MVZiTmVYZHlxdXRzVlE1enhDRjNlVzFSNDJzQzFVVlpVc0dpTXYyWFJvZ3FDcVdOVHR1N1EybGtLRUHSAVRBVV95cUxPVFNxNkVxdl9iZThaOFJjNy0tU3BLZ2JlYl81R2Y2MTBfNk5kRkMyd3ZjNmJwUWNSTEwzRGFuLVYxNjBxSVFvaVkxZFhNX0VuMEZtT2I?oc=5",
+      "title": "Lockheed and Raytheon - today\u2019s \u2018Masters of War\u2019",
+      "snippet": "Workers World, 2022-03-18T07:00:00+00:00",
+      "publisher": "Workers World",
+      "published": "2022-03-18T07:00:00+00:00",
+      "published_date": "2022-03-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LMT/history",
+      "title": "LMT daily price history (Yahoo Finance)",
+      "snippet": "close 440.0 on 2022-03-21",
+      "published_date": "2022-03-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000936468.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3760 Guided Missiles & Space Vehicles & Parts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000101/lmt-20210926.htm",
+      "title": "SEC 10-Q filed 2021-10-26",
+      "published_date": "2021-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000008/lmt-20211231.htm",
+      "title": "SEC 10-K filed 2022-01-25",
+      "published_date": "2022-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000006/lmt-20220125.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-01-25",
+      "published_date": "2022-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3685285,
+      "volume_vs_avg_20d": 0.88,
+      "return_20d_pct": 13.85,
+      "return_5d_pct": -1.0,
+      "dividend_last": {
+        "ex_date": "2022-02-28",
+        "amount": 2.8
+      },
+      "dividends_ttm": 10.8,
+      "dividend_yield_ttm_pct": 2.45
+    },
+    "company": {
+      "sic": "3760",
+      "industry": "Guided Missiles & Space Vehicles & Parts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000936468.json"
+    },
+    "filings": {
+      "form4_30d": 22,
+      "form4_90d": 37,
+      "10-K": {
+        "filing_date": "2022-01-25",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000008/lmt-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-01-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000006/lmt-20220125.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-26",
+        "report_date": "2021-09-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646821000101/lmt-20210926.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
+      "point_in_time": "facts filed on or before 2022-03-21",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 17729000000,
+        "latest_quarter_filed": "2022-01-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-26",
+        "ttm": 67044000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2049000000,
+        "latest_quarter_filed": "2022-01-25",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-26",
+        "ttm": 6315000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 7.48,
+        "latest_quarter_filed": "2022-01-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-26",
+        "ttm": 22.85,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 272326925,
+        "as_of": "2022-01-19",
+        "filed": "2022-01-25",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3604000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 11670000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 119823847000,
+      "pe_ttm": 19.26
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

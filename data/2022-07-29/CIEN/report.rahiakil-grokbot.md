@@ -1,0 +1,80 @@
+---
+ticker: CIEN
+date: 2022-07-29
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.00
+lexicon_score: 0.00
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: true
+as_of: 2022-07-29
+news_cutoff: 2022-07-29T20:00:00Z
+generated_at: 2026-12-07T01:27:33Z
+collected_at: 2026-12-07T01:27:33Z
+---
+
+# Sentiment
+
+Sentiment score: 0.00 (preliminary, no dated news)
+
+Backfilled report generated 2026-12-07T01:27:33Z from sources published at or before the 2022-07-29 4:00 pm ET close. Not collected live.
+
+Preliminary report: no dated news found for this ticker in the 72 hours before the close, so the score is a 0.00 placeholder, not a reading. Price and filings below are real. A later run may update it.
+
+# Key Themes
+
+- No dated news found in the window.
+
+# Sources
+
+0 headline(s) from Google News RSS search, date-bounded and filtered to the 2022-07-29 close. Price data from Yahoo Finance daily bars dated on or before 2022-07-29. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2022-07-29 (US close) |
+| Close | 51.60 |
+| Prev close | 51.22 |
+| Change % | +0.74% |
+| Volume | 784,300 |
+| 52w range | 41.63 to 78.28 |
+| 52w position | 27.2% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Communications Equipment |
+| SEC industry (SIC) | 3661 Telephone & Telegraph Apparatus |
+| Volume vs 20d avg | 0.70x |
+| 5d return | +6.52% |
+| 20d return | +12.91% |
+| Market cap (close x shares) | 7.72B |
+| P/E (TTM diluted EPS) | 18.76 |
+| Revenue TTM | 3.82B (to 2022-04-30) |
+| Revenue latest quarter | 949.23M (to 2022-04-30, filed 2022-06-08) |
+| Net income TTM | 426.48M (to 2022-04-30) |
+| Net income latest quarter | 38.92M (to 2022-04-30, filed 2022-06-08) |
+| Diluted EPS TTM | 2.75 |
+| Shares outstanding | 149.70M (as of 2022-06-03) |
+| Cash | 1.02B (as of 2022-04-30) |
+| Long-term debt | 670.36M (as of 2021-10-30) |
+| Last 10-Q | filed 2022-06-08 (period 2022-04-30) |
+| Last 10-K | filed 2021-12-17 (period 2021-10-30) |
+| Last earnings 8-K (item 2.02) | filed 2022-06-02 |
+| Form 4 filings | 6 in 30d, 28 in 90d |
+| Insider open-market trades (7d) | 0 buys, 1 sells, net -3,542 shares |
+
+# Notable Events
+
+- None identified

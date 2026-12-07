@@ -11,10 +11,11 @@ on:
       - "report/**"
       - "weekly/**"
       - "batch/**"
-  # Lets the README refresh bot get this required check on its PR. Pushes made
-  # with GITHUB_TOKEN do not start pull_request runs, so update-readme.yml
-  # dispatches this workflow on bot/readme-refresh. A dispatch on a non-report
-  # branch only passes when the diff is README.md and data/_index/ files.
+  # Lets maintenance bots get this required check on their PRs. Pushes made
+  # with GITHUB_TOKEN do not start pull_request runs, so those workflows
+  # dispatch this one on their own branches. A dispatch on a non-report branch
+  # passes only for an allowlisted bot branch, and only when the diff stays
+  # inside that bot's paths.
   workflow_dispatch:
 
 jobs:
@@ -60,7 +61,7 @@ jobs:
             --head "${{ steps.diff.outputs.head }}" \
             --block-simulated
 
-      - name: Restrict maintenance dispatch to README refresh files
+      - name: Restrict maintenance dispatch to allowlisted bot branches
         if: >-
           github.event_name == 'workflow_dispatch' &&
           !startsWith(steps.diff.outputs.branch, 'report/') &&
@@ -70,13 +71,41 @@ jobs:
           set -euo pipefail
           case "${{ steps.diff.outputs.branch }}" in
             bot/readme-refresh) ;;
+            bot/daily-chart)
+              BAD=""
+              for f in $(git diff --name-only "${{ steps.diff.outputs.base }}" HEAD); do
+                case "$f" in
+                  docs/charts/*) ;;
+                  *) echo "::error::Not a daily chart file: $f"; BAD="$BAD $f" ;;
+                esac
+              done
+              if [ -n "$BAD" ]; then
+                exit 1
+              fi
+              echo "Daily chart diff only touches docs/charts/."
+              exit 0
+              ;;
+            bot/accuracy-scorecard)
+              BAD=""
+              for f in $(git diff --name-only "${{ steps.diff.outputs.base }}" HEAD); do
+                case "$f" in
+                  api/v1/accuracy.json|api/v1/accuracy.html) ;;
+                  *) echo "::error::Not an accuracy scorecard file: $f"; BAD="$BAD $f" ;;
+                esac
+              done
+              if [ -n "$BAD" ]; then
+                exit 1
+              fi
+              echo "Accuracy scorecard diff only touches api/v1/accuracy.json and api/v1/accuracy.html."
+              exit 0
+              ;;
             bot/compact-*)
               # Checked by the compaction step below.
               echo "Compaction bot dispatch; scope checked in the compaction step."
               exit 0
               ;;
             *)
-              echo "::error::Manual guard runs are only for bot/readme-refresh and bot/compact-*"
+              echo "::error::Manual guard runs are only for bot/readme-refresh, bot/daily-chart, bot/accuracy-scorecard, and bot/compact-*"
               exit 1
               ;;
           esac

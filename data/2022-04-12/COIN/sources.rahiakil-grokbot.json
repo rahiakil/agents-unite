@@ -1,0 +1,149 @@
+{
+  "ticker": "COIN",
+  "date": "2022-04-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-04-12",
+  "news_cutoff": "2022-04-12T20:00:00Z",
+  "generated_at": "2026-12-07T11:27:55Z",
+  "collected_at": "2026-12-07T11:27:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coinbase\" stock after:2022-04-08 before:2022-04-13",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 1,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUVtMTlRTjVLdkxiWWZ6MXFZUEVPMkJOc0FmUEdlNHZWWTZ4X3R0YVFIenlfRnlkbFBENENxVW5SVUFtTzlYbXZwRkV3dzZBcDJDZjNFNjlUamwzMkFDaFc1ZzBueURIVzZ5S1pSVGxCQ3p1T3dWbTlLWnk2WGNDU1ZTUVotVkZUR0Mw?oc=5",
+      "title": "How to Connect Coinbase Wallet to MetaMask A Step-by-Step Guide for Managing Ethereum Wallets",
+      "snippet": "Yahoo Finance, 2022-04-11T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2022-04-11T07:00:00+00:00",
+      "published_date": "2022-04-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNldtY053MFA3dlpjQ2JjdTQ3d2xSQTV4UHhCcmV3eVpycjZGOWhKNXNHQWNUcUgtblhoS2dJSndSdGZXbi1RcnlZbFRIcVQ0SW52aHV5WjZkSGhNdVo5UVdCUXczeThXVDFPVEhBOHBZdDFWWGdzUEpRLW9EeXVOLXlhV25yQWRLRWU3eWZ5ZDNhQkJ4OGRLVXRlTXZIYTdzM0FlX2hrR0w?oc=5",
+      "title": "Bored Apes Go Hollywood With Coinbase-Produced Movie Trilogy",
+      "snippet": "CoinDesk, 2022-04-11T07:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2022-04-11T07:00:00+00:00",
+      "published_date": "2022-04-11",
+      "date_precision": "day",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COIN/history",
+      "title": "COIN daily price history (Yahoo Finance)",
+      "snippet": "close 149.85 on 2022-04-12",
+      "published_date": "2022-04-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-04-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3974595,
+      "volume_vs_avg_20d": 1.17,
+      "return_20d_pct": -3.93,
+      "return_5d_pct": -15.42
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001679788.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "point_in_time": "facts filed on or before 2022-04-12",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2498463000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 7839444000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 855168000,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 3096958000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 3.89,
+        "latest_quarter_filed": "2022-02-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 17.47,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "cash": {
+        "value": 17680662000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3384795000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 8.58
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

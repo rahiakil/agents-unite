@@ -1,0 +1,238 @@
+{
+  "ticker": "FFIV",
+  "date": "2022-08-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-08-04",
+  "news_cutoff": "2022-08-04T20:00:00Z",
+  "generated_at": "2026-12-07T00:52:41Z",
+  "collected_at": "2026-12-07T00:52:41Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"F5\" stock after:2022-07-31 before:2022-08-05",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FFIV/history",
+      "title": "FFIV daily price history (Yahoo Finance)",
+      "snippet": "close 172.25 on 2022-08-04",
+      "published_date": "2022-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048695.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-08-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048695.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3576 Computer Communications Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869522000015/ffiv-20220331.htm",
+      "title": "SEC 10-Q filed 2022-05-06",
+      "published_date": "2022-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869521000044/ffiv-20210930.htm",
+      "title": "SEC 10-K filed 2021-11-16",
+      "published_date": "2021-11-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869522000023/ffiv-20220722.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-07-25",
+      "published_date": "2022-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044098/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044096/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044095/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044094/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044093/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044092/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044091/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044090/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 756355,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 8.56,
+      "return_5d_pct": 3.9
+    },
+    "company": {
+      "sic": "3576",
+      "industry": "Computer Communications Equipment",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048695.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 18,
+      "earnings_8k": {
+        "filing_date": "2022-07-25",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869522000023/ffiv-20220722.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-05-06",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869522000015/ffiv-20220331.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-11-16",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869521000044/ffiv-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 3,
+      "shares_bought": 0,
+      "shares_sold": 2997,
+      "value_bought": 0,
+      "value_sold": 494392,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044098/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044096/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044095/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044094/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044093/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044092/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044091/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1048695/000120919122044090/doc4.xml"
+      ],
+      "net_shares": -2997,
+      "net_value": -494392,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048695.json",
+      "point_in_time": "facts filed on or before 2022-08-04",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 634224000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2654836000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 56236000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 350117000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 0.93,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.79,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-09-30 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 60472024,
+        "as_of": "2022-04-28",
+        "filed": "2022-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 589919000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 10416306134,
+      "pe_ttm": 29.75
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

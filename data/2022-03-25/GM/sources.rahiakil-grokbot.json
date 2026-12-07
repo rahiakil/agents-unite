@@ -1,0 +1,237 @@
+{
+  "ticker": "GM",
+  "date": "2022-03-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-25",
+  "news_cutoff": "2022-03-25T20:00:00Z",
+  "generated_at": "2026-12-07T15:57:12Z",
+  "collected_at": "2026-12-07T15:57:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2022-03-21 before:2022-03-26",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 5,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjlMYmljT2pwYVJrVkJDZkRSS0REcEE1WFVWQU5yOXlBSHZUVkJ5czBoNmhtWVQtQTlvTGN6M25YdkxLQjJIVkN2V3p2d3NQWnlZN1BER25PNFFob29GZ2N6UkpVRGdBUHlBbEtxUE9lNHZFMXlRVEQ1VWtxMGwyNWt3N2Zldml4MW9QYlJCY0h6VmRCaTkydFdNMA?oc=5",
+      "title": "GM-80: The front-wheel-drive Camaro that wasn\u2019t",
+      "snippet": "Hagerty, 2022-03-24T07:00:00+00:00",
+      "publisher": "Hagerty",
+      "published": "2022-03-24T07:00:00+00:00",
+      "published_date": "2022-03-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2IwS3BFenl5bG9rSmZ1X2pPcHBnN3I1VmhMeFVicjZwMGhOREdXQ0E2UkZldnpxVUlpRjUyQl9aeUl6YlZqaW9PZEdiWWw2WlZWclFCcEVER3QtdTZDNTFkYmVBQmlyeFdNa25WZmR4SXlqc25LeXJsM09xelhYaTkta3ZxUGJmZE5NNk9mUGE0cF9QOHpSVDRGdy1tQnZjMUNxcHM3YnIxUVU?oc=5",
+      "title": "Exxon Mobil hires former GM president to lead Low Carbon Solutions, names other leadership",
+      "snippet": "The Business Journals, 2022-03-24T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2022-03-24T07:00:00+00:00",
+      "published_date": "2022-03-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVgxY1R2YldJbTdaREs2bFpNaUk5OXJ2RWhFaktzWElIMWtMMWtjVjkxblhuX0daZEtXUWdVQTQ5dVFzRGs1d0ZNMDIzUTJqaDFNRV9HS0I3RFZKaHF6eWQ2YjJXd25kQmlVVVNrbWxNTjlnRmxKbkJyN3ExcTRrLUFpR0g4V1FtYkpBZ0xKeUhXZFZyX0p6dDJFeFRQZTBHSUF6b2RBY3BnaXByZ0pzdHB6YmdpT19ycVdweWRKWnVfSTNJY1FwdzJn?oc=5",
+      "title": "GM Recalls More Than 740K 2010-2017 GMC Terrains Over Headlamp Glare",
+      "snippet": "Top Class Actions, 2022-03-23T07:00:00+00:00",
+      "publisher": "Top Class Actions",
+      "published": "2022-03-23T07:00:00+00:00",
+      "published_date": "2022-03-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHFsekdfZTl1dmNLdUNTLS1iOTZBTXlfWlNJWVVQdXpTT0xyWU1qQUZ1c1JxQjViWVVYalVRbWhIdlNTRFJ3WkdnR0ozN3FaTEFkZzk2WEl3dGVaYXdzREFNNFoyWHhNWVpMUGVodDBWa2ZsRV92eTJNeEgzNXZ0ZkVLMnJYVVRWRjRzcXVCLUhpRUZ2QVR0VVFuSQ?oc=5",
+      "title": "GM recalling 740,000 SUVs because headlights can be too bright",
+      "snippet": "NBC News, 2022-03-22T07:00:00+00:00",
+      "publisher": "NBC News",
+      "published": "2022-03-22T07:00:00+00:00",
+      "published_date": "2022-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmV6ellNTVZiUEVHMDFfdHNNNzhjb3Z2ZHBxZEZ3cHlIZ0ZGc0RjdDF2QzZRMDBrdEZETEFSc3FkaFJ1OWFmVk1aaHQyNHc2dWFJQkdmQTNVZkZFbG5HUEZVMmVsMk16OWtLd1V3c1NJbUxrQTNvZUZmSk5VUkhzU2pkNC1XM0FHaU9QX09GaWFFNEo4TlQ3Y0VhOG1HUFVtZ0cwQzNibGZFZWIxRzBwRGpZQnY?oc=5",
+      "title": "Ex-GM Executive Ammann Takes No-Carbon Cruise Know-How to Exxon",
+      "snippet": "Bloomberg.com, 2022-03-22T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-03-22T07:00:00+00:00",
+      "published_date": "2022-03-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEVoU1ZIZzdqeVFtOWZjSFdqTTBlT2ZzQWN3WGpMX1ItM3FGUWVGVHY1VDRncThRR1VsUDhqdXJzRkZlNEFKbThfUTNyTjk5X0VXRC1xdkNlVWVLR08xLWpHWUVpWGtsQm9RdTVBYWlpWlZodVlJRktNQTAxbEw2VldRWkt4SktMN3pvQ01RNzR0SURXdTBQd3NxZkNwZTRnM1NSSWctMlV6eUNLX29NVDRFRC1DT210OXc?oc=5",
+      "title": "Class-Action Lawsuit Claims Chevrolet, GMC Trucks, SUVs Were Made with Defective Paint",
+      "snippet": "Autobody News, 2022-03-22T07:00:00+00:00",
+      "publisher": "Autobody News",
+      "published": "2022-03-22T07:00:00+00:00",
+      "published_date": "2022-03-22",
+      "date_precision": "day",
+      "lexicon_compound": -0.691,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 43.65 on 2022-03-25",
+      "published_date": "2022-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785821000152/gm-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-02",
+      "published_date": "2022-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000032/gm-20220201.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-01",
+      "published_date": "2022-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 18265740,
+      "volume_vs_avg_20d": 0.57,
+      "return_20d_pct": -7.97,
+      "return_5d_pct": -2.61
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 34,
+      "10-K": {
+        "filing_date": "2022-02-02",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000032/gm-20220201.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785821000152/gm-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2022-03-25",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 33584000000,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 127004000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1696000000,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 9837000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1.17,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 6.78,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1453021337,
+        "as_of": "2022-01-18",
+        "filed": "2022-02-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 23542000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 63424381360,
+      "pe_ttm": 6.44
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

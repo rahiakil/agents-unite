@@ -1,0 +1,163 @@
+{
+  "ticker": "GS",
+  "date": "2022-06-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-08",
+  "news_cutoff": "2022-06-08T20:00:00Z",
+  "generated_at": "2026-12-07T06:44:48Z",
+  "collected_at": "2026-12-07T06:44:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Goldman Sachs\" stock after:2022-06-04 before:2022-06-09",
+  "news_stats": {
+    "raw": 18,
+    "no_date": 0,
+    "after_cutoff": 13,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CcTFueFV0VW1pLVg0MHg4MUtXMlgtbjFZbl9LOU1fcEJHS0NNa0tJZkdrSHJoNmlyMk9iV0J1OGFqYlRNcDRCcExVRm5hVmJURjc5djQ1c3lXdlUw?oc=5",
+      "title": "Goldman Sachs predicts $140 oil as gas prices spike near $5 a gallon | CNN Business",
+      "snippet": "CNN, 2022-06-07T07:00:00+00:00",
+      "publisher": "CNN",
+      "published": "2022-06-07T07:00:00+00:00",
+      "published_date": "2022-06-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSDQ4dEZWUTFCQUJJck9XX1U4Tm1mUGc2XzZVdXVJUXVrNE52ZlJ6UDkyUWo4bFlFMkxzRGZ3amlBT2xJdmEydDJRdlBfclplZjB3SHUzSXNJQ2htYS1VNE5pSXRwcGNmTU9wbjJXd0RsVFh3RWltenQ1VVNFUmFiM1E3MTNKUTl5ZF9Kb1dsb3liQmpzTzA4ekRkMW4wOTdvZEIydDY1UHFwSXU4eFlRaW01aVNPN3gwMHcxTXNmN3V0WlZXWU5MT0Z5VWVGSGUwZXB3OGUxYXFFaDJUclRKLTVB?oc=5",
+      "title": "Goldman Sachs expects oil prices to surge to nearly $140 a barrel this summer --- but it will feel like $160",
+      "snippet": "MarketWatch, 2022-06-07T07:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2022-06-07T07:00:00+00:00",
+      "published_date": "2022-06-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.67,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GS/history",
+      "title": "GS daily price history (Yahoo Finance)",
+      "snippet": "close 314.68 on 2022-06-08",
+      "published_date": "2022-06-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000886982.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2177720,
+      "volume_vs_avg_20d": 0.66,
+      "return_20d_pct": 3.15,
+      "return_5d_pct": -2.23,
+      "dividend_last": {
+        "ex_date": "2022-05-31",
+        "amount": 2.0
+      },
+      "dividends_ttm": 8.0,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "OTC",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000886982.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json",
+      "point_in_time": "facts filed on or before 2022-06-08",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3212000000,
+        "latest_quarter_filed": "2022-05-02",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 12278000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 3831000000,
+        "latest_quarter_filed": "2022-05-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 18271000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 10.87,
+        "latest_quarter_filed": "2022-05-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 52.32,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 343446784,
+        "as_of": "2022-04-14",
+        "filed": "2022-05-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 274164000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-02",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 228723000000,
+        "as_of": "2019-09-30",
+        "filed": "2019-11-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 108075833989,
+      "pe_ttm": 6.01
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

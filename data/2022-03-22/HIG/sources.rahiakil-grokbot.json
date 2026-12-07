@@ -1,0 +1,190 @@
+{
+  "ticker": "HIG",
+  "date": "2022-03-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-22",
+  "news_cutoff": "2022-03-22T20:00:00Z",
+  "generated_at": "2026-12-07T16:25:02Z",
+  "collected_at": "2026-12-07T16:25:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"The Hartford\" stock after:2022-03-18 before:2022-03-23",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUFp2Z2dyVTJqMWdibGNLUXZXWkdRUGRRR2xBTWN1LS1OOF9WYUhsMUprLXBpSEtOVTBhVnhKcHQzQldiTnNxX19GRVJBQ0U3RjFRdkRsancyazFoRHZ6LWJ1MWd5RFVhdXdaN3NsZ2UyMmkzMmhjcGF2ZlN6ZlBCaTMzOXI3NHNyYjVlVng1VWpKQnVuUlBOS3NJb0Y1cmxOMl9DMkM3ZGVQYUUwRnA4bXlGeFBPMWhnYkV0V1pxX0tWajZETkhISW5maWVYU2hoNWJTSjRwQ3dQSUk?oc=5",
+      "title": "Change could come to the Hartford Regional Market. Here\u2019s why that\u2019s important to food security in Connecticut",
+      "snippet": "Hartford Courant, 2022-03-21T07:00:00+00:00",
+      "publisher": "Hartford Courant",
+      "published": "2022-03-21T07:00:00+00:00",
+      "published_date": "2022-03-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/HIG/history",
+      "title": "HIG daily price history (Yahoo Finance)",
+      "snippet": "close 71.78 on 2022-03-22",
+      "published_date": "2022-03-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874766.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000874766.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476621000099/hig-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-28",
+      "published_date": "2021-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476622000019/hig-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476622000009/hig-20220203.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-03",
+      "published_date": "2022-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2593545,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": 2.09,
+      "return_5d_pct": 5.42,
+      "dividend_last": {
+        "ex_date": "2022-02-28",
+        "amount": 0.385
+      },
+      "dividends_ttm": 1.47,
+      "dividend_yield_ttm_pct": 2.05
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000874766.json"
+    },
+    "filings": {
+      "form4_30d": 15,
+      "form4_90d": 30,
+      "10-K": {
+        "filing_date": "2022-02-18",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476622000019/hig-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476622000009/hig-20220203.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-28",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476621000099/hig-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874766.json",
+      "point_in_time": "facts filed on or before 2022-03-22",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 5816000000,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 22390000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 724000000,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 2344000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2.11,
+        "latest_quarter_filed": "2022-02-18",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 6.71,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 331646836,
+        "as_of": "2022-02-17",
+        "filed": "2022-02-18",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 205000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-18",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 4944000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-18",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 23805609888,
+      "pe_ttm": 10.7
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

@@ -68,10 +68,18 @@ jobs:
           !startsWith(steps.diff.outputs.branch, 'batch/')
         run: |
           set -euo pipefail
-          if [ "${{ steps.diff.outputs.branch }}" != "bot/readme-refresh" ]; then
-            echo "::error::Manual guard runs are only for bot/readme-refresh"
-            exit 1
-          fi
+          case "${{ steps.diff.outputs.branch }}" in
+            bot/readme-refresh) ;;
+            bot/compact-*)
+              # Checked by the compaction step below.
+              echo "Compaction bot dispatch; scope checked in the compaction step."
+              exit 0
+              ;;
+            *)
+              echo "::error::Manual guard runs are only for bot/readme-refresh and bot/compact-*"
+              exit 1
+              ;;
+          esac
           BAD=""
           for f in $(git diff --name-only "${{ steps.diff.outputs.base }}" HEAD); do
             case "$f" in
@@ -84,11 +92,55 @@ jobs:
           fi
           echo "README refresh diff only touches README.md and data/_index/."
 
+      - name: Allow bot compaction PRs that only touch data
+        if: >-
+          github.event_name != 'push' &&
+          startsWith(steps.diff.outputs.branch, 'bot/compact-')
+        env:
+          EVENT: ${{ github.event_name }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          ACTOR: ${{ github.actor }}
+          THIS_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # A branch name is not proof of origin: anyone can name a fork branch
+          # bot/compact-x. Only same-repo PRs opened by the compaction bot or the
+          # maintainer skip report validation.
+          if [ "$EVENT" = "pull_request" ]; then
+            if [ "$HEAD_REPO" != "$THIS_REPO" ]; then
+              echo "::error::bot/compact-* PRs must come from $THIS_REPO, not $HEAD_REPO"
+              exit 1
+            fi
+            WHO="$PR_AUTHOR"
+          else
+            WHO="$ACTOR"
+          fi
+          case "$WHO" in
+            "github-actions[bot]"|rahiakil) ;;
+            *) echo "::error::bot/compact-* PRs must be opened by github-actions[bot] or rahiakil, not $WHO"; exit 1 ;;
+          esac
+          BASE="${{ steps.diff.outputs.base }}"
+          HEAD="${{ steps.diff.outputs.head }}"
+          CHANGED=$(git diff --name-only "$BASE" "$HEAD")
+          BAD=""
+          for f in $CHANGED; do
+            case "$f" in
+              data/*) ;;
+              *) echo "::error::Compaction bot PR must only touch data/: $f"; BAD="$BAD $f" ;;
+            esac
+          done
+          if [ -n "$BAD" ]; then
+            exit 1
+          fi
+          echo "Compaction bot PR only touches data/."
+
       - name: Block protected paths on non-report PRs
         if: >-
           github.event_name != 'push' &&
           !startsWith(steps.diff.outputs.branch, 'report/') &&
-          !startsWith(steps.diff.outputs.branch, 'batch/')
+          !startsWith(steps.diff.outputs.branch, 'batch/') &&
+          !startsWith(steps.diff.outputs.branch, 'bot/compact-')
         run: |
           set -euo pipefail
           BASE="${{ steps.diff.outputs.base }}"
@@ -110,7 +162,9 @@ jobs:
 
       - name: Collect report directories
         id: reports
-        if: startsWith(steps.diff.outputs.branch, 'report/') || startsWith(steps.diff.outputs.branch, 'batch/')
+        if: >-
+          startsWith(steps.diff.outputs.branch, 'report/') ||
+          startsWith(steps.diff.outputs.branch, 'batch/')
         run: |
           set -euo pipefail
           BASE="${{ steps.diff.outputs.base }}"

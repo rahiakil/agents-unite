@@ -49,6 +49,42 @@ def collect_rows(data_dir: Path = DATA_DIR) -> list[dict]:
     rows: list[dict] = []
     if not data_dir.is_dir():
         return rows
+    
+    # Read from compacted JSONL files
+    for ticker_dir in data_dir.iterdir():
+        if not ticker_dir.is_dir() or ticker_dir.name.startswith("_"):
+            continue
+        for jsonl_path in ticker_dir.glob("*.jsonl"):
+            if not jsonl_path.stem.isdigit():
+                continue
+            try:
+                with jsonl_path.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                            fm = rec.get("frontmatter", {})
+                            score = rec.get("sentiment_score")
+                            n_urls = len(rec.get("sources", []))
+                            rows.append({
+                                "date": rec.get("date", ""),
+                                "ticker": rec.get("ticker", ""),
+                                "score": score,
+                                "github_username": (fm.get("github_username") or fm.get("contributor") or rec.get("user") or "unknown").strip(),
+                                "method": (fm.get("method") or "unspecified").strip() or "unspecified",
+                                "harness": (fm.get("harness") or "unspecified").strip() or "unspecified",
+                                "score_source": (fm.get("score_source") or "unspecified").strip() or "unspecified",
+                                "llm_model": (fm.get("llm_model") or "").strip(),
+                                "urls": n_urls,
+                            })
+                        except json.JSONDecodeError:
+                            continue
+            except OSError:
+                continue
+    
+    # Read from inbox (per-day format)
     for report_path in data_dir.glob("*/*/report*.md"):
         if report_path.parent.parent.name.startswith("_"):
             continue

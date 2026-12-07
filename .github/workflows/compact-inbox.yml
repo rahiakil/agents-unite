@@ -1,0 +1,135 @@
+name: Compact Inbox
+
+on:
+  # Run daily after report collection
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+    inputs:
+      full_migration:
+        description: "Run full migration (first time only)"
+        type: boolean
+        default: false
+      delete_old:
+        description: "Delete old per-day structure after migration"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: compact-inbox
+  cancel-in-progress: false
+
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /opt/hostedtoolcache
+          df -h
+
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Check disk space after checkout
+        run: df -h
+
+      - name: Full migration with delete (one-time)
+        if: inputs.full_migration == true
+        run: |
+          set -euo pipefail
+          echo "Running full migration with delete..."
+          
+          # Count before (inbox reports only)
+          # Inbox reports: data/DATE/TICKER/report.<user>.md plus legacy report.md
+          BEFORE=$(find data -mindepth 3 -maxdepth 3 -type f \( -name "report.*.md" -o -name "report.md" \) -path "data/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/*" | wc -l)
+          echo "Reports in inbox before: $BEFORE"
+          
+          # Run migration with delete in one pass
+          if [ "${{ inputs.delete_old }}" = "true" ]; then
+            python3 scripts/migrate_to_compacted.py --migrate --delete-old 2>&1 | tee migration.log
+          else
+            python3 scripts/migrate_to_compacted.py --migrate 2>&1 | tee migration.log
+          fi
+          
+          # Count after in JSONL (same definition: count lines in .jsonl files)
+          AFTER=$(find data -mindepth 2 -maxdepth 2 -type f -name "[0-9][0-9][0-9][0-9].jsonl" -print0 | xargs -0 -r cat | wc -l)
+          [ -z "$AFTER" ] && AFTER=0
+          echo "Reports in JSONL after: $AFTER"
+          
+          # Verify counts match
+          if [ "$BEFORE" -ne "$AFTER" ]; then
+            echo "ERROR: Count mismatch! Before=$BEFORE, After=$AFTER"
+            exit 1
+          fi
+          
+          echo "Migration verification passed: $BEFORE reports migrated"
+          df -h
+
+      - name: Compact inbox reports (ongoing)
+        if: inputs.full_migration != true
+        run: |
+          set -euo pipefail
+          python3 scripts/compact_inbox.py 2>&1 | tee compact.log
+
+      - name: Open PR with compacted data
+        id: cpr
+        if: success()
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: |
+            data: compact inbox reports to yearly files
+            
+            Automated compaction by compact-inbox workflow.
+          title: "data: compact inbox reports"
+          body: |
+            Automated compaction from compact-inbox workflow.
+            
+            Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          branch: bot/compact-${{ github.run_id }}
+          delete-branch: true
+          add-paths: |
+            data/
+
+      # Same pattern as update-readme.yml: approve held guard runs on the bot
+      # PR, dispatch the guard as a fallback, then enable auto-merge.
+      - name: Release Contributor Guard and enable auto-merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+          BRANCH: bot/compact-${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          ids=""
+          for attempt in 1 2 3 4 5 6; do
+            ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$SHA&status=action_required" --jq '.workflow_runs[].id')
+            [ -n "$ids" ] && break
+            sleep 10
+          done
+          for id in $ids; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" || echo "could not approve run $id"
+          done
+          gh workflow run contributor-guard.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH" || true
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash || echo "Auto-merge not available"
+
+      - name: Final disk usage
+        if: always()
+        run: df -h

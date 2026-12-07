@@ -46,6 +46,63 @@ def body_of(text: str) -> str:
 def rows():
     commits = file_commits()
     head = head_sha()
+    
+    # Read from compacted JSONL files
+    for ticker_dir in sorted(p for p in (ROOT / "data").iterdir() if p.is_dir() and not p.name.startswith("_")):
+        ticker = ticker_dir.name
+        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
+            if not jsonl_path.stem.isdigit():
+                continue
+            try:
+                with jsonl_path.open("r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        try:
+                            rec = json.loads(line)
+                            date = rec.get("date", "")
+                            user = rec.get("user", "")
+                            report_md = rec.get("report_md", "")
+                            fm = rec.get("frontmatter", {})
+                            srcs = rec.get("sources", [])
+                            commit = rec.get("commit", head)
+                            inbox_path = rec.get("inbox_path", f"data/{ticker}/{jsonl_path.stem}.jsonl")
+                            
+                            close, chg = parse_price(report_md)
+                            
+                            r = {
+                                "date": date, "ticker": ticker, "contributor": user,
+                                "github_username": fm.get("github_username", user),
+                                "sentiment_score": rec.get("sentiment_score"), "lexicon_score": num(fm.get("lexicon_score")),
+                                "confidence": num(fm.get("confidence")), "score_source": fm.get("score_source", ""),
+                                "method": fm.get("method", ""), "harness": fm.get("harness", ""), "focus": fm.get("focus", ""),
+                                "close": close, "change_pct": chg, "backfill": fm.get("backfill") == "true",
+                                "preliminary": fm.get("preliminary") == "true", "news_cutoff": fm.get("news_cutoff", ""),
+                                "collected_at": fm.get("collected_at", ""), "n_sources": len(srcs), "path": inbox_path,
+                                "commit": commit, "body": body_of(report_md),
+                            }
+                            
+                            s_rows = []
+                            for s in srcs:
+                                snip = s.get("snippet") or ""
+                                m = TS_RE.search(snip)
+                                s_rows.append({
+                                    "date": date, "ticker": ticker, "contributor": user, "type": s.get("type", ""),
+                                    "url": s.get("url", ""), "title": s.get("title", ""),
+                                    "publisher": s.get("publisher") or (snip.split(",")[0] if m else ""),
+                                    "published": m.group(0) if m else s.get("published_date", ""),
+                                    "date_precision": s.get("date_precision", ""), "sentiment": s.get("sentiment", ""),
+                                    "snippet": snip, "commit": commit,
+                                })
+                            
+                            yield r, s_rows
+                        except (json.JSONDecodeError, KeyError):
+                            continue
+            except OSError:
+                continue
+    
+    # Read from inbox (per-day format)
     for ddir in sorted(p for p in (ROOT / "data").iterdir() if p.is_dir() and DATE_RE.match(p.name)):
         for tdir in sorted(p for p in ddir.iterdir() if p.is_dir()):
             for rep in sorted(tdir.glob("report.*.md")):

@@ -86,7 +86,7 @@ GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff).
 
 ## The corpus
 
-Every row is a file under `data/YYYY-MM-DD/TICKER/` — a report, a source list, a Git commit. This table is regenerated from the tree, not typed by hand.
+The ledger is stored in **compacted yearly files** (`data/TICKER/YEAR.jsonl`, one record per report) for efficiency. New reports land in an **inbox** (`data/DATE/TICKER/`) and are automatically compacted by CI. This table is regenerated from both formats.
 
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |

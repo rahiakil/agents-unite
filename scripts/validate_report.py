@@ -303,6 +303,7 @@ def discover_report_dirs(paths: list[str] | None) -> list[Path]:
     if not DATA_DIR.is_dir():
         return []
     dirs = set()
+    # Find reports in inbox format: data/DATE/TICKER/
     for p in DATA_DIR.glob("*/*/report*.md"):
         if p.parent.parent.name.startswith("_"):
             continue
@@ -311,6 +312,7 @@ def discover_report_dirs(paths: list[str] | None) -> list[Path]:
         if p.parent.parent.name.startswith("_"):
             continue
         dirs.add(p.parent.resolve())
+    # Note: compacted JSONL files are validated separately, not by directory
     return sorted(dirs)
 
 

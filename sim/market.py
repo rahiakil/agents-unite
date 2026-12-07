@@ -195,6 +195,7 @@ def rows_from_tree(root: Path, *, origin: str) -> list[dict]:
     rows: dict[tuple[str, str], dict] = {}
     if not root.is_dir():
         return []
+    # Read from inbox format (per-day structure)
     for report in root.glob("data/*/*/report*.md"):
         if report.parent.parent.name.startswith("_"):
             continue

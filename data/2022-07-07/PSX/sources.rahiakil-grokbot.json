@@ -1,0 +1,195 @@
+{
+  "ticker": "PSX",
+  "date": "2022-07-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-07",
+  "news_cutoff": "2022-07-07T20:00:00Z",
+  "generated_at": "2026-12-07T04:04:49Z",
+  "collected_at": "2026-12-07T04:04:49Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Phillips 66\" stock after:2022-07-03 before:2022-07-08",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PSX/history",
+      "title": "PSX daily price history (Yahoo Finance)",
+      "snippet": "close 82.54 on 2022-07-07",
+      "published_date": "2022-07-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001534701.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001534701.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2911 Petroleum Refining",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000103/psx-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000078/psx-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000100/psx-20220429.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-29",
+      "published_date": "2022-04-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000129/wf-form4_165714232179501.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5063685,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": -24.91,
+      "return_5d_pct": -2.41,
+      "dividend_last": {
+        "ex_date": "2022-05-20",
+        "amount": 0.97
+      },
+      "dividends_ttm": 3.71,
+      "dividend_yield_ttm_pct": 4.49
+    },
+    "company": {
+      "sic": "2911",
+      "industry": "Petroleum Refining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001534701.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2022-04-29",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000103/psx-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000100/psx-20220429.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-18",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000078/psx-20211231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1534701/000153470122000129/wf-form4_165714232179501.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001534701.json",
+      "point_in_time": "facts filed on or before 2022-07-07",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 36179000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 126028000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 580000000,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2542000000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1.29,
+        "latest_quarter_filed": "2022-04-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.75,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 481100026,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3335000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12960000000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 39709996146,
+      "pe_ttm": 14.35
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Refining & Marketing",
+      "tier": "sp500"
+    }
+  }
+}

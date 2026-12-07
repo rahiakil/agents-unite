@@ -1,0 +1,309 @@
+{
+  "ticker": "AVGO",
+  "date": "2022-05-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-27",
+  "news_cutoff": "2022-05-27T20:00:00Z",
+  "generated_at": "2026-12-07T07:37:12Z",
+  "collected_at": "2026-12-07T07:37:12Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Broadcom\" stock after:2022-05-23 before:2022-05-28",
+  "news_stats": {
+    "raw": 14,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHBKdDVKX1dWM1ZhQTFnWldfc2dXYVFUblpEWnVqb0ItMGQ0bVJHdlhycVhySm1zajZtaTBIOVJmSkdHUnF0c1Z1N3liSnRKT2RfcUZwRFRnZEpiTk92U19uUmpQS3Y4YS1jWmF1ZmpmY2dpTWoxSWMtZEhwOTIyQW9pcTdxZjBvcExmNkVsRGU3bm1UQVcydlFLOA?oc=5",
+      "title": "It\u2019s Official: Broadcom To Acquire VMware For $61B",
+      "snippet": "CRN, 2022-05-26T07:00:00+00:00",
+      "publisher": "CRN",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0JKaGRjLUEwTmJsYnFqa2FUV2x2S0gtUnl3emZjdTNlcU5VU3dZck1RdXNsbjgxWXg3SkNWS1pOZFpHLXRwUm1zTF8zRThBb0lyUjJQWmVBcnhnbXZoNXRVWm5Rcm9jSFNkR3k3SHpWSHhFRk9VUmVEZ0hrdXA1U1dvSk9sWE91emd1M0tBN19lQQ?oc=5",
+      "title": "Chipmaker Broadcom to buy VMware in $61 bln deal",
+      "snippet": "Reuters, 2022-05-26T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2U1MklxN3pjOVRzWUNJYWVMaFd6VTVHMXdaRGF3cVJiWl9oOGVpM1NhV3dmaXJGVm55Si1yUWQwQk9lbDZYQnhjMktjb1FQbExNaFZJc0t2dWxwRVlKWUk2MllKNE1DZzFULWhOZ1dzTFRrZTJTcWtORXZLUmQ3OHVwc1JSbGl5aWdCelgyNFQ?oc=5",
+      "title": "Broadcom to buy VMware in $61B blockbuster deal",
+      "snippet": "The Business Journals, 2022-05-26T07:00:00+00:00",
+      "publisher": "The Business Journals",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaEItMTNEVWtqdFdaT2ZJbVlTZFJDeFZEVTl5LThLa00zX29KU0RxckFGX203aDdhRUFNSmZCVnF4MzZBWFFYX1A3bDR3SmdpNngzbHBpMlR4bDdzdWFEcXJ2THduRWI2NVI0eGNSSUR2VjYtU0RlemtiWGdtNndqRGR3?oc=5",
+      "title": "Broadcom to Buy VMware for $61 Billion in Record Chip Deal",
+      "snippet": "Yahoo Finance, 2022-05-26T07:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHo1NU0yMmllZGg3bTdJZ0h5LWhIQmFOZ19pRzNZbXlCWml6ZnBpSzVrRTJxUzNHdmtxcE4yX2JqVmVVNnI3US1iRE9vN05FSzVuT25XNmpCVF9OX3FMNUx5VXYtZGZ6bEJxVEdfNjBfNmJZNEtZRGJXc2ViYVRxeHlXZFNJMjhRQlJFaDBWTi10Qzl4cXdEcUQtekxVX3VpU3R3UzNFaERqTllvaW1CY1lpMkVoYzg?oc=5",
+      "title": "Broadcom confirms $61 billion offer to buy VMware",
+      "snippet": "www.telecomtv.com, 2022-05-26T07:00:00+00:00",
+      "publisher": "www.telecomtv.com",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEwtNENPUVdYdUw5amFQYXVTUUtjZXFkM1laTzMybWtSNERldUIxVng0cHdoU08xNFlUbVVMbFlqNWZVZ0Jkc1FZYXNEbFVDTnJUWnkybE5jbFJWUmd4V01LVy1NaTU4X0xBQ0JYVGxLYnlJTTRSaWRtbENHajZZT9IBhgFBVV95cUxOQXNTeVhfU3NZRVk4QXlDZVNrdnRBcUJtT1ZoQlpGdFZ5c3dtSXM0d2piMF9FeTI3eFhFMGdDdVVxdmNFNm51blp3Q2ZVa0w4RmdTU3ZYZ0NkZ0RKT1MwSFAtZVJ4SnBxN285OGtoYkVIT2xsNUtPcEwzWHVieDR6bjZ2bk1kQQ?oc=5",
+      "title": "Broadcom announces plans to buy VMware in $61 billion deal",
+      "snippet": "CNBC, 2022-05-26T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0JpU3hlX1l3QUNteG10X21MV1h5V1dTbUZBSGNvSUlvSlhyTVVJTWNqdm1mRW80ZmluUUxVTmIxQ0hKVWhNWFJVeFJWOVpyWV9JWm1ZXzJybks5bEJiX1RuLWtBc0cwRDhzY0N0Mk95SmkxSUhzOVNaMjBVLWYtQUZFRVZ5S0VGa2M1SEYzVXU5UEJnbndfTjlZN3ZNaU15WXRxMnZkUU1HZw?oc=5",
+      "title": "AVGO, VMW: 13 Things to Know as Broadcom Inks $61 Billion Deal With VMware",
+      "snippet": "InvestorPlace, 2022-05-26T07:00:00+00:00",
+      "publisher": "InvestorPlace",
+      "published": "2022-05-26T07:00:00+00:00",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nMldYV1NaSGF5NWRwWVZRT0ZNV2pVSENaRXVKYnR2T3gyamt5SjFpdFRnRExCRlpnSmpVeWxZMWpYdkFobnFEMWxPcDVEQ2RoazNZM3dTbDFBczBLS29VUUJjVldTTXRna0xDRWstcUMyY2wxV1I5d2Nn?oc=5",
+      "title": "VMware To Be Acquired By Broadcom For $60 Billion",
+      "snippet": "CIO Africa, 2022-05-25T07:00:00+00:00",
+      "publisher": "CIO Africa",
+      "published": "2022-05-25T07:00:00+00:00",
+      "published_date": "2022-05-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDhnWm91dXVoSmdSZTNpUFFwYkkyNkpjSVFPZUx2dTk3OS1ZQkNuUWNGdTRwblF0QVFaYUFVTWR1ZmJGcFpiSkZTSTZoT0JySmpweGsyUlg0bF9weC02eUVjVmJFMlhiRDVyVGJ2QkZXT3VUak9oYy1UM1Y0QTFNbFNoV0RSOEZORGJISzNPNE5HX0RWYlUxc1RsQVduY0ROTFRTRVY5M0ZnUQ?oc=5",
+      "title": "Broadcom: Is Rumored VMware Acquisition a Good Move? Analyst Weighs In",
+      "snippet": "TipRanks, 2022-05-24T07:00:00+00:00",
+      "publisher": "TipRanks",
+      "published": "2022-05-24T07:00:00+00:00",
+      "published_date": "2022-05-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312522161016/d525235d8k.htm",
+      "title": "SEC 8-K filed 2022-05-26",
+      "snippet": "items 1.01,8.01,9.01",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312522160371/d323890d8k.htm",
+      "title": "SEC 8-K filed 2022-05-26",
+      "snippet": "items 7.01,9.01",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312522160304/d262320d8k.htm",
+      "title": "SEC 8-K filed 2022-05-26",
+      "snippet": "items 2.02,8.01,9.01",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AVGO/history",
+      "title": "AVGO daily price history (Yahoo Finance)",
+      "snippet": "close 58.328 on 2022-05-27",
+      "published_date": "2022-05-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001730168.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3674 Semiconductors & Related Devices",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016822000029/avgo-20220130.htm",
+      "title": "SEC 10-Q filed 2022-03-10",
+      "published_date": "2022-03-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016821000153/avgo-20211031.htm",
+      "title": "SEC 10-K filed 2021-12-17",
+      "published_date": "2021-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312522160304/d262320d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-26",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 28430050,
+      "volume_vs_avg_20d": 1.31,
+      "return_20d_pct": 5.21,
+      "return_5d_pct": 7.38,
+      "dividend_last": {
+        "ex_date": "2022-03-21",
+        "amount": 0.41
+      },
+      "dividends_ttm": 1.54,
+      "dividend_yield_ttm_pct": 2.64
+    },
+    "company": {
+      "sic": "3674",
+      "industry": "Semiconductors & Related Devices",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1101",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001730168.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 24,
+      "earnings_8k": {
+        "filing_date": "2022-05-26",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312522160304/d262320d8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2022-03-10",
+        "report_date": "2022-01-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016822000029/avgo-20220130.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-12-17",
+        "report_date": "2021-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016821000153/avgo-20211031.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
+      "point_in_time": "facts filed on or before 2022-05-27",
+      "revenue": {
+        "latest_quarter_end": "2022-01-30",
+        "latest_quarter": 7706000000,
+        "latest_quarter_filed": "2022-03-10",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 28501000000,
+        "ttm_end": "2022-01-30",
+        "ttm_basis": "FY 2021-10-31 + YTD 2022-01-30 - YTD 2021-01-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-01-30",
+        "latest_quarter": 2398000000,
+        "latest_quarter_filed": "2022-03-10",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7531000000,
+        "ttm_end": "2022-01-30",
+        "ttm_basis": "FY 2021-10-31 + YTD 2022-01-30 - YTD 2021-01-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-01-30",
+        "latest_quarter": 5.82,
+        "latest_quarter_filed": "2022-03-10",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 18.32,
+        "ttm_end": "2022-01-30",
+        "ttm_basis": "FY 2021-10-31 + YTD 2022-01-30 - YTD 2021-01-31"
+      },
+      "shares_outstanding": {
+        "value": 408281170,
+        "as_of": "2022-02-25",
+        "filed": "2022-03-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 10219000000,
+        "as_of": "2022-01-30",
+        "filed": "2022-03-10",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 39205000000,
+        "as_of": "2022-01-30",
+        "filed": "2022-03-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 23814224084,
+      "pe_ttm": 3.18
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Semiconductors",
+      "tier": "sp500"
+    }
+  }
+}

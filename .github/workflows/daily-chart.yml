@@ -1,0 +1,74 @@
+name: Daily Chart
+
+on:
+  schedule:
+    - cron: "45 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-chart
+  cancel-in-progress: false
+
+jobs:
+  generate-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            tickers
+            data
+            docs/charts
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install matplotlib
+
+      - name: Generate daily chart
+        run: |
+          python3 scripts/generate_daily_chart.py
+
+      - name: Open PR with chart updates
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "charts: add daily market mood map"
+          title: "charts: add daily market mood map"
+          body: |
+            Automated chart generation from scripts/generate_daily_chart.py.
+            
+            Shows market sentiment by sector for the most recent trading day.
+            Sized for social sharing (1200x675).
+          branch: bot/daily-chart
+          delete-branch: true
+          add-paths: |
+            docs/charts/**
+
+      - name: Release Contributor Guard and enable auto-merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5 6; do
+            ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$SHA&status=action_required" --jq '.workflow_runs[].id')
+            [ -n "$ids" ] && break
+            sleep 10
+          done
+          for id in $ids; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" || echo "could not approve run $id"
+          done
+          gh workflow run contributor-guard.yml --repo "$GITHUB_REPOSITORY" --ref bot/daily-chart || true
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash

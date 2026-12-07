@@ -3,7 +3,7 @@
 
 Creates both PNG and SVG versions of a market mood visualization:
 - Sized for social media (1200x675)
-- Treemap/heatmap of all tickers by sector, sized by market cap
+- Treemap of all tickers by sector, sized by market cap
 - Shows biggest sentiment movers vs. prior day
 - Includes footer with date, ticker count, and source URL
 
@@ -38,6 +38,17 @@ DATA_DIR = REPO_ROOT / "data"
 CHART_DIR = REPO_ROOT / "docs" / "charts"
 UNIVERSE_CSV = REPO_ROOT / "api" / "universe.csv"
 
+# Normalize sector names to 11 GICS sectors
+SECTOR_MAPPING = {
+    "Technology": "Information Technology",
+    "Telecommunications": "Communication Services",
+}
+
+
+def normalize_sector(sector: str) -> str:
+    """Normalize sector name to standard GICS sectors."""
+    return SECTOR_MAPPING.get(sector, sector)
+
 
 def load_universe() -> dict[str, dict]:
     """Load ticker universe with sector information from CSV."""
@@ -47,7 +58,7 @@ def load_universe() -> dict[str, dict]:
         for row in reader:
             universe[row["ticker"]] = {
                 "name": row["name"],
-                "sector": row["sector"],
+                "sector": normalize_sector(row["sector"]),
                 "sub_industry": row.get("sub_industry", "")
             }
     return universe
@@ -70,6 +81,7 @@ def collect_sentiment_data(date: str, universe: dict) -> list[dict]:
         return []
     
     stocks = []
+    fallback_count = 0
     
     for ticker_dir in date_dir.iterdir():
         if not ticker_dir.is_dir():
@@ -122,76 +134,141 @@ def collect_sentiment_data(date: str, universe: dict) -> list[dict]:
                         except Exception:
                             pass
                     
+                    # Use fallback if market cap not available
+                    if not market_cap or market_cap <= 0:
+                        market_cap = 1e9  # 1B fallback
+                        fallback_count += 1
+                    
                     stocks.append({
                         "ticker": ticker,
                         "sector": sector,
                         "sentiment": sentiment_score,
-                        "market_cap": market_cap or 1e9,  # Default 1B for sizing
+                        "market_cap": market_cap,
                         "name": ticker_info["name"]
                     })
         except Exception:
             continue
     
+    print(f"  Stocks using fallback market cap: {fallback_count}/{len(stocks)}")
     return stocks
 
 
 def sentiment_color(score: float) -> str:
     """Map sentiment score to color."""
-    if score > 0.1:
+    if score > 0.05:
+        # Bullish green gradient
         intensity = min(abs(score), 0.5) / 0.5
-        # Green gradient
-        g = int(100 + (200 - 100) * intensity)
+        g = int(120 + (220 - 120) * intensity)
         return f'#00{g:02x}00'
-    elif score < -0.1:
+    elif score < -0.05:
+        # Bearish red gradient
         intensity = min(abs(score), 0.5) / 0.5
-        # Red gradient
-        r = int(150 + (255 - 150) * intensity)
+        r = int(150 + (220 - 150) * intensity)
         return f'#{r:02x}3030'
     else:
         # Neutral gray
-        return '#808080'
+        return '#999999'
 
 
-def squarify_layout(sizes: list[float], x: float, y: float, width: float, height: float) -> list[dict]:
-    """Simple squarified treemap layout algorithm."""
-    if not sizes:
+def squarify(sizes: list[float], x: float, y: float, width: float, height: float) -> list[dict]:
+    """Squarified treemap layout algorithm.
+    
+    Based on Bruls et al. 2000: "Squarified Treemaps"
+    """
+    if not sizes or width <= 0 or height <= 0:
         return []
     
     total = sum(sizes)
     if total == 0:
-        return []
+        return [{"x": x, "y": y, "width": width, "height": height} for _ in sizes]
+    
+    # Normalize sizes
+    norm_sizes = [(s / total) * width * height for s in sizes]
     
     rects = []
-    remaining = list(sizes)
-    rx, ry, rw, rh = x, y, width, height
+    items = list(enumerate(norm_sizes))
     
-    while remaining:
-        if rw > rh:
-            # Horizontal split
-            aspect_w = rw
-            aspect_h = rh
-            vertical = False
-        else:
-            # Vertical split
-            aspect_w = rh
-            aspect_h = rw
-            vertical = True
+    def worst_aspect_ratio(sizes_subset: list[float], length: float) -> float:
+        """Calculate worst aspect ratio in a row."""
+        if not sizes_subset or length == 0:
+            return float('inf')
+        total_area = sum(sizes_subset)
+        min_size = min(sizes_subset)
+        max_size = max(sizes_subset)
+        return max(
+            (length * length * max_size) / (total_area * total_area),
+            (total_area * total_area) / (length * length * min_size)
+        )
+    
+    def layout_row(row_items: list[tuple], px: float, py: float, pw: float, ph: float, vertical: bool):
+        """Layout a single row of rectangles."""
+        if not row_items:
+            return
         
-        # Take first item
-        size = remaining.pop(0)
-        norm_size = size / sum([size] + remaining) if remaining else 1.0
+        row_total = sum(size for _, size in row_items)
         
         if vertical:
-            h = aspect_w * norm_size
-            rects.append({"x": rx, "y": ry, "width": rw, "height": h})
-            ry += h
-            rh -= h
+            # Stack vertically
+            row_width = row_total / ph if ph > 0 else 0
+            cy = py
+            for idx, size in row_items:
+                h = size / row_width if row_width > 0 else 0
+                rects.append({"index": idx, "x": px, "y": cy, "width": row_width, "height": h})
+                cy += h
+            return row_width
         else:
-            w = aspect_w * norm_size
-            rects.append({"x": rx, "y": ry, "width": w, "height": rh})
-            rx += w
-            rw -= w
+            # Stack horizontally
+            row_height = row_total / pw if pw > 0 else 0
+            cx = px
+            for idx, size in row_items:
+                w = size / row_height if row_height > 0 else 0
+                rects.append({"index": idx, "x": cx, "y": py, "width": w, "height": row_height})
+                cx += w
+            return row_height
     
+    cx, cy, cw, ch = x, y, width, height
+    
+    while items:
+        # Determine orientation (longest side)
+        vertical = cw < ch
+        length = ch if vertical else cw
+        
+        # Build row
+        row = []
+        remaining = items[:]
+        
+        while remaining:
+            candidate = remaining[0]
+            test_row = row + [candidate]
+            test_sizes = [s for _, s in test_row]
+            
+            if not row:
+                # Must take at least one
+                row.append(remaining.pop(0))
+            else:
+                current_ratio = worst_aspect_ratio([s for _, s in row], length)
+                new_ratio = worst_aspect_ratio(test_sizes, length)
+                
+                if new_ratio < current_ratio:
+                    row.append(remaining.pop(0))
+                else:
+                    break
+        
+        # Layout this row
+        if row:
+            consumed = layout_row(row, cx, cy, cw, ch, vertical)
+            items = remaining
+            
+            # Update remaining space
+            if vertical:
+                cx += consumed
+                cw -= consumed
+            else:
+                cy += consumed
+                ch -= consumed
+    
+    # Sort by original index and return
+    rects.sort(key=lambda r: r["index"])
     return rects
 
 
@@ -213,17 +290,20 @@ def generate_treemap_chart(stocks: list[dict], prev_stocks: dict, date: str, out
     for stock in stocks:
         by_sector[stock["sector"]].append(stock)
     
-    # Create figure with two panels: main treemap + movers
+    # Create figure with two panels: main treemap (75%) + movers + legend (25%)
     fig = plt.figure(figsize=(12, 6.75), facecolor='white')
     
-    # Main treemap (80% width)
-    ax_main = plt.subplot2grid((10, 10), (0, 0), colspan=7, rowspan=9, fig=fig)
+    # Main treemap (75% width)
+    ax_main = plt.subplot2grid((12, 12), (0, 0), colspan=9, rowspan=11, fig=fig)
     
-    # Movers panel (20% width)
-    ax_movers = plt.subplot2grid((10, 10), (0, 7), colspan=3, rowspan=9, fig=fig)
+    # Movers panel (25% width, top)
+    ax_movers = plt.subplot2grid((12, 12), (0, 9), colspan=3, rowspan=7, fig=fig)
+    
+    # Legend (25% width, bottom)
+    ax_legend = plt.subplot2grid((12, 12), (7, 9), colspan=3, rowspan=4, fig=fig)
     
     # Footer
-    ax_footer = plt.subplot2grid((10, 10), (9, 0), colspan=10, rowspan=1, fig=fig)
+    ax_footer = plt.subplot2grid((12, 12), (11, 0), colspan=12, rowspan=1, fig=fig)
     
     # Calculate sector sizes (sum of market caps)
     sector_sizes = {}
@@ -235,7 +315,7 @@ def generate_treemap_chart(stocks: list[dict], prev_stocks: dict, date: str, out
     
     # Layout sectors
     sector_values = [v for _, v in sorted_sectors]
-    sector_rects = squarify_layout(sector_values, 0, 0, 1, 1)
+    sector_rects = squarify(sector_values, 0, 0, 1, 1)
     
     # Draw each sector's stocks
     for (sector, _), sector_rect in zip(sorted_sectors, sector_rects):
@@ -243,7 +323,7 @@ def generate_treemap_chart(stocks: list[dict], prev_stocks: dict, date: str, out
         stock_sizes = [s["market_cap"] for s in sector_stocks]
         
         # Layout stocks within sector
-        stock_rects = squarify_layout(
+        stock_rects = squarify(
             stock_sizes,
             sector_rect["x"], sector_rect["y"],
             sector_rect["width"], sector_rect["height"]
@@ -258,60 +338,114 @@ def generate_treemap_chart(stocks: list[dict], prev_stocks: dict, date: str, out
             ))
             
             # Add ticker label if rect is big enough
-            if rect["width"] * rect["height"] > 0.001:
+            if rect["width"] > 0.015 and rect["height"] > 0.015:
                 ax_main.text(
                     rect["x"] + rect["width"] / 2,
                     rect["y"] + rect["height"] / 2,
                     stock["ticker"],
                     ha='center', va='center',
-                    fontsize=6, color='white', weight='bold'
+                    fontsize=5, color='white', weight='bold',
+                    alpha=0.9
                 )
         
-        # Add sector label
-        if sector_rect["width"] * sector_rect["height"] > 0.02:
+        # Add sector header strip if big enough
+        if sector_rect["width"] > 0.08 and sector_rect["height"] > 0.08:
+            # Header strip at top of sector
+            header_height = min(0.015, sector_rect["height"] * 0.15)
+            ax_main.add_patch(Rectangle(
+                (sector_rect["x"], sector_rect["y"] + sector_rect["height"] - header_height),
+                sector_rect["width"], header_height,
+                facecolor='black', alpha=0.7, edgecolor='none'
+            ))
             ax_main.text(
-                sector_rect["x"] + 0.005,
-                sector_rect["y"] + sector_rect["height"] - 0.01,
+                sector_rect["x"] + sector_rect["width"] / 2,
+                sector_rect["y"] + sector_rect["height"] - header_height / 2,
                 sector,
-                ha='left', va='top',
-                fontsize=8, color='white', weight='bold',
-                bbox=dict(boxstyle='round,pad=0.3', facecolor='black', alpha=0.6, edgecolor='none')
+                ha='center', va='center',
+                fontsize=7, color='white', weight='bold'
             )
     
     ax_main.set_xlim(0, 1)
     ax_main.set_ylim(0, 1)
     ax_main.set_aspect('equal')
     ax_main.axis('off')
-    ax_main.set_title(f'Market Sentiment Map: {date}', fontsize=14, weight='bold', pad=10)
+    ax_main.set_title(f'Market Sentiment Map: {date}', fontsize=14, weight='bold', pad=10, loc='left')
     
     # Movers panel
     movers = []
     for stock in stocks:
         prev = prev_stocks.get(stock["ticker"])
-        if prev:
+        if prev is not None:
             change = stock["sentiment"] - prev
-            movers.append((stock["ticker"], change, stock["sentiment"]))
+            movers.append((stock["ticker"], prev, stock["sentiment"], change))
     
-    movers.sort(key=lambda x: abs(x[1]), reverse=True)
-    top_movers = movers[:8]
+    movers.sort(key=lambda x: abs(x[3]), reverse=True)
+    top_movers = movers[:7]
     
     ax_movers.axis('off')
     ax_movers.set_xlim(0, 1)
     ax_movers.set_ylim(0, 1)
     
     if top_movers:
-        ax_movers.text(0.05, 0.95, 'Biggest Movers', fontsize=10, weight='bold', va='top')
+        ax_movers.text(0.05, 0.95, 'Biggest Movers', fontsize=9, weight='bold', va='top')
+        ax_movers.text(0.05, 0.88, '(vs prior trading day)', fontsize=7, color='#666', va='top')
         
-        y = 0.88
-        for ticker, change, sentiment in top_movers:
+        y = 0.78
+        for ticker, old_score, new_score, change in top_movers:
             color = '#00aa00' if change > 0 else '#cc0000'
             sign = '+' if change >= 0 else ''
-            ax_movers.text(0.05, y, ticker, fontsize=8, weight='bold', va='top')
-            ax_movers.text(0.95, y, f'{sign}{change:.2f}', fontsize=8, color=color, 
-                          ha='right', va='top', weight='bold')
-            y -= 0.10
-            if y < 0.1:
+            
+            # Ticker
+            ax_movers.text(0.05, y, ticker, fontsize=7, weight='bold', va='top')
+            # Old -> New
+            ax_movers.text(0.95, y, f'{old_score:+.2f} → {new_score:+.2f}', 
+                          fontsize=6, color='#666', ha='right', va='top')
+            # Change
+            ax_movers.text(0.95, y - 0.04, f'{sign}{change:.2f}', 
+                          fontsize=7, color=color, ha='right', va='top', weight='bold')
+            y -= 0.11
+            if y < 0.05:
                 break
+    
+    # Legend
+    ax_legend.axis('off')
+    ax_legend.set_xlim(0, 1)
+    ax_legend.set_ylim(0, 1)
+    
+    ax_legend.text(0.05, 0.9, 'Sentiment Scale', fontsize=9, weight='bold', va='top')
+    
+    # Color scale
+    scale_steps = [
+        (-0.3, 'Bearish'),
+        (-0.05, 'Neutral'),
+        (0.05, 'Neutral'),
+        (0.3, 'Bullish')
+    ]
+    
+    y_pos = 0.75
+    bar_height = 0.08
+    for i in range(len(scale_steps) - 1):
+        score_start, label_start = scale_steps[i]
+        score_end, label_end = scale_steps[i + 1]
+        
+        # Draw gradient bar
+        for j in range(10):
+            x_start = 0.05 + (j / 10) * 0.6
+            x_width = 0.6 / 10
+            interpolated_score = score_start + (score_end - score_start) * (j + 0.5) / 10
+            color = sentiment_color(interpolated_score)
+            
+            ax_legend.add_patch(Rectangle(
+                (x_start, y_pos), x_width, bar_height,
+                facecolor=color, edgecolor='white', linewidth=0.5
+            ))
+        
+        y_pos -= bar_height
+    
+    # Labels
+    ax_legend.text(0.05, 0.75 + bar_height + 0.02, '< -0.05', fontsize=6, ha='left', va='bottom')
+    ax_legend.text(0.65, 0.75 + bar_height + 0.02, '> +0.05', fontsize=6, ha='right', va='bottom')
+    ax_legend.text(0.35, 0.75 - 3 * bar_height - 0.02, 'Neutral', fontsize=6, ha='center', va='top', color='#666')
     
     # Footer
     ax_footer.axis('off')

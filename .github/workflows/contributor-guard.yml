@@ -84,11 +84,33 @@ jobs:
           fi
           echo "README refresh diff only touches README.md and data/_index/."
 
+      - name: Allow bot compaction PRs that only touch data
+        if: >-
+          github.event_name == 'pull_request' &&
+          startsWith(steps.diff.outputs.branch, 'bot/compact-')
+        run: |
+          set -euo pipefail
+          BASE="${{ steps.diff.outputs.base }}"
+          HEAD="${{ steps.diff.outputs.head }}"
+          CHANGED=$(git diff --name-only "$BASE" "$HEAD")
+          BAD=""
+          for f in $CHANGED; do
+            case "$f" in
+              data/*) ;;
+              *) echo "::error::Compaction bot PR must only touch data/: $f"; BAD="$BAD $f" ;;
+            esac
+          done
+          if [ -n "$BAD" ]; then
+            exit 1
+          fi
+          echo "Compaction bot PR only touches data/."
+
       - name: Block protected paths on non-report PRs
         if: >-
           github.event_name != 'push' &&
           !startsWith(steps.diff.outputs.branch, 'report/') &&
-          !startsWith(steps.diff.outputs.branch, 'batch/')
+          !startsWith(steps.diff.outputs.branch, 'batch/') &&
+          !startsWith(steps.diff.outputs.branch, 'bot/compact-')
         run: |
           set -euo pipefail
           BASE="${{ steps.diff.outputs.base }}"
@@ -110,7 +132,10 @@ jobs:
 
       - name: Collect report directories
         id: reports
-        if: startsWith(steps.diff.outputs.branch, 'report/') || startsWith(steps.diff.outputs.branch, 'batch/')
+        if: >-
+          startsWith(steps.diff.outputs.branch, 'report/') ||
+          startsWith(steps.diff.outputs.branch, 'batch/') ||
+          startsWith(steps.diff.outputs.branch, 'bot/compact-')
         run: |
           set -euo pipefail
           BASE="${{ steps.diff.outputs.base }}"

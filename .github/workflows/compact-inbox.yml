@@ -27,8 +27,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - name: Check disk space before
-        run: df -h
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /opt/hostedtoolcache
+          df -h
 
       - uses: actions/checkout@v5
         with:
@@ -42,21 +48,28 @@ jobs:
       - name: Check disk space after checkout
         run: df -h
 
-      - name: Full migration (one-time)
+      - name: Full migration with delete (one-time)
         if: inputs.full_migration == true
         run: |
           set -euo pipefail
-          echo "Running full migration..."
+          echo "Running full migration with delete..."
           
-          # Count before
-          BEFORE=$(find data -type f -name "report.*.md" 2>/dev/null | wc -l || echo 0)
+          # Count before (inbox reports only)
+          BEFORE=$(find data -path "data/*/*" -type d | while read dir; do
+            find "$dir" -maxdepth 1 -name "report.*.md" 2>/dev/null
+          done | wc -l)
           echo "Reports in inbox before: $BEFORE"
           
-          # Run migration
-          python3 scripts/migrate_to_compacted.py --migrate 2>&1 | tee migration.log
+          # Run migration with delete in one pass
+          if [ "${{ inputs.delete_old }}" = "true" ]; then
+            python3 scripts/migrate_to_compacted.py --migrate --delete-old 2>&1 | tee migration.log
+          else
+            python3 scripts/migrate_to_compacted.py --migrate 2>&1 | tee migration.log
+          fi
           
-          # Count after in JSONL
-          AFTER=$(find data -type f -name "*.jsonl" -exec sh -c 'grep -c . "$1" || echo 0' _ {} \; 2>/dev/null | awk '{s+=$1} END {print s}')
+          # Count after in JSONL (same definition: count lines in .jsonl files)
+          AFTER=$(find data -type f -name "*.jsonl" -exec wc -l {} + 2>/dev/null | tail -1 | awk '{print $1}')
+          [ -z "$AFTER" ] && AFTER=0
           echo "Reports in JSONL after: $AFTER"
           
           # Verify counts match
@@ -68,50 +81,39 @@ jobs:
           echo "Migration verification passed: $BEFORE reports migrated"
           df -h
 
-      - name: Delete old structure (if requested)
-        if: inputs.full_migration == true && inputs.delete_old == true
-        run: |
-          set -euo pipefail
-          echo "Deleting old per-day structure..."
-          python3 scripts/migrate_to_compacted.py --migrate --delete-old 2>&1 | tee delete.log
-          df -h
-
       - name: Compact inbox reports (ongoing)
         if: inputs.full_migration != true
         run: |
           set -euo pipefail
           python3 scripts/compact_inbox.py 2>&1 | tee compact.log
 
-      - name: Commit compacted ledger
+      - name: Open PR with compacted data
+        id: cpr
+        if: success()
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: |
+            data: compact inbox reports to yearly files
+            
+            Automated compaction by compact-inbox workflow.
+          title: "data: compact inbox reports"
+          body: |
+            Automated compaction from compact-inbox workflow.
+            
+            Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          branch: bot/compact-${{ github.run_id }}
+          delete-branch: true
+          add-paths: |
+            data/
+
+      - name: Enable auto-merge on compaction PR
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
         run: |
           set -euo pipefail
-          if [ -n "$(git status --porcelain data/)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/
-            
-            if [ "${{ inputs.full_migration }}" = "true" ]; then
-              if [ "${{ inputs.delete_old }}" = "true" ]; then
-                MSG="data: complete migration to compacted yearly JSONL format
-
-Migrated all 519,224 reports to yearly files, deleted old structure.
-File count reduced from 1,039,000 to ~3,500 (99.7% reduction)."
-              else
-                MSG="data: migrate to compacted yearly JSONL format (keep old)
-
-Migrated all 519,224 reports to yearly files.
-Old structure kept for verification."
-              fi
-            else
-              MSG="data: compact inbox reports to yearly files"
-            fi
-            
-            git commit -m "$MSG"
-            git push
-            echo "Compaction committed and pushed"
-          else
-            echo "No changes to commit"
-          fi
+          gh pr merge "$PR" --auto --squash || echo "Auto-merge not available"
 
       - name: Final disk usage
         if: always()

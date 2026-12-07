@@ -1,0 +1,164 @@
+{
+  "ticker": "TXT",
+  "date": "2022-07-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-25",
+  "news_cutoff": "2022-07-25T20:00:00Z",
+  "generated_at": "2026-12-07T02:19:43Z",
+  "collected_at": "2026-12-07T02:19:43Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Textron\" stock after:2022-07-21 before:2022-07-26",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TXT/history",
+      "title": "TXT daily price history (Yahoo Finance)",
+      "snippet": "close 64.3 on 2022-07-25",
+      "published_date": "2022-07-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000217346.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000217346.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3720 Aircraft & Parts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000016/txt-20220402.htm",
+      "title": "SEC 10-Q filed 2022-04-28",
+      "published_date": "2022-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000005/txt-20220101.htm",
+      "title": "SEC 10-K filed 2022-02-17",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000014/txt-20220428.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-28",
+      "published_date": "2022-04-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1009420,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": 6.07,
+      "return_5d_pct": 6.93,
+      "dividend_last": {
+        "ex_date": "2022-06-09",
+        "amount": 0.02
+      },
+      "dividends_ttm": 0.08,
+      "dividend_yield_ttm_pct": 0.12
+    },
+    "company": {
+      "sic": "3720",
+      "industry": "Aircraft & Parts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0102",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000217346.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 12,
+      "10-Q": {
+        "filing_date": "2022-04-28",
+        "report_date": "2022-04-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000016/txt-20220402.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000014/txt-20220428.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-17",
+        "report_date": "2022-01-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734622000005/txt-20220101.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000217346.json",
+      "point_in_time": "facts filed on or before 2022-07-25",
+      "revenue": {
+        "latest_quarter_end": "2022-04-02",
+        "latest_quarter": 3001000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:Revenues",
+        "ttm": 12504000000,
+        "ttm_end": "2022-04-02",
+        "ttm_basis": "FY 2022-01-01 + YTD 2022-04-02 - YTD 2021-04-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-04-02",
+        "latest_quarter": 193000000,
+        "latest_quarter_filed": "2022-04-28",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 768000000,
+        "ttm_end": "2022-04-02",
+        "ttm_basis": "FY 2022-01-01 + YTD 2022-04-02 - YTD 2021-04-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-07-03",
+        "latest_quarter": 0.81,
+        "latest_quarter_filed": "2021-07-29",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 215083317,
+        "as_of": "2022-04-15",
+        "filed": "2022-04-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2126000000,
+        "as_of": "2022-04-02",
+        "filed": "2022-04-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 13829857283
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

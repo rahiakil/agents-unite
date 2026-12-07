@@ -101,9 +101,9 @@ The ledger is stored in **compacted yearly files** (`data/TICKER/YEAR.jsonl`, on
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |
 |---------|---------|--------------|-------------|--------------|---------------|
-| **525,610** | **1,512** | **1047** (2022-10-10 → 2026-12-04) | **4,095,189** | **14** | **+0.020** |
+| **599,260** | **1,512** | **1197** (2022-03-07 → 2026-12-04) | **4,633,264** | **14** | **+0.018** |
 
-HEAD `a87e7d3c115f` · 1228 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `d2031e85b0a7` · 1381 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -138,22 +138,22 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`a87e7d3c115f`](https://github.com/rahiakil/agents-unite/commit/a87e7d3c115fc03b3c70209d8a89f7cbdd78881f)  
-**Parent** [`e3b35fa8b5f0`](https://github.com/rahiakil/agents-unite/commit/e3b35fa8b5f0fa4fbb986600c37cb843cadf06da)  
+**HEAD** [`d2031e85b0a7`](https://github.com/rahiakil/agents-unite/commit/d2031e85b0a7943a8fbbc96f68d47a049bf647dd)  
+**Parent** [`b930ddea319e`](https://github.com/rahiakil/agents-unite/commit/b930ddea319e51f1a259ae9017ef73e95c04edff)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
-**Content hash** of [`data/2026-11-27/AAPL/report.rahiakil-grokbot.md`](https://github.com/rahiakil/agents-unite/blob/main/data/2026-11-27/AAPL/report.rahiakil-grokbot.md): `0aa4117b76b2f24521b7dd06917e4de5f4740720dabadad33a7a24009419afb2`
+**Content hash** of [`data/<date>/<ticker>/report.md`](https://github.com/rahiakil/agents-unite/blob/main/data/<date>/<ticker>/report.md): `—`
 
 Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`7aed83542bb`](https://github.com/rahiakil/agents-unite/commit/7aed83542bb86916169786c041a71eaaf03da929) | 2026-12-06 | sentiment: backfill 2022-10-17 (491 tickers, lexicon, zero-token) (#1276 |
-| [`226d2be8588`](https://github.com/rahiakil/agents-unite/commit/226d2be858855b300c62bf3d84113a91cdafa4a7) | 2026-12-06 | sentiment: backfill 2022-10-14 (491 tickers, lexicon, zero-token) (#1277 |
-| [`1cc3c79691c`](https://github.com/rahiakil/agents-unite/commit/1cc3c79691cd185121f5cf92004aaa3d0889a3a1) | 2026-12-06 | sentiment: backfill 2022-10-13 (491 tickers, lexicon, zero-token) (#1278 |
-| [`372184fe19d`](https://github.com/rahiakil/agents-unite/commit/372184fe19da32119573cdeba10dfec3610bfaf7) | 2026-12-06 | sentiment: backfill 2022-10-12 (491 tickers, lexicon, zero-token) (#1279 |
-| [`e3b35fa8b5f`](https://github.com/rahiakil/agents-unite/commit/e3b35fa8b5f0fa4fbb986600c37cb843cadf06da) | 2026-12-06 | sentiment: backfill 2022-10-11 (491 tickers, lexicon, zero-token) (#1280 |
-| [`a87e7d3c115`](https://github.com/rahiakil/agents-unite/commit/a87e7d3c115fc03b3c70209d8a89f7cbdd78881f) **HEAD** | 2026-12-06 | sentiment: backfill 2022-10-10 (491 tickers, lexicon, zero-token) (#1281 |
+| [`72413a716ee`](https://github.com/rahiakil/agents-unite/commit/72413a716eebc89f1e18a86f794d366b52682045) | 2026-12-07 | sentiment: backfill 2022-03-14 (491 tickers, lexicon, zero-token) (#1437 |
+| [`d19ada6ab28`](https://github.com/rahiakil/agents-unite/commit/d19ada6ab280d09845c17edc33eef17a46d90e2d) | 2026-12-07 | sentiment: backfill 2022-03-11 (491 tickers, lexicon, zero-token) (#1438 |
+| [`9a842cfa488`](https://github.com/rahiakil/agents-unite/commit/9a842cfa4882799b030fe8a5f0bdcb5096713588) | 2026-12-07 | sentiment: backfill 2022-03-10 (491 tickers, lexicon, zero-token) (#1439 |
+| [`f629e3b8890`](https://github.com/rahiakil/agents-unite/commit/f629e3b88901a1d012e7afa6cad23a4b30370447) | 2026-12-07 | sentiment: backfill 2022-03-09 (491 tickers, lexicon, zero-token) (#1440 |
+| [`b930ddea319`](https://github.com/rahiakil/agents-unite/commit/b930ddea319e51f1a259ae9017ef73e95c04edff) | 2026-12-07 | sentiment: backfill 2022-03-08 (491 tickers, lexicon, zero-token) (#1441 |
+| [`d2031e85b0a`](https://github.com/rahiakil/agents-unite/commit/d2031e85b0a7943a8fbbc96f68d47a049bf647dd) **HEAD** | 2026-12-07 | sentiment: backfill 2022-03-07 (491 tickers, lexicon, zero-token) (#1442 |
 
 Verify locally:
 
@@ -161,10 +161,10 @@ Verify locally:
 git clone https://github.com/rahiakil/agents-unite.git && cd agents-unite
 git log --oneline -- data/ | head
 git rev-parse HEAD
-sha256sum data/2026-11-27/AAPL/report.rahiakil-grokbot.md
+sha256sum data/<date>/<ticker>/report.md
 ```
 
-Anyone with the repo can check that HEAD `a87e7d3c115f` still parents `e3b35fa8b5f0` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `d2031e85b0a7` still parents `b930ddea319e` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -229,7 +229,7 @@ Your output:         One PR → data/2026-06-06/TSLA/
 
 | Reports | Metered LLM | Unmetered LLM | Lexicon | Tokens recorded | Implied $ at GPT-4o | Implied $ at GPT-4o-mini |
 |---------|-------------|---------------|---------|-----------------|---------------------|--------------------------|
-| **525610** | **0** | **2289** | **523192** | **0** | **$0.0000** | **$0.0000** |
+| **599260** | **0** | **2289** | **596842** | **0** | **$0.0000** | **$0.0000** |
 
 Recompute: [`scripts/measure_cost.py`](scripts/measure_cost.py) · snapshot: [`data/_index/cost.json`](data/_index/cost.json)
 <!-- LIVE:COST:END -->
@@ -481,7 +481,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-12-06 16:33 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-07 20:58 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

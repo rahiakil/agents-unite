@@ -39,41 +39,47 @@ from ledger_format import (  # noqa: E402
 )
 
 
-def git_file_commit(rel_path: str) -> str:
-    """Get the most recent commit that touched a file."""
+_COMMITS: dict[str, str] = {}
+_SUBJECTS: dict[str, str] = {}
+
+
+def build_inbox_commit_cache() -> None:
+    """One git log call for every inbox path (added or modified), newest first.
+
+    A per-file `git log -1 -- path` walks history each time, which is far too
+    slow for thousands of inbox files. Deletions are skipped on purpose: the
+    migration commit deleted about 1.1M paths and would flood the output.
+    """
     try:
         result = subprocess.run(
-            ["git", "log", "-1", "--format=%H", "--", rel_path],
-            cwd=REPO_ROOT,
-            capture_output=True,
-            text=True,
-            timeout=10,
-            check=True,
+            ["git", "log", "--no-renames", "--diff-filter=AM", "--format=C %H %s", "--name-only",
+             "--", ":(glob)data/[0-9][0-9][0-9][0-9]-*/**"],
+            cwd=REPO_ROOT, capture_output=True, text=True, timeout=3600, check=True,
         )
-        return result.stdout.strip()
-    except (subprocess.SubprocessError, subprocess.TimeoutExpired):
-        return ""
+    except (subprocess.SubprocessError, subprocess.TimeoutExpired) as exc:
+        print(f"  Warning: could not build commit cache: {exc}", file=sys.stderr)
+        return
+    current = ""
+    for line in result.stdout.splitlines():
+        if line.startswith("C "):
+            parts = line[2:].strip().split(" ", 1)
+            current = parts[0]
+            _SUBJECTS[current] = parts[1] if len(parts) > 1 else ""
+        elif line and line not in _COMMITS:
+            _COMMITS[line] = current
+    print(f"  Built commit cache with {len(_COMMITS)} paths", file=sys.stderr)
+
+
+def git_file_commit(rel_path: str) -> str:
+    """Most recent commit that added or changed a file (from the cache)."""
+    return _COMMITS.get(rel_path, "")
 
 
 def git_pr_number_for_commit(commit: str) -> str | None:
-    """Try to extract PR number from commit message."""
-    if not commit:
-        return None
-    try:
-        result = subprocess.run(
-            ["git", "log", "-1", "--format=%s", commit],
-            cwd=REPO_ROOT,
-            capture_output=True,
-            text=True,
-            timeout=5,
-            check=True,
-        )
-        subject = result.stdout.strip()
-        import re
-        match = re.search(r"#(\d+)", subject)
-        return match.group(1) if match else None
-    except (subprocess.SubprocessError, subprocess.TimeoutExpired):
-        return None
+    """Extract a PR number like "(#123)" from the cached commit subject."""
+    import re
+    match = re.search(r"#(\d+)", _SUBJECTS.get(commit, ""))
+    return match.group(1) if match else None
 
 
 def find_inbox_reports(target_date: str | None = None) -> list[tuple[Path, Path, str, str, str]]:
@@ -249,6 +255,7 @@ def main() -> int:
     
     print(f"Found {len(inbox_reports)} inbox reports")
     print()
+    build_inbox_commit_cache()
     
     # Compact
     compacted, deleted = compact_reports(inbox_reports, dry_run=args.dry_run)

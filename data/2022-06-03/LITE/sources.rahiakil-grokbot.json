@@ -1,0 +1,168 @@
+{
+  "ticker": "LITE",
+  "date": "2022-06-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-06-03",
+  "news_cutoff": "2022-06-03T20:00:00Z",
+  "generated_at": "2026-12-07T07:06:35Z",
+  "collected_at": "2026-12-07T07:06:35Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Lumentum\" stock after:2022-05-30 before:2022-06-04",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LITE/history",
+      "title": "LITE daily price history (Yahoo Finance)",
+      "snippet": "close 84.0 on 2022-06-03",
+      "published_date": "2022-06-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-06-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001633978.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3669 Communications Equipment, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828022012157/lite-20220402.htm",
+      "title": "SEC 10-Q filed 2022-05-04",
+      "published_date": "2022-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828021017799/lite-20210703.htm",
+      "title": "SEC 10-K filed 2021-08-31",
+      "published_date": "2021-08-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828022012145/lite-20220504.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-04",
+      "published_date": "2022-05-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1082650,
+      "volume_vs_avg_20d": 0.65,
+      "return_20d_pct": -5.43,
+      "return_5d_pct": -2.08
+    },
+    "company": {
+      "sic": "3669",
+      "industry": "Communications Equipment, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0627",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001633978.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2022-05-04",
+        "report_date": "2022-04-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828022012157/lite-20220402.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828022012145/lite-20220504.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-08-31",
+        "report_date": "2021-07-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828021017799/lite-20210703.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633978.json",
+      "point_in_time": "facts filed on or before 2022-06-03",
+      "revenue": {
+        "latest_quarter_end": "2022-04-02",
+        "latest_quarter": 395400000,
+        "latest_quarter_filed": "2022-05-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 1682600000,
+        "ttm_end": "2022-04-02",
+        "ttm_basis": "FY 2021-07-03 + YTD 2022-04-02 - YTD 2021-04-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-04-02",
+        "latest_quarter": 26000000,
+        "latest_quarter_filed": "2022-05-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 185700000,
+        "ttm_end": "2022-04-02",
+        "ttm_basis": "FY 2021-07-03 + YTD 2022-04-02 - YTD 2021-04-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-04-02",
+        "latest_quarter": 0.37,
+        "latest_quarter_filed": "2022-05-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.58,
+        "ttm_end": "2022-04-02",
+        "ttm_basis": "FY 2021-07-03 + YTD 2022-04-02 - YTD 2021-04-03"
+      },
+      "shares_outstanding": {
+        "value": 69000000,
+        "as_of": "2022-04-29",
+        "filed": "2022-05-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 149400000,
+        "as_of": "2022-04-02",
+        "filed": "2022-05-04",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 2416600000,
+        "as_of": "2022-04-02",
+        "filed": "2022-05-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 5796000000,
+      "pe_ttm": 32.56
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

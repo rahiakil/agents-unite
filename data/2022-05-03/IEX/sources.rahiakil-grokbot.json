@@ -1,0 +1,174 @@
+{
+  "ticker": "IEX",
+  "date": "2022-05-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-05-03",
+  "news_cutoff": "2022-05-03T20:00:00Z",
+  "generated_at": "2026-12-07T09:49:34Z",
+  "collected_at": "2026-12-07T09:49:34Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"IDEX\" stock after:2022-04-29 before:2022-05-04",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/IEX/history",
+      "title": "IEX daily price history (Yahoo Finance)",
+      "snippet": "close 191.14 on 2022-05-03",
+      "published_date": "2022-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832101.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-05-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000832101.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3561 Pumps & Pumping Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000016/iex-20220331.htm",
+      "title": "SEC 10-Q filed 2022-04-27",
+      "published_date": "2022-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000008/iex-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000014/iex-20220426.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-04-27",
+      "published_date": "2022-04-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 476140,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -1.21,
+      "return_5d_pct": 2.3,
+      "dividend_last": {
+        "ex_date": "2022-01-13",
+        "amount": 0.54
+      },
+      "dividends_ttm": 2.16,
+      "dividend_yield_ttm_pct": 1.13
+    },
+    "company": {
+      "sic": "3561",
+      "industry": "Pumps & Pumping Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000832101.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2022-04-27",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000016/iex-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-04-27",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000014/iex-20220426.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-24",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/832101/000083210122000008/iex-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832101.json",
+      "point_in_time": "facts filed on or before 2022-05-03",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 751100000,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 2863900000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 139900000,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 476500000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1.84,
+        "latest_quarter_filed": "2022-04-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.27,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 76005607,
+        "as_of": "2022-04-22",
+        "filed": "2022-04-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 733200000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1190600000,
+        "as_of": "2022-03-31",
+        "filed": "2022-04-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 14527711722,
+      "pe_ttm": 30.48
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Industrial Machinery & Supplies & Components",
+      "tier": "sp500"
+    }
+  }
+}

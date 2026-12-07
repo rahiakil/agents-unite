@@ -1,0 +1,159 @@
+{
+  "ticker": "MS",
+  "date": "2022-03-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-28",
+  "news_cutoff": "2022-03-28T20:00:00Z",
+  "generated_at": "2026-12-07T15:50:46Z",
+  "collected_at": "2026-12-07T15:50:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Morgan Stanley\" stock after:2022-03-24 before:2022-03-29",
+  "news_stats": {
+    "raw": 13,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 2,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0NWT19WaVkyaEFEZUFEc0p5Q2t1eEgzQ1RvbHVqTWt3SXFqNEpNbi1wYWRFazJTbzNVamdGcTJrdk9NbHE5OHZsU2o1cWJibHBrRUEyTVRNM0JSYVhkN0tEb25aNHhndjU0bHdjbDI0TE85RzdQU0RVS0NsbXNCTlhPVHRnMDVhLWlmREJ3T3dGb0JHRG9vbUswNEwyejBVVnBZSGdsd0lTSU9mQTk2NVpn?oc=5",
+      "title": "\u2018The Morgan Stanley Fade\u2019: U.S. Probe Dredges Up Years of Animus",
+      "snippet": "Bloomberg.com, 2022-03-27T07:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-03-27T07:00:00+00:00",
+      "published_date": "2022-03-27",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MS/history",
+      "title": "MS daily price history (Yahoo Finance)",
+      "snippet": "close 91.27 on 2022-03-28",
+      "published_date": "2022-03-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000895421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 11922005,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 0.58,
+      "return_5d_pct": -1.45,
+      "dividend_last": {
+        "ex_date": "2022-01-28",
+        "amount": 0.7
+      },
+      "dividends_ttm": 2.45,
+      "dividend_yield_ttm_pct": 2.68
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000895421.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json",
+      "point_in_time": "facts filed on or before 2022-03-28",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2411000000,
+        "latest_quarter_filed": "2022-02-24",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 9411000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 3592000000,
+        "latest_quarter_filed": "2022-02-24",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 14566000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 2.05,
+        "latest_quarter_filed": "2022-02-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 8.16,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1781299489,
+        "as_of": "2022-01-31",
+        "filed": "2022-02-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 127725000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 227363000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-24",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 162579204361,
+      "pe_ttm": 11.19
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Investment Banking & Brokerage",
+      "tier": "sp500"
+    }
+  }
+}

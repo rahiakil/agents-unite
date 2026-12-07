@@ -1,0 +1,231 @@
+{
+  "ticker": "COST",
+  "date": "2022-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-14",
+  "news_cutoff": "2022-07-14T20:00:00Z",
+  "generated_at": "2026-12-07T03:20:20Z",
+  "collected_at": "2026-12-07T03:20:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Costco\" stock after:2022-07-10 before:2022-07-15",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnBRU1FCd2NzcHp6Z3V5ZkhZQWdLeHJyZWZ1Vkw2UjFGa1dIak9kY2Z6aHJjOFJxYWhkaU5IbFByLTZGSVR2VURoczZMM1N2RUhiY2NDM0V5VFFENllyUk1JZ0dOZHczMDc0MkhjMFFYLUQ4TnM1emYwLU9wTmtaX2xKdk9vaEVIVjVDUE1telRHMXJwRzRF?oc=5",
+      "title": "How a developer turned the Clovis Costco into Class A office",
+      "snippet": "thebusinessjournal.com, 2022-07-13T07:00:00+00:00",
+      "publisher": "thebusinessjournal.com",
+      "published": "2022-07-13T07:00:00+00:00",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UcmtzZmlqRnpfVnpIdjByZ1ZQZHhCMFZwdm9DTGk5RlpYNHB6U1hlM29uTjhOMS11UkRIMzFNckdEcFZ6TUpzYUN1OUtVd2ZvRlVKUE5PQTAzc1Fndm02R2JleHJ2Zk9NYjdVc0Vwc1E4NHpX?oc=5",
+      "title": "These Are Costco\u2019s Most Popular Items Right Now",
+      "snippet": "Eat This Not That, 2022-07-12T07:00:00+00:00",
+      "publisher": "Eat This Not That",
+      "published": "2022-07-12T07:00:00+00:00",
+      "published_date": "2022-07-12",
+      "date_precision": "day",
+      "lexicon_compound": 0.475,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0NQWTNGMUc5RkFReEFnRzNPTmN2NUVCakRZWUFwRVhwcUlPQTFkMXhCRW9yUGk5am5TSE9GQWFiMnV1N1RTR3ZSOG81ZEVtQnQxWGk5LWgyTjQ3ZjNyOXJYZ2x0bWhYSUJaTkFvMXN4QzFoY210aDlpN3hLcnlxeWFJRHhJZmhickw3NWp5MElJbEdKME91cUV30gGfAUFVX3lxTFA5RVR1TzhWX09PQWk5bUt4NEFvaXowRElPLVdicVZUNWM3MHg5T1pBRUk0TEJoUFRTaVFDOUdUT2F6VThER3hPYm9Hc0JtazZlUkNmVVBYbGEzRWpvZ1poUTdqQWNJaUpadm5udkxuTGlhX3RwWmh3SnNPVmVQSzZzSE5SdV8yRW8yUkM5eVR2b0R1eC1ReG5qQ18wSVhSUQ?oc=5",
+      "title": "Costco membership - how much it costs and how to get one",
+      "snippet": "Manchester Evening News, 2022-07-11T07:00:00+00:00",
+      "publisher": "Manchester Evening News",
+      "published": "2022-07-11T07:00:00+00:00",
+      "published_date": "2022-07-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzZkN3AyVW5BRFRRaE13NFR6eG9Hbnl5TjJzcVg1SGsxczUwVENOZlk3M3FodDV5Z1dOUFFuMTY2VE5lNlQyUHUzVWRIcGRWekpaOXdMcENOb3BwY2NnenFxZEdDdUNkRGJNT3RBcDVGWHhtUEpWZmpoYnpNeXI4dkk5YktWOUZhWXFXNnBfZ3loYWtEcHpaTGZnQjhEUm5LNVcxNnVMMkdiNzZBZ0tWYlliM2FwQdIBuwFBVV95cUxNcG1PN2o5dVc4MXZRakdPcm1Rd3VucHhXZ2lSRDVBVy14WXNOclhSbDZGbm93TzdRcEtnYi1hZGVzQUtwYU9WeHVPTEZLMEQtMkZjQkNiZzl2NDNuc2ZyQVA1TW9CSUN3UlF6VngtcGJHYTBwZ2xSdk9ZZUMzYnJNRmhGYlZhQWtRVk93dE9YQzNUZVBXeXNSWjhhVXpLejl2bGQzdXUycDNfYWE2Wm1Ick4tRW5qYzlKb2dV?oc=5",
+      "title": "Costco CEO\u2019s one-word answer to whether he would raise the price of hot dogs: 'No'",
+      "snippet": "CNBC, 2022-07-11T07:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-07-11T07:00:00+00:00",
+      "published_date": "2022-07-11",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522192921/d381572d8k.htm",
+      "title": "SEC 8-K filed 2022-07-13",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COST/history",
+      "title": "COST daily price history (Yahoo Finance)",
+      "snippet": "close 511.94 on 2022-07-14",
+      "published_date": "2022-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000014/cost-20220508.htm",
+      "title": "SEC 10-Q filed 2022-06-02",
+      "published_date": "2022-06-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/cost-20210829.htm",
+      "title": "SEC 10-K filed 2021-10-06",
+      "published_date": "2021-10-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522161034/d362298d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-26",
+      "published_date": "2022-05-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2344140,
+      "volume_vs_avg_20d": 1.59,
+      "return_20d_pct": 12.56,
+      "return_5d_pct": 3.43,
+      "dividend_last": {
+        "ex_date": "2022-04-28",
+        "amount": 0.9
+      },
+      "dividends_ttm": 3.27,
+      "dividend_yield_ttm_pct": 0.64
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0830",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000909832.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2022-06-02",
+        "report_date": "2022-05-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000014/cost-20220508.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312522161034/d362298d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-10-06",
+        "report_date": "2021-08-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/cost-20210829.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "point_in_time": "facts filed on or before 2022-07-14",
+      "revenue": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 52596000000,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 217538000000,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 1372000000,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 5731000000,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2022-05-08",
+        "latest_quarter": 3.05,
+        "latest_quarter_filed": "2022-06-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.73,
+        "ttm_end": "2022-05-08",
+        "ttm_basis": "FY 2021-08-29 + YTD 2022-05-08 - YTD 2021-05-09"
+      },
+      "shares_outstanding": {
+        "value": 442962949,
+        "as_of": "2022-05-25",
+        "filed": "2022-06-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 11193000000,
+        "as_of": "2022-05-08",
+        "filed": "2022-06-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6507000000,
+        "as_of": "2022-05-08",
+        "filed": "2022-06-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 226770452111,
+      "pe_ttm": 40.22
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

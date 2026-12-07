@@ -1,0 +1,188 @@
+{
+  "ticker": "KKR",
+  "date": "2022-07-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-07-14",
+  "news_cutoff": "2022-07-14T20:00:00Z",
+  "generated_at": "2026-12-07T03:20:20Z",
+  "collected_at": "2026-12-07T03:20:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"KKR\" stock after:2022-07-10 before:2022-07-15",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaW01S3BNSzFpUUxKd1JleERQQ01vNm9qUWk4UFNRMmpCMFBfdktfS3hmeGEzQ3g1VTdfc0FzZkVZQXhZWmw4ZkdFTFRLUUNoOGh4WFAwbk1OUnRpMGtZOWQxWXotNHJRcjl3WUkzdmlGUGJTWVFyTmY4Wk5DdmlmTFdYLUNWWmo3RGgxVE8tcnNuOTJ0UjUyRFc4d2hQdjhQYmFvSA?oc=5",
+      "title": "KKR's first asset-based finance fund raises $2.1 bln",
+      "snippet": "Reuters, 2022-07-13T07:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-07-13T07:00:00+00:00",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036122025931/brhc10039600_8k.htm",
+      "title": "SEC 8-K filed 2022-07-13",
+      "snippet": "items 5.02,5.07",
+      "published_date": "2022-07-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KKR/history",
+      "title": "KKR daily price history (Yahoo Finance)",
+      "snippet": "close 45.83 on 2022-07-14",
+      "published_date": "2022-07-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001404912.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-07-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001404912.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6282 Investment Advice",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000009/kkr-20220331.htm",
+      "title": "SEC 10-Q filed 2022-05-06",
+      "published_date": "2022-05-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000004/kkr-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-28",
+      "published_date": "2022-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000007/kkr-20220503.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-05-03",
+      "published_date": "2022-05-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2993360,
+      "volume_vs_avg_20d": 1.12,
+      "return_20d_pct": -2.7,
+      "return_5d_pct": -5.87,
+      "dividend_last": {
+        "ex_date": "2022-05-13",
+        "amount": 0.155
+      },
+      "dividends_ttm": 0.59,
+      "dividend_yield_ttm_pct": 1.29
+    },
+    "company": {
+      "sic": "6282",
+      "industry": "Investment Advice",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001404912.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2022-05-06",
+        "report_date": "2022-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000009/kkr-20220331.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-05-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000007/kkr-20220503.htm"
+      },
+      "10-K": {
+        "filing_date": "2022-02-28",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000004/kkr-20211231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001404912.json",
+      "point_in_time": "facts filed on or before 2022-07-14",
+      "revenue": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": 1004017000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 12677159000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2022-03-31",
+        "latest_quarter": -73770000,
+        "latest_quarter_filed": "2022-05-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2842814000,
+        "ttm_end": "2022-03-31",
+        "ttm_basis": "FY 2021-12-31 + YTD 2022-03-31 - YTD 2021-03-31"
+      },
+      "shares_outstanding": {
+        "value": 592607251,
+        "as_of": "2022-05-04",
+        "filed": "2022-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13542393000,
+        "as_of": "2022-03-31",
+        "filed": "2022-05-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 36914472000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-28",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 27159190313
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

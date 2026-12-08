@@ -1,0 +1,195 @@
+{
+  "ticker": "EIX",
+  "date": "2022-01-27",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-27",
+  "news_cutoff": "2022-01-27T21:00:00Z",
+  "generated_at": "2026-12-08T08:13:16Z",
+  "collected_at": "2026-12-08T08:13:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Edison International\" stock after:2022-01-23 before:2022-01-28",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EIX/history",
+      "title": "EIX daily price history (Yahoo Finance)",
+      "snippet": "close 61.5 on 2022-01-27",
+      "published_date": "2022-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-27",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000827052.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705221000063/eix-20210930x10q.htm",
+      "title": "SEC 10-Q filed 2021-11-02",
+      "published_date": "2021-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705221000019/eix-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-25",
+      "published_date": "2021-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000155837021014092/eix-20211102x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-11-02",
+      "published_date": "2021-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000141588922000776/form4-01262022_110111.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2241260,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -10.14,
+      "return_5d_pct": -2.97,
+      "dividend_last": {
+        "ex_date": "2021-12-30",
+        "amount": 0.7
+      },
+      "dividends_ttm": 2.689,
+      "dividend_yield_ttm_pct": 4.37
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000827052.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2021-11-02",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705221000063/eix-20210930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-11-02",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000155837021014092/eix-20211102x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-25",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705221000019/eix-20201231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/827052/000141588922000776/form4-01262022_110111.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json",
+      "point_in_time": "facts filed on or before 2022-01-27",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 5299000000,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:Revenues",
+        "ttm": 14731000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": -341000000,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 894000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": -0.9,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.03,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 379908256,
+        "as_of": "2021-10-26",
+        "filed": "2021-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 525000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 23342000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 23364357744,
+      "pe_ttm": 30.3
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

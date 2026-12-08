@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2022-02-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-23",
+  "news_cutoff": "2022-02-23T21:00:00Z",
+  "generated_at": "2026-12-08T06:02:05Z",
+  "collected_at": "2026-12-08T06:02:05Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-02-19 before:2022-02-24",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWi04ekp2NnVXTTdRc1NRanlZMlBlM2x1R1VCQlcySWRJTFppbVRoLU5DRnNhT3MzWXN5bG1uOEViYU1YNzlXXzVfTDdRQjN2bXJfZFBGdlpGMVFWRGlRSkJZMTVWV2VoQnN1WkNOb1BHMjg2OVVRd2tJN094N3N1TWhGUEhYQUJ1ay1pZ25WeGpmZGNXYjVHWmZfbGVTQ1JjYnBMTzV4X01Kb2Mxd2FhY1d0SjRPQmdZWmF1N0tvN1dFTHhzaWJ6MjlvQWdVZFVIamtBMXpaSUFaTnF4eWUwQ0F4NlRFaFBkMGNVQzNvRGxJQmJtYXZ3N3NmeHR4TVI3SHc?oc=5",
+      "title": "BlackRock, Vanguard Among Financiers That Poured $14.8 Billion into Mining Companies with Interests in Amazonian Indigenous Territories",
+      "snippet": "Amazon Watch, 2022-02-22T08:00:00+00:00",
+      "publisher": "Amazon Watch",
+      "published": "2022-02-22T08:00:00+00:00",
+      "published_date": "2022-02-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 732.49 on 2022-02-23",
+      "published_date": "2022-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 844425,
+      "volume_vs_avg_20d": 0.96,
+      "return_20d_pct": -8.27,
+      "return_5d_pct": -6.23,
+      "dividend_last": {
+        "ex_date": "2021-12-06",
+        "amount": 4.13
+      },
+      "dividends_ttm": 16.52,
+      "dividend_yield_ttm_pct": 2.26
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-02-23"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "ticker": "MCD",
+  "date": "2026-12-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-04",
+  "news_cutoff": "2026-12-04T21:00:00Z",
+  "generated_at": "2026-12-08T15:04:01Z",
+  "collected_at": "2026-12-08T15:04:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McDonald's\" stock after:2026-11-30 before:2026-12-05",
+  "news_stats": {
+    "raw": 52,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 7,
+    "irrelevant_or_spam": 18,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOclBCNEg4TnRlT0t6NXNqMzJSNVRTVEFRT0xlcFdGb1pERUI1NzFWN1NBZ29Ec0U2VndRVHFnQm9NaXFtcHRROXpYV0JjenEzUzlZWl9XYTh3T19zb1djZXJOVHM3QU9iZEFXYnBMakN2N0h0WHd6ckpmRXpRTDNFeFl1cHVRZFdzVGRhREp0OA?oc=5",
+      "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?",
+      "snippet": "Yahoo Finance, 2026-12-04T15:30:22+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T15:30:22+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVVI2X0VzWU82R1JfZng1VVdfRy1BY3B2QUFWNHlmSzluZXM2ektCM1R0NW1aS05hM3FBLTZRUTZoMVNKSkJOdWR3WmJqaXMyaEZrbTlNQU9FRmxFVW93WGxZSENURWkzWDFTeHNBaVRYTDJKd1dJcGNoWTNpcVExaDFJSm1Qd1NLcTBOOE1lREp1OVMzNFpGSmNsbmFrZUFNTi1FTFh6RHdwZ2p6NElNOTZHcGJ0VW5Ldkt6VTY4bGJ4TEZDVG9sa1ZPWFg4Qlh2dmh4RVBqTVNLb21uLTg2NU1FVmdJNGhBa3BZX0dUWm1NaFp3d0k3aWgwLWRaQmlnUlRfVGRKZG1LeVE2SWppVHJEZ3FFV3QwVnNxQVFQUnZFVDgw0gGqAkFVX3lxTFB3WnBNZEpMNGtuMEJvX0oyWlNIUDdaU3hsdUUzX3ZtcGVReU1jeUVHZWxaNVNBRlhOTVdMdTZITS1sM0RES2YwdF9QRmZGVEZJeGgzWFIwRHAwSTV2OTliaWw2MFVTcGZSSmZGb0lwM0ZqRDRZVXZXbWt2dDRoQ2JzclNxR2RLQlU2MHRKVFNKMDBQbGU4OFgyQ1QzQ3hvTTlUcW5UNy1iWjROUXptTF9Ra2paVFE0Uy13dTBKNWppOHdNZnpjRXNCNl9Id1h3Y1VQOXRGcHZvUUpPeWJybEpYdWt3by02c0pxSGxiRjd5MWpJRy1LTW5qZHRSM21sZWN5c3lxZUpEZHBPMmFLUW9ydjJ4OWJWSEN4ZEZzbzhtZ3JVY1RBdUFRekE?oc=5",
+      "title": "Warren Buffett ate McDonald's almost every morning but his order had a surprising rule which depended on",
+      "snippet": "The Times of India, 2026-12-04T08:26:00+00:00",
+      "publisher": "The Times of India",
+      "published": "2026-12-04T08:26:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.392,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2NNcDBNdWMyOWEyenZlZ0Y5RjhEaFRLN29CdGx0Tk5yV1RSWk5CQkdid0RqaFVJOUpOZW41M29xSkhCTFVjb1pTbFVMdUxqcXJGMUJaSDF0NzRvZDk4RGNfLTMyR0pYNWtYRU9PZU5lTXRnMTdDQ1Zvc0xMQkR6UHZGTzNUWnMyRFBGUG13YkZzakZnZEpPTXB3WExTblBDS3gtZGhzY3Nza1lrNnBWdkJka1pYSHF1UWJlR2xiRjVweEctc1Z4VFlRTXNxd9IB1gFBVV95cUxNNk5KeXJIZDkyaDlYWWZXajEzU0dOMHVjZXVQOU1JUXBRYlNhQUFORkszZ2xueDlZMnpXRC1GdS16ZHBJSnJwbUxodEU2bUZ6eVZtdkV2dE93SmN5anl2eWFndl9nRzM0VEpqMUFaVHBDb3dmamhxcy1sS09ESjNscHZJaXNOemZlel93LW1lSW1XSDVFa2w1RExKdlVPQkxrdWNUb21tRnhicW91RHhsNE02MWtDUW5Qd0JDZHk5UnVKc0U0S29XUlZnZ21TQWVKblJZS0Jn?oc=5",
+      "title": "McDonald's Staff Would Lend Money To Warren Buffett, Reveals Ex-Worker",
+      "snippet": "NDTV, 2026-12-04T03:35:34+00:00",
+      "publisher": "NDTV",
+      "published": "2026-12-04T03:35:34+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX3hyaE9xN3JKakZBdjRvbkRIUjU4NHl5U1lXaW1zcl9kd0xrNDlmeloyaGZNVlVfNlJUZWZrNzVNelI2SVhuQmU0cHItVXNqRmszYmxpSEF0OUVVdnhHMlI0MEhfVFNacVhqSFhsYUdGT3JPMnlFZzJfTWZvbXBQUld2VG4tZFNUVE1RRXlUbU9HTmlKelc4WEF3YkJUY19WTUpVd0R5blNHR0lidzNSNWZHdVVfZHlpdFFZMEowOXpKUVROU19tc2M0ZVEydWRQV3cwdDdXWjc0NURObUV4TUlMZEFucEdLYU9fRFRfanBvWVl3WXc?oc=5",
+      "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
+      "snippet": "The Globe and Mail, 2026-12-03T20:51:18+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-03T20:51:18+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkEydEV2akktWEVxNXFDcXlyX0ZwZFY3QUVUQjNBZW5RUXl3SXhCbkl6OWZWWkZORjhJUGNhRHVUQ3A5V09ZRjNZZ2hqQ05jUmZPNzJxT1lkVFVfWm5RVE1BZU5LR0ZLcGhYZ2FPcm04Q05Dc0d6T2VXWjd2UmVack50N3FfQ0s0aXJ1MlpsaDZjQTZOSVd5TTJscldPWWNXR1BrNWZRYjMzaHFj?oc=5",
+      "title": "Can Franchise Governance Reforms Lift McDonald's Sales in France?",
+      "snippet": "Yahoo Finance, 2026-12-03T13:42:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T13:42:00+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN2p0SzRlLTVKcVkzYXpGWEtEX3I0dHVuTl9UUFRneTZJT01hRlFySldPblhKNFp5SUhGMVBreDhDQ0hSbjIxamhwSF9YZW5MbzZfbDhLYU1xSjVYNnctS2RtVHptaThoQlVXT3JNMDg4em5Sd2MyMXdSTzlWczBZR3BSZHZsclVyM0tzbUx2MzFHTE5jSi1yelFMbVZHRnBaY1BVU2FwSlM?oc=5",
+      "title": "Is Trending Stock McDonald's Corporation (MCD) a Buy Now?",
+      "snippet": "Yahoo Finance, 2026-12-03T13:00:05+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T13:00:05+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHYzT2FldUhmTWtRWU9FbllKZ1FKeUNhQ0VpajhvS292MDM1TEVVUmYzX1kxX1R6d1BQRXNWRGRkTlFMbmIxbmswUVhNSklhRExHa0pYOE1XQUZncjZZS2lQczVUYkU5ZlBtWFhKSkpxeHA4Qld3NEs3NU9HWVZ4SFpHeHFfcUZEYlJIbmJ4b3Z4T0x6Ml9NTWdwY2xBeFZyeFpOSEU4aDZxLVJlQXlWcTVuMzh6cGNLR1dRZzRVRFQ?oc=5",
+      "title": "McDonald's stock: Tigress cuts target to $360, keeps Buy rating",
+      "snippet": "AD HOC NEWS, 2026-12-03T12:31:23+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-03T12:31:23+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXNHQzBmNkdhRnQydkxNRXpYUUhpenZqR1JzU3VfOFR3dXZIQW80eDNpWHFfMzNzajFEUEtjeWdvdzJYQTlWU2NJTXdOU3lfcUNoMTVtMGhqdzgzOGJWN2R1Wk8wc3g4TkpmRl81RHE4aEtfZjRVRFNDeFJsWlNkSUlBTUdMZDU1S0VzWHhNellxdFM3V1dmckQzbm81eHhFQ0o3cUItdlhIT1NkczdJclh3?oc=5",
+      "title": "McDonald's stock gains to EUR 256.50, up 0.75% premarket",
+      "snippet": "AD HOC NEWS, 2026-12-03T06:56:25+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-03T06:56:25+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrTi1KcUlHUmh6OW1IYzlnS2xyOFoxNklSX2dEV2o2QklRT08tWjRLMFVOWWh3V0dXTzFPMmQ5TUh3c1RwNUNia3hvRFU1Q0k?oc=5",
+      "title": "Warren Buffett's Love of Cola and McDonald's Breakfasts Shaped His Investments",
+      "snippet": "\ub9e4\uc77c\uacbd\uc81c, 2026-12-03T02:00:33+00:00",
+      "publisher": "\ub9e4\uc77c\uacbd\uc81c",
+      "published": "2026-12-03T02:00:33+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xeHVEQndWWWdWUTVhaE5IQ2V1U2dHMG1uZ0FDYS10TFk1MUl2YlVMSG53aHpHUnNsSlVscmhFbFlyLUczRmtsN0VQREZVaW13aWhSc3pKMA?oc=5",
+      "title": "McDonald's (MCD) Earnings Dates, Call Summary & Reports",
+      "snippet": "TipRanks, 2026-12-03T00:59:41+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-03T00:59:41+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MCD/history",
+      "title": "MCD daily price history (Yahoo Finance)",
+      "snippet": "close 284.64 on 2026-12-04",
+      "published_date": "2026-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063908.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/mcd-20261104.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5058975,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 2.37,
+      "return_5d_pct": 0.71,
+      "dividend_last": {
+        "ex_date": "2026-12-01",
+        "amount": 1.93
+      },
+      "dividends_ttm": 7.51,
+      "dividend_yield_ttm_pct": 2.64
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063908.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-11-06",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/mcd-20261104.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "point_in_time": "facts filed on or before 2026-12-04",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 7157000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 27782000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2486000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 8995000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3.52,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 12.68,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 705784744,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1193000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 39820000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 200894569532,
+      "pe_ttm": 22.45
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

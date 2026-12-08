@@ -1,0 +1,83 @@
+---
+ticker: CRWV
+date: 2026-12-04
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.30
+lexicon_score: -0.30
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-04
+news_cutoff: 2026-12-04T21:00:00Z
+generated_at: 2026-12-08T15:04:01Z
+collected_at: 2026-12-08T15:04:01Z
+---
+
+# Sentiment
+
+Sentiment score: -0.30 (bearish, lexicon)
+
+Backfilled report generated 2026-12-08T15:04:01Z from sources published at or before the 2026-12-04 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.30 over 10 headline(s) from the 72 hours before the close; 0 read positive, 7 negative, 3 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- CoreWeave (CRWV) Earnings Dates, Call Summary & Reports (TipRanks, 2026-12-04)
+- Why Is CoreWeave (NASDAQ:CRWV) Down 10% as the OpenAI Revenue Report Rattles AI Stocks? (kalkine.ca, 2026-12-04)
+- Why CoreWeave, Nebius, and IREN Stocks Are Falling Today, Dec. 4 (TipRanks, 2026-12-04)
+- CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog (TradingView, 2026-12-04)
+- CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target (TIKR.com, 2026-12-04)
+- Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries (Barron's, 2026-12-04)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-04 close (24/7 Wall St., Barron's, Crypto Briefing, Investor's Business Daily, TIKR.com, TipRanks, TradingView, kalkine.ca). Price data from Yahoo Finance daily bars dated on or before 2026-12-04. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-04 (US close) |
+| Close | 47.94 |
+| Prev close | 54.62 |
+| Change % | -12.23% |
+| Volume | 53,778,200 |
+| 52w range | 37.40 to 138.25 |
+| 52w position | 10.5% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Technology / Computer Services |
+| SEC industry (SIC) | 7372 Services-Prepackaged Software |
+| Volume vs 20d avg | 0.74x |
+| 5d return | +8.58% |
+| 20d return | +9.80% |
+| P/E (TTM diluted EPS) | n/a (EPS <= 0) |
+| Revenue TTM | 9.89B (to 2026-09-30) |
+| Revenue latest quarter | 3.66B (to 2026-09-30, filed 2026-11-12) |
+| Net income TTM | -2.50B (to 2026-09-30) |
+| Net income latest quarter | -709.00M (to 2026-09-30, filed 2026-11-12) |
+| Diluted EPS TTM | -4.74 |
+| Cash | 6.40B (as of 2026-09-30) |
+| Long-term debt | 17.31B (as of 2026-03-31) |
+| Last 10-Q | filed 2026-11-12 (period 2026-09-30) |
+| Last 10-K | filed 2026-03-02 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-11-10 |
+| Form 4 filings | 13 in 30d, 39 in 90d |
+| Insider open-market trades (7d) | 0 buys, 4 sells, net -5,221 shares |
+
+# Notable Events
+
+- earnings: CoreWeave (CRWV) Earnings Dates, Call Summary & Reports

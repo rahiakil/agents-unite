@@ -1,0 +1,82 @@
+---
+ticker: APD
+date: 2022-01-27
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.00
+lexicon_score: 0.00
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: true
+as_of: 2022-01-27
+news_cutoff: 2022-01-27T21:00:00Z
+generated_at: 2026-12-08T08:13:16Z
+collected_at: 2026-12-08T08:13:16Z
+---
+
+# Sentiment
+
+Sentiment score: 0.00 (preliminary, no dated news)
+
+Backfilled report generated 2026-12-08T08:13:16Z from sources published at or before the 2022-01-27 4:00 pm ET close. Not collected live.
+
+Preliminary report: no dated news found for this ticker in the 72 hours before the close, so the score is a 0.00 placeholder, not a reading. Price and filings below are real. A later run may update it.
+
+# Key Themes
+
+- No dated news found in the window.
+
+# Sources
+
+0 headline(s) from Google News RSS search, date-bounded and filtered to the 2022-01-27 close. Price data from Yahoo Finance daily bars dated on or before 2022-01-27. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2022-01-27 (US close) |
+| Close | 275.85 |
+| Prev close | 276.41 |
+| Change % | -0.20% |
+| Volume | 1,062,100 |
+| 52w range | 245.75 to 316.39 |
+| 52w position | 42.6% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Materials / Industrial Gases |
+| SEC industry (SIC) | 2810 Industrial Inorganic Chemicals |
+| Volume vs 20d avg | 1.09x |
+| 5d return | -3.88% |
+| 20d return | -9.68% |
+| Market cap (close x shares) | 61.09B |
+| P/E (TTM diluted EPS) | 29.13 |
+| Revenue TTM | 10.32B (to 2021-09-30) |
+| Revenue latest quarter | 2.84B (to 2021-09-30, filed 2021-11-18) |
+| Net income TTM | 2.11B (to 2021-09-30) |
+| Net income latest quarter | 618.80M (to 2021-09-30, filed 2021-11-18) |
+| Diluted EPS TTM | 9.47 |
+| Shares outstanding | 221.46M (as of 2021-10-31) |
+| Cash | 4.47B (as of 2021-09-30) |
+| Long-term debt | 6.88B (as of 2021-09-30) |
+| Dividends TTM | 6.0000 (2.18% yield) |
+| Last dividend | 1.5 ex 2021-12-31 |
+| Last 10-Q | filed 2021-08-09 (period 2021-06-30) |
+| Last 10-K | filed 2021-11-18 (period 2021-09-30) |
+| Last earnings 8-K (item 2.02) | filed 2021-11-04 |
+| Form 4 filings | 9 in 30d, 23 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- None identified

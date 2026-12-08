@@ -1,0 +1,279 @@
+{
+  "ticker": "AMZN",
+  "date": "2022-02-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-09",
+  "news_cutoff": "2022-02-09T21:00:00Z",
+  "generated_at": "2026-12-08T07:09:00Z",
+  "collected_at": "2026-12-08T07:09:00Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Amazon\" stock after:2022-02-05 before:2022-02-10",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDBYemZCX1F5dklKU2RLOHRGZDNPSEt6c2NGWTRjWEpsSXNXRDJLaEMzdEI0NUZpMWE1UjVTY3ViV0FETFI5cE54WmEtX0Z2V0sydTFYNnJBU0V6X3FHbEhrc1RRY2JuSmhyNE1fdWpyeUhtTjJtQXB5N01YU2dUVG9rbHpQRWtyUXdORjlzblI2RERHb2ExU3p5Rm0wMGFka01rZ241LUR5NkM4elE5U0N2d09Ja21lU2ljTXRQdTNwdVRH?oc=5",
+      "title": "Amazon, Apple, Google: Restricted Stock Grants Evolve To Retain Top Talent",
+      "snippet": "Forbes, 2022-02-08T08:00:00+00:00",
+      "publisher": "Forbes",
+      "published": "2022-02-08T08:00:00+00:00",
+      "published_date": "2022-02-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0xPbEVUX0xGUjdlbklSZVUyUDlybFhSbkNiQURnTEMxNUQxV092VktLVnhpU1N1Yi0zb3NZTllzZ25pcHN4eWY0R2lLR2hFYmlVZHJtYzEyVWhOVnA1MHJwZlNuREpXdHB0QUNDaXhUSkhwNUVWNkdRdVFFNFBnUVpDbFlGZDRhYUxXeFRJczJRN3ZvSXlvRDBIX2xIcm8tNXFv0gGoAUFVX3lxTE9oRjVoNnhrYjZfZEdacjNKNE5lT0dUM3NmeW1COGhqbzl3RkpWd1lWek9qbjIyQ2lWVHhiUEY0M29RZDFTTmZTVFdJWDdOUkVhSUQ1QVd3SjRmam1FNHVaS0RYQTBJd1ZiWUtzemhnb1l0THFZNXgtYjZSSldRS0FWRlMyaFl1dG9WMHhMZ0tBNGtheXdSZTJ0am1qU1F5RXpLb2VZOVc3bQ?oc=5",
+      "title": "Amazon increases base pay cap from $160K to $350K citing the hot job market",
+      "snippet": "Malcontent News, 2022-02-08T08:00:00+00:00",
+      "publisher": "Malcontent News",
+      "published": "2022-02-08T08:00:00+00:00",
+      "published_date": "2022-02-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3RpRjJsSVduLTg5RTQ1YnAyaUxVREVqX1VwUW5WTmhGNU5mM1BucmFQbEQtUy1FclREaFdXbTVfbmJHb2FqZDRjZ3ZRQzJZZ0x5SlUyM0pUa29YQVBEeFZqMExMdlpyZFhRWEt5TjdlRlVtUnFpTWF0MmlaY1dCYkFsZVRxalI0ZldSOWp6eXdzcDNyN29jSk14ZkFadVRTalFxYlNwdGp0ZWl6UUlmWkpvUnBQQ2lkZ0ZpOFp1dEVyeXRHRHc5UEoxbkNuWlVm?oc=5",
+      "title": "Amazon Web Services owns 11.9 million square feet of property, leases 14.1 million square feet",
+      "snippet": "Data Center Dynamics, 2022-02-08T08:00:00+00:00",
+      "publisher": "Data Center Dynamics",
+      "published": "2022-02-08T08:00:00+00:00",
+      "published_date": "2022-02-08",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnVwRmY2djdyQ3RRZnc2NDExZzZ1dlZaRU8wc2paNnVuYzhRY1k0UVJ2OEJZOW5qWXFNdlk3MDlQMVJ4aG1Cd05LX25lUzFPbnZTbTRCRUlQbGdxTHFya0RjQzdKQWJFQ21NdmJVcmQyaUpFMWpubzZrbkhfMG1UWG03UTNadFZQYXZPWmlwZGUzbndlaFFmZWRwSlI0SEFmeUZzcUlR?oc=5",
+      "title": "Velodyne issues warrant for 39.6 mln shares to Amazon subsidiary",
+      "snippet": "Reuters, 2022-02-07T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-02-07T08:00:00+00:00",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSWRJZzBHcFF5MktLSWZaajFFdUZkNW14b2d0NFhrZEt1OGhpVE9SalhlUktaUHFqSjJjOUxzRFZzcGx4a2pSVENBRV83ZmxBZGdnbkc0M1pBajltTGtkUnBYYmpUQzJUb2RuN1BIYW13VzNuSGkwcnRVYmlVcDJVRkNQMW5keWNKSXJNUjZfMHZ5dGdlRkpuNm51Nm5zZXZNNTBnTXAySWtMVF8yU19TM0hnQllQbnd6cWNpeFZZeWg0YTNNSjZqVXYxUHRKYzBXcU5aczF3aw?oc=5",
+      "title": "Opinion | The Case for Splitting Amazon in Two",
+      "snippet": "WSJ, 2022-02-07T08:00:00+00:00",
+      "publisher": "WSJ",
+      "published": "2022-02-07T08:00:00+00:00",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXlHTUtucElDOHZ6c3h3bzlSTDhOWi0wVWtnbXV6RVdvQkNkZ3JOWnIxakF4R0llcU9TdGYyQ0ZvdXN2M1JfZW5JRUhrWlNJMks2c2FpVXpHRVBKWHNfSjFnWkxERERTVGQyRnNXVDhKSW5rd21XQXAtRFdaeFNXWmx5cGRqRkN1Z0tZcy1TRE5USlg5UTBlcWxYWDlwcnpCb2VXbXc2bEdRNS1pZ2tCaDBBc3JVdjlPVGNzNDNubkk2emczLVE?oc=5",
+      "title": "Amazon more than doubles max base pay to $350k for corporate and tech workers, citing labor market",
+      "snippet": "GeekWire, 2022-02-07T08:00:00+00:00",
+      "publisher": "GeekWire",
+      "published": "2022-02-07T08:00:00+00:00",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93YXdRTlgxWnRuMDZjZlNjU0R2MW1pVTIza1pHOXJYMm9HdUxSNDFXQXNZZnFRR2psQTBOVkVndG96SlY4cTBqa1dfUTlxVEpVVENoeHl5VW1kb1FqUjRZNE9WWmNaU1lvazA0NG5UbEpNRXRnNTY3eURwYw?oc=5",
+      "title": "Amazon doubles its cap on base salaries for corporate employees. (Published 2022)",
+      "snippet": "The New York Times, 2022-02-07T08:00:00+00:00",
+      "publisher": "The New York Times",
+      "published": "2022-02-07T08:00:00+00:00",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzNkQXV1UzZBSU5nb24yc3BPczc0eFBFNTEtb3BfdWpJSXVGSE82NVZubFgyelNWa01wdGYtRnRSMk5fc0JuNXVHbFhGb2k0VmJHVDJmb0lfOGRqZmpZSjNzbXZVcTFQMkV4X3RUN2hvTVBfeUdKamt2UmdnREluU0QzRVlYdnBnbVc4Z2pEVFU5SE5uUmRkWmVVRU9oWFk2eEl6a19ZSnhqQVU0ZncydVJmODdMWjdObGJnejlPU3dzNzFBbnlVdEdfTQ?oc=5",
+      "title": "Amazon Avoids More Than $5 Billion in Corporate Income Taxes, Reports 6 Percent Tax Rate on $35 Billion of US Income",
+      "snippet": "Institute on Taxation and Economic Policy, 2022-02-07T08:00:00+00:00",
+      "publisher": "Institute on Taxation and Economic Policy",
+      "published": "2022-02-07T08:00:00+00:00",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXpZY2MwUDQzNFdOWHVXX1dlajNqenZhcFJfZ1Y0a0FjZHhkd2dQNW0zMWxSVkpJTnNvMTBCLS1SdjRjSmZUU0ZyWnlEckZ3aU40LWhZSE9GcmVRNmxkaGlvSlZIeFNCa2psM3NNUXJqVERObUNnM3Frcks2Q0RSOTFHal80LTFFNy1ERkdQUVFLNTQ1N3VSNkhnbXI4V3hDVFF3TGd1RGxCY253N3c4VVFna0JkdGxh0gG-AUFVX3lxTE45RlZpem5zTWI3LTJ0M0hTSXZZcXFWNkhJYXUzRE1iZmo1X1BRUmUtajNqQVRMYjAyXzdyWTAweWRSY0lxcDdUVlAxdjhhbWFVVWRqa1VMd2dMZGVGRXJfQjBjV1JCMWxGWjFXenZ4SlJtQ2szb0k5ZmRJSEJFSnNoUGd3Q1I1TkcxR2NGSGdjcW9FTHBLU3RVazF4TS1Zbm8zZXNnMmd2dnAtMGcyaUdNNEFZdjRDc25NOFFpY1E?oc=5",
+      "title": "PS5 UK stock updates LIVE: GAME, Smyths Toys, ShopTo, Argos, Amazon",
+      "snippet": "Daily Express, 2022-02-06T08:00:00+00:00",
+      "publisher": "Daily Express",
+      "published": "2022-02-06T08:00:00+00:00",
+      "published_date": "2022-02-06",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AMZN/history",
+      "title": "AMZN daily price history (Yahoo Finance)",
+      "snippet": "close 161.1895 on 2022-02-09",
+      "published_date": "2022-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000028/amzn-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-29",
+      "published_date": "2021-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-04",
+      "published_date": "2022-02-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000002/amzn-20220203.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-03",
+      "published_date": "2022-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 97197300,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": -2.52,
+      "return_5d_pct": 7.02
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2022-02-04",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000002/amzn-20220203.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-29",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000028/amzn-20210930.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "point_in_time": "facts filed on or before 2022-02-09",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 137412000000,
+        "latest_quarter_filed": "2022-02-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 469822000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 14323000000,
+        "latest_quarter_filed": "2022-02-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 33364000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 28.27,
+        "latest_quarter_filed": "2022-02-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 65.96,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 508844410,
+        "as_of": "2022-01-26",
+        "filed": "2022-02-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 36477000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48744000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 82020376026,
+      "pe_ttm": 2.44
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

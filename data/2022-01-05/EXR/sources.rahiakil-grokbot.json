@@ -1,0 +1,195 @@
+{
+  "ticker": "EXR",
+  "date": "2022-01-05",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-05",
+  "news_cutoff": "2022-01-05T21:00:00Z",
+  "generated_at": "2026-12-08T18:34:30Z",
+  "collected_at": "2026-12-08T18:34:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Extra Space Storage\" stock after:2022-01-01 before:2022-01-06",
+  "news_stats": {
+    "raw": 1,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EXR/history",
+      "title": "EXR daily price history (Yahoo Finance)",
+      "snippet": "close 217.74 on 2022-01-05",
+      "published_date": "2022-01-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001289490.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-05",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001289490.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6798 Real Estate Investment Trusts",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021021482/exr-20210930.htm",
+      "title": "SEC 10-Q filed 2021-11-03",
+      "published_date": "2021-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021003458/exr-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-26",
+      "published_date": "2021-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021020632/exr-20211027.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1289490/000117911022000252/edgar.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 608945,
+      "volume_vs_avg_20d": 1.13,
+      "return_20d_pct": 4.33,
+      "return_5d_pct": -3.41,
+      "dividend_last": {
+        "ex_date": "2021-12-14",
+        "amount": 1.25
+      },
+      "dividends_ttm": 4.5,
+      "dividend_yield_ttm_pct": 2.07
+    },
+    "company": {
+      "sic": "6798",
+      "industry": "Real Estate Investment Trusts",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0001289490.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2021-11-03",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021021482/exr-20210930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021020632/exr-20211027.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-26",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1289490/000162828021003458/exr-20201231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 3750,
+      "value_bought": 0,
+      "value_sold": 822188,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1289490/000117911022000252/edgar.xml"
+      ],
+      "net_shares": -3750,
+      "net_value": -822188,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001289490.json",
+      "point_in_time": "facts filed on or before 2022-01-05",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 412492000,
+        "latest_quarter_filed": "2021-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 1503469000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 188016000,
+        "latest_quarter_filed": "2021-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 714285000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1.41,
+        "latest_quarter_filed": "2021-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.38,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 133891804,
+        "as_of": "2021-11-01",
+        "filed": "2021-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 81281000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 560613000,
+        "as_of": "2018-09-30",
+        "filed": "2018-11-06",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 29153601403,
+      "pe_ttm": 40.47
+    },
+    "universe": {
+      "sector": "Real Estate",
+      "sub_industry": "Self-Storage REITs",
+      "tier": "sp500"
+    }
+  }
+}

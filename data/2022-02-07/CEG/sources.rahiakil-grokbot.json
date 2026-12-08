@@ -1,0 +1,105 @@
+{
+  "ticker": "CEG",
+  "date": "2022-02-07",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-07",
+  "news_cutoff": "2022-02-07T21:00:00Z",
+  "generated_at": "2026-12-08T07:22:31Z",
+  "collected_at": "2026-12-08T07:22:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Constellation Energy\" stock after:2022-02-03 before:2022-02-08",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1l1eWFXTEJBZ2c0Q2FoY2pBTlBmRU85MTZFdks4ZFYzRk5jMkstLTNjVkRVSE9aSE5Ra1NTeHc2SWZoVUJocVRGZmpvS1ZUNDdxblgxalZVUTFQSURENWhidlRLT2tFdDNVeHl4LXR1Rm9KcU9Cb1ZyUTBIOFliT05jaFVkRncxOEpQX1ZNWGVIV0E?oc=5",
+      "title": "Constellation Energy Corporation: Target Price Consensus and Analysts Recommendations | CEG | US21037T1097",
+      "snippet": "marketscreener.com, 2022-02-05T22:42:52+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2022-02-05T22:42:52+00:00",
+      "published_date": "2022-02-05",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmlOdG5GeF9Rck9RUS02d0NiMG1Cd3loM2pNbDNLanVTclJjeWZ4NXdqOFlIOVBkVTgwazJ6bGx1WkFCckNlSnhOZVNPUlVLV1MxTkhoNHBqb0YzM0tKX3ZlZ2JaZGFrUUlUdXV1bmRJaFZIenRlcmtPMnV5V1NlVTFLc1ZhQTV0UHRURktESjdiQ3NnUjMyMVdYM0g5WHo5YjhFZUd1N1E5akN4N0gySjY5Rkh6SDR6RjVvcmI4NjV4c1VTV3Fkcw?oc=5",
+      "title": "Constellation Energy splits from Exelon, aims to colocate data centers at power plants",
+      "snippet": "Data Center Dynamics, 2022-02-04T08:00:00+00:00",
+      "publisher": "Data Center Dynamics",
+      "published": "2022-02-04T08:00:00+00:00",
+      "published_date": "2022-02-04",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CEG/history",
+      "title": "CEG daily price history (Yahoo Finance)",
+      "snippet": "close 46.07 on 2022-02-07",
+      "published_date": "2022-02-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-07",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001868275.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3111254,
+      "volume_vs_avg_20d": 3.03,
+      "return_5d_pct": -4.02
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "PA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001868275.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
+      "point_in_time": "facts filed on or before 2022-02-07"
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Electric Utilities",
+      "tier": "sp500"
+    }
+  }
+}

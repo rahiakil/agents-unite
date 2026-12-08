@@ -1,0 +1,171 @@
+{
+  "ticker": "CMG",
+  "date": "2022-02-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-24",
+  "news_cutoff": "2022-02-24T21:00:00Z",
+  "generated_at": "2026-12-08T05:55:18Z",
+  "collected_at": "2026-12-08T05:55:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Chipotle Mexican Grill\" stock after:2022-02-20 before:2022-02-25",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CMG/history",
+      "title": "CMG daily price history (Yahoo Finance)",
+      "snippet": "close 29.6922 on 2022-02-24",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058090.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001058090.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000156276221000375/cmg-20210930x10q.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000011/cmg-20211231x10k.htm",
+      "title": "SEC 10-K filed 2022-02-11",
+      "published_date": "2022-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000005/cmg-20220208x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-08",
+      "published_date": "2022-02-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 19187000,
+      "volume_vs_avg_20d": 1.03,
+      "return_20d_pct": 9.29,
+      "return_5d_pct": -5.76
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001058090.json"
+    },
+    "filings": {
+      "form4_30d": 16,
+      "form4_90d": 24,
+      "10-K": {
+        "filing_date": "2022-02-11",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000011/cmg-20211231x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-08",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000005/cmg-20220208x8k.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1058090/000156276221000375/cmg-20210930x10q.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058090.json",
+      "point_in_time": "facts filed on or before 2022-02-24",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1960633000,
+        "latest_quarter_filed": "2022-02-11",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 7547061000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 133475000,
+        "latest_quarter_filed": "2022-02-11",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 652984000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 4.75,
+        "latest_quarter_filed": "2022-02-11",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 23.21,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 28031948,
+        "as_of": "2022-02-04",
+        "filed": "2022-02-11",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 846230000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-11",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-11",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 832330206,
+      "pe_ttm": 1.28
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

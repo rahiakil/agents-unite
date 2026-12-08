@@ -1,0 +1,88 @@
+{
+  "ticker": "FERG",
+  "date": "2022-02-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-25",
+  "news_cutoff": "2022-02-25T21:00:00Z",
+  "generated_at": "2026-12-08T05:48:58Z",
+  "collected_at": "2026-12-08T05:48:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Ferguson Enterprises\" stock after:2022-02-21 before:2022-02-26",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FERG/history",
+      "title": "FERG daily price history (Yahoo Finance)",
+      "snippet": "close 154.15 on 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002011641.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5070 Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 41825,
+      "volume_vs_avg_20d": 1.66,
+      "return_20d_pct": 0.2,
+      "return_5d_pct": 2.32,
+      "dividend_last": {
+        "ex_date": "2021-10-28",
+        "amount": 1.665
+      },
+      "dividends_ttm": 4.194,
+      "dividend_yield_ttm_pct": 2.72
+    },
+    "company": {
+      "sic": "5070",
+      "industry": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002011641.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011641.json",
+      "point_in_time": "facts filed on or before 2022-02-25"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Trading Companies & Distributors",
+      "tier": "sp500"
+    }
+  }
+}

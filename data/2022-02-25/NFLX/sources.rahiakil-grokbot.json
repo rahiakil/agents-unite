@@ -1,0 +1,240 @@
+{
+  "ticker": "NFLX",
+  "date": "2022-02-25",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-25",
+  "news_cutoff": "2022-02-25T21:00:00Z",
+  "generated_at": "2026-12-08T05:48:58Z",
+  "collected_at": "2026-12-08T05:48:58Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2022-02-21 before:2022-02-26",
+  "news_stats": {
+    "raw": 16,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 3,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTC1LS1JpcUdDTmptYXN1c1ZDeXkxbGN5QkpKU1BPOFRYcDBuQXVpbk9sMGVQUzBiWG5YMExpZVU2MGZ1YmJocjZMRVdaNThfYXl6eXhUQ0xIdEQ1U3BHOW9qTEpKRGJhSWhrXzhNY1VzbXNYRUFEeXh3UjhKVmF1ME01Q0xPVWJLdE0wM19PWlZmVkJ1N0E?oc=5",
+      "title": "The leading SVOD platforms in the United Kingdom 2021: Netflix, Amazon Prime Video, Disney+, Hulu, Apple TV+ and more",
+      "snippet": "Parrot Analytics, 2022-02-24T08:00:00+00:00",
+      "publisher": "Parrot Analytics",
+      "published": "2022-02-24T08:00:00+00:00",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU01xUUJzWGFiWmxUbmp4N0FwallGazQ5UWR1X1Nac05pbWJhX2RzN0ZyZ3NzWjhkVDBRejQyVGFrNmczcVBnS3hxVU54RVBTOGgzWUh6V1l5ZEJzYWFxZlBJMXZfdF9mQ21HNkZ5RlBTUi1EVlNDQVFndTNzNXZBMVlOZHA?oc=5",
+      "title": "The leading SVOD platforms in Spain 2021: Netflix, Movistar+, Amazon Prime Video, Disney+, Apple TV+ and more",
+      "snippet": "Parrot Analytics, 2022-02-24T08:00:00+00:00",
+      "publisher": "Parrot Analytics",
+      "published": "2022-02-24T08:00:00+00:00",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQm9VbThubEZRbEdYejNpeGNPbFZ0X1BJbzJqeGwtLVB3bWFMQWVSODhnRVMzMUxZb3l2Z1kwai1kbnVvY1FIUlJNWVE1a0lrc2hteEFmY29WNWlNQ0RGczhRTDR5azhIVXdiZ3VrcGdSdTlrTGhYRlJaWUpjeElubU03b1RpVTQ?oc=5",
+      "title": "The leading SVOD platforms in Germany 2021: Netflix, Amazon Prime Video, Disney+, Apple TV+, Hulu and more",
+      "snippet": "Parrot Analytics, 2022-02-24T08:00:00+00:00",
+      "publisher": "Parrot Analytics",
+      "published": "2022-02-24T08:00:00+00:00",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNak9Cei1zbklBZUNHTktCVnlldHFZeDhvdVRTSDROTExnZ1pQSkJXSXN4Ykd0VEpJTFFlYl9VaU1vb21YUHVtZVU4bHJsR1JiZVNRVlBSVmpDZzVCU3RpNl9sTE1GblVHUkVvTzdvbk5Vc3l1QVp2b3Z2RkxmN1dHcF96Wmg1UQ?oc=5",
+      "title": "The leading SVOD platforms in France 2021: Netflix, Amazon Prime Video, Disney+, Hulu, Apple TV+ and more",
+      "snippet": "Parrot Analytics, 2022-02-24T08:00:00+00:00",
+      "publisher": "Parrot Analytics",
+      "published": "2022-02-24T08:00:00+00:00",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0E1b2p3cW15TWdnSzJLVGM2UW54MWFMZDZXSmlLVWcySFdfcDlWMEZVbG9iZEJjQWVwWURKRFRPaUc4VG9LR0xBdGtHamxST1hIa0M5aE9nZGNUaXhmd3BNYkhMUGt0SmhjMUR5amxwVmktMVNtQ3g2bi10ZEhsNno3ZnQtQm9TMF9YcHZXVlBmZnFiUHBOX3NkMVRIWTZfZ0V5OWxfMmdhVXBHczBWOUJrcw?oc=5",
+      "title": "Netflix\u2019s Avatar: The Last Airbender Shares Latest Fire Nation Casting",
+      "snippet": "ComicBook.com, 2022-02-24T08:00:00+00:00",
+      "publisher": "ComicBook.com",
+      "published": "2022-02-24T08:00:00+00:00",
+      "published_date": "2022-02-24",
+      "date_precision": "day",
+      "lexicon_compound": -0.052,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ZFNEU0wyQ3JZSUhQVTlFMl8xbUltaGRUM0VXNzFZWnVUbWE1cDYzNENnUEZtZEs3MFItOFA3Z0xPR3p6QklnejdMczB5dHdmSEp1RHlKdThnY2g0bGJaOUd3blVPeUhIcmNnY3FaN3Q0LVN5bll6aEJBOXhhMjA?oc=5",
+      "title": "Transformers Will Debut Its New Show on Netflix Next Month",
+      "snippet": "ComicBook.com, 2022-02-23T08:00:00+00:00",
+      "publisher": "ComicBook.com",
+      "published": "2022-02-23T08:00:00+00:00",
+      "published_date": "2022-02-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZjhsWC1VcHowUHF2OXZ2c1E1dU1JUWJGaW5yeFBHVFdlR2gyekJEWHNrNXdyazA4dzBSdjlldFhyenlXQUszX2N1M0tTR0ZoaW5QR2pfMXl3OU16MzZnS0RucGJQRHFuWHppMFU0ZFNVbTZ1Qm9Wd1EwVFR1cjZ6OG9mX0hVb1FRUVlENkN4OWlXdG5TRmsyTjY3cDZTdmRTMjk1U3d5WU1iTk5LX0xwUXY2cXpNUklfVmc?oc=5",
+      "title": "Randeep Hooda shares his first look from Netflix 'CAT'",
+      "snippet": "ANI News, 2022-02-23T08:00:00+00:00",
+      "publisher": "ANI News",
+      "published": "2022-02-23T08:00:00+00:00",
+      "published_date": "2022-02-23",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0F4QkplZzdKcUUwTHJuTDd6WFpPUlpRaklKZXdzb25sMFQ3dFBqYmxSbE9nQVRQSF9hZXpPUlg0U25TU0xDdEpIMnRYNVJpRU1EVlZZcngtMU5WSXpFUkg3SzZidU9leXpQZk9DRklWbXRrQkloNDJ3ZGQyMmtCMDkzNGE0R2sy?oc=5",
+      "title": "Taylor Tomlinson\u2019s Comedy Special \u2018Look At You\u2019 Gets a Hilariously Heartwarming Trailer at Netflix",
+      "snippet": "Collider, 2022-02-22T08:00:00+00:00",
+      "publisher": "Collider",
+      "published": "2022-02-22T08:00:00+00:00",
+      "published_date": "2022-02-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.807,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFdLSzVOU05WVVVqQ0plb0FTM3EtS3VCWGdhbEdiMVppa0ZDZm8tcTR1dHN0ZkRkdEJ1Q0d2Vl9nUHkzeFM2b05tSV9IVkZRVExOUk5DNERuaW5NeVg1YjFDYUxXejdYejZOX1U2eHFFRjNoRGtnRTNNaG04STRlUWVNOEZWdUJ1?oc=5",
+      "title": "Netflix to Invest $45 Million Annually in French, European Movies",
+      "snippet": "Variety, 2022-02-22T08:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2022-02-22T08:00:00+00:00",
+      "published_date": "2022-02-22",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 39.08 on 2022-02-25",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-25",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 98736450,
+      "volume_vs_avg_20d": 0.49,
+      "return_20d_pct": 1.06,
+      "return_5d_pct": 1.07
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2022-02-25",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 7709318000,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 29697844000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 607429000,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 5116228000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1.37,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 11.55,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 443963107,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-27",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6055111000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14693072000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 17350078222,
+      "pe_ttm": 3.38
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

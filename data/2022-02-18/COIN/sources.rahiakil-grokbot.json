@@ -1,0 +1,136 @@
+{
+  "ticker": "COIN",
+  "date": "2022-02-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-18",
+  "news_cutoff": "2022-02-18T21:00:00Z",
+  "generated_at": "2026-12-08T06:18:16Z",
+  "collected_at": "2026-12-08T06:18:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coinbase\" stock after:2022-02-14 before:2022-02-19",
+  "news_stats": {
+    "raw": 9,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 5,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUFvRmV5TkxURW5BZElURy1IMGh1LW9vQ251V1lsd3JYU2Raek1vWS14ajBxREVKNXRWUjVtMEpuM2VtQ3FJcmwtZHV5Z1FQdGlUNnFQWVVXb1F4d0lYMEtfQ2ZrWk0xTVdLV1pmWHhXa2NkMlgwMEJVLUhWVEplX29QZU5Ed1RqcTl30gGQAUFVX3lxTE0wNllFZlE4UHlzd1dwdWE4aE1qU0Y2SGNwcl9WM0FzcXFJazdCMGtoMFM5Z3VGaEVwS05zeVl0SnJnd1YyUmhCdEcyakhZOFVRa25abHhpNWFsUzlnbXkyQUp1ZUlwYzhPYXNvTmwyQUphckI1YU4xWUs5cFl5Wk1oZTFzMUo2T1J5dUc4VXp1QQ?oc=5",
+      "title": "Thailand\u2019s Bitkub wants to become the \u2018Coinbase\u2019 of Southeast Asia",
+      "snippet": "KrASIA, 2022-02-17T08:00:00+00:00",
+      "publisher": "KrASIA",
+      "published": "2022-02-17T08:00:00+00:00",
+      "published_date": "2022-02-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNW5SM3dqTkE1THFONmxFNTh3TjNJMG1PdENLcWJzY2UteXpqZzh6OWliMnpicEZRQVVIUUlyUkhRVkYzU3EyX3Z4bDF2bjFKT1h6emEwdGtzbllpSUNIUnh3ZHBCSG0zTVJjRGpIWUtlbWJEbVJyZ0ZIcDhFVFBIRjhqaEd0X1NRWlgzdDNTalF1cEpxalhSWndlbGdMQUExN2o4d0xFZFpyOGRLMTMxT3lJbWlJN0Mz?oc=5",
+      "title": "Coinbase Enables Mexican Users to Easily Cash Out of Crypto Sent to Them",
+      "snippet": "CoinDesk, 2022-02-15T08:00:00+00:00",
+      "publisher": "CoinDesk",
+      "published": "2022-02-15T08:00:00+00:00",
+      "published_date": "2022-02-15",
+      "date_precision": "day",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COIN/history",
+      "title": "COIN daily price history (Yahoo Finance)",
+      "snippet": "close 189.16 on 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001679788.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5735285,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -1.46,
+      "return_5d_pct": -2.76
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001679788.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679788.json",
+      "point_in_time": "facts filed on or before 2022-02-18",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1311908000,
+        "latest_quarter_filed": "2021-11-10",
+        "concept": "us-gaap:Revenues"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 402343000,
+        "latest_quarter_filed": "2021-11-10",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1.92,
+        "latest_quarter_filed": "2021-11-10",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "cash": {
+        "value": 15340625000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-10",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3382185000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-10",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      }
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

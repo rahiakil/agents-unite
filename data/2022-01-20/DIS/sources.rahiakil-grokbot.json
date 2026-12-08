@@ -1,0 +1,295 @@
+{
+  "ticker": "DIS",
+  "date": "2022-01-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-20",
+  "news_cutoff": "2022-01-20T21:00:00Z",
+  "generated_at": "2026-12-08T17:22:57Z",
+  "collected_at": "2026-12-08T17:22:57Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2022-01-16 before:2022-01-21",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTVBQ3l4UGNGRGNRNmVNbFVMVXNEQjI1WmZhY3hfb29RbGlkeUxMWkRUWDFhTDUtbFdFUEZHVGRzUldUX2ZMMnA2Tld0U05vTUxWeF9XRXdkNVpsZkpLbDJlSHZCbnN2ek4wamhWQW5tMVdlbG5iSG5YUV9DZ3dJQlcxLUYySXpUeEpxRTc3bU9PZVk?oc=5",
+      "title": "Disney names Rebecca Campbell as international content group lead",
+      "snippet": "Yahoo Finance, 2022-01-19T08:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2022-01-19T08:00:00+00:00",
+      "published_date": "2022-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDhiV0VCMUVJM3Z4bDdnTTc3a3lOeGxnUkxFOUlUekllNll5Z1BWMldQcHJvMUxDSFBpUE9BdDN6Vm04TnpzSEItTnhJclduR3U2M2hYWHRpR241ZjJpblZGcTNnamJSRm05aFA2QUdKVW1ESzUxbVh4RlBJTFJfQmJSRTdCSlNOZ3FLWUJCUkJ6dXRqQmlQbGh6MEhvVHpnelNwc3o0MA?oc=5",
+      "title": "Disney CEO Bob Chapek\u2019s Annual Pay Tops $32M in Fiscal 2021, Bob Iger Makes Nearly $46M in Final Year",
+      "snippet": "The Hollywood Reporter, 2022-01-19T08:00:00+00:00",
+      "publisher": "The Hollywood Reporter",
+      "published": "2022-01-19T08:00:00+00:00",
+      "published_date": "2022-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdRdHFZcFAtRklHWWtSenZYU3FnZHUtdGpqTDV0d2FzaktDQW5ka2tVX3FMdUUtbi1OeFZLWm96eWNuSVM1clJfaWxSR0dJRkFLbUhxbTF6SjlQWUhySVlzRXdvN1BpLXp5WmNKOHFkaVJqZ0Y2Ry1rMS1raGVWMTlGekpya1RsZW1HUzhZU0ttRVJK?oc=5",
+      "title": "Disney CEO Bob Chapek, Bob Iger Pay Packages More Than Doubled in Fiscal 2021",
+      "snippet": "Variety, 2022-01-19T08:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2022-01-19T08:00:00+00:00",
+      "published_date": "2022-01-19",
+      "date_precision": "day",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2hMQjZOSVNKUHdBN21KalpRMDB6R01LeWFmaVc2b2hDelBiUVNubWNpWU9sZXpvV0NsWUVrVXoxTXc2Szh4MHdmZlhZZ29Qb2QtOWxEUDh2WFhhOEFyZVdKalptV0dYMjU5ZW1LdnpHQUh6eDhjMThvN19BS3pGMmktWGo5VnY0djRSSTZ2QnFwUTFFRWZEczJJVQ?oc=5",
+      "title": "Disney CEO Bob Chapek's pay doubles to $32.5 million as cash bonuses return to the Mouse House",
+      "snippet": "Los Angeles Times, 2022-01-19T08:00:00+00:00",
+      "publisher": "Los Angeles Times",
+      "published": "2022-01-19T08:00:00+00:00",
+      "published_date": "2022-01-19",
+      "date_precision": "day",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2d0YWx3VmZUWXZ6ZVhTVGo4UExaX2E2RFl3T2VSb1otVGRMNWJhaHdBMFVmRUp6S0hsal9HSEhDbDE5U3M3eVh1c3FVLTV2TW5tS1hpWVFVaVRrVUc5MElvSGxlN0hUdUFkdHJCZDczenZkNzZwdTRFcEJOZTJlcmlGb2dpTTVEdGVNQkloTExIYU9RQUc0VlduRzNxVXVEV1hralBQM0xIWGItZVlTQlRHTExfM05qMzk4NTlMU09yNExT0gHKAUFVX3lxTE9VUXV1SWRLU3E5R1JWbVhVTDkzUlFkbzIwQVVydHpNaWRkbDl2a3JIbVNManhjZXFydlY2d2RzWmZTa2l5SXl0OWNfSnJncVdkaHgxbjdjQTBob2hRVENCc3NScjVCLXZ1d2M0TkxlVW1qWkZDZGpibHRPbG9HdTBPMHlpTWJ6T09icHVlVFhSdkxGMUVJU3h2SnRGbEdYVk5lMHF1WmgzdjJFRVo1QkNHWmpXODVrTXhzOU1BMUNObUotTGt6X2l1a1E?oc=5",
+      "title": "Tokyo Disney Resort is set to bring back the snacks and sweet treats at limited park stores",
+      "snippet": "SoraNews24, 2022-01-18T08:00:00+00:00",
+      "publisher": "SoraNews24",
+      "published": "2022-01-18T08:00:00+00:00",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZXdvSWdZOFU0N1U4bFNDR3BkWFp6Y202THRfdzBJdDFaTDBTelhVa2I2MTlNN2o3MFpUQnZzTHhoVlhkNEdTOVloMG41V0JibGVhcGJ1QzN0c1Nxemo1Yks2TVpYYXBVMXBjWDI5Ti1MNGlxblNZTHdyTGJxVDd3YzVHNGpqYWJYa2hONmFLb096UlBrN1U5Y1VxNFNqUGM?oc=5",
+      "title": "Disney fans are obsessed with Primark's new Mickey Mouse bar cart - and it's only \u00a350",
+      "snippet": "www.hellomagazine.com, 2022-01-18T08:00:00+00:00",
+      "publisher": "www.hellomagazine.com",
+      "published": "2022-01-18T08:00:00+00:00",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXpwenFqMWp3TkhJMldJaDBqRUV3QVNBcjFHbU8zakVoVndOLTFXQWtZWTJCWmJxMy1ZcUdlTXphN1E4OWNYczJWQXB5cEs5LXR0S1NJYjdjNmJkUUpMYTVHVmQwbXFRRVk2VGNZV2p1YWk4ZjB1TjBmeXhNNm5CY1FVNHJJYUZsMWJldzlLX0o4TVFjMl9SQUln?oc=5",
+      "title": "Disney and Sony topped the US box office in 2021, thanks to Marvel. Here's how Hollywood's studios stacked up.",
+      "snippet": "Business Insider, 2022-01-18T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-01-18T08:00:00+00:00",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.802,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekhUWWpUczgyM3I2TzVlUV9IZFpPQmhIdXpwTFhmNnhVTTVGYnlGcXBGZTM0amtKcUlKSl9ERkt4V0FRX1JLZkx0c3JFdzhzTTg2UVZSdnJsaWhMNmV2clloME9mamJUcVh1M2x1T3BMdjFaQXpDV3JVYkg2d1BlRVdMcDZGMlk4UkdmU1NOd2k?oc=5",
+      "title": "Disney Has Evolved Star Wars Into A Trailblazing Transmedia Franchise",
+      "snippet": "ScreenRant, 2022-01-18T08:00:00+00:00",
+      "publisher": "ScreenRant",
+      "published": "2022-01-18T08:00:00+00:00",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 147.62 on 2022-01-20",
+      "published_date": "2022-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000181/dis-20210703.htm",
+      "title": "SEC 10-Q filed 2021-08-12",
+      "published_date": "2021-08-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm",
+      "title": "SEC 10-K filed 2021-11-24",
+      "published_date": "2021-11-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000214/dis-20211110.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-11-10",
+      "published_date": "2021-11-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000034/wf-form4_164255345965738.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000032/wf-form4_164220840389761.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9914685,
+      "volume_vs_avg_20d": 1.19,
+      "return_20d_pct": -2.27,
+      "return_5d_pct": -6.45
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 26,
+      "form4_90d": 36,
+      "10-K": {
+        "filing_date": "2021-11-24",
+        "report_date": "2021-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-11-10",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000214/dis-20211110.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-08-12",
+        "report_date": "2021-07-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000181/dis-20210703.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 45342,
+      "value_bought": 0,
+      "value_sold": 7011527,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000034/wf-form4_164255345965738.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000174448922000032/wf-form4_164220840389761.xml"
+      ],
+      "net_shares": -45342,
+      "net_value": -7011527,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2022-01-20",
+      "revenue": {
+        "latest_quarter_end": "2021-10-02",
+        "latest_quarter": 18534000000,
+        "latest_quarter_filed": "2021-11-24",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-10-02 minus 9M to 2021-07-03",
+        "ttm": 67418000000,
+        "ttm_end": "2021-10-02",
+        "ttm_basis": "FY ended 2021-10-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-10-02",
+        "latest_quarter": 255000000,
+        "latest_quarter_filed": "2021-11-24",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2021-10-02 minus 9M to 2021-07-03",
+        "ttm": 2507000000,
+        "ttm_end": "2021-10-02",
+        "ttm_basis": "FY ended 2021-10-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-10-02",
+        "latest_quarter": 0.09,
+        "latest_quarter_filed": "2021-11-24",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-10-02 minus 9M to 2021-07-03",
+        "ttm": 1.1,
+        "ttm_end": "2021-10-02",
+        "ttm_basis": "FY ended 2021-10-02"
+      },
+      "shares_outstanding": {
+        "value": 1817655948,
+        "as_of": "2021-11-17",
+        "filed": "2021-11-24",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16003000000,
+        "as_of": "2021-10-02",
+        "filed": "2021-11-24",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48540000000,
+        "as_of": "2021-10-02",
+        "filed": "2021-11-24",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 268322371044,
+      "pe_ttm": 134.2
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "ticker": "BA",
+  "date": "2022-03-01",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-03-01",
+  "news_cutoff": "2022-03-01T21:00:00Z",
+  "generated_at": "2026-12-08T05:35:37Z",
+  "collected_at": "2026-12-08T05:35:37Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2022-02-25 before:2022-03-02",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 2,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWFJJQnV4QTVOVU5RN2lROUdUeXNDcGhpYmxVRnVBWlN6UkZrSGNoRUduTkF6WDl6TG9pNFVBZXoyRWQ4c0ZkMkZoOWZHNjZJelhpZENOd1U1RUZab0dVTmw1b3hEVHZRdlRFdVFqaEpkeGpVUXd0S1VIVHNNWmJweE92c2JTWmdfalBfd1Mza00wQXdqVHNPOXNxU25pT1U0Q19kcEpma3gwMmFHQzRj?oc=5",
+      "title": "Norwegian Air leases 10 new Boeing MAX aircraft",
+      "snippet": "Reuters, 2022-02-28T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-02-28T08:00:00+00:00",
+      "published_date": "2022-02-28",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX25pMTVGV3NBMHBMMkNZWUs4dXYzR1B4TU5aX1lUcWtlMjA4UUREQnJlaXNON3d4YV9UUlpnV2lQZlpEY0xsTzZUVXhqU0pSY1EwdXFWR2xOZkpudmlCZWoyM3Y1S1p0YVlOMkY5QW9SdThJYmxRN0VSXzNucjZjZElPUnoxVmk5WHdva25oajVVS1V4a0tlLWYyRWpCNVFBU2R6RzRSTlo5MGthY3AtS3FxUXc?oc=5",
+      "title": "Boeing (BA) Closes Office in Ukraine, Halts Training Pilots in Russia",
+      "snippet": "Bloomberg.com, 2022-02-28T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-02-28T08:00:00+00:00",
+      "published_date": "2022-02-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSklpZjVhWFg3emRpcGlqdG05WlQwckRrakNNeXVoTUlWVy03SEllR3hTWjNwVllGYU1ZU2dhRFp3X1FsOGd5cWtGRUNHQzcwZXIyN21vMDlNTHAtQTBmdUN4YmJVQnJJYjFVQ0RXOHI0b1hFUU5zU2hkc0Z1bjFkSEt2WlVtdUxyN2wtMF9naXZ4WS1vUC1CNHBoRnFaYnRwTXlz?oc=5",
+      "title": "This Is How China's C919 Compares to Boeing and Airbus' Narrowbodies",
+      "snippet": "Business Insider, 2022-02-27T08:00:00+00:00",
+      "publisher": "Business Insider",
+      "published": "2022-02-27T08:00:00+00:00",
+      "published_date": "2022-02-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUUZEektvay1MUExFXzdsQUhpRHZ4cG9FWVUxYzRIQXJtcTZOemNMUmY0V3c5WG5zWXI2UzJ1dmp2eW4zbl91dlloMVJpZUxqSFVnckJZeTRoMS1oZTVXR1hQQ3Roa09LaVV2ZnpQblNORmdfc1k1YUJZVHMyd3RDVThQc2JDZHRyYWIweW1mdnJpQV9vZnpLSHFKMmJidTVBdHgtdjYtdzBiMDllVXVqTXhtZFo5QnR0MHUwTXFkdFN1dmZhbUhTZk95YTFNb1RnQnQ2RVJyZWYwOEZhaFd5M1RR0gHnAUFVX3lxTE1RcTNvUERiMVFoVGY2NXpIbnIwNm1jaUdQeUx6ZUM1bTNvaldLTEp5OGRhNGhMRHFaZmtOVDFMR2lucXF2ck9NdVJoWkZFR0F4WUVfc2ZPVjhxRko4U0JLMHY5TEJ6ZEpIQnhuOTFBOGR0djhwdzRKUjkwVjRRVmZScTltNmowTDBLRkthZ1l6cms2dXhhRHBjMmhUR3JOM2VzTGRLdThGSlVjMnZIeXhVckxBcDlvaHBBSFBHam41c0dVREZGVVA1UFpUOHNEVUd3QUJfTE02NmVBZFBabzdBaXRPXy1idw?oc=5",
+      "title": "Emirates may cancel Boeing 777X if delays extend beyond 2023 -report",
+      "snippet": "ET TravelWorld, 2022-02-26T08:00:00+00:00",
+      "publisher": "ET TravelWorld",
+      "published": "2022-02-26T08:00:00+00:00",
+      "published_date": "2022-02-26",
+      "date_precision": "day",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 194.91 on 2022-03-01",
+      "published_date": "2022-03-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-03-01",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000094/ba-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm",
+      "title": "SEC 10-K filed 2022-01-31",
+      "published_date": "2022-01-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000005/ba-20220126.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-01-26",
+      "published_date": "2022-01-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003733/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003732/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003730/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003731/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003729/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003728/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003727/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000122520822003726/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9140285,
+      "volume_vs_avg_20d": 1.29,
+      "return_20d_pct": -2.66,
+      "return_5d_pct": -1.93
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 25,
+      "form4_90d": 40,
+      "10-K": {
+        "filing_date": "2022-01-31",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000010/ba-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-01-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292722000005/ba-20220126.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000094/ba-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003733/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003732/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003730/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003731/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003729/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003728/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003727/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/12927/000122520822003726/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2022-03-01",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 14793000000,
+        "latest_quarter_filed": "2022-01-31",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 62286000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": -4164000000,
+        "latest_quarter_filed": "2022-01-31",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": -4290000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": -7.05,
+        "latest_quarter_filed": "2022-01-31",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": -7.15,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 582999765,
+        "as_of": "2022-01-24",
+        "filed": "2022-01-31",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8104000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-31",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 56806000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-01-31",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 113632484196,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

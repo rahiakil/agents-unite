@@ -1,0 +1,235 @@
+{
+  "ticker": "NDAQ",
+  "date": "2022-01-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-11",
+  "news_cutoff": "2022-01-11T21:00:00Z",
+  "generated_at": "2026-12-08T18:06:20Z",
+  "collected_at": "2026-12-08T18:06:20Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Nasdaq\" stock after:2022-01-07 before:2022-01-12",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 5,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVEFGS1VnMzVRZFdiNHpQUnlBaFBQVDRuYlVEQjVlVkMzT1cwcFk0ejNWbWVnWnk5ZTI0MHJxV2ZhOTQ2R202ejVCQzYydlZUeFZIWWpjanVmcTZlRWZxVVBEcU55Xy0wd1dBbWJ5dzNGYy1lTEk0WGRqUXhFckN2RzRzeGFxZHNsSE1Hd1NseUt2Z0xQSWczMDJsRVh0OG8yQldVb3UzblplUkpnei12ZkNXQTVhRVJ2NFpPcEtpdnhOU3B4X2FLRVVEeHYtT1NreF9J?oc=5",
+      "title": "Nasdaq Composite in jeopardy of a breach of key long-term trend line for first time in nearly 2 years",
+      "snippet": "MarketWatch, 2022-01-10T08:00:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2022-01-10T08:00:00+00:00",
+      "published_date": "2022-01-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NDAQ/history",
+      "title": "NDAQ daily price history (Yahoo Finance)",
+      "snippet": "close 64.1867 on 2022-01-11",
+      "published_date": "2022-01-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001120193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6200 Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019321000027/ndaq-20210930.htm",
+      "title": "SEC 10-Q filed 2021-11-04",
+      "published_date": "2021-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019321000011/ndaq-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-23",
+      "published_date": "2021-02-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312521302540/d210681d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-20",
+      "published_date": "2021-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000120919122001732/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000752/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000743/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000733/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000723/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2367750,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": -6.29,
+      "return_5d_pct": -2.45,
+      "dividend_last": {
+        "ex_date": "2021-12-02",
+        "amount": 0.18
+      },
+      "dividends_ttm": 0.7033,
+      "dividend_yield_ttm_pct": 1.1
+    },
+    "company": {
+      "sic": "6200",
+      "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001120193.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2021-11-04",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019321000027/ndaq-20210930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-10-20",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312521302540/d210681d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-23",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1120193/000112019321000011/ndaq-20201231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1120193/000120919122001732/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000752/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000743/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000733/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1120193/000120919122000723/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001120193.json",
+      "point_in_time": "facts filed on or before 2022-01-11",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1357000000,
+        "latest_quarter_filed": "2021-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 5883000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 288000000,
+        "latest_quarter_filed": "2021-11-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1153000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1.72,
+        "latest_quarter_filed": "2021-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 6.97,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 167222005,
+        "as_of": "2021-10-26",
+        "filed": "2021-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 332000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 5447000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 10733428668,
+      "pe_ttm": 9.21
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

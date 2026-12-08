@@ -1,0 +1,167 @@
+{
+  "ticker": "JPM",
+  "date": "2022-01-12",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-12",
+  "news_cutoff": "2022-01-12T21:00:00Z",
+  "generated_at": "2026-12-08T17:59:11Z",
+  "collected_at": "2026-12-08T17:59:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2022-01-08 before:2022-01-13",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYZ1RlMHZYcmtiTU9XLU5yWVFFSE9JNWwzb2ZXWndqa1BJdFdvNGxnZWhSb3oyczBGT1ZvcEtqN3NscE9lWnBqMng1VWl0V3pjQjlJX0tLTGdPaU8zaDk3RDlXME9FZnUyMVlOZUY3Y0Q?oc=5",
+      "title": "Moderna Inc at JPMorgan Healthcare Conference (Virtual) Transcript",
+      "snippet": "GuruFocus, 2022-01-10T08:00:00+00:00",
+      "publisher": "GuruFocus",
+      "published": "2022-01-10T08:00:00+00:00",
+      "published_date": "2022-01-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXBCV29mM0xvYXVqSXYzU3l6cl9CM3VSZldRdEx6Z3dEV3hRYklrVVpOWXVieUFPWkxuaUZraXlCdkpMUHk3YUNmQkU2U1dZNVNwSzA3c21HeVkwX210YWtOSVl1S25hMkFxb2QzVWZ6aE5sMGQ0YTZ3Qlhua2lCdm5RZVFhdjZPUmIzaEJoTXdCVHd5R1QzVVEwTG5yUHp5cDJaRXZDSHhaY0g5TTdwcllQdlVzTExETi1ycFdMZXU5b1Zk?oc=5",
+      "title": "JPMorgan to boost Asia private banking headcount by over 100 this year - sources",
+      "snippet": "Reuters, 2022-01-10T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2022-01-10T08:00:00+00:00",
+      "published_date": "2022-01-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 168.44 on 2022-01-12",
+      "published_date": "2022-01-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-12",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 12562350,
+      "volume_vs_avg_20d": 1.0,
+      "return_20d_pct": 5.85,
+      "return_5d_pct": 2.85,
+      "dividend_last": {
+        "ex_date": "2022-01-05",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.8,
+      "dividend_yield_ttm_pct": 2.26
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2022-01-12",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 29647000000,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 121319000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 11229000000,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 48274000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 3.74,
+        "latest_quarter_filed": "2021-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 15.84,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2955266061,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 759869000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 497785015315,
+      "pe_ttm": 10.63
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

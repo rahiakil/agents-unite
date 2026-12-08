@@ -1,0 +1,189 @@
+{
+  "ticker": "CNC",
+  "date": "2022-01-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-24",
+  "news_cutoff": "2022-01-24T21:00:00Z",
+  "generated_at": "2026-12-08T17:01:18Z",
+  "collected_at": "2026-12-08T17:01:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Centene\" stock after:2022-01-20 before:2022-01-25",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CNC/history",
+      "title": "CNC daily price history (Yahoo Finance)",
+      "snippet": "close 77.53 on 2022-01-24",
+      "published_date": "2022-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001071739.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6324 Hospital & Medical Service Plans",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000226/cnc-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-26",
+      "published_date": "2021-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000039/cnc-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-22",
+      "published_date": "2021-02-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000227/cnc-20211026.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-26",
+      "published_date": "2021-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173922000036/wf-form4_164307245537534.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3360065,
+      "volume_vs_avg_20d": 1.15,
+      "return_20d_pct": -8.49,
+      "return_5d_pct": -3.75
+    },
+    "company": {
+      "sic": "6324",
+      "industry": "Hospital & Medical Service Plans",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001071739.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 36,
+      "earnings_8k": {
+        "filing_date": "2021-10-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000227/cnc-20211026.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-26",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000226/cnc-20210930.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-22",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173921000039/cnc-20201231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 2774,
+      "value_bought": 0,
+      "value_sold": 221920,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1071739/000107173922000036/wf-form4_164307245537534.xml"
+      ],
+      "net_shares": -2774,
+      "net_value": -221920,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json",
+      "point_in_time": "facts filed on or before 2022-01-24",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 32406000000,
+        "latest_quarter_filed": "2021-10-26",
+        "concept": "us-gaap:Revenues",
+        "ttm": 121702000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 581000000,
+        "latest_quarter_filed": "2021-10-26",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 724000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1,
+        "latest_quarter_filed": "2021-10-26",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.24,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 583502932,
+        "as_of": "2021-10-15",
+        "filed": "2021-10-26",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13634000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-26",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 18594000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-26",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 45238982318,
+      "pe_ttm": 62.52
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Managed Health Care",
+      "tier": "sp500"
+    }
+  }
+}

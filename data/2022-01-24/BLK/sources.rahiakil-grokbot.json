@@ -1,0 +1,112 @@
+{
+  "ticker": "BLK",
+  "date": "2022-01-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-24",
+  "news_cutoff": "2022-01-24T21:00:00Z",
+  "generated_at": "2026-12-08T17:01:18Z",
+  "collected_at": "2026-12-08T17:01:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-01-20 before:2022-01-25",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlY4aEl6M3doR01zeTZZV0VPTkVXUE80M19fZHVaclJLT01oZVdYdF9wbnJMeXM3OHNnQkh2QkhRZEJRRWRPUXBPZTNGOFV0QzdOWFhyN0U1aVJMWjdlTXgwTlRrVC1ySV8yNUpLUGJBMWtWbENTdzZYRW1nVFAzN18zWQ?oc=5",
+      "title": "It\u2019s time to stand up to BlackRock\u2019s agenda",
+      "snippet": "WORLD News Group, 2022-01-21T08:00:00+00:00",
+      "publisher": "WORLD News Group",
+      "published": "2022-01-21T08:00:00+00:00",
+      "published_date": "2022-01-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXNaRFpSNVBmU0NncXlQLTlGQzY1aDdqZER1UnJSeGFaanFNa0VabldTS2lwWXRBTEF3dVEteko2N2xFYjlick9BZV82T3ZYQlUxZ0tEYldGb2Jxb3J6aXRfWXc1TG1fVHN5MVBDYVQ1N1Z2eW9fbWFwNmVvZHhwdkpB?oc=5",
+      "title": "BlackRock plans a blockchain and tech ETF amid crypto meltdown",
+      "snippet": "Fortune, 2022-01-21T08:00:00+00:00",
+      "publisher": "Fortune",
+      "published": "2022-01-21T08:00:00+00:00",
+      "published_date": "2022-01-21",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 786.82 on 2022-01-24",
+      "published_date": "2022-01-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 659125,
+      "volume_vs_avg_20d": 2.56,
+      "return_20d_pct": -13.91,
+      "return_5d_pct": -7.28,
+      "dividend_last": {
+        "ex_date": "2021-12-06",
+        "amount": 4.13
+      },
+      "dividends_ttm": 16.52,
+      "dividend_yield_ttm_pct": 2.1
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-01-24"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

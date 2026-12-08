@@ -1,0 +1,177 @@
+{
+  "ticker": "COR",
+  "date": "2022-01-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-28",
+  "news_cutoff": "2022-01-28T21:00:00Z",
+  "generated_at": "2026-12-08T08:06:53Z",
+  "collected_at": "2026-12-08T08:06:53Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Cencora\" stock after:2022-01-24 before:2022-01-29",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COR/history",
+      "title": "COR daily price history (Yahoo Finance)",
+      "snippet": "close 136.8 on 2022-01-28",
+      "published_date": "2022-01-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140859.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001140859.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5122 Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000045/abc-20210630.htm",
+      "title": "SEC 10-Q filed 2021-08-04",
+      "published_date": "2021-08-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000058/abc-20210930.htm",
+      "title": "SEC 10-K filed 2021-11-23",
+      "published_date": "2021-11-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000054/abc-20211104.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-11-04",
+      "published_date": "2021-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 934225,
+      "volume_vs_avg_20d": 0.92,
+      "return_20d_pct": 2.27,
+      "return_5d_pct": 4.01,
+      "dividend_last": {
+        "ex_date": "2021-12-01",
+        "amount": 1.27
+      },
+      "dividends_ttm": 6.82,
+      "dividend_yield_ttm_pct": 4.99
+    },
+    "company": {
+      "sic": "5122",
+      "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0930",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001140859.json"
+    },
+    "filings": {
+      "form4_30d": 7,
+      "form4_90d": 29,
+      "10-K": {
+        "filing_date": "2021-11-23",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000058/abc-20210930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-11-04",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000054/abc-20211104.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-08-04",
+        "report_date": "2021-06-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085921000045/abc-20210630.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001140859.json",
+      "point_in_time": "facts filed on or before 2022-01-28",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 58912421000,
+        "latest_quarter_filed": "2021-11-23",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-09-30 minus 9M to 2021-06-30",
+        "ttm": 213988843000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY ended 2021-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 436448000,
+        "latest_quarter_filed": "2021-11-23",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2021-09-30 minus 9M to 2021-06-30",
+        "ttm": 1544608000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY ended 2021-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 2.11,
+        "latest_quarter_filed": "2021-11-23",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-09-30 minus 9M to 2021-06-30",
+        "ttm": 7.48,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY ended 2021-09-30"
+      },
+      "shares_outstanding": {
+        "value": 208133361,
+        "as_of": "2021-10-31",
+        "filed": "2021-11-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3070128000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-23",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6383711000,
+        "as_of": "2021-09-30",
+        "filed": "2021-11-23",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 28472643785,
+      "pe_ttm": 18.29
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Health Care Distributors",
+      "tier": "sp500"
+    }
+  }
+}

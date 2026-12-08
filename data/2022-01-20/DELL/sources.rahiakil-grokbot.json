@@ -1,0 +1,145 @@
+{
+  "ticker": "DELL",
+  "date": "2022-01-20",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-20",
+  "news_cutoff": "2022-01-20T21:00:00Z",
+  "generated_at": "2026-12-08T17:22:57Z",
+  "collected_at": "2026-12-08T17:22:57Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dell\" stock after:2022-01-16 before:2022-01-21",
+  "news_stats": {
+    "raw": 3,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHBldGM2SWwwZFlGZXZBQzB6QllGYzQ4bjQwOUhISlBOUkZuRng2YXo5WGxhZ2RHTFRMT3FxcFZidzdzenAtUXZUZXdrbFk1WER5dmRERWpOd1hjY2NLU25QVUYwZVh1UUpfM04wTXhYMkFvRzk3aXJxOGo3elJMOTlWcHN6SjYtYTNtMnp1Wm80S3dqZXpNNjBzTXpLTG54THMzZ9IBqgFBVV95cUxOelA0cUxnTF8wUUduTlRoa1pad2EzVm5MeHRsaHZrWmNvRVZQT2dPNTNLVG5OUTlaTkJLVDFDNlE2MUhrV3E0OWdlS3RFVF8tLTRSdFpKbmhmTGtfeWN2WGt5dzdxR0tnRThsTWREaWZfRUdHSjl4dEJFNVJZcGFoRlhsdWVjUVdGQ0xnbzgzS2dLYkpnTDJHOVNmVXB0NnBnalo0MDZyaDNxUQ?oc=5",
+      "title": "Microsoft sets record for biggest tech deal ever, topping Dell-EMC merger in 2016",
+      "snippet": "CNBC, 2022-01-18T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-01-18T08:00:00+00:00",
+      "published_date": "2022-01-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DELL/history",
+      "title": "DELL daily price history (Yahoo Finance)",
+      "snippet": "close 57.4 on 2022-01-20",
+      "published_date": "2022-01-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-20",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001571996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4073615,
+      "volume_vs_avg_20d": 0.71,
+      "return_20d_pct": 3.52,
+      "return_5d_pct": -4.25,
+      "split_last": {
+        "date": "2021-11-02",
+        "ratio": "1973:1000"
+      }
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TX",
+      "source_url": "https://data.sec.gov/submissions/CIK0001571996.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
+      "point_in_time": "facts filed on or before 2022-01-20",
+      "revenue": {
+        "latest_quarter_end": "2021-10-29",
+        "latest_quarter": 28394000000,
+        "latest_quarter_filed": "2021-12-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 105115000000,
+        "ttm_end": "2021-10-29",
+        "ttm_basis": "FY 2021-01-29 + YTD 2021-10-29 - YTD 2020-10-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-10-29",
+        "latest_quarter": 3843000000,
+        "latest_quarter_filed": "2021-12-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7043000000,
+        "ttm_end": "2021-10-29",
+        "ttm_basis": "FY 2021-01-29 + YTD 2021-10-29 - YTD 2020-10-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-10-29",
+        "latest_quarter": 5.02,
+        "latest_quarter_filed": "2021-12-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 8.94,
+        "ttm_end": "2021-10-29",
+        "ttm_basis": "FY 2021-01-29 + YTD 2021-10-29 - YTD 2020-10-30"
+      },
+      "shares_outstanding": {
+        "value": 767000000,
+        "as_of": "2021-10-29",
+        "filed": "2021-12-03",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 23369000000,
+        "as_of": "2021-10-29",
+        "filed": "2021-12-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 31699000000,
+        "as_of": "2021-10-29",
+        "filed": "2021-12-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44025800000,
+      "pe_ttm": 6.42
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+---
+ticker: HQY
+date: 2026-12-03
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.14
+lexicon_score: 0.14
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-03
+news_cutoff: 2026-12-03T21:00:00Z
+generated_at: 2026-12-08T12:11:24Z
+collected_at: 2026-12-08T12:11:24Z
+---
+
+# Sentiment
+
+Sentiment score: 0.14 (neutral, lexicon)
+
+Backfilled report generated 2026-12-08T12:11:24Z from sources published at or before the 2026-12-03 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.14 over 10 headline(s) from the 72 hours before the close; 3 read positive, 0 negative, 7 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- HealthEquity (HQY) Valuation Review: Is the Stock Fairly Priced at $99.31? (GuruFocus, 2026-12-03)
+- HealthEquity: Raising My Rating As Earnings Accelerate (Seeking Alpha, 2026-12-02)
+- HealthEquity, Inc. (HQY) Stock Forecasts (Yahoo Finance, 2026-12-02)
+- HealthEquity (HQY) Q3 2027 Earnings Call Transcript (The Motley Fool, 2026-12-02)
+- HealthEquity (NASDAQ:HQY) Shares Gap Up on Better-Than-Expected Earnings (MarketBeat, 2026-12-02)
+- Why Is HealthEquity (HQY) Stock Up Today? Strong Q3 and Raised Outlook (GuruFocus, 2026-12-02)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-03 close (GuruFocus, Investing.com, MarketBeat, Seeking Alpha, The Motley Fool, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-12-03. 2 SEC EDGAR filing(s) dated 2026-12-01 to 2026-12-01. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-03 (US close) |
+| Close | 97.96 |
+| Prev close | 99.31 |
+| Change % | -1.36% |
+| Volume | 905,200 |
+| 52w range | 72.76 to 110.26 |
+| 52w position | 67.2% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Health Care / Managed Health Care |
+| SEC industry (SIC) | 7389 Services-Business Services, NEC |
+| Volume vs 20d avg | 1.00x |
+| 5d return | +0.08% |
+| 20d return | -10.00% |
+| Market cap (close x shares) | 8.02B |
+| P/E (TTM diluted EPS) | 32.12 |
+| Revenue TTM | 1.39B (to 2026-10-31) |
+| Revenue latest quarter | 350.16M (to 2026-10-31, filed 2026-12-01) |
+| Net income TTM | 256.13M (to 2026-10-31) |
+| Net income latest quarter | 71.33M (to 2026-10-31, filed 2026-12-01) |
+| Diluted EPS TTM | 3.05 |
+| Shares outstanding | 81.83M (as of 2026-11-19) |
+| Cash | 258.23M (as of 2026-10-31) |
+| Long-term debt | 931.35M (as of 2026-10-31) |
+| Last 10-Q | filed 2026-12-01 (period 2026-10-31) |
+| Last 10-K | filed 2026-03-17 (period 2026-01-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-12-01 |
+| Form 4 filings | 0 in 30d, 8 in 90d |
+
+# Notable Events
+
+- earnings: HealthEquity: Raising My Rating As Earnings Accelerate
+- SEC filing: 8-K filed 2026-12-01 (items 2.02,9.01)
+- SEC filing: 10-Q filed 2026-12-01

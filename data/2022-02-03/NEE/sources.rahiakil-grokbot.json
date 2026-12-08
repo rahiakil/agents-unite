@@ -1,0 +1,238 @@
+{
+  "ticker": "NEE",
+  "date": "2022-02-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-03",
+  "news_cutoff": "2022-02-03T21:00:00Z",
+  "generated_at": "2026-12-08T07:36:31Z",
+  "collected_at": "2026-12-08T07:36:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"NextEra\" stock after:2022-01-30 before:2022-02-04",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330822000010/nee-20220131.htm",
+      "title": "SEC 8-K filed 2022-02-01",
+      "snippet": "items 8.01",
+      "published_date": "2022-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NEE/history",
+      "title": "NEE daily price history (Yahoo Finance)",
+      "snippet": "close 75.77 on 2022-02-03",
+      "published_date": "2022-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000753308.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4911 Electric Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330821000167/nee-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-25",
+      "published_date": "2021-10-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330821000014/nee-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-12",
+      "published_date": "2021-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330822000007/nee-20220125.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-01-25",
+      "published_date": "2022-01-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000106299322001929/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000106299322001870/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000106299322001848/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000106299322001843/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000106299322001660/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13701940,
+      "volume_vs_avg_20d": 0.58,
+      "return_20d_pct": -15.56,
+      "return_5d_pct": 4.5,
+      "dividend_last": {
+        "ex_date": "2021-11-24",
+        "amount": 0.385
+      },
+      "dividends_ttm": 1.54,
+      "dividend_yield_ttm_pct": 2.03
+    },
+    "company": {
+      "sic": "4911",
+      "industry": "Electric Services",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "FL",
+      "source_url": "https://data.sec.gov/submissions/CIK0000753308.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 22,
+      "earnings_8k": {
+        "filing_date": "2022-01-25",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330822000007/nee-20220125.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-25",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330821000167/nee-20210930.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-12",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330821000014/nee-20201231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 5,
+      "sells": 0,
+      "shares_bought": 76391,
+      "shares_sold": 0,
+      "value_bought": 5841642,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/753308/000106299322001929/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/753308/000106299322001870/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/753308/000106299322001848/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/753308/000106299322001843/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/753308/000106299322001660/form4.xml"
+      ],
+      "net_shares": 76391,
+      "net_value": 5841642,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+      "point_in_time": "facts filed on or before 2022-02-03",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 5400000000,
+        "latest_quarter_filed": "2021-10-25",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 18200000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 304000000,
+        "latest_quarter_filed": "2021-10-25",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1684000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 0.23,
+        "latest_quarter_filed": "2021-10-25",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.21,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1962000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-25",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1004000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-25",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 48092000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-25",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 148660740000,
+      "pe_ttm": 62.62
+    },
+    "universe": {
+      "sector": "Utilities",
+      "sub_industry": "Multi-Utilities",
+      "tier": "sp500"
+    }
+  }
+}

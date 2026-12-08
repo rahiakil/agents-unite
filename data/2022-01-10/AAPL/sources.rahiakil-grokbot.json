@@ -1,0 +1,237 @@
+{
+  "ticker": "AAPL",
+  "date": "2022-01-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-01-10",
+  "news_cutoff": "2022-01-10T21:00:00Z",
+  "generated_at": "2026-12-08T18:12:51Z",
+  "collected_at": "2026-12-08T18:12:51Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Apple\" stock after:2022-01-06 before:2022-01-11",
+  "news_stats": {
+    "raw": 12,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1VhQ0dRT05ZanVETTIxc2pfaC1FWXR2ZXdxT0I1MGYtU1ZuQ1hQRGdFRzhKUmpjOVdkUGlHZ2pDZzJCUURKZGx5SHFHMzMzX1Z5eUJBejV1Z0cwLVRhNGp2RHlJQmw5SHpqU21Obk5QN18zYUdBZlMxSFdJWDF6V1RHaEtwNTQxY2pmb3NqakRxV3pJTC1aWmgyYlVlUWg2RmNfQWh0VWhrT21GYVYxQ29WdVFXQU45cU5OUHFLM1Z6UmsxMlA5U2t0bTRaMXRlbEE?oc=5",
+      "title": "Celebrating 15th Anniversary of First iPhone Introduced By Apple: Here's the Timeline of the Major Changes From 2007 to 2021!",
+      "snippet": "Tech Times, 2022-01-09T08:00:00+00:00",
+      "publisher": "Tech Times",
+      "published": "2022-01-09T08:00:00+00:00",
+      "published_date": "2022-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.611,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0NfQ0dla20td2NvTThDMXBDOXZGc0VRYVBqeXI4Q2xlcGtOVDNNeXJVVzZSNGlVWmlRN1E2NHV6YjVQandiSm50Y2ZOMjFFVkUzNm45d1lSS3Q5emdDUm8yV1RXUWQ1Z3lOblpRLTFPb3d1MUdncFcwcnlqNHk0eDBnWmdwWEp4YXRLN1VrLVZsUkx4SzcwcFZnZ2lMbFkzNmgtOGpBc2VkS1FjNW0zQ2RtZWlhUk1sVE1OQTcyajZsb1MzdWx3eHFkRFI?oc=5",
+      "title": "Apple Could Reinvent Money Management, Take on PayPal and Robinhood",
+      "snippet": "Bloomberg.com, 2022-01-09T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-01-09T08:00:00+00:00",
+      "published_date": "2022-01-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSmNmS3Naejc1TDVnYW5JQmZDNnBkblBPMWNTY2pCVlN2NUFLcjJqby0tOWtqV3hDQTdLY21CbXVFRDJUejZrd3g5b016NnVmb2FPM01Fb2JBS0ZqWTVPSFBjNnJsbGlWOTgyRHc4c3ppR1VCYXVLRDdCZ3AySl8waE1YeUxLSERxUVZiUkcxTExzMTY1Wllna19BZGZGQ2Z0VHfSAacBQVVfeXFMTXd0YzAta3JQZkR6RW03NmQydXZfMUVDcmZESThGNTloQlUtYnlFdVFrR3JBd3FwQ2N5VG0zNnB2alFXeEdFamQ2azZhZWl1UW1OSEJnUDU2UEpqbC1uNzhCbTAtd3FVQkJaX0h2ZWE2MXpDYmpSeVNaWFBSUDdmVHdJM2lJbkc1bGtBWWQ0RjFxNDNmMTdGcHROeGpSM21nQUpYalIyS2c?oc=5",
+      "title": "Apple\u2019s Tim Cook paid over 1,400 times the average worker in 2021",
+      "snippet": "MacDailyNews, 2022-01-07T08:00:00+00:00",
+      "publisher": "MacDailyNews",
+      "published": "2022-01-07T08:00:00+00:00",
+      "published_date": "2022-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVNncHZnYVNZQzAwbk1Mc1pqRUU5MzV4T1lLa3MwQVd2eFRtX0tiRmhSaW9jM1Zyd1B1SWxPc2JPeTRzWXFmYmtPZWJVNk1EaF92dnVwd2loNk1PYkI3Z09tVjhXa3lVWExXcVhqTEdOWGtGZUF5MUFJalJ0a1htS0M3bTZKaG9HQ0lsei1wWVp0OHBlbE52VUt4M0g5RWlvN1ZhaTRSRUdBX19teFFOUmRQWTXSAboBQVVfeXFMTUdnWjR2d0JNaWN3bjdyRm16UjdYbWdjaDZOMWhEa09XY1U2dXhYSHByVjY0Rk1leE4xWlQ0NEE3dlNmU1VEZXRnYVBud2JNREZMRDVjdkdjVGM0UlhKbDM1cmJUMDYtNDNfRmZ4UGIxVVp6LWNEOGdCSzliQW84M3k2czM3N1N5WHJIY2FnM3BHYVRDOFNIOGRwNWdBU3htQXJBZmQ2RW9kOUZjSU1UeVVaSHZxdmhLQXFB?oc=5",
+      "title": "Apple CEO earned $98.7 mn in stock, salary in 2021: Report",
+      "snippet": "Indiatimes, 2022-01-07T08:00:00+00:00",
+      "publisher": "Indiatimes",
+      "published": "2022-01-07T08:00:00+00:00",
+      "published_date": "2022-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdZajZlY1puMzlLcXpxQ1l4ME1jbE83X3BxMXMtQVp3NXpWQXczZkhBQ0h1QVVibTFrTEtVLTdOWTV1YmsxZW5XR3ZKZElhaUtqa0NmX3JEWVhRMWw4MGFmVUpsZEZ1ZjQyaGhMT21MekNtN1hRVzBIbnRDRE1BNXc5YzhONkRQdFQtY0NhRG5SeGZ5d0g3cW42czZfWVRaVEJzY2hYWkpKUQ?oc=5",
+      "title": "Apple CEO Tim Cook received nearly $100 million compensation last year",
+      "snippet": "AL.com, 2022-01-07T08:00:00+00:00",
+      "publisher": "AL.com",
+      "published": "2022-01-07T08:00:00+00:00",
+      "published_date": "2022-01-07",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AAPL/history",
+      "title": "AAPL daily price history (Yahoo Finance)",
+      "snippet": "close 172.19 on 2022-01-10",
+      "published_date": "2022-01-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-01-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3571 Electronic Computers",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000065/aapl-20210626.htm",
+      "title": "SEC 10-Q filed 2021-07-28",
+      "published_date": "2021-07-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+      "title": "SEC 10-K filed 2021-10-29",
+      "published_date": "2021-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000104/aapl-20211028.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-28",
+      "published_date": "2021-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 103303795,
+      "volume_vs_avg_20d": 1.03,
+      "return_20d_pct": -4.05,
+      "return_5d_pct": -5.4,
+      "dividend_last": {
+        "ex_date": "2021-11-05",
+        "amount": 0.22
+      },
+      "dividends_ttm": 0.865,
+      "dividend_yield_ttm_pct": 0.5
+    },
+    "company": {
+      "sic": "3571",
+      "industry": "Electronic Computers",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0925",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000320193.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-K": {
+        "filing_date": "2021-10-29",
+        "report_date": "2021-09-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000104/aapl-20211028.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-07-28",
+        "report_date": "2021-06-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000065/aapl-20210626.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "point_in_time": "facts filed on or before 2022-01-10",
+      "revenue": {
+        "latest_quarter_end": "2021-09-25",
+        "latest_quarter": 83360000000,
+        "latest_quarter_filed": "2021-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2021-09-25 minus 9M to 2021-06-26",
+        "ttm": 365817000000,
+        "ttm_end": "2021-09-25",
+        "ttm_basis": "FY ended 2021-09-25"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-25",
+        "latest_quarter": 20551000000,
+        "latest_quarter_filed": "2021-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-09-25 minus 9M to 2021-06-26",
+        "ttm": 94680000000,
+        "ttm_end": "2021-09-25",
+        "ttm_basis": "FY ended 2021-09-25"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-25",
+        "latest_quarter": 1.25,
+        "latest_quarter_filed": "2021-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-09-25 minus 9M to 2021-06-26",
+        "ttm": 5.67,
+        "ttm_end": "2021-09-25",
+        "ttm_basis": "FY ended 2021-09-25"
+      },
+      "shares_outstanding": {
+        "value": 16406397000,
+        "as_of": "2021-10-15",
+        "filed": "2021-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 35929000000,
+        "as_of": "2021-09-25",
+        "filed": "2021-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 109106000000,
+        "as_of": "2021-09-25",
+        "filed": "2021-10-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 2825017499430,
+      "pe_ttm": 30.37
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Technology Hardware, Storage & Peripherals",
+      "tier": "sp500"
+    }
+  }
+}

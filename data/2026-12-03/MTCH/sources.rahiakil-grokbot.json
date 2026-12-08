@@ -1,0 +1,336 @@
+{
+  "ticker": "MTCH",
+  "date": "2026-12-03",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-03",
+  "news_cutoff": "2026-12-03T21:00:00Z",
+  "generated_at": "2026-12-08T12:04:30Z",
+  "collected_at": "2026-12-08T12:04:30Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Match\" stock after:2026-11-29 before:2026-12-04",
+  "news_stats": {
+    "raw": 61,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 14,
+    "irrelevant_or_spam": 22,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmd6NmlQbFVMeWlmRktGejFaa2NLanpaempBcENXUEVnQWpxTkZhUHJnVlE1bk82Nk1aY1FHUzRBSVRGcGxmdmh2dk9uazJwblJaZ3M3LUVQTWlmMGtuUndxSzY5dUM3ejBpNTJBZFh6eGdkczZjVkJxU256eUM3NmNyN1hxVGoyWW9vNEIxWjVhNjJtSno5MkZSc0FHLTZKRy1Yb0xBZkNrZGNnSVRHM1pNMGxRNy1UZ3dtblN6V2E2TzJMSGxMVWZUTFZNOG9XR1ppazA5YmdFempRTEE?oc=5",
+      "title": "Applied Materials (NASDAQ:AMAT) Stock Climbs 5% as Two Banks Push Back on MATCH Act Sell-Off in Chip Equipment",
+      "snippet": "Kalkine, 2026-12-03T19:19:00+00:00",
+      "publisher": "Kalkine",
+      "published": "2026-12-03T19:19:00+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.178,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWM3TkVLZkMwcUc0cWRhbklqa3pkSGlaZlFKRjU5QWJNbTBSMjZmVnhrbDJlT1AtSUp4Z3ZZU2hJaDFFOWo0NUM1anoydmRxNzkwUnAyT0dZeG9WM1RlTDhCLS10WXlja3dneU50QjBacmdQcVRobjUySmlSd1RkTHlBZUVCVFlK?oc=5",
+      "title": "Asteroid riches may be no match for Earth\u2019s mineral wealth",
+      "snippet": "Mining.com, 2026-12-03T13:13:22+00:00",
+      "publisher": "Mining.com",
+      "published": "2026-12-03T13:13:22+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.66,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWxjT1M5bFBNUGp0QVJsZHdaN2xDNmszVTBTZkVtR3gzNXpvRTB5TkhTdWx5OXlOU1RqRFJYYzZHZFBwTmdJWGotTzZUb0hIZV9VZFdrbWJ0SVhYT0w1M3Q0OUVsbTFhSUtETGZ2eG5wbVM5UFhJczBNRmd0YWZ3cTlKZnNsX2QzVG5JWEhfX1k?oc=5",
+      "title": "Match Group, Inc. (MTCH) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-12-03T05:17:40+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T05:17:40+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxWE12WWNGaHlVVGpobXFxZ2MxMDduN0hzWHVUbUxWd2Z0WWZaWlFKaFVfdS1YcXpGbFRvdUFoWmI4eDNfRGV6MnNtZUN6Y0hqb3c?oc=5",
+      "title": "Match (MTCH) earnings date, results and history",
+      "snippet": "Quantisnow, 2026-12-03T03:32:24+00:00",
+      "publisher": "Quantisnow",
+      "published": "2026-12-03T03:32:24+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMjVUWFhINmhiUk1TNFJsa0tER09sdHA3WFE1ZjlzQW92TlZudDdHNFlwaHk1Nm5GaHJ0Tjl6TTlFbDRJU0pBNkFiWFJBM1lWczhoQjM3RHYxRnl6Vk5hU2ZnY2pnWDAtZGZEVlpTNXpFLU5YTlIxY0daZ0ZBS0dKRkF0dURITUg3Zm5zMUZRV1RKSGp4TTdUaDVxZDhGTlBWcUdQUXVKNlVuSzJ0R05vVEtzSzhqdlVEZWQ5SFZuSXVZVldKVFIyeGtfTG9oQzB1ZXZ2cXprODJ0ZHdlc3ZLSmUtNHNXWkk?oc=5",
+      "title": "Match Group Inc. stock underperforms Wednesday when compared to competitors",
+      "snippet": "MarketWatch, 2026-12-02T22:27:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-02T22:27:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWE9Pb3hvNzhDSzNueE1uNkoyRDdKVVRrS1hKeGtCblBoSVNmTGswN1VRc0JzcjM4am1lb2R5cFA3T1kzaWN6bFlVOUhwRno5U0NXYjQzMFMzNm9KaDJlbHJHYWVYeVhBclhEdjBqemlYT0tvcDV6LVd2VFNUNEt6eEhCNU5uSGJkM1FvbWM0ZTFjaVNRSGdxMU5xOTJwRkpt?oc=5",
+      "title": "With payroll deductions and a partial company match, AT&T (T) COO McElfresh acquires 541.124 deferred stock units.",
+      "snippet": "Stock Titan, 2026-12-02T21:32:13+00:00",
+      "publisher": "Stock Titan",
+      "published": "2026-12-02T21:32:13+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZW80NHI3bGZyd0FxRGJ4TGsyTk0wWnBib3N2TnNpVGU0bk5Ed0NuY2cxQ3BlUGc5NzB4THJQaXU5TTIzSVdyZnpCMVA3LTAtVWpVcjliYV9vMUk3MkxMcnpLdnJqS3JYZHZscDFyZGJwajFveGdhbmtZaG1CWW1rNmNHOGxjQkUySlNyT1o3a1B0clNNazBzUXRpanFIbDZWdzQtVndB?oc=5",
+      "title": "Match Group Announces Date of Upcoming CEO Connection Series",
+      "snippet": "Yahoo Finance, 2026-12-02T21:11:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-02T21:11:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xKSzRMRXkxSkhHOXF0eExQTTdsMjhQR29MRkdfWEM2UEJiUlNKMGNSaW9xR1hteXU3QmU3d1h2NkJ3THFHcUtyZ0VVVmVnZ1FNeVpRVHhvSU90b01zaXdvdGdzUF9LQzlTWWxFU0Vhd21xZDZudmJYUTVoUHNTV1NiN28tbXNHMDZxVjBlTWhEdw?oc=5",
+      "title": "Why Is Match Group (MTCH) Up 10.2% Since Last Earnings Report?",
+      "snippet": "Yahoo Finance, 2026-12-02T15:30:14+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-02T15:30:14+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNelBZaUR3U2g3d0tqTkJZUEdHODNlVkIxNGk1UVNvZXVQaHp5MjhQLUVGMGlIaGRSR0pZc1hOXzJXUmxSRzNpYk9OQUlRRE0zZUpfRVpiOFI4Mk5vakxDTlQtMlloWnk3bXk1UzhJM2QtdU9iVVQwV2FDOHNaOUxJcGdRQmU5NXQ0VjBFUVFGbWFpVGFsZ0Y5QkRwTkotam5JN3AzeUNEUU4xQ3VaMWRHZjQwV2hQLVVKaWJJX0lVOV80WmFoMjBJWWpUZkV3amllc0pOSHF5a3Rzdk4xNjRLeWhkMTFoWjFhazJwZDM1VDd6VE9D?oc=5",
+      "title": "ASML Spends \u20ac603 Million on Buyback as Dutch Premier Prepares to Raise MATCH Act With Trump",
+      "snippet": "AD HOC NEWS, 2026-12-02T15:12:41+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-02T15:12:41+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2llaFp1cy1VWklZbkp2VllLalIwVDR4bGVMbFZZTmVmU2EyZzJWQUx4WnItXzNJT1VFNjhXa3RzdlZaVUt3NFQ0QzBfb3NoRkV5a1h0clNEbzBpV2FvcldUV3pCWXZXenN3aFQxUmF0Z3Zfc3JqcS1zMmF2RVI3akNWdlhFSUJWX1Atd1pnZVdtME5JREVhbg?oc=5",
+      "title": "Match Group (MTCH) Stock Looks Below Fair Value After a 67% Fall",
+      "snippet": "Yahoo Finance, 2026-12-02T14:10:48+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-02T14:10:48+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MTCH/history",
+      "title": "MTCH daily price history (Yahoo Finance)",
+      "snippet": "close 42.05 on 2026-12-03",
+      "published_date": "2026-12-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000891103.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-03",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000891103.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000163/mtch-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000161/mtch-20261102.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-02",
+      "published_date": "2026-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000168/wk-form4_1796335373.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000167/wk-form4_1796335365.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000166/wk-form4_1796335357.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000165/wk-form4_1796335349.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3659210,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": 4.58,
+      "return_5d_pct": 2.39,
+      "dividend_last": {
+        "ex_date": "2026-10-05",
+        "amount": 0.2
+      },
+      "dividends_ttm": 0.79,
+      "dividend_yield_ttm_pct": 1.88
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000891103.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 23,
+      "10-Q": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000163/mtch-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-02",
+        "items": "2.02,7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000161/mtch-20261102.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-26",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/891103/000089110326000168/wk-form4_1796335373.xml",
+        "https://www.sec.gov/Archives/edgar/data/891103/000089110326000167/wk-form4_1796335365.xml",
+        "https://www.sec.gov/Archives/edgar/data/891103/000089110326000166/wk-form4_1796335357.xml",
+        "https://www.sec.gov/Archives/edgar/data/891103/000089110326000165/wk-form4_1796335349.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000891103.json",
+      "point_in_time": "facts filed on or before 2026-12-03",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 891232000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3486277000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 174361000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 721408000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.76,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.09,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 227529464,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 726196000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3553307000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 9567613961,
+      "pe_ttm": 13.61
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp600"
+    }
+  }
+}

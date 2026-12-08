@@ -1,0 +1,232 @@
+{
+  "ticker": "CCL",
+  "date": "2022-02-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-28",
+  "news_cutoff": "2022-02-28T21:00:00Z",
+  "generated_at": "2026-12-08T05:42:17Z",
+  "collected_at": "2026-12-08T05:42:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Carnival\" stock after:2022-02-24 before:2022-03-01",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 8,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONHVkRDhMb2g1ZVA4bEN4QzJLZW9iZEFueHo3NTIyNWtoSFZWSXB0ZGJTTWl3RThnMG5nblBrVUxSTnI0MmdTZlJNS25lUVNUdndZR3E3QlRQd21PV0xIQk1UNnNDOXlTX3p3Wk00eGVsbG5MRGNQaHUtc1VBaElEUjMtS0FET2hMdzRWVUdMYkZpNXZ4RzQyRnJOd1VDOFJjVHhWLVpWLW9kVWxNTThVUTFxVC1SaWFBd3RteUlPNmYzeXVuNGhEWWFqR1J5eldzMFUyQ2pvVDVsT1p3QWloOTA0ZjNoejAwNW50Nm15bWl2Mi1SRnJoLUxBaWJXOHU2SXdnbkdmUFNUQkIy0gGSAkFVX3lxTE9mU3NncjFpejVjbjdYYVhUYVlWcUcxdmZxZ1ItRjI0Ykxzc1g4RDhCTGxBTVhOYTVKMlVPQmpQYnV0WVdXcFVJZnk2azcxcnk4SFM3bDJZclllSko0bFJoRGRTNzVQRE1hMU1IcDBmVVBvR3d6bmhQQTFvNy1UVWd4MWQwOHBKSVVTSklRN1FqSThiazQ0c3M0cGU4X2FPZDZ6eWYzNnF3dW1BWlBITVh0RnIzR3lpZ2dka2l1aW1fbUhmSFFNNzJHQ1hzRDEyNE5JOUd3aElZWlI0ZkZXVlpHVVR3N0c3QlNUMV9ESmpYelc2TEY4am5HRFgyOUtCVVU0d3VPRS1KUWtDdUpmbU1jMGc?oc=5",
+      "title": "The mules of Mardi Gras pulled trash wagons by day, Carnival floats by night for nearly a century",
+      "snippet": "NOLA.com, 2022-02-27T08:00:00+00:00",
+      "publisher": "NOLA.com",
+      "published": "2022-02-27T08:00:00+00:00",
+      "published_date": "2022-02-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0tHNGJEVWs0Q19VRWhPT05IWnhZdGowOGdQRjRtR1laMXVNQlY0dEsybHMxQnYtMjBsS3hIYVJwTlZWR3ZPd0VoZUttWUxPOU16Y0ZWamlacklaQWdZS0JkTDZtOXo1OFJTTTdKdTR3dlY1elpfYU83SFFVMVdRcnFnMnpvMnBmWTFHRnM0M0Q3ODM2RzJ1cUVwbjYzYzlLNVhuWnhyaG5zck90eHBaS051cTJuUTI4a21zVUhuNi1aeFgwMTBnT3pRR0VPQUtfOVRz?oc=5",
+      "title": "Static floats keep Carnival spirits alive as proper parades are postponed to May",
+      "snippet": "MaltaToday, 2022-02-27T08:00:00+00:00",
+      "publisher": "MaltaToday",
+      "published": "2022-02-27T08:00:00+00:00",
+      "published_date": "2022-02-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1p5amFEbGVmc2NsZTF3U3RQU21CQTdQTEpUelUwU3o5WF96ckZteEE5d2hCN3NFYWpoX211REZKVWJuM1NXQXRraTkxUW1UOFUxOFp2RUR1RmNzRzF0YzQxdHdMMW14UW43NDkwdHlRY2FCSmg3VTE4MW81eFNPUlItWjc1OEYwREV3WFh6X2dJSmhnRGpRZ1FQRTI4Y0hh0gGmAUFVX3lxTE9vdExoM0M5bVpVWlA1Y2dSb1gxMGljS2tCakZRdVk1a3RXOTV4NWtuX2VqXzBrUkQzWnRNaW84bnR3UlJ1dGhOYjdGLVNvR21ZWFZ0dVV2RE51UWpYR3BxUTFUNC1qbGRaMWJtVERIdFJMei1NRUJSRlFSZUtuOXhGdzJUQVBoYWZyMXBFSmI0bDlCbHE0OTRIdGZXY0FkbXlUaE81dEE?oc=5",
+      "title": "Butetown Carnival: A look back at the event and what it means to the community",
+      "snippet": "Wales Online, 2022-02-27T08:00:00+00:00",
+      "publisher": "Wales Online",
+      "published": "2022-02-27T08:00:00+00:00",
+      "published_date": "2022-02-27",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjI1UkhHVTJoc0NDQS1TaWwya3ZpcG94UUpVMmhUQkdza29yQmJaQjIxTzFHVkFtWmVzMGlJUVpxY0VkNlpUSmpSZnZmUEttbzFuUFlmMG4za3FWb2tLZlBfZUF6a0E5d29HYUx5TDE4SkctQlpNUGRvT2VrQzBtb1hFY0VVTS1yeEdpMmM2OFNaeEdhajNYT3dXZ3g?oc=5",
+      "title": "No Taste of Carnival for some stakeholders",
+      "snippet": "Trinidad Guardian, 2022-02-26T14:05:54+00:00",
+      "publisher": "Trinidad Guardian",
+      "published": "2022-02-26T14:05:54+00:00",
+      "published_date": "2022-02-26",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdzlFVnZEaHNfTHZMSjJrN2dOSUk2bXlPdDRSdVN0MWdueHNhcFJuRVJFaDcxRDA2blpKU21WVmJPbmFOcFlHZWQ4MGlJdUUzWmJZWFVfMXZoMGMzWVBpWnlRNzdvTUdTN2I4U19sRUNMZlgzOU9JUVZlRktyRmRKSDhqWFJyQ1luQUdPYzRsUkp5bkdSQ0ZhMmdjWXZJaVlpR0M5SEdTT2RJSHJFdkg2ZEZjQi1SelBmVGppM19MOU1EQkEtbGJELWQ2bWlXYXNoZUFwVjZqTTJCQnZfamRjNE9DZ0xGVXd2MlVQStIB8gFBVV95cUxPWUVmbDE1WjU0aUtWVkVzTEZlZVVMU1UxQTlwa2NRUHo1ZXQ2WXoya2ZpWnVoNEQ4b0VEM3lFOWJuSGNtSTJxSUVnVzdkdzhoNkhmVFhLc280S3gxNnV4WnlUTGQxWkRVaWVQd2pLUFBpNGY3eFowa0Z5S2RQY1duc2s2UWJVT0V0U3N5QnlsMHRlS1dyVWZ6YmtJQ0tNUjE0UW5IVHcyeC1lTmJEcl9keEI2eUl5QV81UElGdlhqWEN5RWlUTVdTRllyWlVsT3RtWmlwcXZKUWlwV2RGaHVaVE1UZmpjakJWUlZiZWdINlZTQQ?oc=5",
+      "title": "Goa Carnival 2022: Oldest must-dos, best Shrewsbury and the headiest Bimbli Bomb in Panjim",
+      "snippet": "Moneycontrol.com, 2022-02-26T08:00:00+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2022-02-26T08:00:00+00:00",
+      "published_date": "2022-02-26",
+      "date_precision": "day",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CCL/history",
+      "title": "CCL daily price history (Yahoo Finance)",
+      "snippet": "close 20.33 on 2022-02-28",
+      "published_date": "2022-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000815097.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4400 Water Transportation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509721000098/ccl-20210831.htm",
+      "title": "SEC 10-Q filed 2021-09-30",
+      "published_date": "2021-09-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509722000009/ccl-20211130.htm",
+      "title": "SEC 10-K filed 2022-01-27",
+      "published_date": "2022-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509721000105/ccl-20211220.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-12-20",
+      "published_date": "2021-12-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 38360595,
+      "volume_vs_avg_20d": 1.26,
+      "return_20d_pct": 7.17,
+      "return_5d_pct": -8.3
+    },
+    "company": {
+      "sic": "4400",
+      "industry": "Water Transportation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1130",
+      "state": "D0",
+      "source_url": "https://data.sec.gov/submissions/CIK0000815097.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 11,
+      "10-K": {
+        "filing_date": "2022-01-27",
+        "report_date": "2021-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509722000009/ccl-20211130.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-12-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509721000105/ccl-20211220.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-09-30",
+        "report_date": "2021-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509721000098/ccl-20210831.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json",
+      "point_in_time": "facts filed on or before 2022-02-28",
+      "revenue": {
+        "latest_quarter_end": "2021-11-30",
+        "latest_quarter": 1287000000,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "latest_quarter_basis": "FY to 2021-11-30 minus 9M to 2021-08-31",
+        "ttm": 1908000000,
+        "ttm_end": "2021-11-30",
+        "ttm_basis": "FY ended 2021-11-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-11-30",
+        "latest_quarter": -2620000000,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:NetIncomeLoss",
+        "latest_quarter_basis": "FY to 2021-11-30 minus 9M to 2021-08-31",
+        "ttm": -9501000000,
+        "ttm_end": "2021-11-30",
+        "ttm_basis": "FY ended 2021-11-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-11-30",
+        "latest_quarter": -2.32,
+        "latest_quarter_filed": "2022-01-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-11-30 minus 9M to 2021-08-31",
+        "ttm": -8.46,
+        "ttm_end": "2021-11-30",
+        "ttm_basis": "FY ended 2021-11-30"
+      },
+      "shares_outstanding": {
+        "value": 986363933,
+        "as_of": "2022-01-13",
+        "filed": "2022-01-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8976000000,
+        "as_of": "2021-11-30",
+        "filed": "2022-01-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 28509000000,
+        "as_of": "2021-11-30",
+        "filed": "2022-01-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 20052778758,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

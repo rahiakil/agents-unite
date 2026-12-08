@@ -1,0 +1,100 @@
+{
+  "ticker": "BLK",
+  "date": "2022-02-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-28",
+  "news_cutoff": "2022-02-28T21:00:00Z",
+  "generated_at": "2026-12-08T05:42:17Z",
+  "collected_at": "2026-12-08T05:42:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"BlackRock\" stock after:2022-02-24 before:2022-03-01",
+  "news_stats": {
+    "raw": 8,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 3,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT210UDJRbC1hWE9jOWk5eVp4SlBQRC14cXVZd29CT2xSWDJRbzJLWk1NYTRrdmF5VGQ0OGIyeFQ4OFcySVNncEhWSjhINWZaZ3hFN1FzZmxqMmhoZEltaENIczg1VkhBdlNfVl9BbzQxd1ZYMWwzQThDVFRoT2IxMjhPOWswUlJNZUNzM0pEcEk3S0tHU1RMQks1M3ZnWUw4Sk1tclNFb0NzVTJXRUJuMVhmRQ?oc=5",
+      "title": "BlackRock Is Among Russia Bond Holders Tangled in $15 Billion Rout",
+      "snippet": "Bloomberg.com, 2022-02-25T08:00:00+00:00",
+      "publisher": "Bloomberg.com",
+      "published": "2022-02-25T08:00:00+00:00",
+      "published_date": "2022-02-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BLK/history",
+      "title": "BLK daily price history (Yahoo Finance)",
+      "snippet": "close 743.89 on 2022-02-28",
+      "published_date": "2022-02-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0002012383.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6211 Security Brokers, Dealers & Flotation Companies",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 834680,
+      "volume_vs_avg_20d": 0.95,
+      "return_20d_pct": -7.95,
+      "return_5d_pct": -1.6,
+      "dividend_last": {
+        "ex_date": "2021-12-06",
+        "amount": 4.13
+      },
+      "dividends_ttm": 16.52,
+      "dividend_yield_ttm_pct": 2.22
+    },
+    "company": {
+      "sic": "6211",
+      "industry": "Security Brokers, Dealers & Flotation Companies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0002012383.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json",
+      "point_in_time": "facts filed on or before 2022-02-28"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Asset Management & Custody Banks",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "ticker": "GM",
+  "date": "2022-02-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-11",
+  "news_cutoff": "2022-02-11T21:00:00Z",
+  "generated_at": "2026-12-08T06:53:02Z",
+  "collected_at": "2026-12-08T06:53:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"General Motors\" stock after:2022-02-07 before:2022-02-12",
+  "news_stats": {
+    "raw": 24,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 4,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlBJVmlLSEdLdldWUG81dVRNLWMzTTA4SVA2NnpjckNEYzUxRk5ybEhhQkNNN0NqREtmcjN5WGVlRm9FM1hyVnkzYTZ1akZCWnB3N1ZLX1NubVpLSVlLRVlTMEtUREdqeXN5WDNkMTJTU2xmRk5icWNkZGhoaE5PQlBxalZkWnpWVkk5dlhZbmIwOWNpaklYUDN0aw?oc=5",
+      "title": "\u2018Austin Powers\u2019 Cast Reunites for Super Bowl Commercial From General Motors",
+      "snippet": "Variety, 2022-02-10T08:00:00+00:00",
+      "publisher": "Variety",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYXRESnRoYXU2R3A5Y0NxYTRmOHBZV2NYUkdmakd6aDdpcHdVenJvYVNkeTJFQVNDUGhyTWpsa1Z6dm9zU0hoc2JDd05LTHRodVVsajg2V0d2aGpHVnoyMUppRjNLX1VLUmJqWHhEWUV3RnljeVAtdlJQaDg5MmJ2Ug?oc=5",
+      "title": "Mike Myers' Dr. Evil and Villains Save the World in General Motors\u2019 Super Bowl Commercial",
+      "snippet": "Collider, 2022-02-10T08:00:00+00:00",
+      "publisher": "Collider",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNXRMUE0zTzJPZ2lBZzVacEV2Ymh4enljMGNiNVJwN2pXUllWX0laRHFvMFEySzlyenFja2dCU05SdEU0NGxrRERUQUVjb0lXVlppMkxKSGhWZS1DeUFNSjRWbko0Q290LVdTRUtuOXBuazVkakdsZXQ0YjlQX01lYnIyWkdSMlo0dFc3QldYOGRPS0FvaDdhR01yM3lXejhUVmVINHl6cllHdDRtZ3BxTjJHaW8?oc=5",
+      "title": "General Motors Taps Biden Niece as Automaker\u2019s New ESG Chief",
+      "snippet": "Bloomberg Law News, 2022-02-10T08:00:00+00:00",
+      "publisher": "Bloomberg Law News",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanlFZmVkMDhuNGpZVG02VE84aGcxQTRDQ2ppd3lEQ2lnZFpzcVZDWDdyWlRMaFUtOVpSSWp2TU52YkdJbmt1Tm91ZEJERWdnV29rMzRFck9aeGdVT2NDNEdKNVphNkpfWW10T3d1TVFtakRLOU9zM3UxRmQtMGJGSjg2d1ZvcTlFZjA3dUV5SUxLM0JaSXNsNGpRSlFkQlBKM0dHSGVZanVFT3NxU3NGZDlfSERHQWZYNm9jUE00T2RmQjNSRTllanlncWtMN3Z5ZWZ0SA?oc=5",
+      "title": "GM's story behind star-studded 'Austin Powers' Super Bowl ad",
+      "snippet": "Detroit Free Press, 2022-02-10T08:00:00+00:00",
+      "publisher": "Detroit Free Press",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0d3YW1sajhaY3RXc2RVbldoSTVpQnJwSzVLX2pxUFBKWXVtNkgwdnNBTktaVS0zLVA5R1RrVUNGZzZDOFhmV0ticWJ2alZyRUJod21meVVXdVJFb0JvSGtyOHREMmZERVdkWU9ob0d0SG9ITGdrbjhpX1BNWGpKNDQ3blJnWDdDdVZ2alhkYUpWM1h3M3FlQUt4cE9zTEN5cHVMVThheTNFOEkxb2Q5NlBEdUdyNU5nbk9fUVJR?oc=5",
+      "title": "GM adds Missy Owens, Biden's niece and former Obama official, to global public policy team",
+      "snippet": "Automotive News, 2022-02-10T08:00:00+00:00",
+      "publisher": "Automotive News",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3FscTQwbXJZMWtkOWdWZ0tlYlRJQWpfYkVSbG5pRHdicm0tVVdRY1ZMMFpObGVUOWt4Q0hOSVZiUjMxZUhqSVNab2FjM0ZFbkk5bWQzQjEzVHpYS3NDM3ktR3VnWlgtSHhCc2o3OF85T3lhbFVMcVg0dlg3bkx3ai1YNlZIQWlHRXg2ZQ?oc=5",
+      "title": "Dr. Evil Turns Into a Climate Change Hero for Super Bowl Ad by GM",
+      "snippet": "ADWEEK, 2022-02-10T08:00:00+00:00",
+      "publisher": "ADWEEK",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXVxejNXRlB1QU5DbHo4UmpiRmhVOHJUSXJjUUJQRTViNmFXWGUtZWRJVmRtQ0ZhWXJFUTltV0staThfamw1YTdCdXRqX2I3NFFTWUMtbzBabGFLdVVkTl9vcURHYTV6OTQ2c0ZmdXp2a2ZwRHZjNlpLRmlKOXhJb1UySXRBVWEyRjgtMFBiaW5vQnZlakZaa1JlV1RuZG5BVHc?oc=5",
+      "title": "Austin Powers Cast Reunites for GM Super Bowl Commercial",
+      "snippet": "Newsweek, 2022-02-10T08:00:00+00:00",
+      "publisher": "Newsweek",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFI0cFRjaklPY0hQRnNBZnN4YUtwZ2hha3VXcXVXZ2RfUzFSS2tXTjdnTGtoa0lmX041Z2hrQ1M5bGIzR1FEckMyei1yaHg1aHJOeDJRbndGaHhEUS1KQ2hleVZqel9WRTJQZ3lQNVJKZXBQVmdJYmE0ajNVZlZJc0Z6RjNqVU9BT0tUODZNeU1xQ1Jrd2lPREVrdXPSAaIBQVVfeXFMUGpPQ3N5REczVVM2Ny1uZU5YTUQ2em5WS2Q4ZXV1bV9RMFBJbDdCMmZRbU9xdUY3dV83ZWk0U2ZveVZKTktzYi0zX3NBVXFfaWEtblNXZ2ZKZnJuaGo1Sl8zUDdTMWhJNnM0cEhEU2ZLVklOV3JBRENUNzlxVHhvVWFPZW5pV1p6T1hsUDQxd0Rna3dIQzBTQ182RjVVdVZaaVhn?oc=5",
+      "title": "'Austin Powers' villains fight climate change to promote GM's new EVs in Super Bowl ad",
+      "snippet": "CNBC, 2022-02-10T08:00:00+00:00",
+      "publisher": "CNBC",
+      "published": "2022-02-10T08:00:00+00:00",
+      "published_date": "2022-02-10",
+      "date_precision": "day",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDVtY01kUkFsclFtSXhMOEk2cmxjZm45QW5NbnNNYkFtZXkxcExjNUpjUUFDT0F2YTQtbWJzeGR5aURPR040eURjaHhzdTdKNEwtZmwwTGROdjVMdWJDeVMxOEVkbDROaU5abThVUGFucVRKX0FFSE4wcjUzQ2o1cF9aT3QtN2VhTW5pNU5rWTI2bEJQdzNwVGl1c0VhNkMzbmNmdFhOYzloLW5qV1ltYVBPS1Q0QzJWa2ZUSUVHaG1mNEI4ZUFWN1IxbjJUbGRlbEhuY2NpY3Z5NnlyeUJ2b2pn?oc=5",
+      "title": "GM hires Biden niece, former Obama aide to head environment, sustainability and governance policy",
+      "snippet": "The Detroit News, 2022-02-09T08:00:00+00:00",
+      "publisher": "The Detroit News",
+      "published": "2022-02-09T08:00:00+00:00",
+      "published_date": "2022-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95d21xY084dGVmNjc1ZWllWjcyUTdDOFQ4QW1kb1lsOU5wd1lzcnpkNzQyUWRUY3hOTUE4OF9xWnd6ejkwWnlsTVY5eGprUkJuZngxWGpLZHBqcGtPS2w2ZVNZTU5rbmtPazdmWkJMdHM4Q1RUek5oetIBfkFVX3lxTFBaME9kXzVkdnJreERwSUFRYkpvM3c4aldINTFXdFkwR25URnVYbzFSVk5CT0ljYXNLUi1MYjQ0eUhTRDF1R2dxYmU1bGtHanpEOW9PUzl1aC16MFg2MXBfM2ZpeEZoTWJJakxZbzRDVEFmSnJ0eU9aandEZHRRUQ?oc=5",
+      "title": "GM hires Biden niece Missy Owens for director position",
+      "snippet": "Fox Business, 2022-02-09T08:00:00+00:00",
+      "publisher": "Fox Business",
+      "published": "2022-02-09T08:00:00+00:00",
+      "published_date": "2022-02-09",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/GM/history",
+      "title": "GM daily price history (Yahoo Finance)",
+      "snippet": "close 48.83 on 2022-02-11",
+      "published_date": "2022-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001467858.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785821000152/gm-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm",
+      "title": "SEC 10-K filed 2022-02-02",
+      "published_date": "2022-02-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000032/gm-20220201.htm",
+      "title": "SEC 8-K item 2.02 filed 2022-02-01",
+      "published_date": "2022-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000052/wf-form4_164453084103227.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000051/wf-form4_164453081762394.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000050/wf-form4_164453079238510.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000049/wf-form4_164453076553057.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000048/wf-form4_164453072457664.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000047/wf-form4_164453069720890.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000046/wf-form4_164453066482373.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000045/wf-form4_164453062934860.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 23513685,
+      "volume_vs_avg_20d": 0.86,
+      "return_20d_pct": -20.95,
+      "return_5d_pct": -4.8
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001467858.json"
+    },
+    "filings": {
+      "form4_30d": 9,
+      "form4_90d": 32,
+      "10-K": {
+        "filing_date": "2022-02-02",
+        "report_date": "2021-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000034/gm-20211231.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2022-02-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000032/gm-20220201.htm"
+      },
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785821000152/gm-20210930.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000052/wf-form4_164453084103227.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000051/wf-form4_164453081762394.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000050/wf-form4_164453079238510.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000049/wf-form4_164453076553057.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000048/wf-form4_164453072457664.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000047/wf-form4_164453069720890.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000046/wf-form4_164453066482373.xml",
+        "https://www.sec.gov/Archives/edgar/data/1467858/000146785822000045/wf-form4_164453062934860.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "point_in_time": "facts filed on or before 2022-02-11",
+      "revenue": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 33584000000,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 127004000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1696000000,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 9837000000,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-12-31",
+        "latest_quarter": 1.17,
+        "latest_quarter_filed": "2022-02-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2021-12-31 minus 9M to 2021-09-30",
+        "ttm": 6.78,
+        "ttm_end": "2021-12-31",
+        "ttm_basis": "FY ended 2021-12-31"
+      },
+      "shares_outstanding": {
+        "value": 1453021337,
+        "as_of": "2022-01-18",
+        "filed": "2022-02-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 23542000000,
+        "as_of": "2021-12-31",
+        "filed": "2022-02-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": 70951031886,
+      "pe_ttm": 7.2
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

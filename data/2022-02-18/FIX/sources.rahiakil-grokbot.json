@@ -1,0 +1,174 @@
+{
+  "ticker": "FIX",
+  "date": "2022-02-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2022-02-18",
+  "news_cutoff": "2022-02-18T21:00:00Z",
+  "generated_at": "2026-12-08T06:18:16Z",
+  "collected_at": "2026-12-08T06:18:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Comfort Systems USA\" stock after:2022-02-14 before:2022-02-19",
+  "news_stats": {
+    "raw": 0,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 0,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FIX/history",
+      "title": "FIX daily price history (Yahoo Finance)",
+      "snippet": "close 88.22 on 2022-02-18",
+      "published_date": "2022-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2022-02-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001035983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1731 Electrical Work",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021013631/fix-20210930x10q.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021001828/fix-20201231x10k.htm",
+      "title": "SEC 10-K filed 2021-02-25",
+      "published_date": "2021-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021013622/fix-20211027x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 182185,
+      "volume_vs_avg_20d": 0.73,
+      "return_20d_pct": 0.0,
+      "return_5d_pct": 1.64,
+      "dividend_last": {
+        "ex_date": "2021-11-10",
+        "amount": 0.13
+      },
+      "dividends_ttm": 0.48,
+      "dividend_yield_ttm_pct": 0.54
+    },
+    "company": {
+      "sic": "1731",
+      "industry": "Electrical Work",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001035983.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021013631/fix-20210930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-10-27",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021013622/fix-20211027x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-25",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000155837021001828/fix-20201231x10k.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+      "point_in_time": "facts filed on or before 2022-02-18",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 833896000,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 2916513000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 46297000,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 148593000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 1.28,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.09,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 36041288,
+        "as_of": "2021-10-22",
+        "filed": "2021-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 67721000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-27",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 266772000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 3179562427,
+      "pe_ttm": 21.57
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "tier": "sp500"
+    }
+  }
+}

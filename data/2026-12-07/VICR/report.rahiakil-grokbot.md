@@ -1,0 +1,82 @@
+---
+ticker: VICR
+date: 2026-12-07
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.04
+lexicon_score: 0.04
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-07
+news_cutoff: 2026-12-07T21:00:00Z
+generated_at: 2026-12-09T13:30:21Z
+collected_at: 2026-12-09T13:30:21Z
+---
+
+# Sentiment
+
+Sentiment score: 0.04 (neutral, lexicon)
+
+Backfilled report generated 2026-12-09T13:30:21Z from sources published at or before the 2026-12-07 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.04 over 5 headline(s) from the 72 hours before the close; 1 read positive, 1 negative, 3 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Vicor (VICR)'s True Worth: Is It Overpriced? An In-Depth Exploration (GuruFocus, 2026-12-07)
+- Why Is Vicor (VICR) Stock Down in Premarket Trading Today? AI Selloff Hits Power Stocks (GuruFocus, 2026-12-07)
+- Vicor (VICR) Stock Chart (Stock Titan, 2026-12-07)
+- Vicor (VICR) Valuation Check: Why the Stock Looks Significantly Overvalued (GuruFocus, 2026-12-04)
+- Vicor Stock Price Forecast. Should You Buy VICR? (StockInvest.us, 2026-12-04)
+
+# Sources
+
+5 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-07 close (GuruFocus, Stock Titan, StockInvest.us). Price data from Yahoo Finance daily bars dated on or before 2026-12-07. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-07 (US close) |
+| Close | 131.81 |
+| Prev close | 140.75 |
+| Change % | -6.35% |
+| Volume | 589,000 |
+| 52w range | 91.25 to 382.65 |
+| 52w position | 13.9% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Industrials / Electrical Components & Equipment |
+| SEC industry (SIC) | 3679 Electronic Components, NEC |
+| Volume vs 20d avg | 0.77x |
+| 5d return | -4.73% |
+| 20d return | -10.26% |
+| P/E (TTM diluted EPS) | 33.37 |
+| Revenue TTM | 560.70M (to 2026-09-30) |
+| Revenue latest quarter | 197.11M (to 2026-09-30, filed 2026-10-26) |
+| Net income TTM | 180.29M (to 2026-09-30) |
+| Net income latest quarter | 63.33M (to 2026-09-30, filed 2026-10-26) |
+| Diluted EPS TTM | 3.95 |
+| Shares outstanding | 11.76M (as of 2021-12-31) |
+| Cash | 513.14M (as of 2026-09-30) |
+| Last 10-Q | filed 2026-10-26 (period 2026-09-30) |
+| Last 10-K | filed 2026-03-02 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-20 |
+| Form 4 filings | 2 in 30d, 7 in 90d |
+| Insider open-market trades (7d) | 0 buys, 10 sells, net -3,072 shares |
+
+# Notable Events
+
+- None identified

@@ -1,0 +1,85 @@
+---
+ticker: KKR
+date: 2026-12-08
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.30
+lexicon_score: 0.30
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-08
+news_cutoff: 2026-12-08T21:00:00Z
+generated_at: 2026-12-09T17:24:49Z
+collected_at: 2026-12-09T17:24:49Z
+---
+
+# Sentiment
+
+Sentiment score: 0.30 (bullish, lexicon)
+
+Backfilled report generated 2026-12-09T17:24:49Z from sources published at or before the 2026-12-08 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.30 over 10 headline(s) from the 72 hours before the close; 6 read positive, 0 negative, 4 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- KKR Dec 2026 93.000 call (KKR261211C00093000) interactive stock chart (Yahoo Finance UK, 2026-12-08)
+- JPMorgan Chase & Co. Has Lowered Expectations for KKR Real Estate Finance Trust (NYSE:KREF) Stock Price (MarketBeat, 2026-12-08)
+- KKR (KKR): Private Markets Poised for Growth in 401(k) Retirement Plans (GuruFocus, 2026-12-08)
+- Capital Group and KKR Expand Strategic Partnership with New Fund... (Quantisnow, 2026-12-08)
+- KKR stock: Joe Bae sets out wealth and Asia growth strategy (ad-hoc-news.de, 2026-12-08)
+- KKR Dec 2026 94.000 put (KKR261224P00094000) interactive stock chart (Yahoo Finance UK, 2026-12-08)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-08 close (GuruFocus, MarketBeat, Quantisnow, Stock Titan, Yahoo Finance UK, Yahoo! Finance Canada, ad-hoc-news.de). Price data from Yahoo Finance daily bars dated on or before 2026-12-08. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-08 (US close) |
+| Close | 93.14 |
+| Prev close | 92.84 |
+| Change % | +0.32% |
+| Volume | 3,313,200 |
+| 52w range | 82.67 to 144.84 |
+| 52w position | 16.8% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Asset Management & Custody Banks |
+| SEC industry (SIC) | 6282 Investment Advice |
+| Volume vs 20d avg | 0.68x |
+| 5d return | -3.30% |
+| 20d return | -5.05% |
+| Market cap (close x shares) | 83.09B |
+| Revenue TTM | 20.35B (to 2026-09-30) |
+| Revenue latest quarter | 4.56B (to 2026-09-30, filed 2026-11-09) |
+| Net income TTM | 3.25B (to 2026-09-30) |
+| Net income latest quarter | 1.12B (to 2026-09-30, filed 2026-11-09) |
+| Shares outstanding | 892.14M (as of 2026-11-06) |
+| Cash | 22.64B (as of 2026-09-30) |
+| Long-term debt | 36.91B (as of 2021-12-31) |
+| Dividends TTM | 0.7700 (0.83% yield) |
+| Last dividend | 0.195 ex 2026-11-19 |
+| Last 10-Q | filed 2026-11-09 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-27 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-11-09 |
+| Form 4 filings | 4 in 30d, 9 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- capital return: KKR Real Estate Finance Trust stock declares preferred dividend

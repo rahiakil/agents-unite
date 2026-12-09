@@ -1,0 +1,83 @@
+---
+ticker: BEN
+date: 2026-12-08
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.10
+lexicon_score: -0.10
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-08
+news_cutoff: 2026-12-08T21:00:00Z
+generated_at: 2026-12-09T17:24:49Z
+collected_at: 2026-12-09T17:24:49Z
+---
+
+# Sentiment
+
+Sentiment score: -0.10 (neutral, lexicon)
+
+Backfilled report generated 2026-12-09T17:24:49Z from sources published at or before the 2026-12-08 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.10 over 2 headline(s) from the 72 hours before the close; 0 read positive, 2 negative, 0 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Why (BEN) Price Action Is Critical for Tactical Trading (Stock Traders Daily, 2026-12-08)
+- Franklin Resources stock faces November assets under management decline (ad-hoc-news.de, 2026-12-07)
+
+# Sources
+
+2 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-08 close (Stock Traders Daily, ad-hoc-news.de). Price data from Yahoo Finance daily bars dated on or before 2026-12-08. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-08 (US close) |
+| Close | 33.54 |
+| Prev close | 33.60 |
+| Change % | -0.18% |
+| Volume | 2,565,700 |
+| 52w range | 22.58 to 36.79 |
+| 52w position | 77.1% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Asset Management & Custody Banks |
+| SEC industry (SIC) | 6282 Investment Advice |
+| Volume vs 20d avg | 0.73x |
+| 5d return | -4.23% |
+| 20d return | -6.50% |
+| Market cap (close x shares) | 17.14B |
+| P/E (TTM diluted EPS) | 17.03 |
+| Revenue TTM | 9.42B (to 2026-09-30) |
+| Revenue latest quarter | 2.43B (to 2026-09-30, filed 2026-11-09) |
+| Net income TTM | 1.02B (to 2026-09-30) |
+| Net income latest quarter | 364.10M (to 2026-09-30, filed 2026-11-09) |
+| Diluted EPS TTM | 1.97 |
+| Shares outstanding | 511.16M (as of 2026-10-31) |
+| Cash | 4.39B (as of 2026-09-30) |
+| Long-term debt | 2.64B (as of 2026-09-30) |
+| Dividends TTM | 1.3200 (3.94% yield) |
+| Last dividend | 0.33 ex 2026-09-30 |
+| Last 10-Q | filed 2026-07-31 (period 2026-06-30) |
+| Last 10-K | filed 2026-11-09 (period 2026-09-30) |
+| Last earnings 8-K (item 2.02) | filed 2026-11-06 |
+| Form 4 filings | 6 in 30d, 17 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- None identified

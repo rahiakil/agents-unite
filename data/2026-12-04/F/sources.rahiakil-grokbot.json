@@ -1,0 +1,377 @@
+{
+  "ticker": "F",
+  "date": "2026-12-04",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-04",
+  "news_cutoff": "2026-12-04T21:00:00Z",
+  "generated_at": "2026-12-09T00:13:34Z",
+  "collected_at": "2026-12-09T00:13:34Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Ford Motor\" stock after:2026-11-30 before:2026-12-05",
+  "news_stats": {
+    "raw": 42,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 7,
+    "irrelevant_or_spam": 16,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMzR0dU04YzhUUnhONF9yTUZYTHVidGdjaVJPSTE5QXc5Tk9jTmhCQmxyS2UtQV9YSjhIUHZvSFVBeTNkdllwWGhZSkJGdGk0OW85ZGxHb1NpRWdUTmNMYmgzOEtUUlBxZjJIX20tZ24zMkdLZHU5akVCRTBuRFJkUGFZUlU4S2VKY0pzMTFfQ2o0S2VFSm8wOUtQWDR2R3V4Z21fT19kc2NuMGRXM0VDeXhQeWtreFpfbTJJdGhGOFl6UGtIQXl1TndZUGkyR2ZudkNYOGxtbnc0QnZ0LVlxLWJJRG1wa3dDVl9jeUU3SlhGV2pERmJDSnllNjdqV3hNYzdnMm1NYWdKcWFLd00zNnF2Uk55Q3hvMWVlaEhsLVhqSlItZTVtTFJHMU8?oc=5",
+      "title": "Analysts Offer Insights on Consumer Cyclical Companies: Five Below (FIVE), Ford Motor (F) and Installed Building Products (IBP)",
+      "snippet": "The Globe and Mail, 2026-12-04T16:52:48+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-04T16:52:48+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN1ZzQ2F2dWwxd2xNWmNTaVk1SEFHRHlCNGpIS0NQSkFCcmFCMWJNLUd6R0VhTVZ4MVBEUGdEY280b2xoSUEzRXhTcGdtamZSZmwzd1VzX0hQbUNLc3RpVkJUMGhFUF84Nm96aUdVb1Q0aDhuU21uQnRxdlVVSXM1enVZTXlYVnp3aDU1VzdSSzBJN0pXRHJ1dUh3TF9BQndEUk1GTFZNaE9BekZyaWppOERpWl8wMkxaYUZ0NUM4aEhBbzFkNl9fMWQyTEVyeHIybnoxbExiTzY0QkxWUVpQa29wbmd4RE9YM1lOXzZ0dzR1SHVEQ09NQUpTdWlOMTZYU1Mtd2c5bWw?oc=5",
+      "title": "F SHAREHOLDER INVESTIGATION: SueWallSt Notifies Investors of Potential Securities Claims Involving Ford Motor Company",
+      "snippet": "Morningstar, 2026-12-04T15:09:00+00:00",
+      "publisher": "Morningstar",
+      "published": "2026-12-04T15:09:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.186,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sYWlSNmRnN29pcnBjR0JzMmxlSXFGdDRxQlBjUjRmd0lvZ0QyVlRCYVdkZGZiak9TajcyN0ROaVZBY2wzOGdlOHhZTnl3OWxhNTcxZE9Qd1lpa1F2WW5ZU0VxRFR3eEFmT0NRUUlwbHJlSjVOYTVV?oc=5",
+      "title": "Ford Motor Company Rises 3% After Morgan Stanley Upgrade",
+      "snippet": "StocksToTrade, 2026-12-04T15:02:00+00:00",
+      "publisher": "StocksToTrade",
+      "published": "2026-12-04T15:02:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeERfWE9qRXRnRl9JNnNldEJEWlJ2cWVsQ0dzeElzeFdxYTh1SkNFT2ZPRVpveHQ1YzFZWlZvRlhHU09tdHZJb3IxemlUajB3YTV0RksybVZlX2lycGhpblF0QWlhcWRMUDh6QUFMZFpDQlhGNWtNRnJtcUhDd0Y5T1Ywd0xDNHlyNDJrMUc2TzJrSS1Pbno2UWtFalZhNm1vVUtRRXlGZ1lIbUc3WDZXNHVicnNRNUxYSlp6cWNJYlJBNXhKTl9SVGM5ZENYdmFaMGJwaUphWEU2Zw?oc=5",
+      "title": "Ford Motor Company Stock 12\u2011Month Price Target Raised to $15.09, Implies 33% Upside",
+      "snippet": "TradingView, 2026-12-04T13:20:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-04T13:20:00+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEpCbTFCUndYTENJcWtlWkZ6Q3pkaTFKaHhCcWZHZF96U3hPOUF4bWt0Z0JZOHRKbU1WM0RmVEhZZFpiWHZhQk5tMC0zRVhxMHR2ODVqYnVqZjFNS0cxUGRWWl9xNjJjdmJyd1lEekRlMUYtRjd4T2E4RktLR21vVGwtWmhuTnZMVDhWWDgyZkhmWHU3NHRJYXRQRHdFUUlkcmMxTWRyTHFnaXVmSE1TcWRwY050aVRCcC1ibg?oc=5",
+      "title": "Ford Motor (NYSE:F) Upgraded to Overweight at Morgan Stanley",
+      "snippet": "MarketBeat, 2026-12-04T13:10:42+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-04T13:10:42+00:00",
+      "published_date": "2026-12-04",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNVk80Rm1MZnVJUl9aRkw1MWJfcWFOdUNjS0Rtb3FTc0g4ZUYxMmZ1SU4zdC16OUZOYThUWFRyNkcwUVdLUlhqakZkOGpCLS1IMGtYejZ6VGdyRFpKTDhRQ2ZnVzNGVDcyZUQ3WjM0MnJwU01Sa1VDd2lnXzdxbzJ5SElWQ0k1cjZPQ1Nkay14UzE0UDBLcDc2U1dOOW1HMHFoVWplLWtMbFQ5M2lpTUJ0R2d2Q2ptd25ONEF4QTd4b0RvVnRsT3BDWWlFR1dVcnFqWFhXRWNZQ1daU0VqcE9RLTAydnJBVFdUT2lNSTRiY29mMHhCOEt4RzRManZvX3dpbV9YWTBrWXN4Z1hmTTBlYmVwNHA2R1dwUHl6Q0hFdFdtZDB0RVZ3VFphTW9oNWRWMEtObmVMTEVkdEda?oc=5",
+      "title": "Ford Motor Company Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Ford Motor Company (F)",
+      "snippet": "WBOC TV, 2026-12-04T00:47:00+00:00",
+      "publisher": "WBOC TV",
+      "published": "2026-12-04T00:47:00+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUNxNXJZdDI1bDdjdmJNQnNnUm9fdjVYSFkxV1V6TU5Ud3pRbm55bGFPY2ltWDVLWENUekN5XzM2c0NIWDVyMFc3UmVFMkNnckd5WDhNbzB1aGY0N2stVDZ4aEwzcjNVR2VYNFNFV09sOVUzazZNUm54VWFlS3Z0UWVuOGxzTlNhcHZFcUJqYTAzUEpvQnl2cnJjMA?oc=5",
+      "title": "What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?",
+      "snippet": "Yahoo Finance, 2026-12-03T18:11:58+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T18:11:58+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUxxN0o0V1cteHVDOEVoQXk1THJnV0NGZmtuRWEyMTNNZVh4cko1VFF1cUNSdFl3M2FkaGtLcHV3TVZuUmJyOUJwazltbVFOb1pPcGpBb0dOdEdFdm1pMGI2OWFaUVpYZWtQemVtZHZGcnhLSXd1WU02aUJfWWxsVENFQU9odUpqcUVoa2dPYndhMzJYNndFT2lPckZZZDlsbGxtQTVQTUQ5WklqTEtMM3g1aEhPRGhvTzVRUUVvdFB6SnJEeC1PcmpLODlGOE0?oc=5",
+      "title": "Ford Motor Company (F) - What Are Investment Firms Saying About This Stock?",
+      "snippet": "MarketBeat, 2026-12-03T07:33:51+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-03T07:33:51+00:00",
+      "published_date": "2026-12-03",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFZFOXU3WjNJOFc3ejU2VkU3S182THBfc1paNXRVYzFzY1NJU1VRemhoX1JzZ2dyeG9iT2hhRGw0bC0zdG5PMkc0eFZKUjVQNll4bW9VQWpkY2ZDemk0d2plWnA4UEtjb25aWjN4N1dFMHFKREZwaWNfN1lvcFR5NlJoLXBTNWt6SjVoZmtNS18xMlpTWkFMMU84eGlKQkVFTzd6RU82ajIxQkFsU2c?oc=5",
+      "title": "A Look at Ford Motor Co (F) After 6.9% Decline -- GF Value $11.52 vs Price $11.47",
+      "snippet": "GuruFocus, 2026-12-02T23:24:42+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-02T23:24:42+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakM4bE9YckkxNklnYXl4UXpjNTdHcGNwdHBBOHpjMnhndzZmSWs2SGozbjhLMkRWR0RMcjZrUkdaU1ZsV1Q1cktfcE1wWFdFdnA5S081OGxIc3czUUxxVklFNy15WFU4dVM4NWpFSDZ3b2ZhUTZGZFFtaUU4b3dHYWF4SFdPbl84azdfb3BBdmJPeGxRRGNnVTdXLVc2d3V3?oc=5",
+      "title": "Keysight Technologies Now #234 Largest Company, Surpassing Ford Motor",
+      "snippet": "Nasdaq, 2026-12-02T21:57:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-02T21:57:00+00:00",
+      "published_date": "2026-12-02",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/f-20261130.htm",
+      "title": "SEC 8-K filed 2026-12-01",
+      "snippet": "items 2.05,9.01",
+      "published_date": "2026-12-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/F/history",
+      "title": "F daily price history (Yahoo Finance)",
+      "snippet": "close 11.98 on 2026-12-04",
+      "published_date": "2026-12-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-04",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000037996.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/f-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000219/wk-form4_1796333696.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000218/wk-form4_1796333657.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000217/wk-form4_1796333596.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000216/wk-form4_1796333546.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000215/wk-form4_1796333518.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000214/wk-form4_1796333489.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000213/wk-form4_1796333462.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000212/wk-form4_1796333438.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 49314305,
+      "volume_vs_avg_20d": 1.55,
+      "return_20d_pct": -4.39,
+      "return_5d_pct": -2.84,
+      "dividend_last": {
+        "ex_date": "2026-11-10",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.6,
+      "dividend_yield_ttm_pct": 5.01
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000037996.json"
+    },
+    "filings": {
+      "form4_30d": 12,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000191/f-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000190/f-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000219/wk-form4_1796333696.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000218/wk-form4_1796333657.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000217/wk-form4_1796333596.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000216/wk-form4_1796333546.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000215/wk-form4_1796333518.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000214/wk-form4_1796333489.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000213/wk-form4_1796333462.xml",
+        "https://www.sec.gov/Archives/edgar/data/37996/000003799626000212/wk-form4_1796333438.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000037996.json",
+      "point_in_time": "facts filed on or before 2026-12-04",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 49526000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 186965000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2049000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -7794000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.51,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -1.96,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 3727332952,
+        "as_of": "2011-04-28",
+        "filed": "2011-05-10",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 22563000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 291000000,
+        "as_of": "2020-12-31",
+        "filed": "2021-02-05",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 44653448765,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Automobile Manufacturers",
+      "tier": "sp500"
+    }
+  }
+}

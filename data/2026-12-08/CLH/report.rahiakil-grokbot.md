@@ -1,0 +1,83 @@
+---
+ticker: CLH
+date: 2026-12-08
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.24
+lexicon_score: 0.24
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-08
+news_cutoff: 2026-12-08T21:00:00Z
+generated_at: 2026-12-10T15:57:41Z
+collected_at: 2026-12-10T15:57:41Z
+---
+
+# Sentiment
+
+Sentiment score: 0.24 (neutral, lexicon)
+
+Backfilled report generated 2026-12-10T15:57:41Z from sources published at or before the 2026-12-08 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.24 over 3 headline(s) from the 72 hours before the close; 3 read positive, 0 negative, 0 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Form 8K Clean Harbors Inc For: 7 December By Investing.com (Investing.com UK, 2026-12-07)
+- Clean Harbors names ex-LyondellBasell CFO to board By Investing.com (Investing.com Canada, 2026-12-07)
+- Clean Harbors Appoints Michael McMurray to Its Board of Directors (Yahoo Finance, 2026-12-07)
+
+# Sources
+
+3 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-08 close (Investing.com Canada, Investing.com UK, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-12-08. 1 SEC EDGAR filing(s) dated 2026-12-07 to 2026-12-07. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-08 (US close) |
+| Close | 287.05 |
+| Prev close | 289.54 |
+| Change % | -0.86% |
+| Volume | 351,400 |
+| 52w range | 233.49 to 335.94 |
+| 52w position | 52.3% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Industrials / Environmental & Facilities Services |
+| SEC industry (SIC) | 4955 Hazardous Waste Management |
+| Volume vs 20d avg | 0.73x |
+| 5d return | -2.53% |
+| 20d return | -0.19% |
+| Market cap (close x shares) | 15.14B |
+| P/E (TTM diluted EPS) | 28.71 |
+| Revenue TTM | 6.56B (to 2026-09-30) |
+| Revenue latest quarter | 1.87B (to 2026-09-30, filed 2026-10-28) |
+| Net income TTM | 528.36M (to 2026-09-30) |
+| Net income latest quarter | 208.10M (to 2026-09-30, filed 2026-10-28) |
+| Diluted EPS TTM | 10.00 |
+| Shares outstanding | 52.73M (as of 2026-10-23) |
+| Cash | 423.54M (as of 2026-09-30) |
+| Long-term debt | 2.88B (as of 2026-09-30) |
+| Last 10-Q | filed 2026-10-28 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-18 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-28 |
+| Form 4 filings | 4 in 30d, 6 in 90d |
+| Insider open-market trades (7d) | 0 buys, 1 sells, net -450 shares |
+
+# Notable Events
+
+- management: Clean Harbors names ex-LyondellBasell CFO to board By Investing.com
+- SEC filing: 8-K filed 2026-12-07 (items 5.02,7.01,9.01)

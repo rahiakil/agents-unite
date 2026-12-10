@@ -1,0 +1,315 @@
+{
+  "ticker": "DG",
+  "date": "2026-12-08",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-08",
+  "news_cutoff": "2026-12-08T21:00:00Z",
+  "generated_at": "2026-12-10T15:41:54Z",
+  "collected_at": "2026-12-10T15:41:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Dollar General\" stock after:2026-12-04 before:2026-12-09",
+  "news_stats": {
+    "raw": 43,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 25,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWNTTDlNeGRYbzFwdXZUdUt2YmQ3OUFkVkdsRXRLZkhvdU93MzJocHVsM0tNd3ZJNFBzUFlPMmJ5Z0xXdzVoQV9HYmRKT1YyeTQ2azBUTHBVeVNFNzlqb0lKUXo2MVQ1M2xVUFExdWY3UzhkNzZkTGtTZ1N1OUxTeGhodmxWRDVYU1E2SS1iX0ZwMFhERm9KcFlmV2VuNzE4ZnZ3cTllTQ?oc=5",
+      "title": "Dollar General quietly changes what shoppers can find in stores",
+      "snippet": "Yahoo Finance, 2026-12-08T20:13:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-08T20:13:00+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalRSOUNNODBneXFhNmFZS0tRZkJwR0pXWUI2MTNLLTFBNHMxWVpLc1NKbEZfTnRBNXBsVk4zbUdBSUpVYi1uOEgtcWhyUFFIX3ZicUtXb0lsUUdYempXRk5SOW9FM0JRai1lN1owaWVtNDdQMlJSUFJGeGU5cWQtdFhkeUNSaE1WaHpDemd6OHdEX3hNck52RTAyQWJEUnU3V2JoQkdDUQ?oc=5",
+      "title": "Dollar General: Still Gaining Ground As Consumer Pressure Builds (NYSE:DG)",
+      "snippet": "Seeking Alpha, 2026-12-08T19:10:25+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-08T19:10:25+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.153,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnh4aUhhekpNN2NLcmE0TjlEVUJ6N09nX3FLX2NZQVd2YXFJTnVwcFVrQ2JWRkQ2WW43WHI0bGY1TGZxOWtEMlVqRG0wRmdFMHhhZE1aZTVfR3lqZDJaak5Fc0tGLVUtbVUwbU9ib3l3ai1ITmhmZUxYVDdKMjd2aGRWMDl0MlE1V1haUldCSFB2THR1amxuSHF3?oc=5",
+      "title": "Dollar General Pursues Store-Specific Merchandise Cuts",
+      "snippet": "Wisevoter, 2026-12-08T17:41:00+00:00",
+      "publisher": "Wisevoter",
+      "published": "2026-12-08T17:41:00+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWNWaUluNm1iN2YzRHVnRzVRclppWUQzZmtUUUxQLUgzQ2pNcnVCVnlqSTEySGFmRWhFMHBuTnZWWDBEcFhweFFQWC1pZ1luV3RaMjd6cmFuSjNXT0pSSktmRkc3WUZ0V0FscEN1MjJqajRIRVQ4enNaMVBHZkw1bU9lMlM?oc=5",
+      "title": "Dollar General\u2019s SKU cuts hit 1,600",
+      "snippet": "Supply Chain Dive, 2026-12-08T17:34:02+00:00",
+      "publisher": "Supply Chain Dive",
+      "published": "2026-12-08T17:34:02+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUVpSHFZeTlKLWJRMVNqa2xJc2RYLUlPbEpKN3VMNEtUVzlBNG9uNjR1UTNXWWM1MWVKdTFLRVA0N2kyT3R6SS1WUi1BXzduWkd3X1FrOGdnbVRXTGZoT2hHdmlTQWdqQldzOG1DVVczLWtXV3BSQ1BWZVFDY2VJWGRRM2E5VXF4d1pPbTNVUUFxTThBa3hsWExVMlY3bm05TFh0TE80RmkwUFFzX2RoR2laSnRBUncxMUYycV9lT2pfYW8?oc=5",
+      "title": "Dollar General: Slowing Traffic And High Debt Are Becoming A Concern (Rating Downgrade)",
+      "snippet": "Seeking Alpha, 2026-12-08T15:07:59+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-08T15:07:59+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.691,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnpqbmZoX0lGQ2RaY1ozbXcxMElSbWNXc2g2bXRxS0lNZzlIWnZ2Q2l2R3FXWmpSaEU2LXltNUpKSDZxdXcyZ2I2dUlJVS1nbEd1UGJmQnozOXNlUWVQQUZGcHBSNXQwVmUwcGpvd1lMU0J2a085WWNPUTBCRkdSUnBhQ2x1X3A1eEZBWg?oc=5",
+      "title": "Why Dollar General (DG) is a Top Momentum Stock for the Long-Term",
+      "snippet": "Nasdaq, 2026-12-08T13:50:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-08T13:50:00+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Kaks4VUs0REFNQ1BqZ3hUUzFmWmlJSEdPSDdWNm5xbGlfMzB5T24zeWFRUVR6ZjRNZXlydmYyWnZSb2tWMnNJVDlaRDU2NWY0bW1pZGphbGhDOUdnOWtjcW5wbmd6dw?oc=5",
+      "title": "Dollar General Corp. (DG) Stock Price and Data",
+      "snippet": "Business Insider, 2026-12-08T10:44:22+00:00",
+      "publisher": "Business Insider",
+      "published": "2026-12-08T10:44:22+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ2J1N3Y3SUVGZmw3YVBkZDNXMHBJTlU3ejh0dk5Gc3hpQ3NsQzJCaTl1R1ByZ042V210X1owS091RGNMWmZ0ZVNtU0UzQ05GNDZiZ0w4SnQyNzV0VVVqdHpyaU1kMFJJcGtJT2tvS2J3Z0JjTFZnMGJKbDNBTUtJQmd6SGRrZ0d5QTd6ZS1RdmFaNVp0dmJ0QldfSHk1Mm9jeWxxMks4NXZsQkxiSXRWY0hWWXdybGtfNDNzT1hjTjFGR2FjRzl4M2ZXbTdPMDFCQzFXMmw1U1dDSlBibEZhX3h6bXNidDZfeFMzaEctU2tlVjhkZ0YxbTJ3ZGs0Z2pVdUNLQ2hfUGg?oc=5",
+      "title": "Analysts Conflicted on These Consumer Goods Names: Brown-Forman B (BF.B) and Dollar General (DG)",
+      "snippet": "The Globe and Mail, 2026-12-08T09:44:15+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-08T09:44:15+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObVlBNk00UHpaV09UUlJIZlNJNU10VTI5eXBSTTB4MnhwdFV4ZEkyek5sT3RZa0JPbmY3SUoyVWJmZVZxd1Zka291emI5VmlwQlVXalhLSTZ4MzN6czhRZGVNUDYyYWE3TXFaUnV0UmlMMnJqN0kxd19ad0gtdnJHUVNwRTZiZ0c4LVUyRzNyQ3hkLWJYZ01DSmdOSFRqdTFobWpkdklGc01mSUV6NmMyV3pOczFxSEw1R3JQenFURFNfUGZfWFU4WUxLczFQV0NVeGZzdVQxRVZZUjNTbEF6amMtbTM?oc=5",
+      "title": "Dollar General : Kelly Collier Assumes Role as Dollar General\u2019s Executive Vice President and General Counsel",
+      "snippet": "www.marketscreener.com, 2026-12-08T00:08:04+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-08T00:08:04+00:00",
+      "published_date": "2026-12-07",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVk5UGp5ZEEza05JWml3aXV2MXNrUFdqOTlCX1pvNGlMMnl5dURfTlZsdDBJTjlQTWJEQlRGYWlIN25fTGRpd0h4WldmSGZQS0ZoTnBBTm9GZDJXVTFBYUt5MGJWLTF4Z3RFUm5Qc2lPVHhGMUZ0THFZQlhGS2wwTHAtQU9CcnBuWjdKZFc3SXFZanBHbmRiN1NRYTJCMHpocUVpMTVuUG00dkQxNE9n?oc=5",
+      "title": "Dollar General (NYSE:DG) Delivers Strong Results Amid Retail Challenges",
+      "snippet": "Kalkine Media, 2026-12-07T22:04:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-07T22:04:00+00:00",
+      "published_date": "2026-12-07",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DG/history",
+      "title": "DG daily price history (Yahoo Finance)",
+      "snippet": "close 136.71 on 2026-12-08",
+      "published_date": "2026-12-08",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-08",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000029534.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm",
+      "title": "SEC 10-Q filed 2026-12-03",
+      "published_date": "2026-12-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm",
+      "title": "SEC 10-K filed 2026-03-20",
+      "published_date": "2026-03-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-12-03",
+      "published_date": "2026-12-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000002953426000082/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2588025,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": 0.02,
+      "return_5d_pct": 1.7,
+      "dividend_last": {
+        "ex_date": "2026-10-06",
+        "amount": 0.59
+      },
+      "dividends_ttm": 2.36,
+      "dividend_yield_ttm_pct": 1.73
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0129",
+      "state": "TN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000029534.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-12-03",
+        "report_date": "2026-10-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-12-03",
+        "items": "2.02,5.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-20",
+        "report_date": "2026-01-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/29534/000002953426000082/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029534.json",
+      "point_in_time": "facts filed on or before 2026-12-08",
+      "revenue": {
+        "latest_quarter_end": "2026-10-30",
+        "latest_quarter": 11132533000,
+        "latest_quarter_filed": "2026-12-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 44121081000,
+        "ttm_end": "2026-10-30",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-10-30 - YTD 2025-10-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-10-30",
+        "latest_quarter": 327951000,
+        "latest_quarter_filed": "2026-12-03",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1748693000,
+        "ttm_end": "2026-10-30",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-10-30 - YTD 2025-10-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-10-30",
+        "latest_quarter": 1.5,
+        "latest_quarter_filed": "2026-12-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 7.94,
+        "ttm_end": "2026-10-30",
+        "ttm_basis": "FY 2026-01-30 + YTD 2026-10-30 - YTD 2025-10-31"
+      },
+      "shares_outstanding": {
+        "value": 218388799,
+        "as_of": "2026-12-01",
+        "filed": "2026-12-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1493399000,
+        "as_of": "2026-10-30",
+        "filed": "2026-12-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4555083000,
+        "as_of": "2026-10-30",
+        "filed": "2026-12-03",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 29855932711,
+      "pe_ttm": 17.22
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

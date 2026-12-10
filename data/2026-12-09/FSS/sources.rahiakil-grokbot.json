@@ -1,0 +1,161 @@
+{
+  "ticker": "FSS",
+  "date": "2026-12-09",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-09",
+  "news_cutoff": "2026-12-09T21:00:00Z",
+  "generated_at": "2026-12-10T18:57:39Z",
+  "collected_at": "2026-12-10T18:57:39Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": true,
+  "news_query": "\"Federal Signal\" stock after:2026-12-05 before:2026-12-10",
+  "news_stats": {
+    "raw": 2,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FSS/history",
+      "title": "FSS daily price history (Yahoo Finance)",
+      "snippet": "close 117.86 on 2026-12-09",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277509.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-09",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000277509.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3711 Motor Vehicles & Passenger Car Bodies",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277509/000162828026068175/fss-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277509/000162828026011576/fss-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-25",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 354600,
+      "volume_vs_avg_20d": 1.2,
+      "return_20d_pct": 2.34,
+      "return_5d_pct": 1.1,
+      "dividend_last": {
+        "ex_date": "2026-11-13",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.6,
+      "dividend_yield_ttm_pct": 0.51
+    },
+    "company": {
+      "sic": "3711",
+      "industry": "Motor Vehicles & Passenger Car Bodies",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000277509.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/277509/000162828026068175/fss-20260930.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-25",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/277509/000162828026011576/fss-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277509.json",
+      "point_in_time": "facts filed on or before 2026-12-09",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 655500000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:Revenues",
+        "ttm": 2548400000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 79600000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 296900000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.31,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.88,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 61016459,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 73700000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 419900000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 7191399858,
+      "pe_ttm": 24.15
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "tier": "sp600"
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "ticker": "PPLI",
+  "date": "2026-12-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-10",
+  "news_cutoff": "2026-12-10T21:00:00Z",
+  "generated_at": "2026-12-11T20:09:27Z",
+  "collected_at": "2026-12-11T20:09:27Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"People\" stock after:2026-12-06 before:2026-12-11",
+  "news_stats": {
+    "raw": 52,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 7,
+    "irrelevant_or_spam": 15,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGtMVk1WSlJNNV9La19tVS1CWGlqbHkxd0VYMTlncW5iTTRXV1p6bnFESTJVT01UN24xZXNWYTdZM20wWVhnNUcyMFlQUmFRNkhuMlBTbkxVdVNyUGlDaGtPaV82V29sOERnWG5GT1pad0pwbkpKZDNRQXVoYnhVVFVXTTE5al9rN2Q1dFVjUDFVR0ZwLXhxcDQtMjhxRFRycUpn?oc=5",
+      "title": "When the Price of (IIAE) Talks, People Listen (IIAE:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T19:24:51+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T19:24:51+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1luNjNBdlZwTk1ZbG53alRyOEU3cFpBSXZjelIxRVphc2tMR2w0QVozdWhiLWpFUVZSV19oMUoxdlBJcTBQeFFrTUpSb3ppWm85YWlUQW9sZjlIVlpsZVJBZEk2QVNxUkM2Vy1pZklxRW5qall0ZUR0bGxtc1U3Z09Qb2RCSHU4Z1N6RU9XdThXUHNFdERHQU5lODZveVY1aWdz?oc=5",
+      "title": "When the Price of (MREL) Talks, People Listen (MREL:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T18:32:49+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T18:32:49+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82MHJIbkpEXzRuaXdONkJkQlcwX3ZnbVdTc2JENWNQaTFoSUF4TUN2cjM3TEJGalRuX3RBdXhYM0puUjAtLURYeGl3Q1g1VS1YdEdWSjV0aWhURkZ1czk5RVFBUVpFMFBYTjNMSjVrbW9jZw?oc=5",
+      "title": "US stocks fall following the latest reminder that inflation remains too high for most people",
+      "snippet": "Daily Breeze, 2026-12-10T13:25:16+00:00",
+      "publisher": "Daily Breeze",
+      "published": "2026-12-10T13:25:16+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3lrdzFocVV4REJnOUJwWHhTWEhPMjdhRi1ucnpHX2tHTmlLaElnZ1Z3TjU4bTRMRnpZalpvTFZfeG5ZLUNRSThhb3ZNWVVnb1kyWGlMOFBkQkpSdDFkTEp5RlR0emlKTUd0anNYYUFqRzB2MkctZlRveXZHc0pGWjhFMS1TZ21JcEZqelk0WENXcG1NZDQxdnoyYlFpNC1SRzM0Ng?oc=5",
+      "title": "When the Price of (MPAY.U) Talks, People Listen",
+      "snippet": "Stock Traders Daily, 2026-12-10T12:28:39+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T12:28:39+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXdNVlNvQXVGU1hkME1oVkFWRThNTHViUHlHSUJqdnc0ZTNLNGZqU1luRk9YNnNuLUxRR2Y0NHBSZHpGSmRDTTV3MzdRR2I2TFJkc3NoVWdJNlVvN3pBcjkxTWNNNWFqcVN0VlB0WTFOZktvcFpMRUZjd3VVVWZwUGtvRlNfY1NubHFXUXFmV1lYMzNlNEdZTXVrR1NINUt6aUE?oc=5",
+      "title": "When the Price of (DCG) Talks, People Listen (DCG:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T12:05:16+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T12:05:16+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTjJxdWpnbmxoM3d6Qml1LTVETEl4alh6d0R4YkhsV0ZGN0RZQWR6U3lydklTc3pGRVBSelpJWUZKVjhuR09EUnBQcmVBZDUxc0xfSVFxbEsydUJ2UHJ6QWlPcFVNUHh0Q3Z6U2U4X191ZWFiREV4ZEdNVDFINWplc25Fdktxb1BhVUFER2ZMRWM0UHY3a045Qi1TdExWSHBSeWJB?oc=5",
+      "title": "When the Price of (QUU.U) Talks, People Listen (QUU.U:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T11:26:06+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T11:26:06+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGMzdU0wRXp6bjBZOWROWlFHQkt6endIM2JsczFoMkFaRllid05kTWVGU2hDS1hVYjMwejU2OFd4NEFaUVkyUjd6Nng3bEx5VDNQTXNCZDB0cXUzSVFEU2o2RjZMRTZhRGM0UkU5dzdMQ3Bnem1VMG5jdk90M0xjQWZCTzRkaWxDMVdNbDU0N2wtcHdzdDlRUkFtWEFCY2s1Y25LRVFVMkJHQ1ktdm1WNHZQZWpYMzc3VjVjOVFnU3QwaTRYQ1E?oc=5",
+      "title": "Umicore stock gets new people chief as Ana Fonseca Nordang exits",
+      "snippet": "ad-hoc-news.de, 2026-12-10T10:04:54+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-10T10:04:54+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmFuRDgyWW5uTGxGUGdRODl6X0FobEZPOXIwVkpNVS1xMzk5R1ZNZ29kWGE0Mjc3WTllUTg0ajN0bU5NcnREbU9XYUU2c2MtSnZRLUVqTU9MYlZKeVVZNkRVcWZfSnRyWThfT2V2ZWh5RmptcEQtNmZTRUpJZE9nblg4YjFVMXRUTF9nSjRyVmc5M1hraWo5S0tTaTdQdzN5MlE?oc=5",
+      "title": "When the Price of (LAC) Talks, People Listen (LAC:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T09:14:20+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T09:14:20+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUm9zdnBMYW9yWHBlckxJMURaeEhUVEJmUHYwemJfZkZ2dFpOR216aW50bkxXQmRNdTByOTRqTTZyZ0FaRzNUV0FLVTZmSXRVUzRSYkZQSmowdHFxZXF4WUFpN3V0NDQ2WHJzZl9UZUxpOWN0a09wV0FCNW9tcDlxcFljMnBybWVTR0JiMm9KYVBRRjBOVmNXWWpiYU1lRUlMRkJR?oc=5",
+      "title": "When the Price of (HFIN) Talks, People Listen (HFIN:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T07:34:42+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T07:34:42+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1o2ME9yZ2RkMXJkUVBDbWtGNWgwcUZWSXl3dldXZXhKdDdyeUplZ0R0M0RBQ0Fudmh1bVVMLVQtVjdLbUVvdUZUZnFyb2hiSGlnQnVCLXRBakVkNnd2bUNzU2FYbEotRmtENTVkMTZhUllybHRsQjQ4SjRrcTdFeHpmYWFjakhyZG5FSkVJUWpDMFFnNGY0cXk0Sm9YYTItb2c?oc=5",
+      "title": "When the Price of (HUZ) Talks, People Listen (HUZ:CA)",
+      "snippet": "Stock Traders Daily, 2026-12-10T05:44:05+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-10T05:44:05+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PPLI/history",
+      "title": "PPLI daily price history (Yahoo Finance)",
+      "snippet": "close 41.48 on 2026-12-10",
+      "published_date": "2026-12-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001800227.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001800227.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7370 Services-Computer Programming, Data Processing, Etc.",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026068882/ppli-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-02",
+      "published_date": "2026-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026009997/iaci-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-20",
+      "published_date": "2026-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026068875/ppli-20261102.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-02",
+      "published_date": "2026-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1083930,
+      "volume_vs_avg_20d": 0.85,
+      "return_20d_pct": -5.64,
+      "return_5d_pct": -3.96,
+      "split_last": {
+        "date": "2025-04-01",
+        "ratio": "1219:1000"
+      }
+    },
+    "company": {
+      "sic": "7370",
+      "industry": "Services-Computer Programming, Data Processing, Etc.",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001800227.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2026-11-02",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026068882/ppli-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-02",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026068875/ppli-20261102.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-20",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026009997/iaci-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001800227.json",
+      "point_in_time": "facts filed on or before 2026-12-10",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 430820000,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2364823000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -687491000,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -329316000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -9.15,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -4.3,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 0,
+        "as_of": "2020-03-31",
+        "filed": "2020-06-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1326560000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1384664000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Interactive Media & Services",
+      "tier": "sp600"
+    }
+  }
+}

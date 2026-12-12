@@ -1,0 +1,295 @@
+{
+  "ticker": "KHC",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-12T19:06:01Z",
+  "collected_at": "2026-12-12T19:06:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Kraft Heinz\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 3,
+    "irrelevant_or_spam": 5,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoUHZ4SWVaa2JGNFVRSmRCLUM5Zk5MdC0zZl9VTm4xc19GVU1RRFJDUDJGc2NYVlFfYXpmcmNMQ3BCc0RhZkVRX3o1cTV4UlMzN1BvNm1uN0g?oc=5",
+      "title": "The Kraft Heinz Company (KHC) interactive stock chart - Yahoo Finance",
+      "snippet": "Yahoo Finance Singapore, 2026-12-11T12:52:48+00:00",
+      "publisher": "Yahoo Finance Singapore",
+      "published": "2026-12-11T12:52:48+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHd3ak9YZnFxcm9zUEwtYl9sUG0wLVRzSExXWnR1NHM1ZW5lSGhPTWR1ZFEzR0tzOE44Uk5aOXU1NEh2cERDZENELWhoemEzbFFXMU5QSkhCbFc0UHRLU3JlMXFsWDNKa0ZROE1DckV0VjIxYnh2THV3RFdsTDZWWFdlQnoxNWY4aEh6akV0aVJjQUpGdlNYVVkySkduOWVJamc?oc=5",
+      "title": "Kraft Heinz CEO flags risks of ultra-processed food rules",
+      "snippet": "meat+poultry, 2026-12-11T12:50:55+00:00",
+      "publisher": "meat+poultry",
+      "published": "2026-12-11T12:50:55+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb2Z2MmhiVEZEaTJsXzBNLTRRVmNFdDlhUkFialdCVmZseHZzc2ViSHN4Y1dyd01MNmZwdXZPNmxmS2w4NXpoNkhsM3cxVkU1ZDRNV1FUTjhTdnJ6d1RNNEFrdWgtOHYzVjluMmRwWHFRZHRwekc3UHdhNWQtcWtQSnA0UDlKLVVnWXNnRXZwY3VBS0pLbC1v?oc=5",
+      "title": "Kraft Heinz (KHC) Stock Looks About Right After a 20% Fall",
+      "snippet": "Yahoo Finance, 2026-12-11T12:15:36+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T12:15:36+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeU9HNmF3NklpcnNEOWg2Y0pKQ2V5cldxdmFMY2l6aTdISDBpT3ZrY3pseGp1bWNKX2JxSUtObWlYRkdjdkJZX3dUdENBSmJ2TU16bGpadHIwMFdLVWY3R1RGbXVvNzRjMVR0U1h3QVlvYnlqOVJ2TVQ5dHgxeGQwVmRucjRJNTNkMnExZzNkNWpWQnc?oc=5",
+      "title": "Kraft Heinz (KHC) Could Be 29% Undervalued Following Its Q3 Earnings Beat",
+      "snippet": "Yahoo Finance, 2026-12-11T11:15:43+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T11:15:43+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZFNtUEs1V2lVblF6WEF0cWQ3OEdMdHUzbExUYk1mbmZMSFdWT2ZiaTBvbFpuT09ucm9haW05NTU5d0pLNnYxd0d2UzgzUFd1QU5vbGhEdEZRMHQxNWhNTHhtYXVJNU5zSzB0d2lrd0pPZ1RmbW1obXdpZWJHU25yc3o4aE9FZDVUOHpBZEZOMVpNZmJEdUp0REVTRllXZUlILTdEbGFfN3FHelZNUC1fY0xGejlDcUZrX1h2VVFzUEZ5RHJiR1N1ejdkTGRWTmlIdGhjZU0wT1lxZkhrR1lyR1FDem5DeE1CcXc?oc=5",
+      "title": "A $600,000 Portfolio in Kilroy Realty, Kraft Heinz and EPR Properties Pays $38,111 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "snippet": "TIKR.com, 2026-12-10T22:40:10+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-10T22:40:10+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUR0aGg2VjdJSjFqdEN3c3IxNEVBZ25BZjV4YkdhQXZ0VEZvUkVsWVZxS21tZXQ3RDkwcC1WZl9GWmdsQ3pDT1U0NzEwMFJsRnhZTUw0dEZMbmRRRV82X2hlMTltVHc3SHVNTk9vcDU3ZU9PUFR2NmFzRHRKLV9KSVVRckpIbUozdmc3VmN6VmpoUGxVS2xXTjRBay04ZXBrUVNiUExVdUdMRF9yVFRudzh0RjRnTTBvVHFJTkd2RXFLTXhsYnpXSTVOTGVIZjRXeV9PREU4VdIB3AFBVV95cUxOT1AxM1E0WS1CZGE4M3Rrd1NqUWhJcVpLODNOXy1oZUtLQUxOZXlQQ2hqRFE2QTBXN1FKR0VtenJFLWR0LS1rMmtaREJiMjlzZ3pGQXdmRW9yX1R0S2ktQUw2UTZ5NEQ3QWZFaFRsdTVwUXRjNjJzSmhtbmg0SGk3bEh0R3FScVRNYXFDMWFKS1pNZTlSemdWUUN0VzRnZlRJRl82TzFWQV9tWHdCeWppTG12aUswMnQzcUZhTUpJQmUxZXU3ZlRyY2IxUXFWeWdfeEFrSmNzNWZvR1F0?oc=5",
+      "title": "Kraft Heinz (KHC) Faces Dividend Questions On An Undervalued View",
+      "snippet": "Simply Wall St, 2026-12-10T22:13:29+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-10T22:13:29+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTZhaE9abU55ZlZtSTFsM3JzcUdLdWhLeHpaaFJSUUFWZDJlN01rS1VEYkFiVDRjMGNnNk9zaFMzZ0JtVDVxZE10T1lPX0Iyd25sa2RKNGhxa1N4YjA5S0xqQzJzM0tnc0E2d2ZzNml4emFON0cwbkxKSEw4QVVBdVBkYURaSlpvZmlZLWMwcERLQ2ZYQ0UtckoxVzdPWW5sZ2llVUI3dVBNcFZtTmVXajRNTm5KOUtYaUVn?oc=5",
+      "title": "Kraft Heinz Q2 Earnings Beat Estimates Despite Organic Sales Dip",
+      "snippet": "TradingView, 2026-12-09T20:09:46+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-09T20:09:46+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjNPc3pCNklXR1ZKM2FKUEF1MjhzLUVBekVkaHk1ME5CNUxxM1h6NkY0VTl6TDVzdFNGMnEtTFBPUy16QS1EMlZ3bGdKbjI4NjJvSFB3akZyazNzRmZqb005UUdOWWI4V3ctTHQyckhmMVBQRlJjVUhzYU1HV0JpZkZuRF9hYkE?oc=5",
+      "title": "Kraft Heinz vs. lululemon athletica: Which Stock Is a Better Buy for 2027?",
+      "snippet": "Yahoo Finance, 2026-12-09T13:07:49+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-09T13:07:49+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVNGd1d4QmNkc1lWMVo3VDFVWEFhemNHRW5XTlpFc3hVck8tVWdrMWlVSTJIZDcxRkRuU1JxbC1GVElvYzdRRXJKSk44WHZPcGZvak9yZi01dy1zblVOXzRnLUFrZ1lKUVVLU1pGNEtNamdtR3g2Q0dxdS13M2E0cFQ4bmNGbnZNYnByUXNmd2J6TXhfX1NyVnV2R09Gc0tqSEt1bkdka3lkajBHVVJyd3dFSm5nLWV2QkhLdG1PT20tSEhm?oc=5",
+      "title": "How Is Kraft Heinz's Stock Performance Compared to Other Consumer Defensive Stocks",
+      "snippet": "Barchart.com, 2026-12-09T09:24:40+00:00",
+      "publisher": "Barchart.com",
+      "published": "2026-12-09T09:24:40+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1I2UVRjaUhmR3RWOTJqdENsU0FlWHZ4a3ZMWFFTbjUwQ2JDQzdWZDg5VUN0Mll6NDY1QTh0cVlVVGVyTkFfZ3gyQ25GczdxT3VtX1QzSnhNX2Rka2xIdDFIMzhTb1J6VEhoNjF3QXZXX1JoN2FiNEltT3NOLW5GWEN4QnNGV0NIMUE?oc=5",
+      "title": "The Kraft Heinz Company (KHC) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-12-09T04:02:18+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-09T04:02:18+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/KHC/history",
+      "title": "KHC daily price history (Yahoo Finance)",
+      "snippet": "close 24.57 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001637459.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2030 Canned, Frozen & Preservd Fruit, Veg & Food Specialties",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000081/khc-20260926.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000078/khc-20261104.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 17349940,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": 0.37,
+      "return_5d_pct": -3.8,
+      "dividend_last": {
+        "ex_date": "2026-12-04",
+        "amount": 0.4
+      },
+      "dividends_ttm": 1.6,
+      "dividend_yield_ttm_pct": 6.51
+    },
+    "company": {
+      "sic": "2030",
+      "industry": "Canned, Frozen & Preservd Fruit, Veg & Food Specialties",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1226",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001637459.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000081/khc-20260926.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000078/khc-20261104.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001637459.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 6115000000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 24778000000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 544000000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -3467000000,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-26",
+        "latest_quarter": 0.46,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -2.93,
+        "ttm_end": "2026-09-26",
+        "ttm_basis": "FY 2025-12-27 + YTD 2026-09-26 - YTD 2025-09-27"
+      },
+      "shares_outstanding": {
+        "value": 1183828946,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2110000000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 17085000000,
+        "as_of": "2026-09-26",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 29086677203,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

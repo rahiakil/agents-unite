@@ -1,0 +1,180 @@
+{
+  "ticker": "MTD",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-12T18:58:04Z",
+  "collected_at": "2026-12-12T18:58:04Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Mettler Toledo\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 1,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeGFpYVRaS3FtQUlCTzc3Um5IdW16bUpWZ2RuS2hhZjVoTlh3R1h6WHRmc29mNGszOWtjR3FvWUk2X3NvMUdINk4zcE5rd2w2LXpWZnFiUzB2V1VnVUdLTGFCRHo0YXNMOGJWWWJ2R182dGNWdC1DdDR2dE5VWkZSNHY4N3c3Z1NramZZM3V1cmN3Q0E3SGJBTkNod2k3TG5reWFWWGxPc3VPWXpvUlRRRGJ1VTA5TTJiTlZlQVY1ck9MLXhxSEEwRW9DQVNFOVZ2T3ZHQnlJMlN5TVEtQ19NdU5tVzNwRGh6?oc=5",
+      "title": "Mettler-Toledo International (NYSE:MTD) Coverage Initiated by Analysts at Wells Fargo & Company",
+      "snippet": "MarketBeat, 2026-12-09T18:17:25+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-09T18:17:25+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MTD/history",
+      "title": "MTD daily price history (Yahoo Finance)",
+      "snippet": "close 1669.49 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037646.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001037646.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3826 Laboratory Analytical Instruments",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000074/mtd-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/mtd-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000072/mtd-20261105.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-05",
+      "published_date": "2026-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 140515,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": -3.55,
+      "return_5d_pct": -2.44
+    },
+    "company": {
+      "sic": "3826",
+      "industry": "Laboratory Analytical Instruments",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001037646.json"
+    },
+    "filings": {
+      "form4_30d": 22,
+      "form4_90d": 23,
+      "10-Q": {
+        "filing_date": "2026-11-06",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000074/mtd-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000072/mtd-20261105.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/mtd-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037646.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1094294000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 4198470000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 245953000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 934071000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 12.32,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 46.19,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 21683802,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 52237000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1963439000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 36200890601,
+      "pe_ttm": 36.14
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Life Sciences Tools & Services",
+      "tier": "sp500"
+    }
+  }
+}

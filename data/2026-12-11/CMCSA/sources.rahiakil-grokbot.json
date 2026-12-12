@@ -1,0 +1,320 @@
+{
+  "ticker": "CMCSA",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-12T19:12:55Z",
+  "collected_at": "2026-12-12T19:12:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Comcast\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 63,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 28,
+    "irrelevant_or_spam": 2,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tWTRZLVJ5Yy1pTUFuYVRreW1HRk1ubGxzbkNLelNGaGxLSHBtdndDa052Szh3dzNVQ1p1QlpOcTlnQzVNQi1Pd3FId2JyVW16LUE?oc=5",
+      "title": "CMCSA Stock Quote Price and Forecast",
+      "snippet": "CNN, 2026-12-11T17:39:35+00:00",
+      "publisher": "CNN",
+      "published": "2026-12-11T17:39:35+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSE5WUWZrZll3SEptZVVPTlNadEx0ejIzTTlteFRmS0dOYUNicEZfRFQxalZtOXRRemxuSFprdnVHSXVVc3BjajJlNkdWb29xTzduazM2U0ltbDI2cDktZlN0LU90Qmx2VW15RWUxX1NSaVVsTndqTTBGMVcxQzkzRUZGZXI0QVRT?oc=5",
+      "title": "Comcast Paid $39.4B for Sky; in Comcast Stock, $31.2B Now",
+      "snippet": "FourWeekMBA, 2026-12-11T16:39:55+00:00",
+      "publisher": "FourWeekMBA",
+      "published": "2026-12-11T16:39:55+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUJvT1duOXZpblpUN3dyTnp4bE9WSWQ4WlRzLVRXVUdYUDd5MU5pRVJjVFF5cWhpYjJzcDRDLW9jWmRuXzNvTTZzZmhKbkFzdWZhcHJrTGJEQ1Q0ZkJhWW1OY2w5YVZIOWtxVnZPOERXQ2N3S29HMVE5bnVCSWR6emlLaTlLTGEzc1NtUWQ0dFNmYmFCNU96MDlpemtOVVIwcnZvTXY3WFF5RVc3OEE?oc=5",
+      "title": "Now Streaming: Comcast\u2019s mid-2027 separation remains on track",
+      "snippet": "TipRanks, 2026-12-11T15:25:40+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-11T15:25:40+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGkyYVcwOHBieHFZbHp5ck5CN1NQMnVxdGNNUXh0TGZpYXdKaUd0QmhrQk9vdXJHYnFIQ1FCUXNEYzIySXdYdGVoYmUyMzZVX0FsQjd3OWFtTjdEbFRiR0JPQmVPbXJHQUp6MUdYM1dkSWdOTjBmOU9JREpZbHhkOGdHOXFsRFdha2RHOXhpOHYyV1llZ244VlE1dEdDUWM2MlhOVVlhd21ZRUxUeVVQUk81VWI1QmpPLVdRZFZn?oc=5",
+      "title": "Comcast stock: BofA reiterates Buy with 35 US-dollar target",
+      "snippet": "ad-hoc-news.de, 2026-12-11T14:37:03+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-11T14:37:03+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQm5ILTc1bGdHM2RBYk1rWkNydTdoR05WbnJrSG9XSFdET3pJX3R1TjdCNlRPTVhOcjhtbENXQ0VfX3dIdUtTSmlBdEVhOGFoZ2ZpdV9nTXlKZFBQVnRobkV4cHM5ZFlLWEdNY3g5OG1Oa2FVaXJmSGlBMTdia1Qycm9jeE9jTld4ME56c2IyYkZ2OUZGNGFMUlZOYUtMdkUwRjRXRA?oc=5",
+      "title": "Investors Should Avoid Comcast Stock Because 2 Mediocre (at Best) Companies Isn\u2019t Better Than 1",
+      "snippet": "Yahoo Finance, 2026-12-11T12:15:35+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T12:15:35+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaS1DcUdmUDlIMmdnYkxqaXc0M2xMZGY1VFpmeVBYMHBuT2Q2a3NMNTVsMnBoTldhbUVJaUFtZVZYVFNBSDd6aXF2UG5vdlN5aVl4MHN0aHhOamVTMXZjYUtSWE11d3F6U2RuRW9wSnVLZDFIN2N1TzRMUG9uNmhqSDNkQU4xYmlpV0pNOURWTjYycG5BWDNnN2lvUTdMMkx3UF9lb0tpNlVQYlh5X2dyUGJiN2NLQQ?oc=5",
+      "title": "Comcast stock at EUR 24.33, down 1.06% before Xetra",
+      "snippet": "ad-hoc-news.de, 2026-12-11T07:25:40+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-11T07:25:40+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdl83QlYybF9Jcjk2dHJuT0JSY3lNTVFmYm5sYkZGWkhCZDMtQWxlejFuckI0TGctRjh5LXJBbVlEdUJ2UEdnYjVTT2FoZVNVZE9FRGd5RFc0LUhtamR4TVdOcm9JWXRNcUlRM0JvNU1PT0xYTEQ5ZGFCS3VFNjFhZXdpd1N3TUl6cHZxaGhoenF5RGJoZ3lzWnN0aElYaUt5bkw4S1N0eDkxd2cwZUl0MTFEbVBjbUFkeDJMdkpmSThfV1NNYWstUXdJTGpQS2li?oc=5",
+      "title": "Comcast Corp. Cl A stock underperforms Thursday when compared to competitors",
+      "snippet": "MarketWatch, 2026-12-10T21:41:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-10T21:41:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zbjVlcGRUWGhCV2E1OVJJVzdlSGZLTzRvT2h3V3h2S3R2Rk5xbmY4ckE3OGpEZHFodjZXSXc4a3JpcFh3LWJJS2lLRlNkU1FVT3V1M2VTem9icmlES09LZXNmeFctWjlOZXFIMXRfRTBPUXNaUGxFeg?oc=5",
+      "title": "CMCSA Crosses Above 5% Yield Territory",
+      "snippet": "Nasdaq, 2026-12-10T20:39:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-10T20:39:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkM3U0VzcktQZkFWZW44dVpNRlR6R2N6X0d4MnM3U2Y3MXo1OW9NdkY2TmV4TzdFNTA5SWtsVTNjckdqdlNrRUhfUHNRZVFXa3JQZ2FCOGh4YVBIcmFnVGs4WXVOSUZlT1Q4eUV5aXI2X3JFeXQ0SWV6Umhkckh2YTlZajFsQ043bUNqN3o4cVBvQQ?oc=5",
+      "title": "Comcast stock falls as sellers challenge $26.02 support amid oversold signals",
+      "snippet": "Traders Union, 2026-12-10T20:08:39+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-12-10T20:08:39+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSElqSjJDYUg4LUliX2xwcUQ2Unp5YU1FRmljU1NscWQyNlFybVBianlEMy1fQTd3YXFFZ2Eyc3BqaE8wWGl4V1BHM3JleWFnQ2hYYjNma19Ma0hKbnNLVVhkR01COVZ4dVN2MWtUYm9PYVVwNnl2WWJIRTFqakRuZU5iNnlNRVZNTmJvV2hYMXoyRmVVQXg3X25QaWl3M1BWenM3YkZLQzVKQWNCQkZBSg?oc=5",
+      "title": "Target, Comcast Get Together for Bravosphere Promotion: Target Stock (NYSE:TGT) Slides",
+      "snippet": "TipRanks, 2026-12-10T17:06:41+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-10T17:06:41+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CMCSA/history",
+      "title": "CMCSA daily price history (Yahoo Finance)",
+      "snippet": "close 26.38 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001166691.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4841 Cable & Other Pay Television Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/cmcsa-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-03",
+      "published_date": "2026-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/cmcsa-20261022.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000122520826009547/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 29537170,
+      "volume_vs_avg_20d": 0.99,
+      "return_20d_pct": 6.37,
+      "return_5d_pct": 7.89,
+      "dividend_last": {
+        "ex_date": "2026-10-07",
+        "amount": 0.33
+      },
+      "dividends_ttm": 1.32,
+      "dividend_yield_ttm_pct": 5.0,
+      "split_last": {
+        "date": "2026-01-05",
+        "ratio": "1067:1000"
+      }
+    },
+    "company": {
+      "sic": "4841",
+      "industry": "Cable & Other Pay Television Services",
+      "exchanges": [
+        "Nasdaq",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "PA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001166691.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2026-10-22",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/cmcsa-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026066783/cmcsa-20261022.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-03",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1166691/000122520826009547/doc4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 29298000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 123005000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3362000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 10917000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.97,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.18,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2063073161,
+        "as_of": "2009-12-31",
+        "filed": "2010-02-23",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7676000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 83806000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 54423869987,
+      "pe_ttm": 8.3
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Cable & Satellite",
+      "tier": "sp500"
+    }
+  }
+}

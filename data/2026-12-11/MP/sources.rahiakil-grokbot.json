@@ -1,0 +1,289 @@
+{
+  "ticker": "MP",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-12T19:12:55Z",
+  "collected_at": "2026-12-12T19:12:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"MP Materials\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 41,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 11,
+    "irrelevant_or_spam": 8,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xNkVXZ2Q5dFByMFFkNGV2TUx0ZnBjRE5NQmtVVjc5YkhmZ2N2ZG9IT0Y3bHd4QnlpdnQzMzdXZC03V0xqdkF2THlGNHpqMDN2U1JTYVluNA?oc=5",
+      "title": "MP Materials Corp. (MP) interactive stock chart",
+      "snippet": "Yahoo Finance Australia, 2026-12-11T20:41:00+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-11T20:41:00+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdS1mOERFZWpidEJKUFpqd0s5LVdYaXdZUzhXYUtlQk01a3VSeEM5OW9XNDZleTVUcG5HblNaczRKRExTRElHUkhRRkE3Z1Q5RzlXR2ZsbVFpbkp2d0NRcGZlQnRHb1NJVjNEN2RCeG5CMndfYVdCcWt2R3BEZjdzdXpaV0NpR3BvNGFoUkF3YmJpNFhJS0o0?oc=5",
+      "title": "MP Materials Keeps Sliding: Why Morgan Stanley Still Sees 60% Upside",
+      "snippet": "TIKR.com, 2026-12-11T15:07:02+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-11T15:07:02+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTd0eUtYMTRlMlRpWFJZdXdleFFKTnByamUyZjl0STB5WW9xQ2t0NkV2ZkNhT1hyMFRKbkhEQWtqZlctTmh3cmNuNnR5LUhEVnN5YXkyd0YzaXNhYkoxc2ZKTzRDMHdVUTU3VjU0YW5QSlNQZllaWGdUMmdzaGp5ckMwdF9KTUhKeTNoREFMYmdVWGFjX0E?oc=5",
+      "title": "MP Materials Sinks 13% in a Week, but Buyers Are \u201cNever Putting Humpty Dumpty Back Together,\u201d Says Its CFO",
+      "snippet": "Yahoo Finance, 2026-12-11T04:29:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T04:29:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3FWNUlsVVZ2QTF1c2NUTnp1X2hyTTkwTWxfdFJWZHlKMGFkdi1hakR3UVZvSUVIMVFZVmJJUFVNZEs0cXVQTlQ1c1ZETnI0Q1lFdmhJQXlJS0VZMFdoSDdScE9xN0NUZkJZenFMYnpIYW9fT2xKYkdDMkh4NVpNa295Sml3M3FUNGhWQ3k5V3hhSHItazg2TEpZOEp5VWJPT0h2eTlRZlgyUGdMWXc?oc=5",
+      "title": "USA Rare Earth Sinks 8%, MP Materials Down 7% as Broad Sell-Off Hits Rare Earth Stocks",
+      "snippet": "TIKR.com, 2026-12-11T00:59:44+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-11T00:59:44+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.735,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUTdGNzEtX05lakhGUFFtTEZlZmYtUE1EazdxU2RNQ0JDcnZUU0tWZGlBYnlPS3FGT2JUNzRUYzZibXRiRFg0QTBBRTIyNF85OU14SU9mbEE2c0U0X2JCbmVOVXRqMWJxR1VNOXQ0Q0NzbEtzaENSRjVhTmJVaXVVa3dJdS1xc3VxSWctek1XNHBxenFDMnpkVUg4cTRRcGtFRzRuY0FpSXJUbjNaaDhJXzVpMWxSUVNEd1FzejV2LVNfUzNYVlBqeDJyOWRHcTVhUEhxaFRB?oc=5",
+      "title": "Buyers Are \u201cNever Putting Humpty Dumpty Back Together\u201d in Rare Earths, Says a MP Materials\u2019 CFO. Good News for Pricing",
+      "snippet": "TIKR.com, 2026-12-10T13:08:09+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-10T13:08:09+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEM1ZDZDMjdfNFowZmxpdDdUUnF2ZVY0N1lkTVpwTDVVRFJoSXlzOTc0QTI5bGp0dW5wdmlKM2tudmJ2MjFMd3F4SDU0OU5CNERCbWIxLWpGeDktUWowN2t4LXVpamVTckQ0S2dkWVdrazVqeDNIVmJ6ZDZtY3NBc1pyZTBBMFU4YS1rWjh0XzJ1YVFta3JLLUIxUzByaFJVOUw3cmJhZ2NMUGw0TkIxMEZmdkZjZw?oc=5",
+      "title": "MP Materials price target lowered to $58 from $66 at Morgan Stanley",
+      "snippet": "TipRanks, 2026-12-10T13:05:47+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-10T13:05:47+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnZRMkNpZlVTZUdhci1yT2I5dzhXZE5Pamt1TGh2MFR0TUExcDd2R0NKcUFVYzdwd285ZFNZcnEyTVI0dTNJQ0tNelNkQmdRVXRFWGxIdm1YTXAxLXhzbDZGd2NXOTVkS1VlU1pWekR5VXlBVU5KTHdHV3B4TER2enZLcWphX2RtRGdxdG12el9uVjd6bDI5SGxzUTFOTHdxaGxDYVF3dGhVNTFvc2c?oc=5",
+      "title": "What Did MP Materials (NYSE:MP) Report for Rare Earth Output?",
+      "snippet": "Kalkine Media, 2026-12-10T08:43:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-10T08:43:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb1BqMHRCcExzUEhsSFpTQnZCNHpvejhSM1ZQbHBjamJkS2ZDcFV4NUZxX182V2ZvV3YyRC1iNjJPTy04V1BKUnVubmxwcTNWYkRyRm5zeHQ0Q1otUXF3aWh6alBnT2JNX3l2c0R1WmU4WDJEOVlWVUszdlVvS09aNHhvRjlLUUxuQ2hkemg2SE9xcFhSTVJOX05KOVBjN0JTM0NYbmYtMkE3T2lndUFsYVdhejFYelBIOWN4RHUzeHo2TWtJUjRYeDFDYV9GODhfNG5Z?oc=5",
+      "title": "MP Materials Corp. Stock 12\u2011Month Price Target Cut to $61.6, Implies 59% Upside",
+      "snippet": "TradingView, 2026-12-10T07:20:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-10T07:20:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUw0NklhUlowSzdKY0NqdXF5bzRxSTk2SjZpVXUzREx5T2M2a1h0NWRueUVZeDJnLWxic3dXN0F0aVphODVoUWJSa1N1eW5HV1BkSk8yYjlxbklMd29BSVdjUFNBWTc3MVY0TEw5clBFMVZtN09BUnFYSUpwRVdUN000eTlPdjFSRGlKTWpaNWwyTkFqaTdXdGdWc2ZMM1BxV19NVzJPQUE4enhsaUxrWQ?oc=5",
+      "title": "MP Materials Corp (MP) Shares Surge 6.3% -- What GF Score of 74 Tells Investors",
+      "snippet": "GuruFocus, 2026-12-10T01:27:25+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-10T01:27:25+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEaUdOaG1oNnNfcEN3aV8tSUhjVTNyelpQVEJ6LWNFMDNTZTRrRXlJT0F6WncwbmFYbHZYT3ozUWQ4dFg2MVZIWmx3QzBpQVhiTThnMmhobw?oc=5",
+      "title": "MP Materials Corp. (MP) interactive stock chart - Yahoo Finance",
+      "snippet": "Yahoo Finance Singapore, 2026-12-10T00:04:34+00:00",
+      "publisher": "Yahoo Finance Singapore",
+      "published": "2026-12-10T00:04:34+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MP/history",
+      "title": "MP daily price history (Yahoo Finance)",
+      "snippet": "close 35.23 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001801368.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001801368.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1000 Metal Mining",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-26",
+      "published_date": "2026-02-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000056/mp-20261105.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-05",
+      "published_date": "2026-11-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6877560,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -5.93,
+      "return_5d_pct": -11.17
+    },
+    "company": {
+      "sic": "1000",
+      "industry": "Metal Mining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001801368.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2026-11-06",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000056/mp-20261105.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-26",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001801368.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 147655000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 399479000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -20710000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -39548000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": -0.12,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.2,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 178267976,
+        "as_of": "2026-10-30",
+        "filed": "2026-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 260863000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 936253000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 6280380794,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Diversified Metals & Mining",
+      "tier": "sp400"
+    }
+  }
+}

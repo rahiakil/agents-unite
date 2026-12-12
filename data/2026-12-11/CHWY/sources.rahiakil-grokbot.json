@@ -1,0 +1,337 @@
+{
+  "ticker": "CHWY",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-12T19:12:55Z",
+  "collected_at": "2026-12-12T19:12:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Chewy\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 8,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0ljb3E2Wk9lbGdtMGVYaFRDOWVaNHJfc2F2bHpKdzFQdFprMUpCTjhuWDlZZnpwMXhza21tcVkxRVhlZDZ2dllSbEUweVIwRGxQNXJnMGhqNXlycFRGVFBHQXhCZGMtZzRqY0pDWTY2QWI3VnE4d19MSUpYTUlIaXZ4X09VZG8tTHdQYU5xTUFZWUUycVFLVm40N0pBdzc0R3Q0?oc=5",
+      "title": "Why Chewy (CHWY) Stock Is Up Today: $200M Buyback From BC Partners",
+      "snippet": "GuruFocus, 2026-12-11T17:24:10+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-11T17:24:10+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDNOYzJPT1FKS2NxSkVYSF8yd1NkbjdMMGFaQXluTWI1Uk5mRFFNc2dFSm1QaE8xZkFMaVBXeTNONDlfUFN4S1NrdnJtSGw2NVBkaVJYdmFjZ1ZGNTgtTEhDMWl6ckg1VUJuUDRaLTFUMnhYT3ZhZFVMLXg2RTlicUdxWjdRN0l2Z1pnaTRhZzdMalo2VWNFTUNyNlJBNkU?oc=5",
+      "title": "Chewy pares losses after announcing $200 million share buyback from BC Partners",
+      "snippet": "Yahoo Finance, 2026-12-11T14:43:24+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T14:43:24+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GM0R2UTB0TFpVN2REUmpCcWN3WVVrRW9aVGNMSUN2NFAxUkdIcTFTZjRlOERDd0NYaWxVYW5TemN6ZGhNTEVwV0pOcEVTVXQ2dVVsdUZZZ0I4bnVWQ1QxQXI2Tk01Z1pmMTRFS1JTT3QyaUxrZUE?oc=5",
+      "title": "Chewy Buys Back $200 Million of Stock From BC Partners at $24 a Share",
+      "snippet": "BigGo Finance, 2026-12-11T14:35:00+00:00",
+      "publisher": "BigGo Finance",
+      "published": "2026-12-11T14:35:00+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGNrUnE1cEZtbUFmTzhvY1FDeFRkWnFwakN2UGZSOGsydmpTVnFMcXUzRXNyVGMtQXVMTm1tUS0xTXFUbGt1SjdwMjAxeVJqdmtVTTJpOFNWdHRRVGIyZ3RJaEFOTXR1YlZFYl9QMWxOSXlVbDVGUzRkMFNIck80M1hsNzFSb2tjOVBBSFh3?oc=5",
+      "title": "Chewy buys back $200 million of stock from top holder BC Partners",
+      "snippet": "MLQ.ai, 2026-12-11T14:17:31+00:00",
+      "publisher": "MLQ.ai",
+      "published": "2026-12-11T14:17:31+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDAtRU5SY3M0S3ZJU0Rsb0YycHBkZWU5QXhJdVFUWi1tb1RRVnhJaW5EYTdNQWt0SnNMMVVOWHdnMUh0cmM3dWxtV1NEeXcyb0NSUzFRQTVrempTTkx1S1IydjBTNVotTzNtWmQyR2tLblQ3SXlsRHU0Z2dPeUtIR3N2ZE54YndfOGN1X2tnZnFCbHZPYnpZVzV3?oc=5",
+      "title": "Why is Chewy stock sliding today?",
+      "snippet": "Investing.com, 2026-12-11T14:14:37+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-11T14:14:37+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGY3dlh6UVhrU2xZSUJZdzR4aG9OOVp1bHdrSzZxc3hPU0V4T2JMY3E2WVZab0d4VEFVNEM3SUVIaU0wOUFqYXZBeEJyeGw2OXBJMGNJandqcU9GVG5SRm5USTRtWFYtaU1aNlIzeTljTnRmMGRTNTRkdjJEeXI2ek9kWjZtOUR1LVFNeDhzMF84MFM1?oc=5",
+      "title": "Why Is Chewy Stock Falling Friday?",
+      "snippet": "Benzinga, 2026-12-11T13:38:01+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-11T13:38:01+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHVZYU9LcU5sQkhXSUJNN2xZV3dxelVRd21jZlhaU1VDYnEza040MmZqZG10bzBpNkswbGR2dEtOaTJacjlPZWVlX0ItV1ZpNHRlOXRqRDFqUlJkWk8zc0QyYXBXOWdUXy1FOE5Edmk4SjJXelYxc3VyN0E0N1FLNVRlZEEtRmlYTlBhTG9ibXJXYjFZdDE5bnpGSkFwT0REZTBYMjd1QlVvQ3No?oc=5",
+      "title": "Chewy (CHWY) to Buy Back $200M of Stock From BC Partners at $24 per Share",
+      "snippet": "GuruFocus, 2026-12-11T13:30:37+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-11T13:30:37+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEsxQlktRi02d29uYlVqcVF5b1hLWVVDV1drNElvSXFFYmpVZXRlcUxaMlduVlozd2ljb1ZxQ2ltZ1V1ck5rM01WNVRiODZfVlBPd0Nab2twSnUwdFh4RVZBTUx6WWs4YVVISmhUb1B0N2V4elhsSUg4Rk5OMER1bS1CN21Qc2J1NzhqQ0ppY3RldjY3OWxVMW1qcDJnc01YRHNXUVBuMXNvQzczQThxLVh3?oc=5",
+      "title": "Chewy, Inc. Enters Into Agreement to Repurchase $200 Million of Class A Common Stock from BC Partners Affiliates",
+      "snippet": "Nasdaq, 2026-12-11T13:28:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-11T13:28:00+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkY4Y0M3SzNvZGotdS1zVFFlRDI1ZmdOU0h5SVBrUGYtNDM3UEJqVER4WVhLZk1DVmlmR0Y4N3dxTGdySDZ3V2VtbEE2el9tS19QejlMaFFESmtzZ2dYZkRsaGxDUjJEcVJwa1pBbzBhYURjU1dmNzdpc1N6NzNXN2wxOFFyd21BZ0dQdFdqQkNLS24xUVVHYUZtbjYxR29ZRmc2eE9rZWpKaXpDQVFWd3E4WEU?oc=5",
+      "title": "Chewy Stock Is Up 25% In Two Days - But Is the Jump Over? How to Play CHWY",
+      "snippet": "Barchart.com, 2026-12-11T13:00:02+00:00",
+      "publisher": "Barchart.com",
+      "published": "2026-12-11T13:00:02+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.778,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQklBa2o0NDR4eHI4R0xMbUFsenA4VzlvSzExMy1uQ2JfN1doTnNzUXJTNjVMV0FVX0dCcTloM21KV2FkN1JGS0NNS3dMdnRXNzJOVXA4QnRhWVhyYmZJWS1HWm9zNjMtWndEWXYwWV90c0NiaDNOZTFjeHlyUkNSVzQ0d2tvY1ZISVFkMzJIOXRfYkNDNGFHeGRpRnpfdw?oc=5",
+      "title": "CHWY Stock In Focus: Chewy Announces $200M Share Repurchase From Largest Shareholder BC Partners",
+      "snippet": "Yahoo Finance, 2026-12-11T12:48:27+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T12:48:27+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000119312526493836/d192336d8k.htm",
+      "title": "SEC 8-K filed 2026-12-11",
+      "snippet": "items 1.01,7.01,9.01",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm",
+      "title": "SEC 8-K filed 2026-12-09",
+      "snippet": "items 2.02,8.01,9.01",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm",
+      "title": "SEC 10-Q filed 2026-12-09",
+      "snippet": "10-Q",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CHWY/history",
+      "title": "CHWY daily price history (Yahoo Finance)",
+      "snippet": "close 26.72 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001766502.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001766502.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5961 Retail-Catalog & Mail-Order Houses",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm",
+      "title": "SEC 10-Q filed 2026-12-09",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "title": "SEC 10-K filed 2026-03-25",
+      "published_date": "2026-03-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-12-09",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000079/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9962735,
+      "volume_vs_avg_20d": 2.31,
+      "return_20d_pct": 18.23,
+      "return_5d_pct": 32.21
+    },
+    "company": {
+      "sic": "5961",
+      "industry": "Retail-Catalog & Mail-Order Houses",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0201",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001766502.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 10,
+      "10-Q": {
+        "filing_date": "2026-12-09",
+        "report_date": "2026-11-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-12-09",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-25",
+        "report_date": "2026-02-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 790,
+      "value_bought": 0,
+      "value_sold": 19750,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000079/form4.xml"
+      ],
+      "net_shares": -790,
+      "net_value": -19750,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001766502.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-11-01",
+        "latest_quarter": 3375100000,
+        "latest_quarter_filed": "2026-12-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 13327200000,
+        "ttm_end": "2026-11-01",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-11-01 - YTD 2025-11-02"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-11-01",
+        "latest_quarter": 77400000,
+        "latest_quarter_filed": "2026-12-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 291900000,
+        "ttm_end": "2026-11-01",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-11-01 - YTD 2025-11-02"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-11-01",
+        "latest_quarter": 0.19,
+        "latest_quarter_filed": "2026-12-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 0.72,
+        "ttm_end": "2026-11-01",
+        "ttm_basis": "FY 2026-02-01 + YTD 2026-11-01 - YTD 2025-11-02"
+      },
+      "shares_outstanding": {
+        "value": 100,
+        "as_of": "2019-06-17",
+        "filed": "2022-03-29",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 610700000,
+        "as_of": "2026-11-01",
+        "filed": "2026-12-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 587700000,
+        "as_of": "2026-11-01",
+        "filed": "2026-12-09",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 37.11
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Other Specialty Retail",
+      "tier": "sp400"
+    }
+  }
+}

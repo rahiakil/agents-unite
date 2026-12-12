@@ -1,0 +1,294 @@
+{
+  "ticker": "NSC",
+  "date": "2026-12-10",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-10",
+  "news_cutoff": "2026-12-10T21:00:00Z",
+  "generated_at": "2026-12-12T15:58:02Z",
+  "collected_at": "2026-12-12T15:58:02Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Norfolk Southern\" stock after:2026-12-06 before:2026-12-11",
+  "news_stats": {
+    "raw": 54,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 8,
+    "irrelevant_or_spam": 30,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazF3Y1NGNUg1ZHA1ZUNlQ2lfNHRpci1FbUgxejFrM1lfdmlETlk3QlNmc20tQ1psMFE2c1dPMWJfdmpkZUpIMGNyUXB1bWFKbWY4WVo4YzhLUWVzRXZVd2xrSzdrRnNCTGo3UTdlb3Zkdnc5Q01xY0dDS1BkNnY3Z2ppek8zV0RNN0dCU3ZFSy1sUQ?oc=5",
+      "title": "Norfolk Southern Extends McDonough Siding",
+      "snippet": "Briefs Finance, 2026-12-10T20:50:00+00:00",
+      "publisher": "Briefs Finance",
+      "published": "2026-12-10T20:50:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOE95RTJpN2pNalhQZFhQS043Vk42MWNpdFBaOU5sSzhJTDB4T1VoUW5SNWk0Rk8ySVJWM1BfLXZfX0ZaRk82cDkwbWZlM2ZsNUd2S0NPWklNcXVRWTk0LXAzSTVzX1hPcWFpZnM0YXhaZ1JyaDd0ZVM0SWlFaWRBaXBlVEpkOE43RnlTNlU0bC10TG1mekdRdUFtZFg1cG9OLWpyXw?oc=5",
+      "title": "Norfolk Southern Corporation (NSC): Sold Near Peak Valuation Post-Freight Recovery",
+      "snippet": "Yahoo Finance, 2026-12-10T16:26:01+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T16:26:01+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEo0OHJ5MFhhR3N6OTdVTlFiMGFfTU1nOURXQUMwSmFFbVRWY0I2eVFWUnU5NVRlLXpBdDhhUUVlQWFCalJTMU5oR0lZN0RrM090NWpsRUhUdktBeGJJcUVuWFlDVGd3WldKV1gyREItRGlFWjN2NnhzSkM3WVFYRzVTUTh4NzJfVUZuQnEzWXBzVy1oZTA0?oc=5",
+      "title": "18 companies earn Norfolk Southern's top sustainability honors",
+      "snippet": "Yahoo Finance, 2026-12-10T14:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T14:00:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzIzM2F4WlpLdmVsTlNFNkZwcFNyRXFUdHpMamZKU0FOXzE1WG9xWjB0U0dudW1pdzNLQ0RVbi1IN21ONE1lb0gySTFiN21pc2VDUzdsTWhqRHhWRkhHNFN3SmZ0LUtrMUtOZ29ycnE4WEJHSXM1aW91bFE2SHFwbENpNGJCWmVjalNzWmtFWmtTMHBEVldVandodXdZclZwLTZzWXlJUE5rYTdDTEt3?oc=5",
+      "title": "CSX files opposition to Norfolk Southern-Union Pacific merger",
+      "snippet": "Jacksonville Daily Record, 2026-12-10T08:40:00+00:00",
+      "publisher": "Jacksonville Daily Record",
+      "published": "2026-12-10T08:40:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa2pJTUo2NVk1SEZLd25xemZabEF0M2gyTF95bEczbExVNWJnTnNxY3A3bVBCRkhuQlJERTRUTkdZeG4wTmR2N29QOTRrQW9lQmlJbVZSZTdQLXFxMWtNNmJHd0FtRTVQYld4TUsxcGw1RFF5MFVGd2doNTRIXzhfLXppeTg4eHlQVG5CU2J4RlRsSTNDQW1JT25vYjY0QnlGdGdBNTVNQWI3QWJxYkRER1NzYXNQeEJQOGZLUFU0Zm5kMV84VXhyc0hqbU84ZkFZc3prRTlUc1UxR1E?oc=5",
+      "title": "Norfolk Southern Corporation Completes Strategic Infrastructure Investments Across Georgia",
+      "snippet": "marketscreener.com, 2026-12-09T19:35:56+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-09T19:35:56+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1JMaE9RelNFNVRnUlU1Q18ycUdwWXo2RUJrUXBoNjctT1Y2WHE3WXVRVVplcFVXeWtSdVp2Q3ZISGZqVWdEX05NV3NGQVdOYlNFZ0ZRYXdMcW1jWWRUTEJBbFlmZFdtbVpPOWZhazN4U19scENGOHNWM05TRkVqRGR3aTNtR091YkR3dzlkRlJ3R19yMUtub0xfdmdpN3laU0hqLTdodTNSNm9tVm5UODJjUXJJenREMm45ckdMYTZfdw?oc=5",
+      "title": "Norfolk Southern stock: STB orders review of merger statements",
+      "snippet": "ad-hoc-news.de, 2026-12-09T16:29:06+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-09T16:29:06+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRUdSR01WclJMNzdoWXczZmx2ZE02eUZtTTduSXVoWDAyTDlRbnBJNXVSX0x5SWdhemczYjd3QlY5NF9pWUpyS3l3OVdwTUwtY2dzSjdrS0stejRBZzFfS3hOa05aU0F2Q3R4c256cUtnUUNVd1Y0SVRpZ3hxUWk2OF9uaHpjaHhkbWdPekRIN0tVR3E2R0FMcFQzX0xtb1Z6VkdlZE1RWVVILVlxWEJ1YW9yV0ladzVTaVU1RU1QZ2doYVZVWnZLdA?oc=5",
+      "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+      "snippet": "FreightWaves, 2026-12-09T11:25:00+00:00",
+      "publisher": "FreightWaves",
+      "published": "2026-12-09T11:25:00+00:00",
+      "published_date": "2026-12-09",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNkgxNUhCN0hnMEo3akhsMnRGV3Z0aTQ3RUpQS0hsTFp3RzZ0QXpJWjAtSWs0aWVlNUI0eUl2dG1pRkJLREpJazhKbGE1Njl4a0FRaFBCY25BbE54Z0tkTW1aTUxUYi12cGx5ckFpVl9qVWNFY2lrV1FQUDVVYl9jbGdVcUVrbzVWdTVMTHB2b2c0LXJrNFRITUxUUlVBbnlmU1FhV3d5LWpZRWVJMGc1by1ySmVDOEwxWWhHOUJMWjNUdHpGNUFPYVdaVmhZUkJyLVpr?oc=5",
+      "title": "Norfolk Southern Corp. stock outperforms competitors despite losses on the day",
+      "snippet": "MarketWatch, 2026-12-08T21:45:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-08T21:45:00+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.309,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ0xYalo2LXpIUllfSHZPNGZVLVk0X0xNdXVvd0ZsSEpkeGljenRnRTdhTDFIRFlESjZydENrV3VidG1OaGgtcjdXN0s2LTEyRTdKWWlXQzNnVkhaZ3VkdlhlOVlyOFF6LVJaYURoMUxiMjl6a3loN3BuZzJEZzJmZWpPNmNvRUlyR1FSRzlCZ05lM1g4cy1PNWd0UnFCb2NMaFROM1o5QnBVZGZPOWRSTndtYzYzazV6VHpoQ2xPbzBHOEJ0d3pWT01JbTVlTlFyLTdlbGpvZjJBaFU?oc=5",
+      "title": "Norfolk Southern Has Paid Dividends Since 1982. Here's What $1,000 Invested 10 Years Ago Is Worth Today",
+      "snippet": "24/7 Wall St., 2026-12-08T19:17:00+00:00",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-08T19:17:00+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG1HbEVNVWYzUFFhSWMzYW9JOEo4REZta21qWkk4R05veWprakU4VXVNQmFkZXZoYXY0d1lVclRDZ3Z6Z25MRTVOVGp4TzVqaE8yVGk1eWV1X09INEcyNU1odVZGTWcyZlBJcmdmX21pRnBmaWhOS051bzNNbHQwaS1UX2lBeEF4a0Q2ckZrZWxhS1JQU1hlNWQzcFdiQ21lZEIyUTJIM1k?oc=5",
+      "title": "Is Norfolk Southern Stock Outperforming the Dow?",
+      "snippet": "Yahoo Finance, 2026-12-08T11:47:03+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-08T11:47:03+00:00",
+      "published_date": "2026-12-08",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NSC/history",
+      "title": "NSC daily price history (Yahoo Finance)",
+      "snippet": "close 321.31 on 2026-12-10",
+      "published_date": "2026-12-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-10",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000702165.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4011 Railroads, Line-Haul Operating",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000162828026066836/nsc-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/nsc-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-09",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000119312526428384/nsc-20261022.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1141110,
+      "volume_vs_avg_20d": 0.75,
+      "return_20d_pct": -2.81,
+      "return_5d_pct": -4.99,
+      "dividend_last": {
+        "ex_date": "2026-11-06",
+        "amount": 1.35
+      },
+      "dividends_ttm": 5.4,
+      "dividend_yield_ttm_pct": 1.68
+    },
+    "company": {
+      "sic": "4011",
+      "industry": "Railroads, Line-Haul Operating",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000702165.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2026-10-22",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000162828026066836/nsc-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-22",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000119312526428384/nsc-20261022.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-09",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/nsc-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json",
+      "point_in_time": "facts filed on or before 2026-12-10",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3526000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12963000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 759000000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2681000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3.38,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 11.94,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 224616686,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1598000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 15964000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 72171587379,
+      "pe_ttm": 26.91
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,132 +1,136 @@
 {
-  "generated_at": "2026-12-12T02:00:29.860228+00:00",
+  "generated_at": "2026-12-13T00:38:18.047500+00:00",
   "method": "directional_accuracy",
   "description": "Percentage of non-neutral predictions where sentiment direction matches forward return direction",
   "neutral_handling": "Sentiment between -0.05 and 0.05 excluded from accuracy calculation",
   "overall": {
-    "sample_size_1d": 112396,
-    "sample_size_5d": 108805,
-    "accuracy_1d": 0.5042,
-    "accuracy_5d": 0.5102,
+    "sample_size_1d": 113409,
+    "sample_size_5d": 109773,
+    "accuracy_1d": 0.5041,
+    "accuracy_5d": 0.5078,
     "always_bullish_baseline_1d": 0.5053,
-    "always_bullish_baseline_5d": 0.5161
+    "always_bullish_baseline_5d": 0.513
   },
   "exclusions": {
-    "neutral_sentiment": 513043,
-    "missing_1d_return": 998,
-    "missing_5d_return": 4589,
+    "neutral_sentiment": 513568,
+    "missing_1d_return": 977,
+    "missing_5d_return": 4613,
     "explanation": "Neutral sentiment and missing price data excluded from accuracy calculation"
   },
   "by_sector_1d": {
     "Health Care": {
-      "sample_size": 10906,
-      "accuracy": 0.504
+      "sample_size": 11008,
+      "accuracy": 0.5045
     },
     "Materials": {
-      "sample_size": 2992,
-      "accuracy": 0.493
+      "sample_size": 3034,
+      "accuracy": 0.4951
     },
     "Industrials": {
-      "sample_size": 16672,
-      "accuracy": 0.5115
+      "sample_size": 16856,
+      "accuracy": 0.5127
     },
     "Financials": {
-      "sample_size": 18530,
-      "accuracy": 0.5029
+      "sample_size": 18688,
+      "accuracy": 0.5016
     },
     "Consumer Discretionary": {
-      "sample_size": 15638,
-      "accuracy": 0.4945
+      "sample_size": 15771,
+      "accuracy": 0.4953
     },
     "Information Technology": {
-      "sample_size": 19842,
-      "accuracy": 0.508
+      "sample_size": 19975,
+      "accuracy": 0.5083
     },
     "Real Estate": {
-      "sample_size": 2994,
-      "accuracy": 0.4967
+      "sample_size": 3055,
+      "accuracy": 0.5008
     },
     "Consumer Staples": {
-      "sample_size": 9378,
-      "accuracy": 0.5079
+      "sample_size": 9432,
+      "accuracy": 0.5072
     },
     "Utilities": {
-      "sample_size": 3816,
-      "accuracy": 0.4887
+      "sample_size": 3857,
+      "accuracy": 0.4846
     },
     "Energy": {
-      "sample_size": 4444,
-      "accuracy": 0.5052
+      "sample_size": 4504,
+      "accuracy": 0.5009
     },
     "Technology": {
-      "sample_size": 85,
-      "accuracy": 0.4588
+      "sample_size": 94,
+      "accuracy": 0.4894
+    },
+    "Unknown": {
+      "sample_size": 10,
+      "accuracy": 0.6
     },
     "Communication Services": {
-      "sample_size": 7082,
+      "sample_size": 7116,
       "accuracy": 0.5119
     }
   },
   "by_sector_5d": {
     "Health Care": {
-      "sample_size": 10510,
-      "accuracy": 0.5169
+      "sample_size": 10609,
+      "accuracy": 0.5145
     },
     "Materials": {
-      "sample_size": 2816,
-      "accuracy": 0.5124
+      "sample_size": 2864,
+      "accuracy": 0.5059
     },
     "Industrials": {
-      "sample_size": 16052,
-      "accuracy": 0.5081
+      "sample_size": 16221,
+      "accuracy": 0.5053
     },
     "Financials": {
-      "sample_size": 18037,
-      "accuracy": 0.5105
+      "sample_size": 18179,
+      "accuracy": 0.508
     },
     "Consumer Discretionary": {
-      "sample_size": 15207,
-      "accuracy": 0.4965
+      "sample_size": 15320,
+      "accuracy": 0.4956
     },
     "Information Technology": {
-      "sample_size": 19282,
-      "accuracy": 0.5151
+      "sample_size": 19431,
+      "accuracy": 0.5135
     },
     "Real Estate": {
-      "sample_size": 2781,
-      "accuracy": 0.4779
+      "sample_size": 2846,
+      "accuracy": 0.4708
     },
     "Consumer Staples": {
-      "sample_size": 9208,
-      "accuracy": 0.514
+      "sample_size": 9258,
+      "accuracy": 0.5126
     },
     "Utilities": {
-      "sample_size": 3659,
-      "accuracy": 0.5242
+      "sample_size": 3699,
+      "accuracy": 0.5191
     },
     "Energy": {
-      "sample_size": 4253,
-      "accuracy": 0.5091
+      "sample_size": 4305,
+      "accuracy": 0.5034
     },
     "Technology": {
-      "sample_size": 49,
-      "accuracy": 0.2653
+      "sample_size": 58,
+      "accuracy": 0.3276
     },
     "Communication Services": {
-      "sample_size": 6945,
-      "accuracy": 0.522
+      "sample_size": 6977,
+      "accuracy": 0.5219
     }
   },
   "by_persona_1d": {
     "rahiakil-grokbot": {
-      "sample_size": 112238,
+      "sample_size": 113234,
       "accuracy": 0.5041
     }
   },
   "by_persona_5d": {
     "rahiakil-grokbot": {
-      "sample_size": 108714,
-      "accuracy": 0.5101
+      "sample_size": 109670,
+      "accuracy": 0.5077
     }
   },
   "by_year_1d": {
@@ -147,8 +151,8 @@
       "accuracy": 0.5158
     },
     "2026": {
-      "sample_size": 52910,
-      "accuracy": 0.494
+      "sample_size": 53923,
+      "accuracy": 0.4941
     }
   },
   "by_year_5d": {
@@ -169,8 +173,8 @@
       "accuracy": 0.5239
     },
     "2026": {
-      "sample_size": 49319,
-      "accuracy": 0.5005
+      "sample_size": 50287,
+      "accuracy": 0.4956
     }
   },
   "caveats": [

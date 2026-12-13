@@ -32,13 +32,13 @@ except ImportError:
 
 # Import ledger format utilities
 try:
-    from ledger_format import iter_all_reports, parse_frontmatter
+    from ledger_format import iter_records_on_date, list_shard_days, parse_frontmatter
 except ImportError:
     # Try relative import if running as script
     import sys
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from ledger_format import iter_all_reports, parse_frontmatter
+    from ledger_format import iter_records_on_date, list_shard_days, parse_frontmatter
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
@@ -81,15 +81,16 @@ def find_latest_dates(n: int = 2) -> list[str]:
     if not DATA_DIR.is_dir():
         return []
     
-    # First, get dates from inbox (DATE directories)
+    # Inbox directories, sealed shard days, then a sample of frozen year files.
     for item in DATA_DIR.iterdir():
         if item.is_dir() and item.name.count('-') == 2 and not item.name.startswith('_'):
             dates_set.add(item.name)
+    dates_set.update(list_shard_days(DATA_DIR))
     
     # Also sample JSONL files to find recent dates
     # Check a few ticker directories
-    ticker_dirs = [d for d in DATA_DIR.iterdir() 
-                  if d.is_dir() and not d.name.startswith('_') and d.name.count('-') != 2]
+    ticker_dirs = [d for d in DATA_DIR.iterdir()
+                  if d.is_dir() and not d.name.startswith('_') and d.name != "days" and d.name.count('-') != 2]
     
     for ticker_dir in ticker_dirs[:min(50, len(ticker_dirs))]:
         for jsonl_file in ticker_dir.glob("*.jsonl"):
@@ -113,89 +114,26 @@ def find_latest_dates(n: int = 2) -> list[str]:
 
 
 def collect_sentiment_data(date: str, universe: dict) -> list[dict]:
-    """Collect sentiment scores with metadata for a given date.
-    
-    Efficiently reads only reports for the target date from both JSONL and inbox.
-    """
+    """Sentiment rows for one date from year files, daily shards, and the inbox."""
     stocks = []
-    
-    # First, check inbox (data/DATE/TICKER/ directories)
-    date_dir = DATA_DIR / date
-    if date_dir.is_dir():
-        for ticker_dir in date_dir.iterdir():
-            if not ticker_dir.is_dir():
-                continue
-            ticker = ticker_dir.name
-            
-            ticker_info = universe.get(ticker)
-            if not ticker_info:
-                continue
-            
-            for report_path in ticker_dir.glob("report.*.md"):
-                try:
-                    report_md = report_path.read_text(encoding="utf-8", errors="replace")
-                    fm = parse_frontmatter(report_md)
-                    
-                    if "sentiment_score" not in fm:
-                        continue
-                    
-                    sentiment_score = float(fm.get("sentiment_score", "0"))
-                    
-                    stocks.append({
-                        "ticker": ticker,
-                        "sector": ticker_info["sector"],
-                        "sentiment": sentiment_score,
-                        "name": ticker_info["name"]
-                    })
-                except Exception:
-                    continue
-    
-    # Then check JSONL files (data/TICKER/YEAR.jsonl)
-    # Extract year from date
-    year = int(date.split('-')[0])
-    
-    # Iterate through ticker directories
-    for ticker_dir in DATA_DIR.iterdir():
-        if not ticker_dir.is_dir() or ticker_dir.name.startswith('_') or ticker_dir.name.count('-') == 2:
-            continue
-        
-        ticker = ticker_dir.name
+    for rec in iter_records_on_date(date, DATA_DIR):
+        ticker = rec.get("ticker") or ""
         ticker_info = universe.get(ticker)
         if not ticker_info:
             continue
-        
-        # Read the JSONL file for this year
-        jsonl_path = ticker_dir / f"{year}.jsonl"
-        if not jsonl_path.is_file():
+        fm = rec.get("frontmatter") or {}
+        if "sentiment_score" not in fm and rec.get("sentiment_score") is None:
             continue
-        
         try:
-            with open(jsonl_path, 'r', encoding='utf-8') as f:
-                for line in f:
-                    line = line.strip()
-                    if not line:
-                        continue
-                    try:
-                        rec = json.loads(line)
-                        if rec.get("date") != date:
-                            continue
-                        
-                        if "sentiment_score" not in rec.get("frontmatter", {}):
-                            continue
-                        
-                        sentiment_score = float(rec["frontmatter"].get("sentiment_score", "0"))
-                        
-                        stocks.append({
-                            "ticker": ticker,
-                            "sector": ticker_info["sector"],
-                            "sentiment": sentiment_score,
-                            "name": ticker_info["name"]
-                        })
-                    except:
-                        continue
-        except:
+            sentiment_score = float(fm.get("sentiment_score", rec.get("sentiment_score")))
+        except (TypeError, ValueError):
             continue
-    
+        stocks.append({
+            "ticker": ticker,
+            "sector": ticker_info["sector"],
+            "sentiment": sentiment_score,
+            "name": ticker_info["name"],
+        })
     return stocks
 
 

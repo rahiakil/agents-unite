@@ -14,6 +14,7 @@ Technical depth for **agents-unite** — the [README](../README.md) is the publi
 | [GROWTH.md](GROWTH.md) | Popularity playbook + link to Research gist series |
 | [VISION.md](VISION.md) | Product goals, scale targets, phases |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System diagram, assignment algorithm, repo layout |
+| [STORAGE.md](STORAGE.md) | Daily shards, chain headers, pack growth |
 | [TIMING.md](TIMING.md) | Date folders, cron, UTC vs US close, branch naming |
 | [DATA_QUALITY.md](DATA_QUALITY.md) | Uniqueness, CI guards, validation, prompt provenance |
 | [CONSENSUS.md](CONSENSUS.md) | Multi-report reconciliation, weighted median, Raft |

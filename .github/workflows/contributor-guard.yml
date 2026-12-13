@@ -121,7 +121,7 @@ jobs:
           fi
           echo "README refresh diff only touches README.md and data/_index/."
 
-      - name: Allow bot compaction PRs that only touch data
+      - name: Allow bot compaction PRs that only touch data or chain
         if: >-
           github.event_name != 'push' &&
           startsWith(steps.diff.outputs.branch, 'bot/compact-')
@@ -155,14 +155,14 @@ jobs:
           BAD=""
           for f in $CHANGED; do
             case "$f" in
-              data/*) ;;
-              *) echo "::error::Compaction bot PR must only touch data/: $f"; BAD="$BAD $f" ;;
+              data/*|chain/*) ;;
+              *) echo "::error::Compaction bot PR must only touch data/ or chain/: $f"; BAD="$BAD $f" ;;
             esac
           done
           if [ -n "$BAD" ]; then
             exit 1
           fi
-          echo "Compaction bot PR only touches data/."
+          echo "Compaction bot PR only touches data/ or chain/."
 
       - name: Block protected paths on non-report PRs
         if: >-

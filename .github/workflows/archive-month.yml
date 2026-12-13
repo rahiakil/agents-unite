@@ -1,0 +1,127 @@
+name: Archive month shards
+
+# On the 1st, pack the previous month's daily shards into Parquet, attach
+# them to the data-YYYY.MM release, and record the sha256 in a checkpoint
+# header. Hugging Face and Zenodo stay off unless a repo variable is set.
+# The mirror step never reads a token.
+on:
+  schedule:
+    - cron: "30 12 1 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Month to pack (YYYY-MM). Default is the previous UTC month."
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: archive-month
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install pyarrow
+        run: pip install pyarrow==18.1.0
+
+      - name: Pack the month
+        id: pack
+        env:
+          MONTH: ${{ inputs.month }}
+        run: |
+          set -euo pipefail
+          if [ -n "$MONTH" ]; then
+            python3 scripts/archive_month.py --month "$MONTH" --out dist-archive --write-checkpoint
+          else
+            python3 scripts/archive_month.py --out dist-archive --write-checkpoint
+          fi
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ ! -f dist-archive/manifest.json ]; then
+            echo "No shard archive to publish"
+            exit 0
+          fi
+          LABEL=$(python3 -c 'import json; print(json.load(open("dist-archive/manifest.json"))["version"])')
+          TAG="data-${LABEL}"
+          python3 - <<'PY' > notes.md
+          import json
+          m = json.load(open("dist-archive/manifest.json"))
+          print(f"Daily shards for {m['month']}.")
+          print()
+          print(f"- {m['reports']} reports and {m['sources']} cited sources")
+          print("- Frozen year files are not in this archive.")
+          print("- The reports Parquet sha256 is stored in chain/<year>/<month>/checkpoint.json.")
+          PY
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist-archive/* --clobber
+          else
+            gh release create "$TAG" dist-archive/* --title "Dataset ${LABEL} shards" --notes-file notes.md --latest=false
+          fi
+
+      - name: Mirror hook
+        env:
+          MIRROR_HUGGINGFACE: ${{ vars.MIRROR_HUGGINGFACE }}
+          MIRROR_ZENODO: ${{ vars.MIRROR_ZENODO }}
+          MIRROR_HUGGINGFACE_REPO: ${{ vars.MIRROR_HUGGINGFACE_REPO }}
+        run: |
+          if [ -f dist-archive/manifest.json ]; then
+            python3 scripts/mirror_archive.py dist-archive/manifest.json
+          fi
+
+      - name: Open PR with the checkpoint
+        id: cpr
+        if: success()
+        continue-on-error: true
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: |
+            chain: record monthly shard archive hash
+          title: "chain: record monthly shard archive"
+          body: |
+            Checkpoint for the monthly shard Parquet.
+
+            Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          branch: bot/compact-archive-${{ github.run_id }}
+          delete-branch: true
+          add-paths: |
+            chain/
+
+      - name: Release Contributor Guard and enable auto-merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.cpr.outputs.pull-request-number }}
+          SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+          BRANCH: bot/compact-archive-${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          ids=""
+          for attempt in 1 2 3 4 5 6; do
+            ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$SHA&status=action_required" --jq '.workflow_runs[].id')
+            [ -n "$ids" ] && break
+            sleep 10
+          done
+          for id in $ids; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" || echo "could not approve run $id"
+          done
+          gh workflow run contributor-guard.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH" || true
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash || echo "Auto-merge not available"

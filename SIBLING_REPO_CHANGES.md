@@ -1,10 +1,17 @@
 # Sibling Repository Changes for Ledger Compaction
 
-This document lists the changes needed in sibling repositories to work with the new compacted ledger format.
+Year files `data/TICKER/YEAR.jsonl` are frozen. New seals go to immutable daily shards. Read all three layers, in this order, and keep the first `(date, ticker, user)` key:
 
-The main `rahiakil/agents-unite` ledger has migrated from:
-- **Old**: `data/DATE/TICKER/report.<user>.md` + `sources.<user>.json` (one folder per day per ticker)
-- **New**: `data/TICKER/YEAR.jsonl` (one JSONL file per ticker per year) + inbox at `data/DATE/TICKER/` for new submissions
+1. `data/TICKER/YEAR.jsonl` (unchanged record schema)
+2. `data/days/YYYY/MM/DD.jsonl.gz`, plus `data/days/YYYY/MM/DD/pNNNN.jsonl.gz` when a day was sealed again
+3. Inbox `data/YYYY-MM-DD/TICKER/report.<user>.md` for reports not sealed yet
+
+The in-repo reader is `iter_ledger_records()` in `scripts/ledger_format.py`. Daily headers live in `chain/YYYY/MM/DD.json`. See `docs/STORAGE.md`.
+
+The main `rahiakil/agents-unite` ledger has these layers:
+- **Inbox**: `data/DATE/TICKER/report.<user>.md` + `sources.<user>.json` (pull requests still use this)
+- **Frozen**: `data/TICKER/YEAR.jsonl` (one JSONL file per ticker per year, not rewritten)
+- **Shards**: `data/days/YYYY/MM/DD.jsonl.gz` (one gzip per sealed day)
 
 ## rahiakil/agents-unite-graph
 
@@ -15,7 +22,10 @@ The main `rahiakil/agents-unite` ledger has migrated from:
 ### Files to Update:
 
 1. **Data reader code** (wherever it reads `data/DATE/TICKER/`):
-   - Add support for reading compacted JSONL files at `data/TICKER/YEAR.jsonl`
+   - Read frozen JSONL at `data/TICKER/YEAR.jsonl`
+   - Read gzip shards at `data/days/YYYY/MM/DD.jsonl.gz` and `data/days/YYYY/MM/DD/pNNNN.jsonl.gz`
+   - Keep the inbox scan for reports not sealed yet
+   - Prefer `iter_ledger_records()` from `scripts/ledger_format.py` when the script is on `PYTHONPATH`
    - Each JSONL line is a JSON object with fields:
      - `date`: YYYY-MM-DD
      - `ticker`: stock symbol

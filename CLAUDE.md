@@ -16,8 +16,7 @@ After adding inbox files:
 2. Run `python3 scripts/generate_readme.py` to refresh live README sections
 3. Optionally run `python3 scripts/aggregate.py --date YYYY-MM-DD`
 
-The compacted ledger lives at `data/TICKER/YEAR.jsonl` (one JSONL file per ticker per year).
-A nightly workflow (`compact-inbox.yml`) merges inbox reports into these files automatically.
+Year files at `data/TICKER/YEAR.jsonl` are frozen. The nightly workflow (`compact-inbox.yml`) seals the inbox into `data/days/YYYY/MM/DD.jsonl.gz` plus a header at `chain/YYYY/MM/DD.json`. Readers use `scripts/ledger_format.py`. See [docs/STORAGE.md](docs/STORAGE.md).
 
 On push to `main`, CI (`.github/workflows/update-readme.yml`) automatically regenerates:
 

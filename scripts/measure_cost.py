@@ -99,7 +99,7 @@ def snapshot(data_dir: Path = DATA_DIR) -> dict:
 
     from ledger_format import iter_report_texts
 
-    # Both layouts: compacted data/TICKER/YEAR.jsonl and the daily inbox.
+    # Year files, daily shards, and the inbox.
     for _date, _ticker, _user, text, _path in iter_report_texts(data_dir):
         reports += 1
         fm = parse_frontmatter(text[:4000] if text.startswith("---") else text[:4000])

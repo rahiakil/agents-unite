@@ -36,6 +36,10 @@ flowchart LR
 | Horizontally scalable | No central server; Git is the database |
 | Future-proof | Hourly shards and consensus layers slot into same tree |
 
+## Ledger storage
+
+New reports still arrive as inbox files under `data/YYYY-MM-DD/TICKER/`. The nightly job seals each day into `data/days/YYYY/MM/DD.jsonl.gz` and writes `chain/YYYY/MM/DD.json`. Files `data/TICKER/YEAR.jsonl` stay as they are. Readers call `iter_ledger_records()` in `scripts/ledger_format.py`. The pack-growth numbers and the chain rules are in [STORAGE.md](STORAGE.md).
+
 ## Directory layout
 
 ```

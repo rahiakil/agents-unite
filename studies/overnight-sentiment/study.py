@@ -80,32 +80,52 @@ def effective_time(ts: datetime) -> datetime:
     return ts
 
 
+def _take_headline(heads, ticker, source):
+    if source.get("type") != "news" or not source.get("url"):
+        return
+    match = TS_RE.search(source.get("snippet") or "")
+    if not match:
+        return
+    ts = datetime.fromisoformat(match.group(1) + ("+00:00" if match.group(2) == "Z" else match.group(2)))
+    ts = effective_time(ts.astimezone(timezone.utc))
+    heads[ticker].setdefault(source["url"], (ts, source.get("sentiment", "neutral")))
+
+
 def load_headlines():
+    """Headlines from inbox source files plus year files and daily shards."""
     heads: dict[str, dict[str, tuple]] = defaultdict(dict)
-    reports = []
+    reports: dict[tuple[str, str], float] = {}
     for src in sorted(DATA.glob(f"*/*/sources.{USER}.json")):
         try:
-            j = json.loads(src.read_text(encoding="utf-8"))
+            payload = json.loads(src.read_text(encoding="utf-8"))
         except Exception:
             continue
-        t = src.parent.name
-        for s in j.get("sources", []):
-            if s.get("type") != "news" or not s.get("url"):
-                continue
-            m = TS_RE.search(s.get("snippet") or "")
-            if not m:
-                continue
-            ts = datetime.fromisoformat(m.group(1) + ("+00:00" if m.group(2) == "Z" else m.group(2)))
-            ts = effective_time(ts.astimezone(timezone.utc))
-            heads[t].setdefault(s["url"], (ts, s.get("sentiment", "neutral")))
+        ticker = src.parent.name
+        for source in payload.get("sources", []):
+            _take_headline(heads, ticker, source)
         rep = src.with_name(f"report.{USER}.md")
-        if j.get("backfill") and rep.is_file():
+        if payload.get("backfill") and rep.is_file():
             text = rep.read_text(encoding="utf-8")
-            m = re.search(r"^sentiment_score:\s*([-\d.]+)", text, re.M)
+            match = re.search(r"^sentiment_score:\s*([-\d.]+)", text, re.M)
             prelim = re.search(r"^preliminary:\s*true", text, re.M)
-            if m and not prelim:
-                reports.append((t, src.parent.parent.name, float(m.group(1))))
-    return heads, reports
+            if match and not prelim:
+                reports[(ticker, src.parent.parent.name)] = float(match.group(1))
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from ledger_format import iter_ledger_records  # noqa: E402
+
+    for rec in iter_ledger_records(DATA):
+        if rec.get("user") != USER or rec.get("_origin") == "inbox":
+            continue
+        ticker = rec.get("ticker") or ""
+        for source in rec.get("sources") or []:
+            if isinstance(source, dict):
+                _take_headline(heads, ticker, source)
+        fm = rec.get("frontmatter") or {}
+        if fm.get("backfill") == "true" and fm.get("preliminary") != "true":
+            score = rec.get("sentiment_score")
+            if isinstance(score, (int, float)) and not isinstance(score, bool):
+                reports.setdefault((ticker, rec.get("date") or ""), float(score))
+    return heads, [(ticker, day, score) for (ticker, day), score in reports.items()]
 
 
 def fetch_prices(ticker: str) -> dict[str, tuple[float, float]]:

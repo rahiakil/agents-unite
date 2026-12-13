@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the static JSON API for the ledger (served from GitHub Pages).
 
-Reads every data/DATE/TICKER/report.<user>.md and its sources.<user>.json and
+Reads frozen year files, daily shards, and inbox reports, then
 writes, under the output directory (default website/_site/api/v1):
 
   meta.json               counts, head commit, column docs, endpoint list
@@ -251,85 +251,65 @@ def main() -> int:
     by_d: dict = defaultdict(dict)
     total = 0
     
-    # Read from compacted JSONL files
-    for ticker_dir in sorted(p for p in DATA.iterdir() if p.is_dir() and not p.name.startswith("_")):
-        ticker = ticker_dir.name
-        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
-            if not jsonl_path.stem.isdigit():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from ledger_format import iter_ledger_records
+
+    inbox_groups = defaultdict(list)
+    for rec in iter_ledger_records(DATA):
+        date = rec.get("date") or ""
+        if not DATE_RE.match(date):
+            continue
+        if rec.get("_origin") == "inbox":
+            inbox_groups[(date, rec.get("ticker") or "")].append(rec)
+            continue
+        ticker = rec.get("ticker") or ""
+        try:
+            user, row, extra = read_report_from_jsonl_record(rec)
+        except (KeyError, TypeError):
+            continue
+        row[0] = date
+        commit = rec.get("commit") or head
+        inbox_path = rec.get("inbox_path") or f"data/{ticker}/{date[:4]}.jsonl"
+        verify_url = f"https://github.com/{REPO}/blob/{commit}/{inbox_path}"
+        row += [commit, verify_url]
+        if date not in by_t[ticker] or user == PRIMARY:
+            by_t[ticker][date] = row
+        by_d[date][ticker] = row
+        total += 1
+        if extra.get("sector") and ticker not in uni:
+            uni[ticker] = {"name": "", "sector": extra["sector"], "tier": ""}
+        if extra.get("sector_sic"):
+            uni.setdefault(ticker, {"name": "", "sector": "", "tier": ""})["sic_industry"] = extra["sector_sic"]
+
+    for (date, ticker), recs in sorted(inbox_groups.items()):
+        rows = {}
+        for rec in recs:
+            rel = rec.get("inbox_path") or ""
+            report_path = ROOT / rel if rel else None
+            if report_path is None or not report_path.is_file():
                 continue
             try:
-                with jsonl_path.open("r", encoding="utf-8") as f:
-                    for line in f:
-                        line = line.strip()
-                        if not line:
-                            continue
-                        try:
-                            rec = json.loads(line)
-                            date = rec.get("date", "")
-                            if not DATE_RE.match(date):
-                                continue
-                            
-                            user, row, extra = read_report_from_jsonl_record(rec)
-                            row[0] = date
-                            
-                            commit = rec.get("commit", head)
-                            inbox_path = rec.get("inbox_path", f"data/{ticker}/{jsonl_path.stem}.jsonl")
-                            verify_url = f"https://github.com/{REPO}/blob/{commit}/{inbox_path}"
-                            row += [commit, verify_url]
-                            
-                            # Group by date for this ticker
-                            if ticker not in by_t:
-                                by_t[ticker] = {}
-                            if date not in by_t[ticker]:
-                                by_t[ticker][date] = row
-                            elif user == PRIMARY:
-                                by_t[ticker][date] = row
-                            
-                            if date not in by_d:
-                                by_d[date] = {}
-                            by_d[date][ticker] = row
-                            
-                            total += 1
-                            
-                            if extra.get("sector") and ticker not in uni:
-                                uni[ticker] = {"name": "", "sector": extra["sector"], "tier": ""}
-                            if extra.get("sector_sic"):
-                                uni.setdefault(ticker, {"name": "", "sector": "", "tier": ""})["sic_industry"] = extra["sector_sic"]
-                        except (json.JSONDecodeError, KeyError):
-                            continue
+                user, row, extra = read_report(report_path)
             except OSError:
                 continue
-    
-    # Read from inbox (per-day format)
-    for ddir in sorted(p for p in DATA.iterdir() if p.is_dir() and DATE_RE.match(p.name)):
-        for tdir in sorted(p for p in ddir.iterdir() if p.is_dir()):
-            reps = sorted(tdir.glob("report.*.md"))
-            rows = {}
-            for rep in reps:
-                try:
-                    user, row, extra = read_report(rep)
-                except OSError:
-                    continue
-                row[0] = ddir.name
-                rel = f"data/{ddir.name}/{tdir.name}/report.{user}.md"
-                sha = commits.get(rel, head)
-                row += [sha, f"https://github.com/{REPO}/blob/{sha}/{rel}"]
-                rows[user] = row
-                total += 1
-                t = tdir.name
-                if extra.get("sector") and t not in uni:
-                    uni[t] = {"name": "", "sector": extra["sector"], "tier": ""}
-                if extra.get("sector_sic"):
-                    uni.setdefault(t, {"name": "", "sector": "", "tier": ""})["sic_industry"] = extra["sector_sic"]
-            if not rows:
-                continue
-            prim = rows.get(PRIMARY) or rows[sorted(rows)[0]]
-            uidx = COLS.index("user")
-            by_t[tdir.name][ddir.name] = prim
-            by_d[ddir.name][tdir.name] = prim
-            for u, rw in rows.items():
-                if u != prim[uidx]:
-                    personas[tdir.name].append([ddir.name, u, rw[1], rw[-2], rw[-1]])
+            row[0] = date
+            sha = commits.get(rel, head)
+            row += [sha, f"https://github.com/{REPO}/blob/{sha}/{rel}"]
+            rows[user] = row
+            total += 1
+            if extra.get("sector") and ticker not in uni:
+                uni[ticker] = {"name": "", "sector": extra["sector"], "tier": ""}
+            if extra.get("sector_sic"):
+                uni.setdefault(ticker, {"name": "", "sector": "", "tier": ""})["sic_industry"] = extra["sector_sic"]
+        if not rows:
+            continue
+        prim = rows.get(PRIMARY) or rows[sorted(rows)[0]]
+        uidx = COLS.index("user")
+        by_t[ticker][date] = prim
+        by_d[date][ticker] = prim
+        for u, rw in rows.items():
+            if u != prim[uidx]:
+                personas[ticker].append([date, u, rw[1], rw[-2], rw[-1]])
 
     link = f"https://github.com/{REPO}/blob/{head}/data/{{date}}/{{ticker}}/report.{{user}}.md"
     raw = f"https://raw.githubusercontent.com/{REPO}/{head}/data/{{date}}/{{ticker}}/sources.{{user}}.json"

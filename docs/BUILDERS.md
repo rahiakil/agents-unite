@@ -8,7 +8,7 @@
 
 | Asset | Path | Use |
 |-------|------|-----|
-| Daily reports | `data/YYYY-MM-DD/TICKER/report*.md` | NLP, sentiment, RAG chunks |
+| Daily reports | `data/YYYY-MM-DD/TICKER/report*.md` plus `data/days/YYYY/MM/DD.jsonl.gz` and frozen `data/TICKER/YEAR.jsonl` | NLP, sentiment, RAG chunks. `examples/load_reports.py` reads all three. |
 | Structured sources | `sources*.json` | URL graphs, citation audit |
 | Consensus | `consensus.md` | Canonical daily signal per ticker |
 | Verifications | `verification*.md` | Quality-weighting, reputation |

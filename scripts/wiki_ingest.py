@@ -39,26 +39,31 @@ def save_state(state: dict) -> None:
 
 
 def discover_reports() -> list[dict]:
+    """Inbox files plus sealed records in year files and daily shards."""
+    from ledger_format import iter_ledger_records
+
     reports: list[dict] = []
     if not DATA_DIR.is_dir():
         return reports
-    for report_path in sorted(DATA_DIR.glob("*/*/report*.md")):
-        day = report_path.parent.parent.name
-        if day.startswith("_"):
-            continue
-        if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
-            continue
-        ticker = report_path.parent.name
-        text = report_path.read_text(encoding="utf-8")
-        score, _ = parse_report_sentiment(text)
-        rel = report_path.relative_to(REPO_ROOT)
+    for rec in iter_ledger_records(DATA_DIR):
+        text = rec.get("report_md") or ""
+        rel = rec.get("inbox_path") or rec.get("_shard") or ""
+        path = REPO_ROOT / rel if rel else None
+        if path is not None and path.is_file() and path.suffix == ".md":
+            digest = file_hash(path)
+        else:
+            digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        score = rec.get("sentiment_score")
+        if score is None and text:
+            score, _ = parse_report_sentiment(text)
+        parent = str(Path(rel).parent) if rel else ""
         reports.append(
             {
-                "date": day,
-                "ticker": ticker,
-                "path": str(rel),
-                "dir": str(report_path.parent.relative_to(REPO_ROOT)),
-                "hash": file_hash(report_path),
+                "date": rec.get("date") or "",
+                "ticker": rec.get("ticker") or "",
+                "path": rel,
+                "dir": parent,
+                "hash": digest,
                 "sentiment": score,
             }
         )

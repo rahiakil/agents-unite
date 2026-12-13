@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Migrate the ledger from per-day layout to compacted yearly JSONL files.
+"""Migrate a checkout that still has only the per-day inbox tree.
+
+The nightly job does not run this script. Year files already on main are
+frozen. See docs/STORAGE.md.
+
+Migrate the ledger from per-day layout to compacted yearly JSONL files.
 
 This is a ONE-TIME migration script that:
 1. Reads all existing data/DATE/TICKER/report.<user>.md + sources.<user>.json files

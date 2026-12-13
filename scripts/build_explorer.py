@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the compact JSON index behind the live explorer.
 
-Reads every data/DATE/TICKER/report.<user>.md (front matter plus the price
-table) and writes small shards under website/_site/explorer/data/:
+Reads year files, daily shards, and inbox reports (front matter plus the price
+table) and writes small JSON files under website/_site/explorer/data/:
 
   meta.json          tickers, dates, contributors, totals, head commit
   t/<TICKER>.json    one row per report for that ticker
@@ -128,93 +128,41 @@ def main() -> int:
     contrib = defaultdict(lambda: {"reports": 0, "tickers": set(), "days": set(),
                                    "hits": 0, "graded": 0})
     total = 0
-    
-    # Read from compacted JSONL files
-    for ticker_dir in sorted(p for p in DATA.iterdir() if p.is_dir() and not p.name.startswith("_")):
-        ticker = ticker_dir.name
-        for jsonl_path in sorted(ticker_dir.glob("*.jsonl")):
-            if not jsonl_path.stem.isdigit():
-                continue
-            try:
-                with jsonl_path.open("r", encoding="utf-8") as f:
-                    for line in f:
-                        line = line.strip()
-                        if not line:
-                            continue
-                        try:
-                            rec = json.loads(line)
-                            date = rec.get("date", "")
-                            user = rec.get("user", "")
-                            report_md = rec.get("report_md", "")
-                            fm = rec.get("frontmatter", {})
-                            commit = rec.get("commit", head)
-                            inbox_path = rec.get("inbox_path", f"data/{ticker}/{jsonl_path.stem}.jsonl")
-                            
-                            if not DATE_RE.match(date):
-                                continue
-                            
-                            close, chg = parse_price(report_md)
-                            n_src = len(rec.get("sources", []))
-                            
-                            flags = ""
-                            if fm.get("backfill") == "true":
-                                flags += "b"
-                            if fm.get("preliminary") == "true":
-                                flags += "p"
-                            
-                            row = [date, user, round2(rec.get("sentiment_score")),
-                                   round2(num(fm.get("lexicon_score"))), n_src,
-                                   close, chg, flags, commit]
-                            by_ticker[ticker].append(row)
-                            prev = by_date[date].get(ticker)
-                            if prev is None or user == "rahiakil-grokbot" and prev[1] != "rahiakil-grokbot":
-                                by_date[date][ticker] = [ticker, row[2], chg, close, user]
-                            c = contrib[user]
-                            c["reports"] += 1
-                            c["tickers"].add(ticker)
-                            c["days"].add(date)
-                            total += 1
-                        except (json.JSONDecodeError, KeyError):
-                            continue
-            except OSError:
-                continue
-    
-    # Read from inbox (per-day format)
-    for ddir in sorted(p for p in DATA.iterdir() if p.is_dir() and DATE_RE.match(p.name)):
-        for tdir in sorted(p for p in ddir.iterdir() if p.is_dir()):
-            for rep in sorted(tdir.glob("report.*.md")):
-                user = rep.name[len("report."):-len(".md")]
-                try:
-                    text = rep.read_text(encoding="utf-8", errors="replace")
-                except OSError:
-                    continue
-                fm = parse_front(text)
-                close, chg = parse_price(text)
-                n_src = 0
-                src = tdir / f"sources.{user}.json"
-                if src.is_file():
-                    try:
-                        n_src = len(json.loads(src.read_text(encoding="utf-8")).get("sources", []))
-                    except Exception:
-                        n_src = 0
-                flags = ""
-                if fm.get("backfill") == "true":
-                    flags += "b"
-                if fm.get("preliminary") == "true":
-                    flags += "p"
-                rel = f"data/{ddir.name}/{tdir.name}/{rep.name}"
-                row = [ddir.name, user, round2(num(fm.get("sentiment_score"))),
-                       round2(num(fm.get("lexicon_score"))), n_src,
-                       close, chg, flags, commits.get(rel, head)]
-                by_ticker[tdir.name].append(row)
-                prev = by_date[ddir.name].get(tdir.name)
-                if prev is None or user == "rahiakil-grokbot" and prev[1] != "rahiakil-grokbot":
-                    by_date[ddir.name][tdir.name] = [tdir.name, row[2], chg, close, user]
-                c = contrib[user]
-                c["reports"] += 1
-                c["tickers"].add(tdir.name)
-                c["days"].add(ddir.name)
-                total += 1
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from ledger_format import iter_ledger_records  # noqa: E402
+
+    for rec in iter_ledger_records(DATA):
+        date = rec.get("date") or ""
+        if not DATE_RE.match(date):
+            continue
+        ticker = rec.get("ticker") or ""
+        user = rec.get("user") or ""
+        report_md = rec.get("report_md") or ""
+        fm = rec.get("frontmatter") or {}
+        if rec.get("_origin") == "inbox":
+            commit = commits.get(rec.get("inbox_path") or "", head)
+            score = num(fm.get("sentiment_score"))
+        else:
+            commit = rec.get("commit") or head
+            score = rec.get("sentiment_score")
+        close, chg = parse_price(report_md)
+        n_src = len(rec.get("sources") or [])
+        flags = ""
+        if fm.get("backfill") == "true":
+            flags += "b"
+        if fm.get("preliminary") == "true":
+            flags += "p"
+        row = [date, user, round2(score), round2(num(fm.get("lexicon_score"))), n_src,
+               close, chg, flags, commit]
+        by_ticker[ticker].append(row)
+        prev = by_date[date].get(ticker)
+        if prev is None or user == "rahiakil-grokbot" and prev[1] != "rahiakil-grokbot":
+            by_date[date][ticker] = [ticker, row[2], chg, close, user]
+        c = contrib[user]
+        c["reports"] += 1
+        c["tickers"].add(ticker)
+        c["days"].add(date)
+        total += 1
 
     # Direction hit rate: did the report's score sign match the NEXT session's move?
     for ticker, rows in by_ticker.items():

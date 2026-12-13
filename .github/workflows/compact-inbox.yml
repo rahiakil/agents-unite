@@ -50,43 +50,25 @@ jobs:
       - name: Check disk space after checkout
         run: df -h
 
-      - name: Full migration with delete (one-time)
+      - name: Refuse a full year-file rewrite
         if: inputs.full_migration == true
         run: |
-          set -euo pipefail
-          echo "Running full migration with delete..."
-          
-          # Count before (inbox reports only)
-          # Inbox reports: data/DATE/TICKER/report.<user>.md plus legacy report.md
-          BEFORE=$(find data -mindepth 3 -maxdepth 3 -type f \( -name "report.*.md" -o -name "report.md" \) -path "data/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/*" | wc -l)
-          echo "Reports in inbox before: $BEFORE"
-          
-          # Run migration with delete in one pass
-          if [ "${{ inputs.delete_old }}" = "true" ]; then
-            python3 scripts/migrate_to_compacted.py --migrate --delete-old 2>&1 | tee migration.log
-          else
-            python3 scripts/migrate_to_compacted.py --migrate 2>&1 | tee migration.log
-          fi
-          
-          # Count after in JSONL (same definition: count lines in .jsonl files)
-          AFTER=$(find data -mindepth 2 -maxdepth 2 -type f -name "[0-9][0-9][0-9][0-9].jsonl" -print0 | xargs -0 -r cat | wc -l)
-          [ -z "$AFTER" ] && AFTER=0
-          echo "Reports in JSONL after: $AFTER"
-          
-          # Verify counts match
-          if [ "$BEFORE" -ne "$AFTER" ]; then
-            echo "ERROR: Count mismatch! Before=$BEFORE, After=$AFTER"
-            exit 1
-          fi
-          
-          echo "Migration verification passed: $BEFORE reports migrated"
-          df -h
+          echo "Year files under data/TICKER/YEAR.jsonl are frozen."
+          echo "A full migration would rewrite them and grow the pack by tens of megabytes."
+          echo "See docs/STORAGE.md."
+          exit 1
 
-      - name: Compact inbox reports (ongoing)
+      - name: Seal inbox reports into daily shards
         if: inputs.full_migration != true
         run: |
           set -euo pipefail
           python3 scripts/compact_inbox.py 2>&1 | tee compact.log
+          changed=$(git diff --name-only | grep -E '^data/[^/]+/[0-9]{4}\.jsonl$' || true)
+          if [ -n "$changed" ]; then
+            echo "Year files must stay frozen:"
+            echo "$changed"
+            exit 1
+          fi
 
       - name: Open PR with compacted data
         id: cpr
@@ -95,18 +77,19 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: |
-            data: compact inbox reports to yearly files
-            
-            Automated compaction by compact-inbox workflow.
-          title: "data: compact inbox reports"
+            data: seal inbox reports into daily shards
+
+            Automated seal by compact-inbox workflow. Year files stay frozen.
+          title: "data: seal inbox reports into daily shards"
           body: |
-            Automated compaction from compact-inbox workflow.
-            
+            Automated daily shard seal from compact-inbox workflow.
+
             Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           branch: bot/compact-${{ github.run_id }}
           delete-branch: true
           add-paths: |
             data/
+            chain/
 
       # create-pull-request pushes the branch and then calls the API. On a huge
       # diff the API call can fail with "Server Error" after the push (run
@@ -124,8 +107,8 @@ jobs:
             PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
             if [ -z "$PR" ]; then
               gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" \
-                --title "data: compact inbox reports" \
-                --body "Automated compaction from compact-inbox workflow. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
+                --title "data: seal inbox reports into daily shards" \
+                --body "Automated daily shard seal from compact-inbox workflow. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
               PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
             fi
             [ -n "$PR" ] && break

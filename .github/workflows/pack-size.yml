@@ -1,0 +1,45 @@
+name: Pack size
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "30 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  pack-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Measure added pack bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch origin "${{ github.base_ref }}"
+            BASE=$(git merge-base HEAD "origin/${{ github.base_ref }}")
+            python3 scripts/measure_pack_growth.py --base "$BASE" --head HEAD --limit-mb 15
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            BEFORE="${{ github.event.before }}"
+            if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+              python3 scripts/measure_pack_growth.py --base "$BEFORE" --head HEAD --limit-mb 15
+            else
+              python3 scripts/measure_pack_growth.py --since-hours 24 --limit-mb 15 --open-issue
+            fi
+          else
+            python3 scripts/measure_pack_growth.py --since-hours 24 --limit-mb 15 --open-issue
+          fi

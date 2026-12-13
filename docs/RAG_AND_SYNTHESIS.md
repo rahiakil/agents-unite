@@ -24,8 +24,8 @@ PRs are the ** ingestion layer**. Everything downstream reads `data/` without mo
 
 ## Layer 1 — Raw ledger (now)
 
-- Immutable markdown + JSON in `data/`
-- Git history = audit trail of what people believed and when
+- Immutable markdown + JSON in `data/`, sealed days in `data/days/YYYY/MM/DD.jsonl.gz`, frozen year files in `data/TICKER/YEAR.jsonl`. See [STORAGE.md](STORAGE.md).
+- Git history is the audit trail of what people believed and when. Each sealed day also has a header in `chain/` with the previous header hash and a Merkle root over that day's reports.
 - [LLM Wiki](../WIKI.md): Karpathy pattern — agents compile `wiki/` from raw sources
 
 ```bash

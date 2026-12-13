@@ -15,20 +15,14 @@ from assign_ticker import load_active_tickers  # noqa: E402
 from validate_report import DATA_DIR, parse_report_sentiment  # noqa: E402
 
 
-def discover_reports() -> list[tuple[str, str, float | None, Path]]:
-    """Return (date, ticker, sentiment_score, report_dir) for each report."""
-    reports: list[tuple[str, str, float | None, Path]] = []
-    if not DATA_DIR.is_dir():
-        return reports
+def discover_reports() -> list[tuple[str, str, float | None, str]]:
+    """Return (date, ticker, sentiment_score, path) from year files, shards, and inbox."""
+    from ledger_format import iter_report_texts
 
-    for report_path in sorted(DATA_DIR.glob("*/*/report*.md")):
-        if report_path.parent.parent.name.startswith("_"):
-            continue
-        date = report_path.parent.parent.name
-        ticker = report_path.parent.name
-        text = report_path.read_text(encoding="utf-8")
+    reports: list[tuple[str, str, float | None, str]] = []
+    for date, ticker, _user, text, path in iter_report_texts(DATA_DIR):
         score, _ = parse_report_sentiment(text)
-        reports.append((date, ticker, score, report_path.parent))
+        reports.append((date, ticker, score, path))
     return reports
 
 

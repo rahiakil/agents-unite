@@ -20,7 +20,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from charts import CHART_DIR, write_charts  # noqa: E402
-from validate_report import DATA_DIR, parse_frontmatter, parse_report_sentiment  # noqa: E402
+from validate_report import DATA_DIR, parse_report_sentiment  # noqa: E402
 
 INDEX_DIR = DATA_DIR / "_index"
 CORPUS_JSON = INDEX_DIR / "corpus.json"
@@ -45,80 +45,31 @@ def _git(*args: str) -> str:
     return proc.stdout.strip()
 
 
+def _row_from_record(rec: dict) -> dict:
+    fm = rec.get("frontmatter") or {}
+    score = rec.get("sentiment_score")
+    if score is None and rec.get("report_md"):
+        score, _ = parse_report_sentiment(rec.get("report_md") or "")
+    return {
+        "date": rec.get("date", ""),
+        "ticker": rec.get("ticker", ""),
+        "score": score,
+        "github_username": (fm.get("github_username") or fm.get("contributor") or rec.get("user") or "unknown").strip(),
+        "method": (fm.get("method") or "unspecified").strip() or "unspecified",
+        "harness": (fm.get("harness") or "unspecified").strip() or "unspecified",
+        "score_source": (fm.get("score_source") or "unspecified").strip() or "unspecified",
+        "llm_model": (fm.get("llm_model") or "").strip(),
+        "urls": len(rec.get("sources") or []),
+    }
+
+
 def collect_rows(data_dir: Path = DATA_DIR) -> list[dict]:
-    rows: list[dict] = []
+    """Rows from frozen year files, daily shards, and the inbox."""
+    from ledger_format import iter_ledger_records
+
     if not data_dir.is_dir():
-        return rows
-    
-    # Read from compacted JSONL files
-    for ticker_dir in data_dir.iterdir():
-        if not ticker_dir.is_dir() or ticker_dir.name.startswith("_"):
-            continue
-        for jsonl_path in ticker_dir.glob("*.jsonl"):
-            if not jsonl_path.stem.isdigit():
-                continue
-            try:
-                with jsonl_path.open("r", encoding="utf-8") as f:
-                    for line in f:
-                        line = line.strip()
-                        if not line:
-                            continue
-                        try:
-                            rec = json.loads(line)
-                            fm = rec.get("frontmatter", {})
-                            score = rec.get("sentiment_score")
-                            n_urls = len(rec.get("sources", []))
-                            rows.append({
-                                "date": rec.get("date", ""),
-                                "ticker": rec.get("ticker", ""),
-                                "score": score,
-                                "github_username": (fm.get("github_username") or fm.get("contributor") or rec.get("user") or "unknown").strip(),
-                                "method": (fm.get("method") or "unspecified").strip() or "unspecified",
-                                "harness": (fm.get("harness") or "unspecified").strip() or "unspecified",
-                                "score_source": (fm.get("score_source") or "unspecified").strip() or "unspecified",
-                                "llm_model": (fm.get("llm_model") or "").strip(),
-                                "urls": n_urls,
-                            })
-                        except json.JSONDecodeError:
-                            continue
-            except OSError:
-                continue
-    
-    # Read from inbox (per-day format)
-    for report_path in data_dir.glob("*/*/report*.md"):
-        if report_path.parent.parent.name.startswith("_"):
-            continue
-        if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
-            continue
-        text = report_path.read_text(encoding="utf-8", errors="replace")
-        fm = parse_frontmatter(text[:4000] if text.startswith("---") else text[:4000])
-        score, _ = parse_report_sentiment(text)
-        sources_path = report_path.parent / report_path.name.replace("report.", "sources.", 1).replace(
-            ".md", ".json"
-        )
-        if not sources_path.is_file():
-            sources_path = report_path.parent / "sources.json"
-        n_urls = 0
-        if sources_path.is_file():
-            try:
-                payload = json.loads(sources_path.read_text(encoding="utf-8"))
-                n_urls = len(payload.get("sources") or [])
-            except json.JSONDecodeError:
-                n_urls = 0
-        rows.append(
-            {
-                "date": report_path.parent.parent.name,
-                "ticker": report_path.parent.name,
-                "score": score,
-                "github_username": (fm.get("github_username") or fm.get("contributor") or "unknown").strip(),
-                "method": (fm.get("method") or "unspecified").strip() or "unspecified",
-                "harness": (fm.get("harness") or "unspecified").strip() or "unspecified",
-                "score_source": (fm.get("score_source") or "unspecified").strip() or "unspecified",
-                "llm_model": (fm.get("llm_model") or "").strip(),
-                "urls": n_urls,
-            }
-        )
-    return rows
+        return []
+    return [_row_from_record(rec) for rec in iter_ledger_records(data_dir)]
 
 
 def git_chain() -> dict:

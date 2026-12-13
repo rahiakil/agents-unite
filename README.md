@@ -96,7 +96,7 @@ GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff).
 
 ## The corpus
 
-The ledger is stored in **compacted yearly files** (`data/TICKER/YEAR.jsonl`, one record per report) for efficiency. New reports land in an **inbox** (`data/DATE/TICKER/`) and are automatically compacted by CI. This table is regenerated from both formats.
+The ledger is stored in **frozen yearly files** (`data/TICKER/YEAR.jsonl`) plus **immutable daily shards** (`data/days/YYYY/MM/DD.jsonl.gz`). New reports land in an **inbox** (`data/DATE/TICKER/`) and the nightly job seals that inbox once. This table is regenerated from year files, shards, and the inbox. Details: [docs/STORAGE.md](docs/STORAGE.md).
 
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |

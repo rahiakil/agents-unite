@@ -72,6 +72,18 @@ REQUIRED_WORKFLOW_CHECKS = {
     ".github/workflows/validate-report.yml": (
         "validate_report.py",
     ),
+    ".github/workflows/verify-chain.yml": (
+        "verify_chain.py",
+    ),
+    ".github/workflows/pack-size.yml": (
+        "measure_pack_growth.py",
+    ),
+    ".github/workflows/archive-month.yml": (
+        "archive_month.py",
+    ),
+    ".github/workflows/cleanup-branches.yml": (
+        "cleanup_branches.py",
+    ),
 }
 
 # Closed set of maintenance branches that may dispatch Contributor Guard.
@@ -83,7 +95,7 @@ MAINTENANCE_BOT_SCOPES = {
     "bot/readme-refresh": ("README.md", "data/_index/*"),
     "bot/daily-chart": ("docs/charts/*",),
     "bot/accuracy-scorecard": ("api/v1/accuracy.json", "api/v1/accuracy.html"),
-    "bot/compact-*": ("data/*",),
+    "bot/compact-*": ("data/*", "chain/*"),
 }
 
 

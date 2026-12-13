@@ -6,13 +6,16 @@ This directory holds the collective sentiment archive. Each contributor adds one
 
 ```
 data/
-├── YYYY-MM-DD/
-│   └── TICKER/
-│       ├── report.md       # Structured sentiment report (required)
-│       └── sources.json    # Twitter, Reddit, news links (required)
+├── YYYY-MM-DD/TICKER/          # inbox for new pull requests
+│   ├── report.<user>.md
+│   └── sources.<user>.json
+├── TICKER/YEAR.jsonl           # frozen history, not rewritten
+├── days/YYYY/MM/DD.jsonl.gz    # one immutable shard per sealed day
 └── _index/
-    └── summary-YYYY-MM-DD.md   # Auto-generated daily rollup
+    └── summary-YYYY-MM-DD.md   # auto-generated daily rollup
 ```
+
+A second seal of the same day writes `days/YYYY/MM/DD/pNNNN.jsonl.gz` and leaves the first gzip in place. Headers for those seals live in `chain/`. See [docs/STORAGE.md](../docs/STORAGE.md).
 
 ## Adding a report
 

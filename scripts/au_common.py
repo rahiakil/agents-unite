@@ -210,22 +210,45 @@ def _is_committed_report(report_path: Path) -> bool:
 
 
 def coverage_counts(investigation_date: str) -> dict[str, int]:
-    """Count substantive report files per ticker for a given date folder."""
+    """Count substantive reports per ticker for a date.
+
+    Inbox files still count. After the nightly seal, the same reports live in
+    the daily shard, so a sealed day stays covered.
+    """
     counts: dict[str, int] = {}
+    seen: set[tuple[str, str]] = set()
     day_dir = DATA_DIR / investigation_date
-    if not day_dir.is_dir():
+    if day_dir.is_dir():
+        for ticker_dir in day_dir.iterdir():
+            if not ticker_dir.is_dir() or ticker_dir.name.startswith("_"):
+                continue
+            ticker = ticker_dir.name.upper()
+            for path in ticker_dir.glob("report*.md"):
+                if path.name != "report.md" and not path.name.startswith("report."):
+                    continue
+                if not _is_committed_report(path):
+                    continue
+                name = path.name
+                user = name[len("report."):-len(".md")] if name.startswith("report.") and name != "report.md" else "legacy"
+                key = (ticker, user)
+                if key in seen:
+                    continue
+                seen.add(key)
+                counts[ticker] = counts.get(ticker, 0) + 1
+    try:
+        from ledger_format import iter_shard_records_for_day
+    except ImportError:
         return counts
-    for ticker_dir in day_dir.iterdir():
-        if not ticker_dir.is_dir() or ticker_dir.name.startswith("_"):
+    for rec in iter_shard_records_for_day(investigation_date, DATA_DIR):
+        ticker = (rec.get("ticker") or "").upper()
+        user = rec.get("user") or ""
+        if not ticker:
             continue
-        n = sum(
-            1
-            for p in ticker_dir.glob("report*.md")
-            if p.name == "report.md" or p.name.startswith("report.")
-            if _is_committed_report(p)
-        )
-        if n:
-            counts[ticker_dir.name.upper()] = n
+        key = (ticker, user)
+        if key in seen:
+            continue
+        seen.add(key)
+        counts[ticker] = counts.get(ticker, 0) + 1
     return counts
 
 

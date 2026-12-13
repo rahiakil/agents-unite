@@ -31,37 +31,13 @@ def collect_all_reports() -> dict[str, list[tuple[str, float | None]]]:
 
 
 def collect_day_reports(investigation_date: str) -> list[tuple[str, float | None]]:
-    """Reports for one date: the inbox folder plus that date's compacted records."""
-    from ledger_format import DATE_RE
+    """Reports for one date from year files, daily shards, and the inbox."""
+    from ledger_format import iter_records_on_date
 
     rows: list[tuple[str, float | None]] = []
-    day_dir = DATA_DIR / investigation_date
-    if day_dir.is_dir():
-        for report_path in sorted(day_dir.glob("*/report*.md")):
-            if not (report_path.name == "report.md" or report_path.name.startswith("report.")):
-                continue
-            text = report_path.read_text(encoding="utf-8")
-            score, _ = parse_report_sentiment(text)
-            rows.append((report_path.parent.name, score))
-    year = investigation_date[:4]
-    if DATE_RE.match(investigation_date) and DATA_DIR.is_dir():
-        import json
-
-        for jsonl_path in sorted(DATA_DIR.glob(f"*/{year}.jsonl")):
-            if jsonl_path.parent.name.startswith("_"):
-                continue
-            with jsonl_path.open("r", encoding="utf-8") as fh:
-                for line in fh:
-                    if f'"date":"{investigation_date}"' not in line:
-                        continue
-                    try:
-                        rec = json.loads(line)
-                    except json.JSONDecodeError:
-                        continue
-                    if rec.get("date") != investigation_date:
-                        continue
-                    score, _ = parse_report_sentiment(rec.get("report_md", ""))
-                    rows.append((rec.get("ticker", jsonl_path.parent.name), score))
+    for rec in iter_records_on_date(investigation_date, DATA_DIR):
+        score, _ = parse_report_sentiment(rec.get("report_md") or "")
+        rows.append((rec.get("ticker") or "", score))
     rows.sort(key=lambda r: r[0])
     return rows
 

@@ -37,6 +37,10 @@ def load_reports(
     until: str | None = None,
     last_n_days: int | None = None,
 ) -> list[dict]:
+    """Load year files, daily shards, and inbox reports."""
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    from ledger_format import iter_ledger_records  # noqa: E402
+
     rows: list[dict] = []
     if not DATA.is_dir():
         return rows
@@ -44,11 +48,9 @@ def load_reports(
     since_d = datetime.strptime(since, "%Y-%m-%d").date() if since else None
     until_d = datetime.strptime(until, "%Y-%m-%d").date() if until else None
 
-    for report_path in sorted(DATA.glob("*/*/report*.md")):
-        day_s = report_path.parent.parent.name
-        tick = report_path.parent.name
-        if day_s.startswith("_") or tick.startswith("_"):
-            continue
+    for rec in iter_ledger_records(DATA):
+        day_s = rec.get("date") or ""
+        tick = (rec.get("ticker") or "")
         if ticker and tick.upper() != ticker.upper():
             continue
         try:
@@ -59,34 +61,25 @@ def load_reports(
             continue
         if until_d and day > until_d:
             continue
-
-        text = report_path.read_text(encoding="utf-8")
-        fm = parse_frontmatter(text)
-        score = fm.get("sentiment_score")
+        text = rec.get("report_md") or ""
+        fm = rec.get("frontmatter") or parse_frontmatter(text)
+        score = rec.get("sentiment_score")
         if score is None:
-            m = SCORE_RE.search(text)
-            score = m.group(1) if m else None
-
-        sources_path = report_path.parent / report_path.name.replace("report", "sources", 1).replace(".md", ".json")
-        if not sources_path.is_file():
-            sources_path = report_path.parent / "sources.json"
-        sources_count = 0
-        if sources_path.is_file():
-            try:
-                sources_count = len(json.loads(sources_path.read_text()).get("sources", []))
-            except json.JSONDecodeError:
-                pass
-
+            raw = fm.get("sentiment_score")
+            if raw is None:
+                match = SCORE_RE.search(text)
+                raw = match.group(1) if match else None
+            score = float(raw) if raw is not None else None
         rows.append(
             {
                 "date": day_s,
                 "ticker": tick.upper(),
-                "path": str(report_path.relative_to(REPO_ROOT)),
+                "path": rec.get("inbox_path") or rec.get("_shard") or "",
                 "sentiment_score": float(score) if score is not None else None,
                 "github_username": fm.get("github_username"),
                 "focus": fm.get("focus"),
                 "prompt_hash": fm.get("prompt_hash"),
-                "sources_count": sources_count,
+                "sources_count": len(rec.get("sources") or []),
             }
         )
 

@@ -10,8 +10,9 @@ When a user runs `./scripts/run-agent.sh`, they receive **one ticker assignment 
 2. Write `data/YYYY-MM-DD/TICKER/report.<user>.md` and `sources.<user>.json` (inbox format)
 3. Stop when the schema is complete — do not over-research
 
-Reports go into the **inbox** (`data/DATE/TICKER/`) first, then a nightly compaction
-workflow merges them into yearly JSONL files (`data/TICKER/YEAR.jsonl`).
+Reports go into the **inbox** (`data/DATE/TICKER/`) first. A nightly job seals
+them into `data/days/YYYY/MM/DD.jsonl.gz` and does not rewrite `data/TICKER/YEAR.jsonl`.
+See [docs/STORAGE.md](docs/STORAGE.md).
 
 ## Token budget
 

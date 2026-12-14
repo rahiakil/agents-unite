@@ -3,15 +3,20 @@
 from __future__ import annotations
 
 import hashlib
+import io
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
 
+import compact_inbox  # noqa: E402
 import ledger_format  # noqa: E402
 from chain import canonical_report_hash, merkle_root, verify_chain, write_month_checkpoint  # noqa: E402
 from cleanup_branches import BranchInfo, should_delete  # noqa: E402
@@ -67,7 +72,7 @@ class ShardTests(unittest.TestCase):
         year = self.data / "AAPL" / "2026.jsonl"
         digest = hashlib.sha256(year.read_bytes()).hexdigest()
         _report(self.root, "2026-12-13", "AAPL", "alice", 0.4)
-        sealed, deleted = seal_inbox()
+        sealed, deleted, _already = seal_inbox()
         self.assertEqual(sealed, 1)
         self.assertGreater(deleted, 0)
         self.assertEqual(hashlib.sha256(year.read_bytes()).hexdigest(), digest)
@@ -106,11 +111,97 @@ class ShardTests(unittest.TestCase):
             "frontmatter": {"sentiment_score": "0.2"},
         }], self.data)
         _report(self.root, "2026-12-15", "NVDA", "alice", 0.9)
-        sealed, _deleted = seal_inbox()
+        sealed, _deleted, _already = seal_inbox()
         self.assertEqual(sealed, 0)
         self.assertFalse((self.data / "days" / "2026" / "12" / "15.jsonl.gz").exists())
         scores = [rec["sentiment_score"] for rec in iter_ledger_records(self.data)]
         self.assertEqual(scores, [0.2])
+
+    def test_year_file_duplicate_is_deleted_and_reported(self) -> None:
+        write_jsonl_records("NVDA", 2026, [{
+            "date": "2026-12-21",
+            "ticker": "NVDA",
+            "user": "alice",
+            "report_md": "frozen copy",
+            "sources": [],
+            "sentiment_score": 0.2,
+            "frontmatter": {"sentiment_score": "0.2"},
+        }], self.data)
+        year = self.data / "NVDA" / "2026.jsonl"
+        digest = hashlib.sha256(year.read_bytes()).hexdigest()
+        _report(self.root, "2026-12-21", "NVDA", "alice", 0.9)
+        report = self.root / "data" / "2026-12-21" / "NVDA" / "report.alice.md"
+        sources = self.root / "data" / "2026-12-21" / "NVDA" / "sources.alice.json"
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            sealed, deleted, already = seal_inbox()
+        self.assertEqual(sealed, 0)
+        self.assertEqual(already, 1)
+        self.assertGreaterEqual(deleted, 2)
+        self.assertFalse(report.is_file())
+        self.assertFalse(sources.is_file())
+        self.assertFalse((self.data / "days" / "2026" / "12" / "21.jsonl.gz").exists())
+        self.assertEqual(hashlib.sha256(year.read_bytes()).hexdigest(), digest)
+        self.assertIn("Already in the ledger: 1 inbox report", buf.getvalue())
+        scores = [rec["sentiment_score"] for rec in iter_ledger_records(self.data)]
+        self.assertEqual(scores, [0.2])
+
+    def test_shard_duplicate_is_deleted_and_the_shard_stays(self) -> None:
+        _report(self.root, "2026-12-22", "MSFT", "alice", 0.2)
+        seal_inbox()
+        shard = self.data / "days" / "2026" / "12" / "22.jsonl.gz"
+        first = shard.read_bytes()
+        header = (self.root / "chain" / "2026" / "12" / "22.json").read_bytes()
+        _report(self.root, "2026-12-22", "MSFT", "alice", 0.8)
+        report = self.root / "data" / "2026-12-22" / "MSFT" / "report.alice.md"
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            sealed, deleted, already = seal_inbox()
+        self.assertEqual(sealed, 0)
+        self.assertEqual(already, 1)
+        self.assertGreaterEqual(deleted, 2)
+        self.assertFalse(report.is_file())
+        self.assertEqual(shard.read_bytes(), first)
+        self.assertEqual((self.root / "chain" / "2026" / "12" / "22.json").read_bytes(), header)
+        self.assertFalse((self.data / "days" / "2026" / "12" / "22" / "p0002.jsonl.gz").exists())
+        self.assertIn("Already in the ledger: 1 inbox report", buf.getvalue())
+        self.assertEqual(verify_chain(self.root, self.data), [])
+
+    def test_failed_shard_write_keeps_the_inbox_file(self) -> None:
+        _report(self.root, "2026-12-20", "IBM", "dave", -0.4)
+        report = self.root / "data" / "2026-12-20" / "IBM" / "report.dave.md"
+        sources = self.root / "data" / "2026-12-20" / "IBM" / "sources.dave.json"
+        with patch.object(compact_inbox, "write_shard", side_effect=RuntimeError("shard write failed")):
+            with self.assertRaises(RuntimeError):
+                seal_inbox()
+        self.assertTrue(report.is_file())
+        self.assertTrue(sources.is_file())
+        self.assertFalse((self.data / "days" / "2026" / "12" / "20.jsonl.gz").exists())
+        self.assertFalse((self.root / "chain").exists())
+
+    def test_new_report_is_removed_only_after_the_shard_write(self) -> None:
+        _report(self.root, "2026-12-19", "IBM", "carol", 0.5)
+        report = self.root / "data" / "2026-12-19" / "IBM" / "report.carol.md"
+        real = compact_inbox.write_shard
+        seen: dict[str, bool] = {}
+
+        def wrapped(path, records):
+            seen["present_during_write"] = report.is_file()
+            real(path, records)
+
+        buf = io.StringIO()
+        with patch.object(compact_inbox, "write_shard", wrapped):
+            with redirect_stdout(buf):
+                sealed, deleted, already = seal_inbox()
+        self.assertEqual((sealed, already), (1, 0))
+        self.assertGreaterEqual(deleted, 2)
+        self.assertTrue(seen["present_during_write"])
+        self.assertFalse(report.is_file())
+        self.assertIn("Already in the ledger: 0 inbox reports", buf.getvalue())
+        self.assertIn("Sealed 1 new report", buf.getvalue())
+        users = {rec["user"] for rec in iter_ledger_records(self.data)}
+        self.assertEqual(users, {"carol"})
+        self.assertEqual(verify_chain(self.root, self.data), [])
 
     def test_shard_write_refuses_to_overwrite(self) -> None:
         path = next_shard_path("2026-12-16", self.data)
@@ -180,6 +271,59 @@ class CleanupTests(unittest.TestCase):
     def test_deletes_merged_or_stale_without_an_open_pr(self) -> None:
         self.assertTrue(should_delete(BranchInfo("bot/compact-3", 1, True, 0)))
         self.assertTrue(should_delete(BranchInfo("bot/compact-4", 8, False, 0)))
+
+
+class PullRequestPathspecTests(unittest.TestCase):
+    def test_missing_chain_directory_blocks_staging_deletions(self) -> None:
+        """create-pull-request runs `git add -- data/ chain/` and ignores failure.
+
+        When chain/ does not exist, git aborts the whole add and the inbox
+        deletions stay unstaged. An empty chain directory lets the same
+        command stage those deletions. An untracked scratch log does not.
+        """
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def git(*args: str) -> subprocess.CompletedProcess[str]:
+                return subprocess.run(
+                    ["git", *args],
+                    cwd=root,
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                )
+
+            git("init")
+            git("config", "user.email", "t@example.com")
+            git("config", "user.name", "t")
+            folder = root / "data" / "2026-12-09" / "AAA"
+            folder.mkdir(parents=True)
+            report = folder / "report.user.md"
+            report.write_text("report\n", encoding="utf-8")
+            git("add", "data")
+            git("commit", "-m", "init")
+            report.unlink()
+            (root / "compact.log").write_text("scratch\n", encoding="utf-8")
+
+            failed = subprocess.run(
+                ["git", "add", "--", "data/", "chain/"],
+                cwd=root,
+                capture_output=True,
+                text=True,
+            )
+            self.assertNotEqual(failed.returncode, 0)
+            self.assertIn("pathspec", failed.stderr)
+            self.assertEqual(git("diff", "--cached", "--name-only").stdout.strip(), "")
+
+            (root / "chain").mkdir()
+            git("add", "--", "data/", "chain/")
+            staged = git("diff", "--cached", "--name-only").stdout
+            self.assertIn("data/2026-12-09/AAA/report.user.md", staged)
+            self.assertNotIn("compact.log", staged)
+            git("commit", "-m", "drop duplicate inbox")
+            status = git("status", "--porcelain").stdout
+            self.assertNotIn("report.user.md", status)
+            self.assertIn("compact.log", status)
 
 
 class PackSimTests(unittest.TestCase):

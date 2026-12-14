@@ -6,6 +6,12 @@ year files stay frozen. This script writes one new gzip per calendar day
 (or a numbered part, when that day already has a shard) and a chain header.
 It never opens an existing shard or year file for writing.
 
+A report whose (date, ticker, user) key is already in a frozen year file
+or a daily shard is not written again. The inbox copy is deleted, and the
+log states how many keys were already in the ledger. An inbox file is
+deleted only when that key is already stored, or this run has written it
+to a new shard. A failed write leaves the inbox file in place.
+
 Usage:
   python3 scripts/compact_inbox.py
   python3 scripts/compact_inbox.py --dry-run
@@ -190,15 +196,37 @@ def _remove_inbox(paths: list[Path]) -> int:
     return deleted
 
 
-def seal_inbox(target_date: str | None = None, dry_run: bool = False) -> tuple[int, int]:
-    """Seal inbox reports. Returns (records_sealed, files_deleted)."""
+def _ledger_summary(sealed: int, deleted: int, already: int, *, dry_run: bool) -> str:
+    already_noun = "inbox report" if already == 1 else "inbox reports"
+    sealed_noun = "new report" if sealed == 1 else "new reports"
+    where = "(same date, ticker, and user in a frozen year file or a daily shard)."
+    if dry_run:
+        return (
+            f"Already in the ledger: {already} {already_noun} {where} "
+            f"Would seal {sealed} {sealed_noun}."
+        )
+    deleted_noun = "inbox file" if deleted == 1 else "inbox files"
+    return (
+        f"Already in the ledger: {already} {already_noun} {where} "
+        f"Sealed {sealed} {sealed_noun}. Deleted {deleted} {deleted_noun}."
+    )
+
+
+def seal_inbox(target_date: str | None = None, dry_run: bool = False) -> tuple[int, int, int]:
+    """Seal inbox reports.
+
+    Returns (records_sealed, files_deleted, already_in_ledger).
+    files_deleted counts report and sources files removed from the inbox.
+    already_in_ledger counts inbox reports whose key was already stored.
+    """
     inbox = find_inbox_reports(target_date)
     if not inbox:
         if not dry_run:
             written = seal_unlisted(ledger_format.REPO_ROOT, ledger_format.DATA_DIR)
             for path in written:
                 print(f"  Sealed header for existing shard: {path.relative_to(ledger_format.REPO_ROOT)}")
-        return 0, 0
+        print(_ledger_summary(0, 0, 0, dry_run=dry_run))
+        return 0, 0, 0
 
     tickers = {ticker for _path, _date, ticker, _user in inbox}
     dates = {date for _path, date, _ticker, _user in inbox}
@@ -206,25 +234,27 @@ def seal_inbox(target_date: str | None = None, dry_run: bool = False) -> tuple[i
     sealed = _sealed_keys(tickers, dates)
 
     fresh: dict[str, dict[tuple, dict]] = defaultdict(dict)
-    drop_paths: list[Path] = []
+    indexed: list[tuple[Path, tuple]] = []
+    already = 0
     for report_path, date, ticker, user in inbox:
         rec = _decorate(report_path)
         if rec is None:
             continue
         key = record_key(rec)
-        drop_paths.append(report_path)
+        indexed.append((report_path, key))
         if key in sealed:
+            already += 1
             continue
         fresh[date][key] = rec
 
     new_count = sum(len(group) for group in fresh.values())
     if dry_run:
-        print(f"DRY RUN: would seal {new_count} new reports and drop {len(drop_paths)} inbox files")
+        print(_ledger_summary(new_count, 0, already, dry_run=True))
         for date in sorted(fresh):
             path = next_shard_path(date, ledger_format.DATA_DIR)
             print(f"  {repo_relative(path, ledger_format.DATA_DIR)}: +{len(fresh[date])} records")
         print("  Year files were not modified.")
-        return new_count, 0
+        return new_count, 0, already
 
     for date in sorted(fresh):
         records = list(fresh[date].values())
@@ -232,16 +262,28 @@ def seal_inbox(target_date: str | None = None, dry_run: bool = False) -> tuple[i
             continue
         path = next_shard_path(date, ledger_format.DATA_DIR)
         write_shard(path, records)
+        for rec in records:
+            sealed.add(record_key(rec))
         print(f"  Wrote {repo_relative(path, ledger_format.DATA_DIR)} ({len(records)} records)")
 
     headers = seal_unlisted(ledger_format.REPO_ROOT, ledger_format.DATA_DIR)
     for path in headers:
         print(f"  Wrote {path.relative_to(ledger_format.REPO_ROOT)}")
 
-    deleted = _remove_inbox(drop_paths)
+    # Delete only after the key is in a year file, an existing shard, or a
+    # shard written above. A write that raises never reaches this loop.
+    drop_paths: list[Path] = []
+    for report_path, key in indexed:
+        if key in sealed:
+            drop_paths.append(report_path)
+            continue
+        print(f"  Kept inbox report, not in the ledger yet: {report_path}")
+
+    deleted = _remove_inbox(drop_paths) if drop_paths else 0
     _assert_year_files_frozen(year_files)
     print("  Year files were not modified.")
-    return new_count, deleted
+    print(_ledger_summary(new_count, deleted, already, dry_run=False))
+    return new_count, deleted, already
 
 
 def main() -> int:
@@ -260,12 +302,7 @@ def main() -> int:
     else:
         print("No inbox reports to seal")
 
-    sealed, deleted = seal_inbox(target_date=args.date, dry_run=args.dry_run)
-    print()
-    if args.dry_run:
-        print(f"DRY RUN complete: would seal {sealed} reports")
-    elif sealed or deleted:
-        print(f"Sealed {sealed} reports, deleted {deleted} inbox files")
+    seal_inbox(target_date=args.date, dry_run=args.dry_run)
     return 0
 
 

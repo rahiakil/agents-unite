@@ -44,6 +44,8 @@ A later seal of the same calendar day writes `data/days/YYYY/MM/DD/pNNNN.jsonl.g
 
 `data/TICKER/YEAR.jsonl` is frozen. The seal script records mtime and size of each year file it reads and raises if either changes. The workflow fails if the diff contains `data/<TICKER>/<YEAR>.jsonl`. The workflow input `full_migration` exits with an error. `scripts/migrate_to_compacted.py` remains for a checkout that has never built year files. The nightly job does not call it.
 
+An inbox report whose `(date, ticker, user)` key is already in a frozen year file or a daily shard is not sealed again. The script deletes that inbox copy and prints how many keys were already in the ledger. It deletes an inbox file only after the key is in a year file, an existing shard, or a shard this run has just written. A failed shard write leaves the inbox file in place.
+
 Readers use `iter_ledger_records()` in `scripts/ledger_format.py`. A `(date, ticker, user)` key is returned once. The year file wins, then the earliest shard, then the inbox. `examples/load_reports.py`, the README and chart builders, the explorer, the static API, the dataset export, coverage counts, the overnight-sentiment study, and wiki discovery all go through that reader or the same shard helpers.
 
 `rahiakil/agents-unite-graph` is a separate repository. The read path it should use is documented in `SIBLING_REPO_CHANGES.md`.

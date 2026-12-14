@@ -59,15 +59,43 @@ jobs:
           exit 1
 
       - name: Seal inbox reports into daily shards
+        id: seal
         if: inputs.full_migration != true
         run: |
           set -euo pipefail
-          python3 scripts/compact_inbox.py 2>&1 | tee compact.log
+          # Keep the log outside the worktree. An untracked compact.log sits
+          # next to the deletions and shows up in the commit status dump.
+          log="${RUNNER_TEMP:-/tmp}/compact.log"
+          python3 scripts/compact_inbox.py 2>&1 | tee "$log"
           changed=$(git diff --name-only | grep -E '^data/[^/]+/[0-9]{4}\.jsonl$' || true)
           if [ -n "$changed" ]; then
             echo "Year files must stay frozen:"
             echo "$changed"
             exit 1
+          fi
+          summary=$(grep 'Already in the ledger:' "$log" | tail -n 1 || true)
+          {
+            echo "summary<<EOF"
+            echo "$summary"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      # create-pull-request runs `git add -- data/ chain/` and ignores a
+      # non-zero exit. Git aborts the whole add when any pathspec matches
+      # nothing, so a zero-seal run (no new chain header, chain/ absent)
+      # leaves the inbox deletions unstaged. git commit then fails with
+      # an empty stderr and the action reports "Unexpected error:".
+      # An empty chain directory is a valid pathspec, so data/ deletions
+      # still stage. When data/ and chain/ are both clean the action
+      # exits without opening a pull request.
+      - name: Prepare the worktree for the pull request
+        if: success()
+        run: |
+          set -euo pipefail
+          rm -f compact.log migration.log
+          mkdir -p chain
+          if [ -z "$(git status --porcelain --untracked-files=all -- data chain)" ]; then
+            echo "No data or chain changes. The pull request step will exit without opening a PR."
           fi
 
       - name: Open PR with compacted data
@@ -79,10 +107,13 @@ jobs:
           commit-message: |
             data: seal inbox reports into daily shards
 
-            Automated seal by compact-inbox workflow. Year files stay frozen.
+            ${{ steps.seal.outputs.summary }}
+            Year files stay frozen.
           title: "data: seal inbox reports into daily shards"
           body: |
             Automated daily shard seal from compact-inbox workflow.
+
+            ${{ steps.seal.outputs.summary }}
 
             Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           branch: bot/compact-${{ github.run_id }}
@@ -100,6 +131,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           BRANCH: bot/compact-${{ github.run_id }}
+          SUMMARY: ${{ steps.seal.outputs.summary }}
         run: |
           set -euo pipefail
           git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null || { echo "::error::Branch $BRANCH was not pushed"; exit 1; }
@@ -108,7 +140,7 @@ jobs:
             if [ -z "$PR" ]; then
               gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" \
                 --title "data: seal inbox reports into daily shards" \
-                --body "Automated daily shard seal from compact-inbox workflow. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
+                --body "Automated daily shard seal from compact-inbox workflow. ${SUMMARY} Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
               PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
             fi
             [ -n "$PR" ] && break

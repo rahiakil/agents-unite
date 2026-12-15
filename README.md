@@ -103,7 +103,7 @@ The ledger is stored in **frozen yearly files** (`data/TICKER/YEAR.jsonl`) plus 
 |---------|---------|--------------|-------------|--------------|---------------|
 | **627,954** | **1,513** | **1245** (2022-01-03 → 2026-12-11) | **4,885,345** | **14** | **+0.018** |
 
-HEAD `f1d6d1d13c5a` · 1572 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `5fd65112ecf6` · 1573 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -138,8 +138,8 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`f1d6d1d13c5a`](https://github.com/rahiakil/agents-unite/commit/f1d6d1d13c5a1594345771444a6fcea0b3be5aa4)  
-**Parent** [`932378d399ee`](https://github.com/rahiakil/agents-unite/commit/932378d399ee6564daa2ea47d28a220c1e48358c)  
+**HEAD** [`5fd65112ecf6`](https://github.com/rahiakil/agents-unite/commit/5fd65112ecf6ea39090d4eac6b999a8738fb1c2e)  
+**Parent** [`4f84ad541464`](https://github.com/rahiakil/agents-unite/commit/4f84ad541464cdbc00086b3f0d4a8adb186ce92f)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
 **Content hash** of [`data/<date>/<ticker>/report.md`](https://github.com/rahiakil/agents-unite/blob/main/data/<date>/<ticker>/report.md): `—`
@@ -148,12 +148,12 @@ Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`e68fc5b02ad`](https://github.com/rahiakil/agents-unite/commit/e68fc5b02ad007d5f1552914768851a1b5b31723) | 2026-12-13 | charts: add daily market mood map (#1641) |
-| [`7f14c5500fc`](https://github.com/rahiakil/agents-unite/commit/7f14c5500fc0102735b220038454640f806cd880) | 2026-12-13 | api: update accuracy scorecard (#1642) |
-| [`01f0420f8f3`](https://github.com/rahiakil/agents-unite/commit/01f0420f8f3028ef704680296a34c80c322bf0c7) | 2026-12-13 | sentiment: backfill 2026-12-09 (499 tickers, lexicon, zero-token) (#1643 |
-| [`02cb263983a`](https://github.com/rahiakil/agents-unite/commit/02cb263983a29f9a8af8f308b6c38c4739c40b6a) | 2026-12-13 | sentiment: backfill 2026-12-09 (500 tickers, lexicon, zero-token) (#1644 |
 | [`932378d399e`](https://github.com/rahiakil/agents-unite/commit/932378d399ee6564daa2ea47d28a220c1e48358c) | 2026-12-13 | sentiment: backfill 2026-12-09 (500 tickers, lexicon, zero-token) (#1645 |
-| [`f1d6d1d13c5`](https://github.com/rahiakil/agents-unite/commit/f1d6d1d13c5a1594345771444a6fcea0b3be5aa4) **HEAD** | 2026-12-13 | Seal new reports into immutable daily shards. (#1646) |
+| [`f1d6d1d13c5`](https://github.com/rahiakil/agents-unite/commit/f1d6d1d13c5a1594345771444a6fcea0b3be5aa4) | 2026-12-13 | Seal new reports into immutable daily shards. (#1646) |
+| [`cf09bd05572`](https://github.com/rahiakil/agents-unite/commit/cf09bd05572b98adb55f15f0d95ac27c34d0cc15) | 2026-12-13 | docs: refresh live README stats, charts, cost, and daily index (#1647) |
+| [`d9d1e3ab83b`](https://github.com/rahiakil/agents-unite/commit/d9d1e3ab83b15aa334d506c3309fad7fbd277b4e) | 2026-12-14 | charts: add daily market mood map (#1648) |
+| [`4f84ad54146`](https://github.com/rahiakil/agents-unite/commit/4f84ad541464cdbc00086b3f0d4a8adb186ce92f) | 2026-12-14 | api: update accuracy scorecard (#1649) |
+| [`5fd65112ecf`](https://github.com/rahiakil/agents-unite/commit/5fd65112ecf6ea39090d4eac6b999a8738fb1c2e) **HEAD** | 2026-12-14 | fix: commit duplicate inbox drops from the nightly seal (#1650) |
 
 Verify locally:
 
@@ -164,7 +164,7 @@ git rev-parse HEAD
 sha256sum data/<date>/<ticker>/report.md
 ```
 
-Anyone with the repo can check that HEAD `f1d6d1d13c5a` still parents `932378d399ee` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `5fd65112ecf6` still parents `4f84ad541464` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -481,7 +481,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-12-13 23:01 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-15 03:59 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

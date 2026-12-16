@@ -1,0 +1,282 @@
+{
+  "ticker": "DAL",
+  "date": "2026-12-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-14",
+  "news_cutoff": "2026-12-14T21:00:00Z",
+  "generated_at": "2026-12-16T21:58:15Z",
+  "collected_at": "2026-12-16T21:58:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Delta Air Lines\" stock after:2026-12-10 before:2026-12-15",
+  "news_stats": {
+    "raw": 41,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 20,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGFPVENERmllR3BEU0huREVhejRCY2Z4blJuSVFiZ3ZTcDBpUGR2al9qZDNXUkZDc1RRTjBRYmc2clZha0R2ZmFXVFp4b2N1Ym1JSjJZNm9wN0tSNDRyYXhjem01cTNfU0ZHWGZyVncyOGdQdGVzaURfNnJ6RndfQXdEaHZfSFZXWXZpSHVB?oc=5",
+      "title": "Delta Air Lines stock sinks almost 4% after slipping below key Daily SMA 50 resistance",
+      "snippet": "Traders Union, 2026-12-14T17:31:36+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-12-14T17:31:36+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMlZFRzhHeHo2YXBsbmRPYndROWswMU52akt2UzZZWmpublVhZU0zcnlHektnRnRfNGVQUkxQazdsVm55amRzMXdnRTJhS3NhZllGclU1R0pTNFZvb0pmM01jbGY3YXJGcEgxRXBXNU9mWXlQbVNuaWlsN1ROMFNFcGxjNnZCbFlmU2x4UnZPT21vZ284TktqRF84c1pRWlJmNWdIMzZOTVVVTjRNcnBTQVBQUDRkM09lMXc4ZTRCTHM4d9IBxwFBVV95cUxPNGJSUEhNLXJ0ZDB5bk1LeWEyN2s2Sk8xbVhQcElpS2lnUmk1aWlPbVlGZHhSM20tOXZsdFdjMkxYNENjdm5mOUJKbkZ2NG9tMzNBSGZ5a3duVFlOeDVNaWpSUEJ2cW92RzVDa3p3eVFlQjR3SVRTdDJqcVRTOEV3bV9mVW9Nbmg4Z0pKbDFCcWJtVmg2Z2NjYmVWQlZRQkt4cjY3S2FveldYdjlqb21hYi1yWFNROG1aTXduUTFQbGNVWFhQcWlV?oc=5",
+      "title": "Delta Air Lines Shares Rose Even As Profit Fell",
+      "snippet": "Simply Wall St, 2026-12-13T14:09:55+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-13T14:09:55+00:00",
+      "published_date": "2026-12-13",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeDcwUExRTUR3TUF2d21ZUURudTc4cTJKeE5PUEI4QzJhLUxwY3RqWGlTZk9vblNFOEI3b2g1bkxEVjY5X1gxdHF1ZUszRkZrajhGdkRRZjVHWmNwLVVUQzFIUGsxcXRNbDd0Wmp2QmUzeTNsa04tY1ZkRHRPSHlNNE9wM1NxSkVLamRfZ3VXXzBIV2doUEZ1cTk1WEZBRHlja20wRW9KZHlUUDY4WkhVRTdFREF6WXZndklzVw?oc=5",
+      "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
+      "snippet": "Barchart.com, 2026-12-13T06:07:28+00:00",
+      "publisher": "Barchart.com",
+      "published": "2026-12-13T06:07:28+00:00",
+      "published_date": "2026-12-13",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0haMnFlMjZ0UEhUc0xSNXZ0UHAzdlBiQ2E0V0lYMl9zQmMtMkFXcER0em1ncDRXbl8xbGotSjR6aWdSRlJnLWpyd0dqTmF1cHc3V2t0UlItMHhuQkstZDJqLVJJQU5ObkVHY1hTNkN2T1V3SXZmb2FGZG4xV3ZoMzRkNTNhSkc0ekE4S1AzbC1OOGNDSjYtUUZRLWpqa19VT09Lblk4YkU1d2YzSWd3TEZELWpaeEExeS14ZTRsTEFFeDdjSEVtSUpxYXJHalJU0gHWAUFVX3lxTFBLZkhHR3llV2Q5RXUxTXVnLUlibW5GeWMxV0xfOS1YTE9nYjBfNWRJNDRaZ3JVQThodFdKYTdNMmF2Tk1pRmJHbjQyc1Z3RVpoZ0pWRzU1ZkNPMDJDY3VwbkZiTmxrc3NUUWRjek9WMjVqWW5oeWp4dVhkRUl5bTI2LVd0WkdjWXVCbzRrcmJCa1loZWl6ckdUTmFVcFZDQVBIWU4tb1NSMjBNRng5dnNFZHVHV3Y1ZFdDQm1BZzhmNW5vNm9kbVNaeE1IcGxNWnRsY0FvakE?oc=5",
+      "title": "AI Pricing Lawsuit Puts Delta Air Lines (DAL) Stock In Focus",
+      "snippet": "Simply Wall St, 2026-12-12T11:11:34+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-12T11:11:34+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.421,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHNHZ0RzZXN2MzdjcTF5a283djdSUkhacTVIQ3BCSDRnNEhLSHhicm5aejJjVlpVdk9YSFZETHZMUTUzd3Z5SEo5WmJrMEJEV1NTZHQyV2J0OTNsUlUwS2lRQU5Dd2QxMThidXY1SlVRa09WeEFoamhVemNoUU85ZnhabGpKcUFqeHdQMlRYbHoxckhyb2xjaDBzcHlsN0dLRFF3YkVoUXUyQVF3UGQzRTVLVQ?oc=5",
+      "title": "Delta Air Lines stock: Bain signs two-year SAF deal",
+      "snippet": "AD HOC NEWS, 2026-12-12T10:04:10+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-12T10:04:10+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWXEzQ2V3OTh1VGZPNWJmR1ZTOHF5V1ZBQkNHNXg2bEh3VXdqM0NtOGJNYUUyMUJ6ZEd2LXcwQm9QLUYyUHVWcUNRQkkySXZjZ0RfY01iVXdrbmhZZlRnRGFpd3RDUzVoNmdLb0hSRHUyWjdINWVDTFBZY000WUdjV2JCaW9icEJqeG5wMlNyUkV4NzBrcGNBejNJaDA4cUZxMFFZWmw2QUNQUjZoMy1QN2tsczhIYjdNbm5rQmJaUnVscVRJZGE5NjZKWFMyQkxGb1hfSUdBN2JHWlpjSVE?oc=5",
+      "title": "Brokers Suggest Investing in Delta (DAL): Read This Before Placing a Bet",
+      "snippet": "NewsBreak: Local News & Alerts, 2026-12-12T06:17:35+00:00",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-12T06:17:35+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYXdPTVk5a2gyZm9NbHBDR3JNeXN0OU5nR2k3dU9qWDFTVHFBaUk1ekFVRFFhWHJVOWdhMFpuQTR3cjEtMl8zTGFPUk1ZUzJtaFdqbjhBLXRNdTZCNGU2b09qWTZNYnZHUmZyWktvdDYzc05XUUJuYUc5N2MyWEJjbnd3eS1jZnkyWlBmYzFFdHAzQTN2LTc5NUNWWTAyQm9TRGt6VllCUzVmMDROYVE1QlNoNEtCY2dRZVN4dzJIOGc?oc=5",
+      "title": "Delta Air Lines (DAL) Stock Analysis: Is the 6.76% Surge Justified by Its Intrinsic Value?",
+      "snippet": "GuruFocus, 2026-12-11T23:24:19+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-11T23:24:19+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.823,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVll0X1pSa1hjc2pNcHNsZHRvV2FTamQ3dDN3Z3F5NmFTX2lmQUpSWVVmM0lqbk4yV2I5RjQ0X3E3WHNaOWd6RVdLOHVHelQtYXl5NnFjd3A0N0ZIdHhjNVVSY2taNnZVMnZSYThfcXBEMEV2WmljS081a25BaUJSZWJzUkx6TE5UZGRyV0VKT0M3eEhqc1RlNWIzWF9wV01GRVdIdElZZ3dfV3E0MExCdU5JZVM2TnpCR0E?oc=5",
+      "title": "Delta Air Lines Inc (DAL) Stock Up 6.8% but GF Value Says Overvalued -- GF Score: 82/100",
+      "snippet": "GuruFocus, 2026-12-11T23:08:14+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-11T23:08:14+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObjM2N1p5QXZDSkhiZEItUTlPb24tYTlvUk5SWDdkeFptb0UwU01QazFmZWY0d0N3YkRzU0xsX1FucWlpOWpiWTdqR1k0amZvN28tWVJtVnZmQXc0cURrdF96d0owNXBZdXYtWS1FbTJMRmVRZVpSMGtSQmpCbUdSTHFsdFJJVmdmU0xRcWtXNDlqQVdNZUpkbFJScWU2eC0xRmNpYVlEdXh6X1lGTHVjNHZLS1pWd1ljbWg3MG5HQlM4VkxCY2NHSnFWWFZXM19sVW1jTmFyNVhYdy1oWV9qakZDMDBMd2tjajFV?oc=5",
+      "title": "Delta Air Lines Inc. stock underperforms Friday when compared to competitors despite daily gains",
+      "snippet": "MarketWatch, 2026-12-11T21:30:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-11T21:30:00+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.276,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DAL/history",
+      "title": "DAL daily price history (Yahoo Finance)",
+      "snippet": "close 81.72 on 2026-12-14",
+      "published_date": "2026-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000027904.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4512 Air Transportation, Scheduled",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-09",
+      "published_date": "2026-10-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-11",
+      "published_date": "2026-02-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/dal-20261009.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-09",
+      "published_date": "2026-10-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5104435,
+      "volume_vs_avg_20d": 1.19,
+      "return_20d_pct": -5.25,
+      "return_5d_pct": 1.38,
+      "dividend_last": {
+        "ex_date": "2026-10-15",
+        "amount": 0.215
+      },
+      "dividends_ttm": 0.806,
+      "dividend_yield_ttm_pct": 0.99
+    },
+    "company": {
+      "sic": "4512",
+      "industry": "Air Transportation, Scheduled",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000027904.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2026-10-09",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/dal-20261009.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-11",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json",
+      "point_in_time": "facts filed on or before 2026-12-14",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 20186000000,
+        "latest_quarter_filed": "2026-10-09",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 71800000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 756000000,
+        "latest_quarter_filed": "2026-10-09",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 3289000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.15,
+        "latest_quarter_filed": "2026-10-09",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.04,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 657912380,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-09",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3882000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9527000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-09",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 53764599694,
+      "pe_ttm": 16.21
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Passenger Airlines",
+      "tier": "sp500"
+    }
+  }
+}

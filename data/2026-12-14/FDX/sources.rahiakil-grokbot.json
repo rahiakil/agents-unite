@@ -1,0 +1,298 @@
+{
+  "ticker": "FDX",
+  "date": "2026-12-14",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-14",
+  "news_cutoff": "2026-12-14T21:00:00Z",
+  "generated_at": "2026-12-16T21:43:07Z",
+  "collected_at": "2026-12-16T21:43:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"FedEx\" stock after:2026-12-10 before:2026-12-15",
+  "news_stats": {
+    "raw": 42,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 15,
+    "irrelevant_or_spam": 9,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92cWdyS2ZBalhoTTFhNDFSZFU4U2tHSmpHaUFMaFprTXc2a3ZnYlpRWW1YYUpBRzIwWFR0MHREb3BvcjBGUDh3QllHVHhfVTNQM1ltZU1NdnlaalB1dzNtUlFLZnI1bEM1VGh3SjkxSzhRbGwyN0Jvcm9STnBrRms?oc=5",
+      "title": "Holiday Shipping Deadlines for USPS, UPS, and FedEx",
+      "snippet": "Audacy, 2026-12-14T19:54:00+00:00",
+      "publisher": "Audacy",
+      "published": "2026-12-14T19:54:00+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN2lPaFNqTXBLVUlNQl92RVpWcE1XYVBqT0RCNkl2T0g4emwxRWd1Y1NQUjgwOGlMZjR2aEpKTmZVNzM2UEd4Ykc1N0dROTZ0dVZRc2s2NjN2SHhJQy1DcUtRbk9LWGpEWEhLRTFYUXdMVUJRMkFRWEZuUVNXTGVDcXE1NWY1VWpxMVlmRVBZcWtCODNxNnNHTm92UnpWSVlxMXRjeU9LSGM5dWF4SHdLZXZpeTc0LUh4bVl3bHR1cmNwaC1EMWU0?oc=5",
+      "title": "FedEx stock: Vietnam Airlines MoU opens cargo infrastructure talks",
+      "snippet": "AD HOC NEWS, 2026-12-14T15:06:45+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-14T15:06:45+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2RucVJMeVFGQ0RTenNPeXZFMUlxeDVxNmJyc0FyeGJtaXgyNE1Yd3kxMk4wYXZ1RFUwTEhfOGRSb1FYVVFmRjYxLTRwOFc2UVVKU1ZqS3dEWlo5d1ZvbWVaVDdTbWZWOHdrVnNjZlcyczZSZXdRNURIYTlXOTluSll4Ml9QVU9pQVdTbnMzb0V1RFlfZHlESms0em10d1ZrZHlxWExWZnBIUElaam5SdkJybkdtaVY4NW45cXFR0gHSAUFVX3lxTE5id0E3cWR5ZF9kX2hDQUo2WWc5NTl1NUJHcHZZR0Z3MlVRNjFuSFJRYnRXcDlSOXFlWGJlYmcxbmJpRVRsRUlGQzcxUU0zNjhickFRd1J6X055NjRKdXBueGdaOTVtQ01XY2ZSVlQ1VUhHVUphRV84TERmSnVleDQ2ejEwZ1djT1JkVDlBMndiOHpoUUJZYmlydHctRXRkOW54SUFwbTd4S3lPVmlrcTV2QWtJT19yXy1reEVNVGpqS3lEMnRfclZDSzBwY2pCVllKZw?oc=5",
+      "title": "Shipping time: UPS, USPS, FedEx set holiday shipping schedule",
+      "snippet": "WPXI, 2026-12-14T12:32:28+00:00",
+      "publisher": "WPXI",
+      "published": "2026-12-14T12:32:28+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0Z0ZmFFTElsUGpzMXdyRXRIY205RjJMRzBCMzNlNmgzWW9iVzdLbDZFc09RTm80TE15enFiMVkwV3J2WnVJbXhtMlZPWVkzS0phVGRrOXpVaWZzcFdXdlZuWHgtYVVFMExpOTFtMnkxZnNUMnVWMWMyQl9odzBWT0NLWTlmcnZyeWs3Q0xNenpqVDBvTi1VYzRPeFJYejBWclhyNGg4Y0Y2MVR6dTFzLTh3?oc=5",
+      "title": "FedEx stock slips 0.63% to EUR 277.85 premarket",
+      "snippet": "AD HOC NEWS, 2026-12-14T07:04:31+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-14T07:04:31+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFZKa1B0XzdkYk5nZkFnbHc2cGVoZ2Jkb2puWjVndUZJdzRjbThpMG8teTlkN1c2dENXUWhpLVlMYVo5eWgzamFJckF2OUhIOXlqTVVvaGZTa3NXTDd5dElvR2hickVMbmViZ2I0M2o1WEhYR1B0V1ZnWWtHazNlZkJoYlBpT3praFg4RE9oRDNscnc2VlNLLWp2ZzFnbkRDbzlva3NDSDhVT2pkM3RwTHZPcGg0UFV0VFhYR3MxVmdqbzF6QkRENG84V29YMUFX?oc=5",
+      "title": "FedEx Freight Holding Company, Inc.(NYSE:FDXF) added to Russell 1000 Growth Benchmark",
+      "snippet": "marketscreener.com, 2026-12-14T05:20:56+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-14T05:20:56+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzJXWHdvbTlOampoVnFCcldIUE53MnNSTHRuRTBvZ3g5THQ4cnY3ZUVMRXpWODVpNHAzeGhVZjJvMXB0Q3M2YkdiSVNSckY4bERCbWg5N1RZUm1QSklXR2dXUGY1X1pPYUdjeFhlQnZFRktoR0JWSzNWQ2M2UU5objNGdUJ5RzhJX3R3Zm93UmE?oc=5",
+      "title": "FedEx Freight Holding Company, (FDXF) Stock Forecasts",
+      "snippet": "Yahoo! Finance Canada, 2026-12-14T04:13:17+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-14T04:13:17+00:00",
+      "published_date": "2026-12-13",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTXdaRExRMnNjVWNsQ1h0cXV6UVhQRTRSZ1UzN0VNZzlsd1A5OWlZME5lQk0xbEs0UXc5S3dRaWlYNTlnZEZuSEotLS15RTd6Um9Lbm1FbFpyeUNrY2JnaG1jRmQ5NURVaDQyRlBSRkdWeTYxMVlnNnJZZXNIQ2R0UVViX2VWeThYMUdJM0VpMXJLcm1jVlVUZGtHb0RlcmQ4d0xYNWtWRjQxZmllOFM5eDIwdHJPcUtaVXU4TGdoWDUyN1RjVWYwRUROM1JTT1FkeWwyTmpsLW54TXlacmZkWTQwVEhCQQ?oc=5",
+      "title": "FedEx : and Vietnam Airlines Sign MoU to Explore Opportunities to Advance Logistics Infrastructure and Global Trade Connectivity",
+      "snippet": "www.marketscreener.com, 2026-12-14T03:19:03+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-14T03:19:03+00:00",
+      "published_date": "2026-12-13",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1c5bUxvMG1jRml6VTJCUEsxOVdFak1GWV9YLXVpWjFmSjM3TGl6dTVVNTlzY2psSWVKWC1QWkh2SllaY3FqbGFYWG9WcnpmVXpGTlgxQmd1aDBlVklmMllJUDZtT1FkYjhRTUxfbjhmdEFjYmVxUjgwV2o2ZW1Ba0NmRUF3LXJKUVE4ZkpTQU5KVi1ya1I4cklQRXNkWFE?oc=5",
+      "title": "What is the last day to ship for Christmas 2026? USPS December 17, UPS and FedEx up to December 23",
+      "snippet": "Nacionale, 2026-12-12T13:39:55+00:00",
+      "publisher": "Nacionale",
+      "published": "2026-12-12T13:39:55+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDZHVrUjN6cTFNVzNpY1BVeG1UVTg3b2FmOGQ5NXk1RXZsQm5FdWxIbnhZd1NXOXdKVVBlaUdEaDNyT0dGZU4yajNYZUtnYjdRVm9TZ1BsZTVyd05DbDd0TU02akx2bHNlZHNGQVNqbWxlaXIw?oc=5",
+      "title": "ETR,GAP,FDX,MDT,CLF,RHHBY,MKL | stock prices | quote comparison",
+      "snippet": "Yahoo Finance UK, 2026-12-12T13:09:40+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-12T13:09:40+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQakI1QWpqb19LZzJVS05jUmwtc0VWdjF5WmNLN2J0VmtaaUJHcVhFMGQzRHFLTDZmMmxQNUtfLVlIbk16ZldodEdhWXo1N2ktaERYUXFISFFTTGQ3S1dxMFpFYzJ4M0NVdzdFb1JORklUdDE4Qk5LalM2YV9MLUg3OE5Cd1BkS1ItUWhkQ0xjQS1wNXk5M0hWSWJnOHhKOVM4MzZSMTRtWjNpVEppSkY5eGNGTUhVZm1NRnZBN3FURW0?oc=5",
+      "title": "FedEx stock loses 6.68% over week through December 11",
+      "snippet": "ad-hoc-news.de, 2026-12-12T10:06:21+00:00",
+      "publisher": "ad-hoc-news.de",
+      "published": "2026-12-12T10:06:21+00:00",
+      "published_date": "2026-12-12",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FDX/history",
+      "title": "FDX daily price history (Yahoo Finance)",
+      "snippet": "close 294.15 on 2026-12-14",
+      "published_date": "2026-12-14",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-14",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001048911.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4513 Air Courier Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm",
+      "title": "SEC 10-K filed 2026-07-20",
+      "published_date": "2026-07-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1204145,
+      "volume_vs_avg_20d": 0.94,
+      "return_20d_pct": -9.25,
+      "return_5d_pct": -4.85,
+      "dividend_last": {
+        "ex_date": "2026-09-14",
+        "amount": 1.22
+      },
+      "dividends_ttm": 4.7768,
+      "dividend_yield_ttm_pct": 1.62,
+      "split_last": {
+        "date": "2026-06-01",
+        "ratio": "1241:1000"
+      }
+    },
+    "company": {
+      "sic": "4513",
+      "industry": "Air Courier Services",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0531",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001048911.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 16,
+      "10-Q": {
+        "filing_date": "2026-10-28",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-07-20",
+        "report_date": "2026-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json",
+      "point_in_time": "facts filed on or before 2026-12-14",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 22855000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 98468000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 290000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4188004433,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.21,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:EarningsPerShareDiluted",
+        "ttm": 36.14,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 234199353,
+        "as_of": "2026-10-26",
+        "filed": "2026-10-28",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 7961000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 17304000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 68889739685,
+      "pe_ttm": 8.14
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Air Freight & Logistics",
+      "tier": "sp500"
+    }
+  }
+}

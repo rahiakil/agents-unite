@@ -1,0 +1,199 @@
+{
+  "ticker": "BA",
+  "date": "2021-12-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2021-12-31",
+  "news_cutoff": "2021-12-31T21:00:00Z",
+  "generated_at": "2026-12-16T09:53:55Z",
+  "collected_at": "2026-12-16T09:53:55Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Boeing\" stock after:2021-12-27 before:2022-01-01",
+  "news_stats": {
+    "raw": 7,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 4,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2NzFyLVJmNnIwUEd6TGVNMF9pT2hjWFI1eDROWFE2OEhKa19sOXBVUGZnM1Q2VktqVDJ6VUNUMUlGRkhQSHBLdnZDdWlvU2RWYlhqdE8zUnBBQ0V2Z2hTbndLZkNiZEtXV3pkYnVn?oc=5",
+      "title": "Cool: Arizona Cardinals Acquire Former Delta Boeing 777",
+      "snippet": "One Mile at a Time, 2021-12-30T08:00:00+00:00",
+      "publisher": "One Mile at a Time",
+      "published": "2021-12-30T08:00:00+00:00",
+      "published_date": "2021-12-30",
+      "date_precision": "day",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDlQSG9MVnhRR2o5ZjJHbDRxUGlIOEdYSkwwdkF1ck5VY2pmZWl1dGRObTJjaElYYUpEcmtVLWFyT3VrN1MxaFp0ZDVkbDVIbWhnMmlqZVo4SEllRldwWEJtVURONmlDWXR4dTdkQnRrVXEwNGV6MEhmRFpaeDRQUjZWcVdpYnUxaTF6NVdpaFAtM0R0bVlBdi1GM1ZKXzl4cU1pdEJlYkhyZVg3Njk1UFowMm8?oc=5",
+      "title": "Indonesia allows Boeing's 737 MAX to fly again after deadly crash",
+      "snippet": "Reuters, 2021-12-28T08:00:00+00:00",
+      "publisher": "Reuters",
+      "published": "2021-12-28T08:00:00+00:00",
+      "published_date": "2021-12-28",
+      "date_precision": "day",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BA/history",
+      "title": "BA daily price history (Yahoo Finance)",
+      "snippet": "close 201.32 on 2021-12-31",
+      "published_date": "2021-12-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2021-12-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000012927.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3721 Aircraft",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000094/ba-20210930.htm",
+      "title": "SEC 10-Q filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000011/ba-20201231.htm",
+      "title": "SEC 10-K filed 2021-02-01",
+      "published_date": "2021-02-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000087/ba-20211027.htm",
+      "title": "SEC 8-K item 2.02 filed 2021-10-27",
+      "published_date": "2021-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9567840,
+      "volume_vs_avg_20d": 0.84,
+      "return_20d_pct": -0.52,
+      "return_5d_pct": -1.42,
+      "dividend_last": {
+        "ex_date": "2020-02-13",
+        "amount": 2.055
+      },
+      "dividends_ttm": 0
+    },
+    "company": {
+      "sic": "3721",
+      "industry": "Aircraft",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2021-10-27",
+        "report_date": "2021-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000094/ba-20210930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2021-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000087/ba-20211027.htm"
+      },
+      "10-K": {
+        "filing_date": "2021-02-01",
+        "report_date": "2020-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292721000011/ba-20201231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json",
+      "point_in_time": "facts filed on or before 2021-12-31",
+      "revenue": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": 15278000000,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 62797000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": -132000000,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -8565000000,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2021-09-30",
+        "latest_quarter": -0.19,
+        "latest_quarter_filed": "2021-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -14.88,
+        "ttm_end": "2021-09-30",
+        "ttm_basis": "FY 2020-12-31 + YTD 2021-09-30 - YTD 2020-09-30"
+      },
+      "shares_outstanding": {
+        "value": 587699224,
+        "as_of": "2021-10-20",
+        "filed": "2021-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9820000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 57042000000,
+        "as_of": "2021-09-30",
+        "filed": "2021-10-27",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 118315607776,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

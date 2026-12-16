@@ -1,0 +1,315 @@
+{
+  "ticker": "MSCI",
+  "date": "2026-12-11",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-11",
+  "news_cutoff": "2026-12-11T21:00:00Z",
+  "generated_at": "2026-12-16T00:07:56Z",
+  "collected_at": "2026-12-16T00:07:56Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"MSCI\" stock after:2026-12-07 before:2026-12-12",
+  "news_stats": {
+    "raw": 40,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 11,
+    "irrelevant_or_spam": 5,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sSm93OU81M3JsS0JteE8zZFktOGxocUhsLWFQQ3c5Ni1SbkR5LTluVUdBMmhVNTBqeWlSR21tT29wOVh2Zm1tNFVsQmhqeV9OcG9kSlRDUVNnM1hYNkFScjNIRQ?oc=5",
+      "title": "727213-USD-GRTR interactive stock chart | MSCI WORLD UNIVERSAL SE GRTR US stock",
+      "snippet": "Yahoo Finance Australia, 2026-12-11T10:36:50+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-11T10:36:50+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxWUZaVVNMREVYMkx1aFF2emdZQktRVTlDM3ZKS2VWbVVlREZaSGhOVEFFMHdfd1Utbjg3SUtULW1PODh2TnNCS3JVTmtRdVNHc25zZWhPcHE4NVA4Rl9Tamlwaw?oc=5",
+      "title": "728713-USD-GRTR interactive stock chart | MSCI EM SELECT ESG ex C GRTR US stock",
+      "snippet": "Yahoo Finance Australia, 2026-12-11T10:32:06+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-11T10:32:06+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSW9Lc1ozeDJPdHNPX2FycUpJZXJYMmxSeUVCWWZBal8yUXdKU01ZSXhNeFl6Wmp5d2doaEJnX3NBQTBHa2dIa01OSFRCbl82X0JKYTI2WExqYkJ1Q3pWR0hOdmhiUWstMG54MFFEbW1uYmNxRTN1Q0U3OTNzUHl3dGJNWjlmVnYySlNneUk2RUJEbTZmVllha0V4OGp1RERaQldFeGo2UUJtV29aLWRyemlEcXVxY2dTODYxYV91Z05fVFdHMmlxeDVRZ29tdHJFZ2NIanIxZUR3MHNfeGlvRE1BeHVDRXU2QXFqS1FuM2RQdnpYeE45btIB_gFBVV95cUxPM0pCUmVKdVFxVXRqNlJWUC0wNmVtUDJSQTlrZEkxTEhkZ1hKeHhFeW9pTWkzS296RHJJVTFBaUZid0ZpOVFRZEdpb1RWZWxXdmxWS3Z0QS1HWWZMWXo2YVVPVkd5YkxpSERaWDlINlh3UWlpRnUtOGNTRE9xS1FrVWc0ZURfd1NFbFZqTzZFN25zZmRiVWtCX20xclE2NUtyTXpfcU5ndHgyb25fWFM1cmVJMFBoZ1NJVjNXbE5faTItYkhoeVBvMlVBRTBPaGlMcElyMVBxNWpqeXNERi1RNXROOFQxVDZ1aExpbGtON2llaGd6WnNudENvOTB0UQ?oc=5",
+      "title": "MSCI India rejig: NSE, SAIL among likely entrants; Waaree Energies, Page face exclusion risk",
+      "snippet": "Business Today, 2026-12-11T10:20:29+00:00",
+      "publisher": "Business Today",
+      "published": "2026-12-11T10:20:29+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.34,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNXdsY2tORGpNLUJmRVRHdkppS3hmbUoycmVPWm9udlgyRkRHNExldDM4TVZfM0dDYkYzMk5IU21zYk5XUEhzUVFGNENZWTZzSjJVeW9OdkNia2tvWDlfczRvekJ5NjZfck5QWlRsM2g4QUdRZjhmSTZhZElud3lKLVdTR3huYmFzS0p2bzhUSHAyejdvZDlYNXk2eFA4bHl4bWY1dlNEWVlNQmhpb2Z1VXU1V050OS1UVjNRejViTi1EemlWZHAycExYcndlY2k3VjBtM0hTTUdsZkh0Qm0zOFpaemkxVlJISWc?oc=5",
+      "title": "MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows",
+      "snippet": "Kotak Neo, 2026-12-11T08:20:14+00:00",
+      "publisher": "Kotak Neo",
+      "published": "2026-12-11T08:20:14+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04MWJycGNSSTdxLUVlbERlZGh3SXk1NUVKWk96YlVTZXBESTFOXzFCcWlsa3hBTGp2dERJeUVQMmtrbi1NUWxPcVVGX3Exc0JLcms5a2ZQZXE0T3A0b1VSYnlNdlpwOFlIblJn?oc=5",
+      "title": "MSCI MSCI WORLD ENERGY GRTR USD (^127275-USD-GRTR) latest stock news and headlines",
+      "snippet": "Yahoo Finance Australia, 2026-12-11T06:40:14+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-11T06:40:14+00:00",
+      "published_date": "2026-12-11",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.428,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80NTZTWFBPNTVITVpnVnIyNlhRRk00S2U5R2k1bnJRR1I5bmpwR0FuMjlJa09nVTBxT3JNa2pTQkxudGc5b1czQXNRM0owRFlMRjJvYi1HQ1l6aEpJTXlVemwwbw?oc=5",
+      "title": "733353-USD-GRTR interactive stock chart | MSCI EM ASIA SCREENED GRTR USD stock",
+      "snippet": "Yahoo Finance UK, 2026-12-10T20:41:58+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-10T20:41:58+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczF2amFzT3NxTkE4a3NmSkNvY1A4N3pxOE05alh0MFQzUTFteklweE16QXY4UDhHV1p1dndyLWh0ejNQM19kWGJobHRPOXhfLVhGUWcya0phT2E5TFJQYThJRHRqWGVWeGdRcmVxV2dBY1VzNHJRQm1kdU1wRF9vYnV3N2R3MnM5ZHlxdm1fdTAyUQ?oc=5",
+      "title": "MSCI Price Target Raised to $723 by Morgan Stanley",
+      "snippet": "GuruFocus, 2026-12-10T18:55:13+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-10T18:55:13+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEkzNm42XzNTdTVDOWxXQ0c0N0loMWFQbWlpRFc5QWl0STRHdUUtZF95VEFxZzlmVjVJaDQxMURFS0s5NUY2NXZjTjZ3NlRaODdYaXctNHQ0eVI0b2hVeUdHbGhQWGJZTnJlRWE1TG1MLXpzMGF2S2FxZzQ5N1VwLXVDSGRUOVhRaUgzVVR2enpWSVg4T3RBMDF4SUhBX0NRMjhyRDFnSlZLQ3Vobmc?oc=5",
+      "title": "MSTR Exits MSCI: $2.8B Forecast vs $1.03B in Fund Holdings",
+      "snippet": "FinanceFeeds, 2026-12-10T12:19:26+00:00",
+      "publisher": "FinanceFeeds",
+      "published": "2026-12-10T12:19:26+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX2xna1ljcWxTSEkzQTNhSkQ5YXotT2d1bEZiYkc3cUt5YUpjUnRBd1NZdW1MM05kUmlGV2x5dm1KdHpFSE9DaFNUREJILS02ajg2R3hXMjVBTnJtbEplQnVVeFZJbzVGLTZIY1NPaC1Ub1duZFJLM01xRV83ZTBtR3h5TjEyeVdvUmRIS0RpeUIybmFQM3BfYXdqVGhwZw?oc=5",
+      "title": "Is MSCI Inc. Stock Outperforming the Dow?",
+      "snippet": "Yahoo Finance, 2026-12-10T11:57:09+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T11:57:09+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeUF2dlE4UWstb3E2VFVmb1JVRllnSk8tOWJRaThZZmVEdEZKTk9fQk93bDhIcTk4NUJncExvbzhrcWF2RGRDZ28wc3p2Vm9QcFlsM2R2WEk4MWdHZjBiTk9KQ2dGeUlXcjN3UlBKUXRiUDVJVGdlSHRJSnRMcFpxVEEwV0Z0VlNJZVpaR1U1a0tPWWJwSGJHdG8xUlcxXzJ6Y1ZVdGVEN0d5XzE0ZWlIVEw0eGxpVC03SlZzOGhzbE9NOTBveEdwV2RDS3B4VlQ5VkE?oc=5",
+      "title": "MSCI Review Looms as Sucor Sekuritas Flags Three Major Threats to Indonesia\u2019s Stock Market in 2027",
+      "snippet": "InvestorTrust, 2026-12-10T11:48:00+00:00",
+      "publisher": "InvestorTrust",
+      "published": "2026-12-10T11:48:00+00:00",
+      "published_date": "2026-12-10",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.571,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSCI/history",
+      "title": "MSCI daily price history (Yahoo Finance)",
+      "snippet": "close 640.46 on 2026-12-11",
+      "published_date": "2026-12-11",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001408198.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-11",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001408198.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000056/msci-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-20",
+      "published_date": "2026-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000011/msci-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-06",
+      "published_date": "2026-02-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000054/msci-20261020.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-20",
+      "published_date": "2026-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1408198/000141675026000015/wk-form4_1796764137.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 514930,
+      "volume_vs_avg_20d": 1.59,
+      "return_20d_pct": -1.7,
+      "return_5d_pct": -3.07,
+      "dividend_last": {
+        "ex_date": "2026-11-13",
+        "amount": 2.05
+      },
+      "dividends_ttm": 8.2,
+      "dividend_yield_ttm_pct": 1.28
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001408198.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-10-20",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000056/msci-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000054/msci-20261020.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-06",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000011/msci-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1408198/000141675026000015/wk-form4_1796764137.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001408198.json",
+      "point_in_time": "facts filed on or before 2026-12-11",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 892000000,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 3432359000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 351000000,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1383705000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 4.87,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 18.94,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 71500000,
+        "as_of": "2026-10-13",
+        "filed": "2026-10-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 261000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6716900000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 45792890000,
+      "pe_ttm": 33.82
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Financial Exchanges & Data",
+      "tier": "sp500"
+    }
+  }
+}

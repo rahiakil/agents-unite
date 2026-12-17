@@ -52,6 +52,28 @@ def sentiment_label(score: float | None) -> str:
     return "neutral"
 
 
+def summary_fingerprint(text: str) -> str:
+    """Summary body with the Generated clock stamp removed."""
+    kept = [line for line in text.splitlines() if not line.strip().startswith("Generated:")]
+    return "\n".join(kept)
+
+
+def write_summary_if_changed(path: Path, summary: str) -> bool:
+    """Write summary unless the existing file has the same body.
+
+    The Generated line is a clock stamp. Rewriting it stores a new blob for
+    every historical summary. Keep the previous file when the overview and
+    ticker table are unchanged.
+    """
+    if path.is_file():
+        existing = path.read_text(encoding="utf-8")
+        if summary_fingerprint(existing) == summary_fingerprint(summary):
+            return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(summary, encoding="utf-8")
+    return True
+
+
 def render_summary(investigation_date: str, rows: list[tuple[str, float | None]]) -> str:
     universe_size = len(load_active_tickers())
     scored = [(t, s) for t, s in rows if s is not None]
@@ -133,6 +155,8 @@ def main() -> int:
 
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
 
+    wrote = 0
+    kept = 0
     for investigation_date in dates:
         if args.all:
             rows = all_rows.get(investigation_date, [])
@@ -140,8 +164,12 @@ def main() -> int:
             rows = collect_day_reports(investigation_date)
         summary = render_summary(investigation_date, rows)
         out_path = INDEX_DIR / f"summary-{investigation_date}.md"
-        out_path.write_text(summary, encoding="utf-8")
-        print(f"Wrote {out_path.relative_to(REPO_ROOT)} ({len(rows)} reports)")
+        if write_summary_if_changed(out_path, summary):
+            wrote += 1
+            print(f"Wrote {out_path.relative_to(REPO_ROOT)} ({len(rows)} reports)")
+        else:
+            kept += 1
+    print(f"summaries_written={wrote} summaries_unchanged={kept}")
 
     return 0
 

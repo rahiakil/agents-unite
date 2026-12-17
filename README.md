@@ -101,9 +101,9 @@ The ledger is stored in **frozen yearly files** (`data/TICKER/YEAR.jsonl`) plus 
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |
 |---------|---------|--------------|-------------|--------------|---------------|
-| **631,478** | **1,514** | **1248** (2021-12-31 → 2026-12-15) | **4,922,069** | **14** | **+0.018** |
+| **632,995** | **1,514** | **1249** (2021-12-31 → 2026-12-16) | **4,941,447** | **14** | **+0.019** |
 
-HEAD `122f152f8744` · 1629 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `a70b31fcd056` · 1658 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -138,8 +138,8 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`122f152f8744`](https://github.com/rahiakil/agents-unite/commit/122f152f874400b19b3c7a4912207e52230a60c1)  
-**Parent** [`1a160d074e1f`](https://github.com/rahiakil/agents-unite/commit/1a160d074e1f75fd849727fa80eeaaa15fc2449f)  
+**HEAD** [`a70b31fcd056`](https://github.com/rahiakil/agents-unite/commit/a70b31fcd056f3f97e1d646b3f7e0624584be965)  
+**Parent** [`860d7ebfd6d6`](https://github.com/rahiakil/agents-unite/commit/860d7ebfd6d69158ca7d1a1185ba73666854a3a2)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
 **Content hash** of [`data/<date>/<ticker>/report.md`](https://github.com/rahiakil/agents-unite/blob/main/data/<date>/<ticker>/report.md): `—`
@@ -148,12 +148,12 @@ Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`43155122af6`](https://github.com/rahiakil/agents-unite/commit/43155122af661de2bdd5bbfa834b5196387d6f94) | 2026-12-16 | sentiment: backfill 2026-12-14 (500 tickers, lexicon, zero-token) (#1706 |
-| [`ee031806ac7`](https://github.com/rahiakil/agents-unite/commit/ee031806ac7625a6423f509b09a463b26a3ca2d6) | 2026-12-16 | sentiment: backfill 2026-12-14 (500 tickers, lexicon, zero-token) (#1707 |
-| [`e8679212788`](https://github.com/rahiakil/agents-unite/commit/e86792127884b19eccf251b5f7213092d2496ef4) | 2026-12-16 | sentiment: backfill 2026-12-15 (499 tickers, lexicon, zero-token) (#1708 |
-| [`792d7dbeace`](https://github.com/rahiakil/agents-unite/commit/792d7dbeace4ac7f7154930315bd07d3c670cc9d) | 2026-12-16 | sentiment: backfill 2026-12-15 (500 tickers, lexicon, zero-token) (#1709 |
-| [`1a160d074e1`](https://github.com/rahiakil/agents-unite/commit/1a160d074e1f75fd849727fa80eeaaa15fc2449f) | 2026-12-16 | sentiment: backfill 2026-12-15 (500 tickers, lexicon, zero-token) (#1710 |
-| [`122f152f874`](https://github.com/rahiakil/agents-unite/commit/122f152f874400b19b3c7a4912207e52230a60c1) **HEAD** | 2026-12-16 | research: second 15-day learnings report (2026-12-16) (#1711) |
+| [`090693f073c`](https://github.com/rahiakil/agents-unite/commit/090693f073cfd3409771b08527fc68f903c2553b) | 2026-12-17 | sentiment: backfill 2026-12-15 (499 tickers, lexicon, zero-token) (#1739 |
+| [`674591639af`](https://github.com/rahiakil/agents-unite/commit/674591639afe20504437f832b79e9836838f96c5) | 2026-12-17 | sentiment: backfill 2026-12-15 (500 tickers, lexicon, zero-token) (#1740 |
+| [`51cf1771af9`](https://github.com/rahiakil/agents-unite/commit/51cf1771af9ef9e36cc86956821dd602aac04b4d) | 2026-12-17 | sentiment: backfill 2026-12-15 (500 tickers, lexicon, zero-token) (#1741 |
+| [`fb95c02d44f`](https://github.com/rahiakil/agents-unite/commit/fb95c02d44f3cd010f5ecbfa48f1cd3137a996e8) | 2026-12-17 | sentiment: backfill 2026-12-16 (499 tickers, lexicon, zero-token) (#1742 |
+| [`860d7ebfd6d`](https://github.com/rahiakil/agents-unite/commit/860d7ebfd6d69158ca7d1a1185ba73666854a3a2) | 2026-12-17 | sentiment: backfill 2026-12-16 (500 tickers, lexicon, zero-token) (#1743 |
+| [`a70b31fcd05`](https://github.com/rahiakil/agents-unite/commit/a70b31fcd056f3f97e1d646b3f7e0624584be965) **HEAD** | 2026-12-17 | sentiment: backfill 2026-12-16 (500 tickers, lexicon, zero-token) (#1744 |
 
 Verify locally:
 
@@ -164,7 +164,7 @@ git rev-parse HEAD
 sha256sum data/<date>/<ticker>/report.md
 ```
 
-Anyone with the repo can check that HEAD `122f152f8744` still parents `1a160d074e1f` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `a70b31fcd056` still parents `860d7ebfd6d6` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -229,7 +229,7 @@ Your output:         One PR → data/2026-06-06/TSLA/
 
 | Reports | Metered LLM | Unmetered LLM | Lexicon | Tokens recorded | Implied $ at GPT-4o | Implied $ at GPT-4o-mini |
 |---------|-------------|---------------|---------|-----------------|---------------------|--------------------------|
-| **631478** | **0** | **2289** | **628934** | **0** | **$0.0000** | **$0.0000** |
+| **632995** | **0** | **2289** | **630433** | **0** | **$0.0000** | **$0.0000** |
 
 Recompute: [`scripts/measure_cost.py`](scripts/measure_cost.py) · snapshot: [`data/_index/cost.json`](data/_index/cost.json)
 <!-- LIVE:COST:END -->
@@ -275,22 +275,22 @@ Technical breakdown: [docs/RAG_AND_SYNTHESIS.md](docs/RAG_AND_SYNTHESIS.md) · [
 ## Live market pulse
 
 <!-- LIVE:MARKET_PULSE:START -->
-**Latest pulse — 2026-12-15** · updated automatically from `data/`
+**Latest pulse — 2026-12-16** · updated automatically from `data/`
 
 | Ticker | Score | Mood |
 |--------|-------|------|
-| `TSLA` | +0.84 | 🟢 bullish |
-| `BBY` | +0.67 | 🟢 bullish |
-| `UTHR` | +0.64 | 🟢 bullish |
-| `DLR` | +0.59 | 🟢 bullish |
-| `EQIX` | +0.59 | 🟢 bullish |
-| `ELF` | +0.55 | 🟢 bullish |
-| `KALU` | +0.55 | 🟢 bullish |
-| `KMI` | +0.55 | 🟢 bullish |
-| `NTRS` | +0.55 | 🟢 bullish |
-| `GTY` | +0.54 | 🟢 bullish |
-| `FA` | +0.52 | 🟢 bullish |
-| `P` | +0.51 | 🟢 bullish |
+| `AVGO` | +0.95 | 🟢 bullish |
+| `MU` | +0.95 | 🟢 bullish |
+| `AMD` | +0.88 | 🟢 bullish |
+| `BBY` | +0.70 | 🟢 bullish |
+| `META` | +0.70 | 🟢 bullish |
+| `YOU` | +0.67 | 🟢 bullish |
+| `CLH` | +0.63 | 🟢 bullish |
+| `EQIX` | +0.62 | 🟢 bullish |
+| `DAR` | +0.59 | 🟢 bullish |
+| `UTHR` | +0.59 | 🟢 bullish |
+| `UBSI` | +0.57 | 🟢 bullish |
+| `ALKS` | +0.56 | 🟢 bullish |
 | _+1505 more_ | | |
 <!-- LIVE:MARKET_PULSE:END -->
 
@@ -303,18 +303,18 @@ Full rollups: [`data/_index/`](data/_index/) · Examples: [`AAPL`](data/2026-06-
 <!-- LIVE:COVERAGE:START -->
 **Universe progress** — 1514 / 284 tickers ever covered
 
-Today (2026-12-15): [████████████████████████] 528.5%
+Today (2026-12-16): [████████████████████████] 528.5%
 All-time:       [████████████████████████] 533.1%
 
 | Date | Reports | Coverage | Avg sentiment |
 |------|---------|----------|---------------|
-| 2026-12-07 | 1519 | 529.2% | +0.072 |
 | 2026-12-08 | 1519 | 529.2% | +0.087 |
 | 2026-12-09 | 1518 | 529.2% | +0.105 |
 | 2026-12-10 | 1518 | 528.5% | +0.093 |
 | 2026-12-11 | 1517 | 528.5% | +0.087 |
 | 2026-12-14 | 1517 | 529.2% | +0.062 |
 | 2026-12-15 | 1517 | 528.5% | +0.070 |
+| 2026-12-16 | 1517 | 528.5% | +0.090 |
 <!-- LIVE:COVERAGE:END -->
 
 <br>
@@ -481,7 +481,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-12-16 18:14 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-17 14:33 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

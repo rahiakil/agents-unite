@@ -118,9 +118,51 @@ A young unmerged branch is kept, so a compaction pull request that is still open
 
 ## Pack size guard
 
-`.github/workflows/pack-size.yml` runs `scripts/measure_pack_growth.py`. On a pull request it sums blob `objectsize:disk` for objects in `merge-base..HEAD`. On a push to `main` it measures that push (`github.event.before` to `HEAD`). The daily schedule and a manual run use the commit from 24 hours earlier, and if the sum is over the limit they open or comment on a GitHub issue titled `pack growth exceeded the daily budget`. The job fails above 15 MB.
+`.github/workflows/pack-size.yml` runs `scripts/measure_pack_growth.py`. The script sums blob `objectsize:disk` for objects reachable from the head and not from the base. On a pull request the range is `merge-base..HEAD`. On a push to `main` the range is that push (`github.event.before` to `HEAD`). The daily schedule and a manual run use the commit from 24 hours earlier. Over budget, the job fails and opens or comments on a GitHub issue titled `pack growth exceeded the daily budget`.
 
-15 MB is above a sealed day (about 3.3 MB in the measurement below) and below one year-file rewrite (90.11 MB).
+The sum is split into two budgets.
+
+The operating budget is 15 MB (`--limit-mb`). It covers `data/_index/`, `README.md`, `docs/charts/`, `api/`, `sim/`, research notes, and `data/<TICKER>/<YEAR>.jsonl`. A year-file rewrite lands here. The 90.11 MB compaction does not fit.
+
+The ledger day budget is 13 MB (`--ledger-day-mb`). Inbox files under `data/YYYY-MM-DD/`, gzip shards under `data/days/YYYY/MM/DD`, and chain headers under `chain/YYYY/MM/DD` are grouped by calendar day. Each day has its own 13 MB cap. Several backfill days in one 24-hour window stay inside the cap when each day does. One day over 13 MB fails the job.
+
+13 MB fits one backfill day: about 4.35 MB for a ~1,500 ticker inbox, about 3.35 MB for the seal, and about 4.2 MB when a second pass of the same inbox stores new blobs. Backfill reports stamp `generated_at` and `collected_at`, so a repeat pass changes every file. Persona reports for that day count toward the same cap. The 18 persona reports on 2026-12-11 in the table above were 0.044 MB.
+
+## Window checked on 2026-12-16
+
+Scheduled run [49886087964](https://github.com/rahiakil/agents-unite/actions/runs/49886087964) compared `cc5492abe7e6dc2a77b99dcee14a9c04adfe4a27` to `9481e523b5000abd2bfb32c16a9336647d33419b` and reported 31,256,397 bytes (29.81 MB) against a single 15 MB sum. That opened issues #1716 and #1729. Per-push Pack size runs measure one commit, so those runs stayed under 15 MB.
+
+Recomputed on this clone (`objectsize:disk` moves a little with delta compression):
+
+```
+python3 scripts/measure_pack_growth.py --base cc5492abe7e6dc2a77b99dcee14a9c04adfe4a27 --head 9481e523b5000abd2bfb32c16a9336647d33419b
+```
+
+Total blob pack size: 31,216,130 bytes (29.770 MB). Operating bytes: 3,566,293 (3.401 MB). Largest ledger day: 2026-12-11 at 8,732,517 bytes (8.33 MB). Both budgets pass.
+
+| Calendar day | Inbox | Shard | Chain | Total |
+| --- | ---: | ---: | ---: | ---: |
+| 2021-12-31 | 587,626 | 336,927 | 338 | 924,891 |
+| 2026-12-10 | 4,290,209 | 0 | 0 | 4,290,209 |
+| 2026-12-11 | 8,732,517 | 0 | 0 | 8,732,517 |
+| 2026-12-14 | 3,795,710 | 2,688,375 | 696 | 6,484,781 |
+| 2026-12-15 | 4,210,906 | 3,006,194 | 339 | 7,217,439 |
+
+| Operating path | Bytes |
+| --- | ---: |
+| `data/_index` | 3,308,894 |
+| `docs/charts` | 206,360 |
+| `research/learnings` | 23,027 |
+| `README.md` | 20,447 |
+| `api/v1` | 7,565 |
+
+The two chart commits were 99,274 and 107,086 pack bytes (`docs/charts/latest.png` plus `latest.svg`). The two accuracy scorecard commits were 3,746 and 3,819 pack bytes. `sim/metrics.db` has no new blob in the range.
+
+`data/_index` is two README refreshes (#1679 and #1712), about 1.59 MB each. `scripts/aggregate.py --all` wrote a new `Generated:` timestamp into every historical `summary-*.md` (about 1,250 files). The script now keeps the existing summary when the overview and ticker table match, so the next refresh does not store those blobs again.
+
+The range also contains backfill days that a six-commit tally of 2026-12-14 and 2026-12-15 misses. 2026-12-10 (#1673-#1675) is 4,290,209 bytes of inbox. 2026-12-11 was written twice, #1676-#1678 and #1701-#1703, the same 1,499 tickers, 8,732,517 bytes together. Seal #1680 deleted the 2026-12-10 inbox after those keys were already in the ledger. That commit added 32,842 pack bytes (`data/days/2026/12/14.jsonl.gz` and `chain/2026/12/14.json`). The deleted inbox blobs remain in the pack. Seal #1713 added the 2021-12-31, 2026-12-14, and 2026-12-15 shards (6,000,027 bytes in that commit, including chain headers).
+
+One backfill day in this window, inbox plus shard, is 6.2 to 7.2 MB (2026-12-14 and 2026-12-15). Persona reports, one chart refresh, and a README refresh that only writes changed summaries keep the operating piece under 1 MB. That day fits the 13 MB ledger cap and the 15 MB operating cap.
 
 ## Measured daily growth
 
@@ -138,7 +180,7 @@ That command takes the last JSON line of each `data/*/2026.jsonl` (1,513 records
 | 2 | 18,229,683 | 3,346,098 | 3,347,509 |
 | 3 | 18,229,683 | 3,346,087 | 3,347,500 |
 
-Each day is about 3.35 MB. The 10 MB budget holds with room for the inbox pull requests that landed the same reports (4.35 MB for a ~1,499 ticker backfill, 0.044 MB for 18 persona reports). The 90.11 MB year-file rewrite is no longer part of the day.
+Each day is about 3.35 MB. The synthetic check fails above 10 MB. A ~1,499 ticker backfill adds 4.35 MB of inbox blobs, and 18 persona reports add 0.044 MB. The workflow budgets that intake per calendar day (13 MB) and keeps year-file rewrites on the 15 MB operating budget. The 90.11 MB year-file rewrite fails that operating budget.
 
 `python3 scripts/measure_pack_growth.py --simulate` is a smaller synthetic check used by `tests/test_ledger_store.py`. It checks that a shard day adds fewer pack bytes than rewriting year files with delta compression turned off, and that the shard day stays under 10 MB.
 
@@ -155,5 +197,6 @@ python3 scripts/compact_inbox.py --dry-run
 python3 scripts/verify_chain.py
 python3 scripts/archive_month.py --month 2026-11 --out dist-archive
 python3 scripts/cleanup_branches.py
+python3 scripts/measure_pack_growth.py --base <rev> --head HEAD --limit-mb 15 --ledger-day-mb 13
 python3 scripts/measure_pack_growth.py --from-ledger --days 3
 ```

@@ -1,0 +1,75 @@
+---
+ticker: TRI
+date: 2026-12-15
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.05
+lexicon_score: -0.05
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-15
+news_cutoff: 2026-12-15T21:00:00Z
+generated_at: 2026-12-17T07:40:47Z
+collected_at: 2026-12-17T07:40:47Z
+---
+
+# Sentiment
+
+Sentiment score: -0.05 (neutral, lexicon)
+
+Backfilled report generated 2026-12-17T07:40:47Z from sources published at or before the 2026-12-15 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.05 over 7 headline(s) from the 72 hours before the close; 1 read positive, 3 negative, 3 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Thomson Reuters Corporation Liquidity Review Centres on Cash Reserves and Cash Availability For Product Investment (kalkine.ca, 2026-12-15)
+- Trading (TRI) With Integrated Risk Controls (TRI:CA) (Stock Traders Daily, 2026-12-15)
+- Thomson Reuters Stock Faces Selling Pressure as Weaker Cash Conversion and Reported Profitability Overshadow Organic Revenue Growth (kalkine.ca, 2026-12-15)
+- AI Company Seeks New Hearing In Copyright Battle With Thomson Reuters 11/04/2026 (MediaPost, 2026-12-15)
+- Public market insider selling at Thomson Reuters (TRI) (The Globe and Mail, 2026-12-14)
+- AI Workflow Opportunity Meets a Subscription-Growth Test: Thomson Reuters Corporation (TSX:TRI) in Focus as the S&P/TSX Composite Sets the Tone on 14 December 2026 (kalkine.ca, 2026-12-14)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-15 close (MediaPost, Stock Traders Daily, The Globe and Mail, TradingView, kalkine.ca). Price data from Yahoo Finance daily bars dated on or before 2026-12-15. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-15 (US close) |
+| Close | 99.74 |
+| Prev close | 104.20 |
+| Change % | -4.28% |
+| Volume | 1,591,600 |
+| 52w range | 76.28 to 134.13 |
+| 52w position | 40.6% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Technology / Software |
+| SEC industry (SIC) | 2741 Miscellaneous Publishing |
+| Volume vs 20d avg | 1.02x |
+| 5d return | -10.82% |
+| 20d return | -7.90% |
+| Market cap (close x shares) | 48.48B |
+| Shares outstanding | 486.09M (as of 2021-12-31) |
+| Dividends TTM | 4.0560 (4.07% yield) |
+| Last dividend | 0.655 ex 2026-11-18 |
+| Form 4 filings | 0 in 30d, 0 in 90d |
+
+# Notable Events
+
+- earnings: Thomson Reuters Stock Faces Selling Pressure as Weaker Cash Conversion and Reported Profitability Overshadow Organic Revenue Growth

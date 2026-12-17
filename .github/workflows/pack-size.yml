@@ -24,9 +24,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      # --limit-mb is the operating budget (index, charts, year files).
-      # Inbox, day shards, and chain headers are capped per calendar day
-      # inside scripts/measure_pack_growth.py.
       - name: Measure added pack bytes
         env:
           GH_TOKEN: ${{ github.token }}

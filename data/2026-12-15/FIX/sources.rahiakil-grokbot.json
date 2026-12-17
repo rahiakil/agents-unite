@@ -1,0 +1,329 @@
+{
+  "ticker": "FIX",
+  "date": "2026-12-15",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-15",
+  "news_cutoff": "2026-12-15T21:00:00Z",
+  "generated_at": "2026-12-17T07:33:28Z",
+  "collected_at": "2026-12-17T07:33:28Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Comfort Systems USA\" stock after:2026-12-11 before:2026-12-16",
+  "news_stats": {
+    "raw": 17,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 6,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnVRM1VyeUljUE5vSndzUGpSOTZpcE1KNUpNQlJhUUhxV3VqYlBUM1NtVGhaVWVodldaemEtMXBUekd6di1OQ0NpSUYwREtYR2ZNeEFoNkduNGM4QVZ5dWotVlJ3OU4zMmpwQl9lb0Rmd2lnZloyUG9ITEM0d3ZfS2lWVWpJZw?oc=5",
+      "title": "Alphabet Takes Over #12 Spot From Comfort Systems USA",
+      "snippet": "Nasdaq, 2026-12-15T17:09:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-15T17:09:00+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVAyY09kd1lwNDdwcGJNc3pRUmFUN1oxVVAyRmtGVUtxVnJtQVZvVUQteUlpNFhXRXpNVmlVR0w3eC1nZXQ0NVVXajRnbnRYV1VFbW9QSWtRRm5YUTVnMjB6VUNkTllBclA4TkhsWjZldXkxcTQtSnlrTUU4S25yTVIxdjI1d1N3OUZYMFdJajdudWhyOGRtM2ZUY1kxeWtiZUlVeUJ3WWZfSTF4UVI2TFNRWXZpU2FXUUZ6VElaOUJmVmdYenJtU1N3?oc=5",
+      "title": "Comfort Systems initiated at Overweight by Cantor as data center selloff creates opportunity (FIX)",
+      "snippet": "Seeking Alpha, 2026-12-15T16:37:24+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-15T16:37:24+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.691,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnZYN29iQWZGY2kzcmk0LU5HcVBDTWNqWVZkTXZkOXE0aERybERoVEpUZEp0MWZ6bmtPaVhCTXFEcm5VUU5ETTMtZkRMWjFrc3kyZEN4NkFzX1pGZktqeUQwX3lzV18wV3BWU2g3aXhGSUduQXFIcnJIcFlHdHE4Y0VDNmVLdFlXUWlIMm5LOWt1V3hianVIdXVWNktsa2c5VUNrYQ?oc=5",
+      "title": "Comfort Systems (FIX) Moderates Despite Record Execution",
+      "snippet": "Yahoo Finance, 2026-12-15T16:31:16+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T16:31:16+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.156,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vSldUd05CWk5lZm9jT1FpdmFEQnNqYi1ja1FxdXh3U1gwdGxrYUo3NWt4WXBMVHBrX1NLSWYtOGRsdS00RzdLYmZTa0tjOEE?oc=5",
+      "title": "Comfort Systems USA (FIX) Stock Chart & Technical Analysis",
+      "snippet": "StockTitan, 2026-12-15T15:40:57+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-15T15:40:57+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnd2MW90dV84ZldoNHdlSHR6aHdqSkNrVUFIaFlEbXFGMkhYZjRGRHNSYXY5cmJuT1JFMXRvRTFBOG5Bb2pqM3RLOUdmVzdaZldFMjdZOVBYVFVpb2VQZFotc2JQLTZuTGNZQzBZUFF1cURhazNHZW1jeHdaczQzbWR3VFpnRmF5TGp3blBqaGlvUVcxQlFlRk1sa1ZOd3AwQ0puQ3BJQk9qdEFWbXFrS2pOMnNESVdfUEhJUnROYUNhSVdzMWptcWtn?oc=5",
+      "title": "Goldman Sachs Adjusts Price Target on Comfort Systems USA to $1,630 From $1,895",
+      "snippet": "marketscreener.com, 2026-12-15T15:32:41+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-15T15:32:41+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0R2aEpjc1RTWjZNSDFOejJ6UGVybUpkUUF6WS0yOUoxRjlrbW01aUhwQTY3bkpLYktrZFNRclZIQnBhanAyRmZXVXF2MDFyWEQ0eDRacHJvRVVvSVVQWTJRanhtUkg1RTdlLXJwdWtBN0N0SHFDVG9tYkJUc1JwWTVUZ0phU1Rabi1xTnQ5U2pyYUVMVTlfMFJ4SElmZzctbmtySjR4RlhSMXVnTzNwMG5oNXRfR1hwZjhSQnZjWnY2TFk?oc=5",
+      "title": "Comfort Systems USA stock: Cantor starts coverage at Overweight",
+      "snippet": "AD HOC NEWS, 2026-12-15T14:48:16+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-15T14:48:16+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdGF4NHBjdEFEajI2OHM0X3VuX2thdjVkMUVmZUc0MXpQTDV1b0pvaGhGQlY5TmlKQmFkYWxyNllSVDRZdl9yZkc3ZmVHN2ZJVmZDUGNXNkVBY0t6d3ZVRVIwd01NbWcydm9PU1YzZjRjUFVwUEdxWVBydm1wSmcxcjZMV0lvM3JITTdmVExxQ3pfSmUzUkJhTTk1RF9CRzVXUURMVV85UlFQcU5COHpLMnAxSmFyUzBfN296bm9lRjFiNEhoN2JkLUpOUjJjcWNzNEE?oc=5",
+      "title": "Cantor Fitzgerald initiates Comfort Systems USA stock with Overweight rating",
+      "snippet": "Investing.com, 2026-12-15T13:56:30+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-15T13:56:30+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGczT3dqcm93ZGlQQjJ5aHZyR1VKd0Rqci11aWk5U0thLTdWd1BWV0VuVmdWSEdfVnRIenFDSG9ZNGNRSFRpUHJwVUNxeFZUN0xtTDZ4UXc4bV96aV9OUW9TNXh1TTllVmdSN0tmT2M2aEpLbWVySFRDSTZoZE1FSy1kR3NwY2tlbWNLdVVyY1FYanFiLU9TbzFZWkwyeVd2ZGkwUm5YWEUtVXlZVmx1bVpUczhJbFBDeUFNSGlzWUMtSG1iX3Y0Y2tPendNeGdPaXRmaUZR?oc=5",
+      "title": "Comfort Systems USA (NYSE:FIX) Stock Picked Up by Analysts at Cantor Fitzgerald",
+      "snippet": "MarketBeat, 2026-12-15T13:27:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-15T13:27:38+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakd6S2xOYWFIQ0U1OVhxSzc0cmc4UmM2V1lLVGZjdm1pMGdwSS1uRUlyaHIxU2VucXdhTG0xTk8wenAtcVp0UXRxVjAyZHJVRmZ4eExKX0pzRllRbmlScnF0U2F6VkpSWUlzT043R243akx6RkNLNWtFaHpuUWRoX1h2WjlJd1pSbmNneHBac2g3b0Vfbm5teGphbWRYZlh4?oc=5",
+      "title": "Investors Should Keep an Eye on Comfort Systems USA\u2019s (FIX) High Growth Profile",
+      "snippet": "Yahoo Finance, 2026-12-15T01:30:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T01:30:00+00:00",
+      "published_date": "2026-12-14",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVpnUnIxY0NxUGkyUmhzd2pGMzhWajM2RzVlampyeTdUWHktNTdsaWpwbkNJcHNfOVgxbW5MazNLSkkyWUxGUW1nV2ZWRXNFQlo4ZWN2Z1R5UDY2WnJPQXFMTWNVRFREZUNoME9KWlhQVUNlZ1llNzI1ZDVnc0dMTTlqT1ZiVWxTN0c4WnlVMzY3ak1XY1MwVEQ0bnFyeUM2SWNySm1kZXk5VmpYaXVic0NuRWpndw?oc=5",
+      "title": "Comfort Systems USA CEO sells $5.66M in common stock",
+      "snippet": "Investing.com, 2026-12-13T05:37:19+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-13T05:37:19+00:00",
+      "published_date": "2026-12-13",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FIX/history",
+      "title": "FIX daily price history (Yahoo Finance)",
+      "snippet": "close 1104.16 on 2026-12-15",
+      "published_date": "2026-12-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-15",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001035983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1731 Electrical Work",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm",
+      "title": "SEC 10-Q filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118156/fix-20261022x8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000152767826000010/form4-12102026_031202.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000120700226000017/form4-12092026_031201.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000144824026000025/form4-12082026_031202.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 522635,
+      "volume_vs_avg_20d": 0.82,
+      "return_20d_pct": 4.39,
+      "return_5d_pct": -2.97,
+      "dividend_last": {
+        "ex_date": "2026-11-12",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.4,
+      "dividend_yield_ttm_pct": 0.31
+    },
+    "company": {
+      "sic": "1731",
+      "industry": "Electrical Work",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001035983.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-10-22",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-22",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118156/fix-20261022x8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 6500,
+      "value_bought": 0,
+      "value_sold": 7372452,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1035983/000152767826000010/form4-12102026_031202.xml",
+        "https://www.sec.gov/Archives/edgar/data/1035983/000120700226000017/form4-12092026_031201.xml",
+        "https://www.sec.gov/Archives/edgar/data/1035983/000144824026000025/form4-12082026_031202.xml"
+      ],
+      "net_shares": -6500,
+      "net_value": -7372452,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035983.json",
+      "point_in_time": "facts filed on or before 2026-12-15",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3766302000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 5273002000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 489044000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1631830000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 13.93,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 46.36,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 34985904,
+        "as_of": "2026-10-16",
+        "filed": "2026-10-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2158027000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 43845000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 38630035761,
+      "pe_ttm": 23.82
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Construction & Engineering",
+      "tier": "sp500"
+    }
+  }
+}

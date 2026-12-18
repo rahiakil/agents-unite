@@ -1,0 +1,306 @@
+{
+  "ticker": "TFC",
+  "date": "2026-12-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-16",
+  "news_cutoff": "2026-12-16T21:00:00Z",
+  "generated_at": "2026-12-18T10:04:54Z",
+  "collected_at": "2026-12-18T10:04:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Truist Financial\" stock after:2026-12-12 before:2026-12-17",
+  "news_stats": {
+    "raw": 35,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSDE2ZEx4T3BQX3BPcHdid2NYeVFvWUZYUFN6NWY5Wm5XRXhhdmFUUHVsNVZfR0dMZC02NHdwVGlMbXpUb0QzNXZSOFJob3JzYkItdDFJM0x3T2ctSmdrNC10VTBkc0o2aVFyLXlKWms3RFpMeFAtNkpxTTVwb0Q5MU1GQzNWWWZ4VTc4bkhTRFJhb2tEaUt1WWw1Q1owLS1ibC15Wl9kRlJTcXh4TFRKR1JMcVBFYXNQMWh3b2I5Z0pSN0YzbG5jbExESkVjZU91T0xveGVLM0lQZFBXQXM2U1N4bDUtMUhzZXotbHpkVEhQNmFyVWwyQV82MGtTYWQ2cGRDOFpmakEzdFk?oc=5",
+      "title": "Bank of America (BAC): Truist Financial Maintains \u201cBuy\u201d Rating Despite Modest Price Target Cut to $57",
+      "snippet": "The Globe and Mail, 2026-12-16T19:17:33+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-16T19:17:33+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0otOFI5VGpJWFpiZU5JUGJlZy02WkNfUDk5T2swMHhhRTZSSm4xTlJxeGRtcHIwaTZDUF9RT3FBXzVTQUdUaTloLUgxTS1pMVRGbXdLRmVFdHhlN2ljZ3NBN01aZGtzZ184VjJobFg1NXU1UzAwTUR3MTRsTHZNc0RNNTZMUlJoX2d6MzFlRjdpaHVCSHhkQnZPTVRCdzRRYkRrek1aaXpOckdwNlNfVnFUZmFFSzJtbExXT0NIa1lQMzF6aGFlbkktdTlPUQ?oc=5",
+      "title": "SouthState Bank (NYSE:SSB) Stock Price Target Lowered at Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:40+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:40+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRUZnczFQNGFEdHV4WjdxU1Q3Uk5DSUtybk1vMGQ0WW96Z1FpZlVrS3RxM1l6OFFycGdsMTNacDZTSFdhUmltQzZHNFVKMk5rbGNOWjB5NHZhS2h5MGtFU0lPRXdjdDg2MVE1TlQ0YjVTMjdpbUJYdmo4RDQ2R213a3FxUHRpczM1V0JSRDZJYXBCTTl1cXhqN3RsSlJINDlGM3JGNmhXWk93VUhBUDVoQ09hNFZhcnl0d2lXd3ZJLTBTd3gyVlFsM1cwNUk5YXJ6ZlItTzRnM3V5VTJZQ0E?oc=5",
+      "title": "Truist Financial Has Lowered Expectations for Permian Resources (NYSE:PR) Stock Price",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzM0UE4xeUVnVm81Wm9iVTVnXzVzOUlwX2tscW9lNXgtektST2RsRWtzX0plMnU5OWRmOWxpR010R3ZFb2M4QWl4cE42SHNmdmJ2RGNfc29Fckg0eHJWZXJ2R1lIbV9TbmdISHRvX2ZQVk5aNXNsQjlUVDZrSXFSQ3U5ZnU3dGVYMERSQUswdFFWeUktTWJhN3BmYnN2YW9uSzItTXRmODZBRkNGWWhEdW5MRm5scS1fVVU3MndpYUxxU1l3WklkbVowenNyWGM?oc=5",
+      "title": "Occidental Petroleum (NYSE:OXY) Stock Price Target Cut by Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzV6NEdIQ1pGNnEzeW1ZX1FaUl9SWDFEZXptY3kzRWtSLWxKZmc2M2lLQVV3eXhYTHlHeUlWRndfa1A0OURMRUNhMDZZczRUejhiVDlfTEgzNmxwcEhpTXc1dkluUEhIR0VxM20tcGpzMndrNThFUHA3eTZNYlNRbmhOT1haNDVDdElaNzQ0Y2dYWWF6VXV3dUl4a2MtTGFqTTZaOGk3bFBfcmtSZEZkSUtNUDlIWDJRYmx5WFE0YU1mVmZBc0FBYXVUVkI0V25QcHRzTUZLQkhibGM?oc=5",
+      "title": "Mach Natural Resources (NYSE:MNR) Stock Gets Price Target Cut from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRTlHSzhMTHhvQVFOT1BzWnp0bTl2cEhENmxIU1ZETmpTdG42VGpZZUVPNkR1V3JrbUNoQmJmemRWOW9KWGw5YWZKQ2R5djhDWmcwNXZMZVE4Rl8waGhpeXZsb3pmMC11RVpCNGU0cFBGcEh0WXlLLVZFRzlWTEZGNmhfdUh5ZFBJMmVOVXFFSURvRUJVQTk3NWFwYU1GLUtrLVdQSmxzN3J2U0YxbnZZbGRLdVZqSk1lVFppSWdnRE5VbFI2QW4ydG03M1lGU2FFeXJR?oc=5",
+      "title": "Expand Energy (NASDAQ:EXE) Stock Gets Price Target Trim from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.527,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmtjV1hYTFQ5S21xVUVnWDNEdDNmZ244dTFUQVhBUWtQamtrUFlLOFJvdU4zNzdZVDNFaU81TWJjR0V5SWtEdzlqMDR0OG50WElOVVBaM2pFMGUwdTZOaDlGVUh0c1Z5YUZkVTRFbF9QN1RHbzFKai1tbzVwMUk1VVBHTjJrbGVLb3R4eVBrdnZqWG81aTctLXRScGJ6TGMwLXdsQ0ZKbEtoU2VmODg0WDMyQ2xiTjRpcEpQd0d4dVRQNzVLSE9IQThB?oc=5",
+      "title": "EQT (NYSE:EQT) Stock Gets Price Target Reduction from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQldZMEp4SzdhanF6VDNoTUZXU0RtbHFwSXJNQ1FObjdlT3YwdFV6U0F5SXV4QmtiUFVhVGd2b2pJNDh2enNJZUYwX2d4QUM4SnVPLUVEUjhrV2VJTTJidVozWFZKRWJoRjFqczJXUE5ldjhxNnN2d1J1SFVEQnN5NDd6M2RJMG5FR2JGODQyc3V0UjNBMHFVTi1NWVplSzZlbXNKWWpmMmpnLTY4MDBobDhQXzZ1RGFKSlVSdkZYWkQ5RXBtOUhfVGtlRmk2UEh1aHFWenZmemZfR25ncnR4QWF6bTIyZjJw?oc=5",
+      "title": "Truist Financial Issues Pessimistic Forecast for Diamondback Energy (NASDAQ:FANG) Stock Price",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ3l6cnNfMG5YS241YXlpbWlkZ0tZaTI3NHVmbEE1WnE0S1lwMUhfT3RpZUNhQngwWHBnNUlpNDhHY21STTRnQ0lJeXNrMGU5ZG91T2N0aVZjSHp5VFg5emVtVjV4Ni13blktZWRWTmNnZWNNUTZoNWJRX3Z5QnNDN1h3Z0I4Q0cwdTdwNlRjai1RSGtzakxkT1JzdkxudGIwN214aTY5cklYN1pyOXVPem1hRkNkamdLVjY1X2puWm1iNVpsRE5XVHZiN015amM?oc=5",
+      "title": "Targa Resources (NYSE:TRGP) Stock Price Target Lowered at Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUGJZSXVIV1V4NlpBSGNvWDRrZWM0XzcwTUdEdW56cnYyXzNCUkM5TTJEVXZJYVhkalFGMl9QN0pMcERQeTNVSkQtQmNIY01DTkN1dmJyVURFQkQzQ21SZ1hLZTNDMWtpeE5PUVlSTzZNTHMzYUJsV1VaYzcwMnlCRnpKeS03QlI4Y3BZanloclRBZDNQa1NRWkxLd192dEJoUkRFdVZQbTBOTGFPY1BlblgwYkFGY1dfSElWSS1WRHA3QVp1dmVpOA?oc=5",
+      "title": "Ovintiv (NYSE:OVV) Stock Gets Price Target Trim from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/tfc-20261214.htm",
+      "title": "SEC 8-K filed 2026-12-16",
+      "snippet": "items 5.02,7.01,9.01",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TFC/history",
+      "title": "TFC daily price history (Yahoo Finance)",
+      "snippet": "close 40.81 on 2026-12-16",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000092230.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000129/tfc-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/tfc-20261016.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-16",
+      "published_date": "2026-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8048890,
+      "volume_vs_avg_20d": 1.43,
+      "return_20d_pct": -15.77,
+      "return_5d_pct": -8.19,
+      "dividend_last": {
+        "ex_date": "2026-11-13",
+        "amount": 0.52
+      },
+      "dividends_ttm": 2.08,
+      "dividend_yield_ttm_pct": 5.1
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NC",
+      "source_url": "https://data.sec.gov/submissions/CIK0000092230.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-10-28",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000129/tfc-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/tfc-20261016.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "point_in_time": "facts filed on or before 2026-12-16",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 6030000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 23966000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 684000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4869000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.57,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.94,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1198488000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 45472000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 53373000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 48910295280,
+      "pe_ttm": 10.36
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

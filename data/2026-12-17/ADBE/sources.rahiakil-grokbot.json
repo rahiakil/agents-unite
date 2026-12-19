@@ -1,0 +1,330 @@
+{
+  "ticker": "ADBE",
+  "date": "2026-12-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-17",
+  "news_cutoff": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-19T09:46:46Z",
+  "collected_at": "2026-12-19T09:46:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Adobe\" stock after:2026-12-13 before:2026-12-18",
+  "news_stats": {
+    "raw": 84,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 8,
+    "irrelevant_or_spam": 54,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3IydDZKQW1nbXFaWlZTeFFqLUduRXY2VDFNT3NoeVhnYlJ0MENSS240RU1yWDdQaWVOaU9fUVZEeU5mUnZIYnBJZXNCNE85Q0V1Z1BzY2hzRHVzMTB1V0JpYWdVNk1NQTNIRWw0b1U0VUZuVXl2WHczSFJERVNZS0ZjbE5PalpnQzN0TERfcEo0Z3N4WjRSRHNnNks2Y2FDSWk2Qk45VFFKSXpDT21naVZBZjBiNUVod3RVaG42TjTSAcYBQVVfeXFMUElqaENwRzNQMm94aENIMllaakNpc0tOT01rNUJ3U21PRGEzam1yUmtucHQzNmdhRUkza2ZqNy1QZFpYNzlBVW4yQWFzUmtVMEQ3WHA3LWJOeS0wMlBTdGxyb3puV0xDWlJoQ0pMWExkQzFuRnFLTEdfaFJ5U0NHOXY0Yy1MTmQxWnR4VU5icG1PYUF4Z0NiZlNtYTNNeUR5V0V4b0pYZUhXX0kyVlA5eWJwZHFfdkJZOEViOGk2eUl0Q3FzTHFB?oc=5",
+      "title": "AI Agent Tools Might Change The Case For Investing In Adobe Stock (ADBE)",
+      "snippet": "Simply Wall St, 2026-12-17T18:09:43+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-17T18:09:43+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlQxV0Z4Z2hGY3NQMFl6NTRJRHVFVlBNd01KRWNGZ043QktKUnJIVVdZa19LdHppdGpkckFuelRlTXRRVzBoM0Nra0RFTnE1ODJiM1hLT0lmUUtya09xaDVqMEFjUVoyX2xmeTF5Mk53VHlYVTN0eVlvNXJ0V3kzMHRIQ0E2M05MTXRsaWE5b0dTVzRETlFvbW9GSXF0Y3l0cFJWWVN5WGpLdjh4ZXQ5cjUtUG9uZw?oc=5",
+      "title": "Adobe (NASDAQ:ADBE) Heads For A Long Losing Year As Its Stock Nears Lows",
+      "snippet": "Kalkine Media, 2026-12-17T17:48:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-17T17:48:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJDakxDZE9DNDZ0RGl2WFdWTXVFeE85dVo4VDVocmtuSTRYWDhPZklLVFhjRXFiZEsxM0VPSEJFVTZMSjh2VGdKZnFQRDdxc25tWWlGRGVjSnc5d0JTTWJOVTZuVWl5VkdfSnZhSVZkMFpsUjVJbVplT1Q5NUFjdUpNV0R5b2dqZXZTNFNnTU1wM19ULVFQeE8yNng1Y1pZWUQwXzFjb3Z5YlhtMFBuZWF0bw?oc=5",
+      "title": "Adobe stock: KeyBanc raises rating to Sector Weight",
+      "snippet": "AD HOC NEWS, 2026-12-17T12:00:08+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T12:00:08+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmR1MGd5Mk5MNjU4WnFCbEsxY1ZRdThNRW5WbzJUMy1xcUdDeDhYOWFKYmlrSS1vZjdoejgzSWNzc2dxV1BVUjlVUGxCeTJPUzFGanRGakZHMGpBTGQzVGYzQkFoSGYxcFlXTkpoczRfWTlSVktGeDJaampXS3VKeENMTng1ckV1bWVlcHhXd004azRCNFBxeV9SVG1keFJab2lKcXk1N0hDbXF3RHhGc0V3?oc=5",
+      "title": "Adobe stock at EUR 188.69, up 0.88% before Xetra",
+      "snippet": "AD HOC NEWS, 2026-12-17T07:35:52+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T07:35:52+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2M4VmxkaGg5ZnQ0YWk4WEV0SFpLTFREMVZSY0FabHVwNDBCS3NfZ0dGRFlqS055d2YzSlNLNUQyMmZmcW5YOVFCcDRKdHVDWlZWeVhZTG85aFFFNXJzZldEcXl3V1hPWEViUThFT0JxRjc1MDNyeUp3Ry14OFJzT2s4eEpIc1RjWHEwaS1jclFaYkRfOHd3cGpkZjhTc3dleFZmUk9TcDJpZw?oc=5",
+      "title": "Meta shares early holiday shopping data from Adobe Analytics",
+      "snippet": "Social Media Today, 2026-12-17T06:26:12+00:00",
+      "publisher": "Social Media Today",
+      "published": "2026-12-17T06:26:12+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSE5HVk9jMFhTLXo3RmUtcDRnU0tjbXgxd2lPMzVuLXk2WG9YZVlqQTZBZVVKSW4tOGdJNWxWbWRzaklsbXVoUi1ubTJZdlAyS2h4QTFiR2JvMi1RT2RxQUdQRk5qU216WnpPZWpBUWNPRjVqTmZKcjlDRS02eUMyeVlUWHRlMWxxb3lMV3A2SjVCRFI1?oc=5",
+      "title": "Is Adobe Stock a Buy Under $200?",
+      "snippet": "Yahoo Finance, 2026-12-16T18:06:51+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T18:06:51+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXZFZTRlRzFaMTNfVHZsM2pHcGphWUpFVlpjamRabzUycEJWRWtHemc5Q1FsRHZoUk5RTWJ3bDdKQnRYS0tzQi1xQjRjYjY0V3JXWjBiel9zSkh3Szd6bjJKMVVTbi1CRWEtNDVWSExEV2lUREtEcHlqVldKemdVRVlGQmVaSklhMElDZjNXc3gtaE9mNkY4eEo1RHM1cVZIZTNmT0thUVNrcUJHTTZ3VElPeDFQSmVRR0R6NjRn?oc=5",
+      "title": "Adobe upgraded to Sector Weight as stock nears 52-week low on AI concerns",
+      "snippet": "scanx.trade, 2026-12-16T17:39:12+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-16T17:39:12+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQURGMU9MdmRsVHdjM1hucXhMbmdRbGNGZU1FMG92dVd1dERXdmlOcG1xNERfMEFSRmhmRkRPRHpEODNQUTFpemxuUzJjdUFVaEY4VmNFbE9RY2hjandwN25uNHRqbzVrbGJSUTBqQnIxOEhaMGV5dHVKNnVkMXBFTVZqU29JOUxIRGdhT1ZDVjlfV2ZPZnNkWjNfU3VaLTZrelNCUFlycDltSmNjNndKaXJ1cjV4V1NNNFdnSFowRmQzNlBiRnRCVnphYTlsc3ZrWVg2Wngyc2dTelh6bVE?oc=5",
+      "title": "Adobe Stock Near 52-Week Low Gets Upgrade, Analyst Sees Limited Downside - Adobe (NASDAQ:ADBE)",
+      "snippet": "Benzinga, 2026-12-16T16:46:44+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-16T16:46:44+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.318,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGVCMHhnUGVGQ0VReU1FVmJPRFJYcUxoSUpNM3hMOXZNeXdsQl9odC1GcHVRR2tWV0NoMWxOTHVKdHhWRkcxa3d6VWpZMlpld2JTc2ZNSjVISjh1THhuOEJOZFRzc2VuQkhSemU5WTVqN3JJT0RxTFJMQXdXQVo1VkhFaGNZY09PZjUwLVg1THJRRHVtMDFOajVB?oc=5",
+      "title": "Adobe (ADBE) Announces New CX Enterprise Tools to Help Brands Engage AI Agents",
+      "snippet": "TipRanks, 2026-12-16T14:51:44+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-16T14:51:44+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.625,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EeDRqSGdocFpWb0gwYVQ2QkdSNUZWaWRwWnRFWXM3NWRDZTRVdFI4TkNQSmY2dlRjMDJFMWJJVVF4VkQzdld0S1FCR2ZyZ1ZXSWtXZXBtRHc?oc=5",
+      "title": "Adobe\u2019s 20-Quarter Earnings Streak Failed to Support Its Stock",
+      "snippet": "TOKENPOST, 2026-12-16T04:24:00+00:00",
+      "publisher": "TOKENPOST",
+      "published": "2026-12-16T04:24:00+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.153,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ADBE/history",
+      "title": "ADBE daily price history (Yahoo Finance)",
+      "snippet": "close 202.45 on 2026-12-17",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000796343.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm",
+      "title": "SEC 10-Q filed 2026-09-22",
+      "published_date": "2026-09-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+      "title": "SEC 10-K filed 2026-01-15",
+      "published_date": "2026-01-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-12-09",
+      "published_date": "2026-12-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/wk-form4_1797547182.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000184/wk-form4_1797547172.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000183/wk-form4_1797547164.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000182/wk-form4_1797547152.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5541910,
+      "volume_vs_avg_20d": 0.87,
+      "return_20d_pct": -10.5,
+      "return_5d_pct": -0.77
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1127",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000796343.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 14,
+      "earnings_8k": {
+        "filing_date": "2026-12-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-09-22",
+        "report_date": "2026-08-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-15",
+        "report_date": "2025-11-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 10,
+      "shares_bought": 0,
+      "shares_sold": 100000,
+      "value_bought": 0,
+      "value_sold": 19845474,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/wk-form4_1797547182.xml",
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000184/wk-form4_1797547172.xml",
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000183/wk-form4_1797547164.xml",
+        "https://www.sec.gov/Archives/edgar/data/796343/000079634326000182/wk-form4_1797547152.xml"
+      ],
+      "net_shares": -100000,
+      "net_value": -19845474,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
+      "point_in_time": "facts filed on or before 2026-12-17",
+      "revenue": {
+        "latest_quarter_end": "2026-08-28",
+        "latest_quarter": 6760000000,
+        "latest_quarter_filed": "2026-09-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 25970000000,
+        "ttm_end": "2026-08-28",
+        "ttm_basis": "FY 2025-11-28 + YTD 2026-08-28 - YTD 2025-08-29"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-08-28",
+        "latest_quarter": 1827000000,
+        "latest_quarter_filed": "2026-09-22",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 7284000000,
+        "ttm_end": "2026-08-28",
+        "ttm_basis": "FY 2025-11-28 + YTD 2026-08-28 - YTD 2025-08-29"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-08-28",
+        "latest_quarter": 4.63,
+        "latest_quarter_filed": "2026-09-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.93,
+        "ttm_end": "2026-08-28",
+        "ttm_basis": "FY 2025-11-28 + YTD 2026-08-28 - YTD 2025-08-29"
+      },
+      "shares_outstanding": {
+        "value": 389200000,
+        "as_of": "2026-09-18",
+        "filed": "2026-09-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4359000000,
+        "as_of": "2026-08-28",
+        "filed": "2026-09-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 4766000000,
+        "as_of": "2026-08-28",
+        "filed": "2026-09-22",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 78793540000,
+      "pe_ttm": 11.29
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

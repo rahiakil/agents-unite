@@ -1,0 +1,290 @@
+{
+  "ticker": "FCX",
+  "date": "2026-12-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-17",
+  "news_cutoff": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-19T09:46:46Z",
+  "collected_at": "2026-12-19T09:46:46Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Freeport\" stock after:2026-12-13 before:2026-12-18",
+  "news_stats": {
+    "raw": 38,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 11,
+    "irrelevant_or_spam": 2,
+    "dup": 3,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFVFaTh6c2c4RVFUakl0bVJNaG1DY3NIQ3JjamstNzVqVWdQNnR2ZEVfZGNsRU52SEF6SmdxSm94X3NuQjBVMFJmTTF6Mm9mN0RVcUZOdHpEUzVnZ2Q3eXNMVE90dmttNGNyWWIwUW5RT3pWWmhjdGtiRmR6S3RuUmhkN3Z3WlI0VG42RExkbmY4UFVvbUxiSHhnNV9FRERicmtSdE9PVVh4Y1puYlo1cnRsTS1Dc1lUdkYyd2hnaXg4NDc1?oc=5",
+      "title": "Freeport-McMoRan stock returns 16.81% annually over last decade",
+      "snippet": "scanx.trade, 2026-12-17T14:50:57+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-17T14:50:57+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDZHMTc4eUR6SkVWVXpBYnFaNmRyN005QnpnSVpMRU9tWnVqa1dEUDlDYVlrbHpDVzRNem1ZaUp6RE93V1pnNzhfMjVMTG56RUZGRUdtdWpqamJ0UUwzcUdpT25aRzdRbmNNempQclpJTDM4cDA5ekc1dEVIMmhvSXpvcG10Wjhub21QTktHLTI5NE4xM2pnVzNQcjlSMTZDaVp3Nkc3LVJQNVdpWGJUQmdPY0VfSFBERGx0Rm1n?oc=5",
+      "title": "Morgan Stanley raises Freeport-McMoRan price target to $70",
+      "snippet": "scanx.trade, 2026-12-17T12:16:24+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-17T12:16:24+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU294Zm0wcXRPNURZNjFiTEwwNEpVQ244SjA4TkRGdkdVbmtHNElEaVlTUkJyMlNPNF9jRDBrVXB5dEhtVE9PZzM1RExRZmNLS21FUU1ieFFNQ0ZETml4R0VKQ1dPSFFyVWFpOUFrMU5OQlpJTHJxclRCQnEtS0dnZG55QldZaWtaekVEN2ZzQVlPVXJJMjBOWkNqX1N5cXBsMlIwSXhIWGZydkt6Q0xSQ19MbDd4dzUzeDhv?oc=5",
+      "title": "Freeport-McMoRan stock at EUR 45.37, up 1.43% premarket",
+      "snippet": "AD HOC NEWS, 2026-12-17T06:49:17+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T06:49:17+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMkFvR0N4ZV9xSDA5UDR6bm1haF9ZNDROVnNaaHQtU1NCQUxwYm5zbmRfaWNzODJid0R4UGdDSkRyYjhzM1dNTHZnYlNNN0pnN0xkTWpsdktoRTZ2OTNDUnRIczhkVkJCQ19adFZXbmlSRTE3bWlUQkJyZTgxc05ZMElPYUltT3A3dFl3SXhHbUZQVnpGYUhlRC12azY5RTJ5ZVJZRE4zYlYzendwQWZSNHJmMHVkRjNRbUF2LTh5YzhVT3NaeUM0RVd4blFwd9IB0wFBVV95cUxOcFVnVjdDS3dxdzJqcEI4ZV9kZW83MXVLVElOeVFDS3V2ZEhTYVQ4QjZ2bkhzbmxEVXNqZlBuSzhsY0c5Ykg4cGM2RUhDNnYxc1hCd2Y0MXFkbUVFMnlsaExMcFNSVEJKMXJQOUVfLS05ZnU4TlF1NEdJSURNZWljbWxDM3kxVzJHbEVCZE55SjR0djFmYU5CNWc1Y3BQSHpEMk1uOEZVVkZzcTlXYjMtU25qOEFxQ0lPN2dlczBiQUFaUUN1eW9mMnZNRm5GeWgyRWsw?oc=5",
+      "title": "Grasberg Restart Could Be A Game Changer For Freeport McMoRan Stock",
+      "snippet": "Simply Wall St, 2026-12-17T04:22:58+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-17T04:22:58+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3c4NW0ydVNwVUJNQmpFN1U2cE83UXB4YVNoTFhTQl8xZzBBMWg3UEVKYVhsaW9uVkhiV3hDOWdxRkF3WjFXQ1RGVzk2ZkhVd3I1eVJiVmdXeGdGZklvVnhLSndvRnpJOFZnNVRydG81RjVxSzFNVUdQbmc2MUpPV2ZCblFqTUlfdl9feHVMM0pRc29GeHFLVFFXS1d1V2tQQ0taUzJtbDVMMTR0N2lldWppNHBSNVpsOEwtOVBB?oc=5",
+      "title": "Freeport-McMoRan delivers 19.48% annual return over decade",
+      "snippet": "scanx.trade, 2026-12-16T19:25:13+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-16T19:25:13+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3VKa1Q3MVB3TU40Rk5oM1pHWWhUb05PYmxFRVFUQ2NfZFFtOWlBeE1pcmh0cHQ5UlB0U3lHWUlac1c0ZXptcEdHWnllWmNXWVl1MDN0UjlWOS1waE0xNmRLMmdINVhuSkxlekJFTXZldS0yQWswS1dTTkNiS2VZeWk5QTJQY1Z1aDhTWHFkV0cxU0llU1puVnlnZUpmcE9QcHl5WnFQRWZtRG9I?oc=5",
+      "title": "Freeport-McMoRan declares $0.15 dividend per share By Investing.com",
+      "snippet": "Investing.com India, 2026-12-16T13:59:45+00:00",
+      "publisher": "Investing.com India",
+      "published": "2026-12-16T13:59:45+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVhoaWs2Uk0xTHEtX2ZlV2N2SjhBX2NxS2Q3bEFsZXBKVm9NTTFqRVhPc0x2ZW5qV0RnLXZ6bk9iVklRQWZMX1dQX0hpQ3VrNFFhQjFJWDBpNTktVmQ1M3Jkdm5DdnQ1ZHJPT1h4MTR0N1dIODFXTV9tMHVaMXlSeFNpejVkNmNUcVczUnFhaEI?oc=5",
+      "title": "Freeport-McMoRan, Inc. (FCX) Stock Forecasts",
+      "snippet": "Yahoo! Finance Canada, 2026-12-16T13:10:51+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-16T13:10:51+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uS3RZUUpka3B4NWQ1WVc2OExVTlhtcFRGR0dDMmdYazZCdjROT3dCZmhjaDJ3TVBxOVcyZFN0TlFQODhjdkdLbG5vOW9SM2p0aU5Yd08wMHQxbDg?oc=5",
+      "title": "Freeport-McMoRan Inc. (FPM.F) interactive stock chart",
+      "snippet": "Yahoo Finance UK, 2026-12-16T13:06:30+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-16T13:06:30+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXdJcTdyTlZqWGFDU1IzWHA1UmVpZUZpS1ItdUlxbDB5bFFna21lLVNZZkxWUXZjZVJxYWFSdHg0ZjlSMlJnVjZjX19EV3prQnl2TkJPanNFa0FEcWV1bDhOU0VWNmpJdGNDQlVOakgwZGY3a1R5aHpZaElPQUJHUUpCUi1CVFNmRWN2U3hUclEtYnFWcTZCcUVHWTNnV2pTb1BTM25yNEUzZy1fMklPQkw5NlVfcnM?oc=5",
+      "title": "Press Release: Freeport Declares Quarterly Cash Dividends on Common Stock",
+      "snippet": "Moomoo, 2026-12-16T13:00:00+00:00",
+      "publisher": "Moomoo",
+      "published": "2026-12-16T13:00:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVUxdUlJZUdjQTBfNTdZUUdmdVM1QnBoLUFiUFdKMmExdDh1dFE5ZTVFZ1FlZnRvNVUxWHhhNjdfZy1vY0dJell2ckhqcmt1NkhJMnJqalQxTk8wdGs1bFF0Q3pfdVpPeERUR1oxTEdIcS1QSnkyYmw2NWdycHRTOFZGeEktR01NQVd6SE9aX1hPWENZRXd1Z2RWYmVHd0tkeTdERjRJdi10cms?oc=5",
+      "title": "Freeport Declares Quarterly Cash Dividends on Common Stock",
+      "snippet": "Yahoo Finance, 2026-12-16T13:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T13:00:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/FCX/history",
+      "title": "FCX daily price history (Yahoo Finance)",
+      "snippet": "close 50.49 on 2026-12-17",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000831259.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1000 Metal Mining",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/fcx-20261027.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-27",
+      "published_date": "2026-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 16836610,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": -1.87,
+      "return_5d_pct": -1.69,
+      "dividend_last": {
+        "ex_date": "2026-10-15",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.6,
+      "dividend_yield_ttm_pct": 1.19
+    },
+    "company": {
+      "sic": "1000",
+      "industry": "Metal Mining",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000831259.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 3,
+      "10-Q": {
+        "filing_date": "2026-11-06",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-27",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/fcx-20261027.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000831259.json",
+      "point_in_time": "facts filed on or before 2026-12-17",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 7546000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:Revenues",
+        "ttm": 26442000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1688000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 3083000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.81,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 1434936034,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 4759000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 7718000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 72449920357
+    },
+    "universe": {
+      "sector": "Materials",
+      "sub_industry": "Copper",
+      "tier": "sp500"
+    }
+  }
+}

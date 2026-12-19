@@ -1,0 +1,292 @@
+{
+  "ticker": "NFLX",
+  "date": "2026-12-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-16",
+  "news_cutoff": "2026-12-16T21:00:00Z",
+  "generated_at": "2026-12-19T17:44:52Z",
+  "collected_at": "2026-12-19T17:44:52Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Netflix\" stock after:2026-12-12 before:2026-12-17",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 20,
+    "irrelevant_or_spam": 1,
+    "dup": 5,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmlhSkIwU3NRbnVLck00dUJWVmEzc0FXdTRRdVZZeV9lLTg5clBSd3JVdVM5ZnNMQnF1a2FZN3FwYnI1S1I4bmtNblRWX3R4ejdPSG5vVnlGT041Qkt5SmtjTGd0bGNsMjNSMGJqaFZfVjd1bnRkS1B5SThjYjVXMnN0dnRwUVQ4aXhNMU5QRGVCbl8wX3h5WHRn0gGfAUFVX3lxTE1feEY3MlJqeUxPY3JyQWF6WWhqU1Zmc212bExfaWVKTXVYTVl2RzZpMnhmN0owcC1rYXhkMlRRM0xobi13VnN4c2x5ZHZ4Tm10OTNGZjlWY0xNS28ybkJ1TUZVQjJzdHZlRm1TQXRGbXI0NFhKcG82cUlfYUZYUDZ1c09CbEtFMnhRLTJYNEhrUjZXbm5xQnZWM2dqeGYyOA?oc=5",
+      "title": "Harlan Coben's 'The Woods': Netflix shares photos of English remake",
+      "snippet": "upi, 2026-12-16T18:48:13+00:00",
+      "publisher": "upi",
+      "published": "2026-12-16T18:48:13+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWnJXN3VjVE9tYUNWd1FKTTVWWkdYTWNEMUtSRGJWYXBkWm9oWWwtaHp6a1JkNW4yT000WVE5ZkNRcEhSMWpTUnZERTJuSVhfamtlNmhGYkRlSGYwSlA2TmVDdnVJRXlZT3F2NHc1U0xGZklDVUgzN0NhZlNUODRNX3R6eVk2aTdGNTg5Y0lacG5vTDk1ZTFhdnZabzVWTDN2WTZyTXdvaW1oNldNQk8zZGdPWDRrRUJVZmZINEFGVWJmSFl0?oc=5",
+      "title": "The \u201cExistential\u201d Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+      "snippet": "TIKR.com, 2026-12-16T17:10:55+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-16T17:10:55+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.527,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnZTZFg3cVBQNTYzXzRKMlpPUldmMkJaUndPb2lfLWw1QXo0OTRELXJ0M1Z6M3diOXBRTUstOHA3VGdIVEVETXV0WWNjQ2luNHRnOTQ3S1FCbkFFSExaT3A5M0dmOVNvQ0NtRnBDTEVnQXBJY2szbDBpZmdfNDFDMFM1TTBUNDVGSXFnWjEtV1dOZHdNU3JuQ2YzMmZLZmJNWGRHei1aYTdPeDFF?oc=5",
+      "title": "Disney Is Up 16% in 2026 While Netflix Fell 35.6%. Now Only $18 Billion Separates Them",
+      "snippet": "TIKR.com, 2026-12-16T17:03:45+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-16T17:03:45+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSGM1V1Q0WEk0TGZCd1dJMzY4TU4zeHhEemFTNEtUNXBEalY1V1lxU1hqVGtYYjRETDhoMS1jMHBkZXNDNk9Fcmo4dDRMZWpYd01ncUhVSVYteTZ0cHY5T21VYmlZckRVdXkwdVhvd1hIQWx6WVEzcjVtT093Y2xDbzFURUNkdGVVYmRLcG9XUzl0N1dPdkw3cG5VYU5jRUhwZXluSnhFS3lpYmlJWkxmSnM1am5oM0YwM3VSUXdoZG1IR0xzQ2NHeTlLbUVIT0ttQ0tFdGF4YTZQbzFNX1FJZDFjOEEzalU?oc=5",
+      "title": "Reddit, Netflix among large-cap communication services stocks with weakest momentum grades",
+      "snippet": "TradingView, 2026-12-16T16:50:40+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-16T16:50:40+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWtmcHV3VXNhSV9HaHdWR3F6bGY1LTg2MmlBZnNRSVpkYklaYjJsOXNVQVRXZzZOb2gxTFh3dTFoOW9UWkhFTGk5MWdRTU40bVJYWmlWZm54bDZUU1NQTVZELVVQdzNSamJPU05YM2dkMnFYTVQ1SFZkendRYkRFenJvZnlHcE5GanktLXRiX3BEOUZiUVh3OVlZaWhNdlQwcjI3MmxzZw?oc=5",
+      "title": "Netflix shares first look at Michelle Keegan in \u2018gripping\u2019 new Harlan Coben thriller",
+      "snippet": "The Independent, 2026-12-16T16:27:00+00:00",
+      "publisher": "The Independent",
+      "published": "2026-12-16T16:27:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWg5MTdBSlFicmtzRGJNR2E5QVN2bTlLNHB0dGNsOUJpR3pfMmVfaHl6Q182bU9ydFZhRmd0SWVKWXF2NnNxdlg2bEcyRWF2c3NRSXpvTnJjNU12b3JEUElUd2NzVFE5ZVY0OUw2VjBRSWVjX2t0OGhIdEtZeEE1Rlh6YlQwa1BCMWFHT09UQnJtRDY0ZUlsRnhZRjdocUJBbk1nWXdEOA?oc=5",
+      "title": "Netflix shares first look at latest Harlan Coben thriller starring Michelle Keegan and James Buckley",
+      "snippet": "LADbible, 2026-12-16T14:33:47+00:00",
+      "publisher": "LADbible",
+      "published": "2026-12-16T14:33:47+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBORHg4SHZoYktCLUtnOWVMamhSTklrS0h5N0R1NmhoZzU3c3g4X28xX3VsYWhpZHo0aE5GeUE3a2VLMlNrZjdXUXBldjh2LS1wR3JLR0VMbEQxU1dOMFY3blp0bGp3enkyVi1WZmJZTWlCV2hn?oc=5",
+      "title": "Wrapped Netflix Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "snippet": "CryptoRank, 2026-12-16T13:41:52+00:00",
+      "publisher": "CryptoRank",
+      "published": "2026-12-16T13:41:52+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVhQRHE2ZUY5eFFVZUlzRVh5b0t4cWRzRDNISWNURjBUeVp1RmJtVndTWVBCRllHRGhpOVc3Ni1DU2dmYW1xR2dDM3o0Ql9vY2Q4ZmxpT1Y5X3hJdUMyekJsZ3BWSDdtTWNmbDh0M1pzQ093aGppbWNFVklCa21uSFBSUjUwV29LLXBQZVZsVGptNWxoYURnNnl6WEdueEg4bUhr?oc=5",
+      "title": "Netflix Stock Is Now Cheaper Than Disney - Can Its $4B World Cup Bet Help Unlock 38% Upside?",
+      "snippet": "Benzinga, 2026-12-16T13:35:01+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-16T13:35:01+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ZHlhUGRqN0t2TGFSUmZISkZ5a011QUlUTzFpb1NkMGJ0dGZDX0tqMHJLcHVMRVBBYWhNN1VQVktPNXg4dFhESFNqTHJ2dUdVSjVDX0ZuellnU3hXU2gyMThVZWRnem5QeHNkcGY2eHTSAXZBVV95cUxPb0dqcHozbkRWOTViS3owcVo5S09uYTlGWjdmVklrRXI1eUpFc19pS3VJempJWktGN1B6UWdfTlRvalBlYmVrSzBzYXEzTE52NmYwQXBvVHlVM2dpc2VVdHMwdmxPVTg3SlRhanNGTVFIdzk0a05B?oc=5",
+      "title": "New Texas Chainsaw Massacre movie: Netflix shares first images, announces February release",
+      "snippet": "JoBlo, 2026-12-16T13:09:56+00:00",
+      "publisher": "JoBlo",
+      "published": "2026-12-16T13:09:56+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDJaN0Y3aDgxNHZPYlZCX3N5VUl4VjZQcGpKX1pPSzNQODdxM0paanZnenB3MDZGcFlPWlBHRjJyTFFkeEFKMmtWcjF5amxKVV8tTU12d0ZYcmZpVTZYdzJWeXdvN1lYSlI0aF9WeGtyMGhvUFhaWmVpdW9aSVJLVjdBSXZLRjIxVzJLM3FqTU9aMGU4ZjVkaFVXa9IBlwFBVV95cUxOMnpUVGpLR2QyeEhERXFCUVRfTTI1dlhpcWYwWXZWMTF2RXg4cXdvYnZDd1pSd2pFMTZEOTRZekQxdXNqOXdyWnI5dGJqN0tGSVVwcjVyalVtSzF4Mi1XS0RvY3Ntd05zUmN2cTFMMW9ibGIyemZVZ0tXS2hScS03a0VpcjFuMUpqTDNSbW9LbnE0dEZOVWZz?oc=5",
+      "title": "Palace shares heart-touching clip from Netflix documentary featuring King Charles",
+      "snippet": "The News International, 2026-12-16T13:05:00+00:00",
+      "publisher": "The News International",
+      "published": "2026-12-16T13:05:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NFLX/history",
+      "title": "NFLX daily price history (Yahoo Finance)",
+      "snippet": "close 59.6 on 2026-12-16",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065280.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7841 Services-Video Tape Rental",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-21",
+      "published_date": "2026-10-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-23",
+      "published_date": "2026-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/nflx-20261020.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-20",
+      "published_date": "2026-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 39368045,
+      "volume_vs_avg_20d": 1.33,
+      "return_20d_pct": -0.13,
+      "return_5d_pct": -0.57,
+      "split_last": {
+        "date": "2025-11-17",
+        "ratio": "10:1"
+      }
+    },
+    "company": {
+      "sic": "7841",
+      "industry": "Services-Video Tape Rental",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065280.json"
+    },
+    "filings": {
+      "form4_30d": 10,
+      "form4_90d": 38,
+      "10-Q": {
+        "filing_date": "2026-10-21",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/nflx-20261020.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-23",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json",
+      "point_in_time": "facts filed on or before 2026-12-16",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 12874176000,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:Revenues",
+        "ttm": 49734633000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3663927000,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 14766452000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.89,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.52,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 4106325903,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 8197777000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 12657598000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 244737023819,
+      "pe_ttm": 16.93
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

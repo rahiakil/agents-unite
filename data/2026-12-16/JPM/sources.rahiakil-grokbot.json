@@ -1,0 +1,311 @@
+{
+  "ticker": "JPM",
+  "date": "2026-12-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-16",
+  "news_cutoff": "2026-12-16T21:00:00Z",
+  "generated_at": "2026-12-19T17:37:24Z",
+  "collected_at": "2026-12-19T17:37:24Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"JPMorgan\" stock after:2026-12-12 before:2026-12-17",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 12,
+    "before_window": 2,
+    "irrelevant_or_spam": 7,
+    "dup": 5,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3VfTDFtOGRmb1VkQUlvZm9CZ0k0Nl9MUExVM1F0UFowWUdpMV9TSlgxNmgyOU5wY3VYVnZGMmppOWhtNVVDMUlXeDRRVGNYX2ZVRnRwMUxFN0tDLWRVdG9UMDBsWWJaSS01NndzQnp3RjJSR2NESlVGcjRpSHBCUDFDSU1KeUJSRTIxT1prV1BaUHpaU3FJX2pOY2NSLVJtV3VBMGJKY0JyZEJEdm1YTko3YjNrYURRWlV6SWhEVzg?oc=5",
+      "title": "JPMorgan, BofA to lend to NY semiconductor plants covered under US-Japan deal - Nikkei (JPM)",
+      "snippet": "Seeking Alpha, 2026-12-16T18:57:21+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-16T18:57:21+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2xGVElUdTNEMlE0Rnhnc0dZUDVHb0tLVm5Gb3lIcy1IcUxEek1kdmNuU3pBc2JJVk1USWlUR0ZaU0d0c1E5NmM4T1QxQnV5UWJTU25BY3BCMEVDVVRRWUVTSndjTlVfeEJBOTdQVVJodHpMdUdiWlFzdFJ4cGxWbjE2TWFSaXhpc2h6aDJ0eU5tVldD?oc=5",
+      "title": "JPMorgan Earnings: Will a Deal Rush Lift Shares?",
+      "snippet": "IG, 2026-12-16T16:18:34+00:00",
+      "publisher": "IG",
+      "published": "2026-12-16T16:18:34+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UbE1CUnVpVkhETnlCS3pacExIdHI2dl9ONnh3clNYT3Uyc3RnN2xVRXVIZHRsZkdJUWJHZnN6QkhZZFpPbXNmZ3MtNnBWck1iTVp6QVM0LU0?oc=5",
+      "title": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive.",
+      "snippet": "Webull, 2026-12-16T15:45:04+00:00",
+      "publisher": "Webull",
+      "published": "2026-12-16T15:45:04+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.784,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTM4dDhtWTZlbl9OYlNxN3RwWmZST1Brek5ldjU4LVZiQS10WmZMbDVzMFE2LTJLYWhoZ2VVNXp1LVlibTFVUjF3MEN4MFpDdDdMdGlsQWo1anFHSG1vUmxLd1FaajlVU0lRc0dBSmlUaXlBc0Q2TGZzNVQ5VHhvTDZvUDRGUmFxTTlXaTc3dWZSbkwxbWwzN1pKRHM?oc=5",
+      "title": "JPMorgan Now Has Wall Street\u2019s Lowest S&P 500 Target for 2027",
+      "snippet": "Yahoo Finance, 2026-12-16T12:07:20+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T12:07:20+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.382,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNndZM2RUa05Cd3A2YXVjRHNEaEFhb1NJTmRCNHdyZngwaFdmcG9UX2J0LUtJYkY4bnZqLWpic0lzSk5QM3N6b3FwTTFDS2hKZVY4cFFUNGJhdy03Mm5QYXBQUTY3M0o2aWw5NWJFTU5WLUY2TWY0NC1LY0x2TFgxOVNXc2F3YkFjRWFoZjFaYzRqSUtvWF8zX3RLSFlsTHVwWDRQYmdYaG00Z2JFM2lmSXJINW1BRjIzSEhoUXFB?oc=5",
+      "title": "Bulls Defends Microsoft After 24% Pullback; JPMorgan Names Stock a Top 2027 Pick",
+      "snippet": "FXLeaders, 2026-12-16T07:57:14+00:00",
+      "publisher": "FXLeaders",
+      "published": "2026-12-16T07:57:14+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3VsNUo0M0ZNODZGS3lsLVBLdW40SjFxSndjeHhJRUR5cjlUNzhScU5BeGVOSldLSmlqQTFSMWdNVVF3eml1dFhVM2pIN2UyanV0Rkc0ZGZjYkRBVnZ3YzNTOUFOanRKMk0zU1pwaHpEMHJHajZVX3lLU0FISFJ5M1dwRThyNUxLMXo2LXdQQzFhdklDd1Vxc1Z0NE5KMWE0OUJCRFZGLTFPTEJfTG5WV1NHQllzbFp2SGJvblc1bTBxdDhUcGwxSTkxeWU?oc=5",
+      "title": "JPMorgan Chase & Co. (NYSE:JPM) Stock Has Consensus Price Target of $368.86",
+      "snippet": "MarketBeat, 2026-12-16T07:32:29+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T07:32:29+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNEU2YlRYNVp6QW9pMy0yUmExRlBIMDFhLW5peFVLRElUczJyQkxKSEFYb2xlN1VPZG9qSzBDc1hUX1h0UUlWVkpEdjNyRk1ib2N2T1ptTHphOWNsMmlDcUVYOW1HM1NKaG1jVGhGWHpHSmsxMktmTEZJeGl5SGE2QXlFZEo4cWpYMXpiSEtsZDdkZklBZ2c2emR3ZUZtaWkwY1dpM2hla1JRN3NfWkh0cEZkeDZEajM3Zzd2UDJB?oc=5",
+      "title": "REG - JPMorgan Asia G&I - Annual Financial Report",
+      "snippet": "TradingView, 2026-12-16T07:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-16T07:00:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82NGZ4Mi1lLXhzbVk3UUpheUhEVlZRY21HZk1ZTDFYMUNacldlemp1ZHNWYzZLT0wyNkFtYUVSc0x2dVdDX1VaZmZLWHFQRTdiTzRpdkpoazJuc1VQZ1hBeVpMZTJWMWMxNFd1UkdOSVV2SzBXZ0N0YmpxOVdtZw?oc=5",
+      "title": "Wrapped JPMorgan Chase Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "snippet": "CryptoRank, 2026-12-16T06:47:11+00:00",
+      "publisher": "CryptoRank",
+      "published": "2026-12-16T06:47:11+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR0s2UEpDMWFCYXJORXpXOHd0dDRqY2ZZdW9rbnlEYWdISGxnT2ZOWTJsZmd1NkExTnIwcjIwX0Y0VU5GOTUwMG13bE1yN044dWN0Ql9kemtHWV9IUmo4UjdBRThWYzZyWk4xVjVQUUhkX1dGeGFmc193bERZN2JyRjZZWEZfQW1hRVFxR293TmJuMGtLU1pUa19xcHFqdU9MSFZ6a0p2Yk9nWl8xVEZTUWZ1QkZPNXNNMmZjT2ZYQVpVMlNIeF90NnJpS1BPSDFFeDNJaE5qN2N1cm16SnR5MEpNeWZETzdIeXBDTTg1LVLSAfYBQVVfeXFMTUtSQ1o3NjVrcWdCMUJDZUp6SjFKZ3c4ckwwckN1eGcwUHZUUnpoTC1RWWRzRm9DbzNSQjNOS29DMFFnTDBFRzBtUTdtWnlTRTRidnRyQUctLXNvR1FPT095NndTdllaWWRqQzBGbVJDSHRjQUs1MVk0UXJnQmZwbzVtbUFLNDN1V21Cd2JzX0g3Y1ZBUjZ0RDhZczhHWFpjT05pMlFWZ2ZDTWxPZlhOSGZQeC1pbHJxdjAyN3R6ZVFhelh4MTNwS0ZOeTRTbUJLanlEV2VhajhYak5WcExUWnpGdWJieTY1NDZmbWZaWGo1Q1FvNUZB?oc=5",
+      "title": "Cyient gets its highest share price target as JPMorgan projects another 30% upside",
+      "snippet": "CNBC TV18, 2026-12-16T06:16:41+00:00",
+      "publisher": "CNBC TV18",
+      "published": "2026-12-16T06:16:41+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdWpQblJYZTBjc2g4OE90T3BVbTB2c2NTNkNjN0VIczFxWmZ2Y1N5VVRYb2xDbW5XUTNOX1NCNEJPZHU3anFCNzJnRE5zY3ZvcGFJUnlsYUhCQWktQlM4b29ZUVFaQnVtcExIMHVpaUJrbnRxVEFGWndGMzNhSzhteWRqc2gtb3hSaUt6cDdmMi0wd1BZbVh1X0NtNlFlNU5lcDc4Y0tVQXJMMjAwVkcyckZUQ1VzRTQxb25OZ2xBaENlTE5oT1JYVUtOV3VPYU9fcGFJWWlUVmg2N3BXbU02NzNjeDBNR3Z4RUdqN1lUeWdUMmvSAfgBQVVfeXFMTmREamZSRF80TnlPMEJHUjhnVzltYUFXMTk0ajE1MkFJM2FuRWp1RF9LVTRkVGFMZXNxOG5faUlzN1BtZHl6b0FKQW11amlyeEdaMmw0bktTd2ZyRU5HMDgwbHV0blRmWE5sdGh0M19IVFRPa0hvdTRXaVFHazlzU0JWNHppeDBjME5yX2JlNmxrSlBqVDFUU25ySGRfZWY3RlAtb1phVHFvS05WZWRzdUNiem1JRUJ3Q1lNTWFNd3Jzem1kYlRYSUdmV29mbHVPRFNEU1cyTmhmbk84VnNiOUVFRnZhUlJFR2VuSHoza2JxV3JFUWVWUnM?oc=5",
+      "title": "Price Action: Cyient shares gain 2% as JPMorgan raises target to Rs 1,650; Juniper Hotels advances 4%",
+      "snippet": "Moneycontrol.com, 2026-12-16T04:39:19+00:00",
+      "publisher": "Moneycontrol.com",
+      "published": "2026-12-16T04:39:19+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm",
+      "title": "SEC 8-K filed 2026-12-15",
+      "snippet": "items 8.01,9.01",
+      "published_date": "2026-12-15",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/JPM/history",
+      "title": "JPM daily price history (Yahoo Finance)",
+      "snippet": "close 292.01 on 2026-12-16",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/jpm-20261013.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-13",
+      "published_date": "2026-10-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8172745,
+      "volume_vs_avg_20d": 1.35,
+      "return_20d_pct": -11.5,
+      "return_5d_pct": -6.61,
+      "dividend_last": {
+        "ex_date": "2026-10-06",
+        "amount": 1.65
+      },
+      "dividends_ttm": 6.15,
+      "dividend_yield_ttm_pct": 2.11
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000019617.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-13",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/jpm-20261013.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+      "point_in_time": "facts filed on or before 2026-12-16",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 50172000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:RevenuesNetOfInterestExpense",
+        "ttm": 203153000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 14936000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 65846000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 5.58,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 23.88,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 2655609509,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 326271000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 269929000000,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 775464532723,
+      "pe_ttm": 12.23
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

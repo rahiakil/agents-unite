@@ -1,0 +1,294 @@
+{
+  "ticker": "CHCO",
+  "date": "2026-12-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-17",
+  "news_cutoff": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-19T09:54:17Z",
+  "collected_at": "2026-12-19T09:54:17Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"City\" stock after:2026-12-13 before:2026-12-18",
+  "news_stats": {
+    "raw": 51,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 9,
+    "irrelevant_or_spam": 13,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BQjZ6VWRtMVFrOUI4LWczazI2RE91TzZzcnJIaTFvRXFUV3c4T3RkZnN2SXZjaU16dmpfZWowTVNzMEJfS2huMVFGdkRDOEh3?oc=5",
+      "title": "River City Bank (RCBC) Stock Chart & Technical Analysis",
+      "snippet": "StockTitan, 2026-12-17T19:56:22+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-17T19:56:22+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0w2c2l5MjdxWjlQd0gwQkVwNWExejJTU29pTkw4ajh1WVBsaDY5M3RIVmI1bDJGczU1NmdaUFdDd05IRF96VzNMY0lkNFpRS000bzIzSXpxUlgyU3B2di1KbE1GRGpPdE5wczNPZndueWZvc2pheUVEVDJsd0E3Wndlcm5pOGlMNVhLN3JtTnAxWndYTUczNnplWEZxV3dDb0oxNHZTMDRibTQ4SG9VNnZaVDFfUEM3TlZpWEQ5bEI?oc=5",
+      "title": "City Therapeutics (NASDAQ:CTY) Stock Jumps 15% - Here's What Happened",
+      "snippet": "MarketBeat, 2026-12-17T17:29:58+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-17T17:29:58+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLUZOQkJCN0FMRGUwSVRHSkdJTG5EclpFZzJtV3RXbVEzTUJVOEZVU295NFZEOTdYX2dPaDFtOTNiR2hON3Bmb0E4SFBuUjhFQTRQS3FSX2NhZUNoZVdhMG9jVFNrTHFlaWcyMFpDQV9JbFVrc0tILTNxYWdWczVoX290aUc0TjFqOV9ZTmlKOGFFd1VP?oc=5",
+      "title": "City Therapeutics climbs 15% as its advance continues (CTY)",
+      "snippet": "Seeking Alpha, 2026-12-17T15:39:56+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-17T15:39:56+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3JmcjQ2TWkzdXA0QzlSa3g5UVp2QWxoTUEteVpSY2g1OEE4M1JPQ1BRcjFFZW44UWxQOWY4Zng0SUhEQTBDLUs3QkFFRU50eUUtUVgtRHVhRmdRSTI0NFJ6ZVdEYnpPQ1hTaFl3eDFyeXlzLWk1b1ZWN25GUDFNUjY3Um5KNWtlc2c?oc=5",
+      "title": "Canadian Pacific Kansas City shares technical analysis: Range-bound trading and oversold CCI in focus",
+      "snippet": "Traders Union, 2026-12-17T15:24:49+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-12-17T15:24:49+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU3o2WlRlVnQxNUxGVF9QaHo4MElTSEdPRkVWY1R6bllMUXJCWml4R1lhb3NGMm41dzAzM25vbnRRTDZFblNLb2Z2aHU0RzBhbmUtclY0bkdWVkI3dEFzYWp1N3lOdkF4RmRvZ1k3SFlhRE5pN1JYY0hpb2ZRMHY5eGlXc2k1OUsyd2JHRWMtSmRXUDBRb29WV0E0dkUwYTJ0LTJRQW1ybVhIVmJHZDh1cXdTR3R2ZTB3UVlVdDZnYWx4Z3RGYkxEd3ZB?oc=5",
+      "title": "Canadian Pacific Kansas City stock: Stephens raises target to USD 92",
+      "snippet": "AD HOC NEWS, 2026-12-17T11:51:35+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T11:51:35+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2NpdnZNOUg1SmZVOFlWeTlYZUs1dldfM1Q4VlpMYkNJSHNfVGx6MmtoZm9feEpvVlJpWXZKV2lLQmoxSWR6amY1MklZb3B2YmxITjRucTlab2VqRUJacnhMM2RnRlFTRU90ZGpqX2JJanVFVEx5WWlVM2xUbWR6dVFpLXV1NktDVXNxZDl2emNrV0U0U0hmeGpCZ2ptYUsxXzBYeFRPUUt3ZVQ4QkpNWnRuSnM3MkxGREhRZzJ3Y3VaOE5URHY0NEl5cE1iRC1u?oc=5",
+      "title": "City Holding stock gets Neutral rating, 146 US-dollar target from DA Davidson",
+      "snippet": "AD HOC NEWS, 2026-12-17T00:49:37+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T00:49:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2tHbGZsUExDQTR6RnNuSFd5VVlDR0hkeWMyQjhSZ3l6NnEweFpsYWF1Q2lxTVNtZ3NDU1dvWkZSSmFyZHg2OTVRWjhucWt3RWxJRURPV0J2c1ZEV0FramFrQUFJaVNnOXR6Vk1ERDl6WnB3TklNa1R6TVNhWlRtdU96Ykx4YVZjU0h6V2hJaw?oc=5",
+      "title": "City Holding Company (CHCO) Stock Forecasts",
+      "snippet": "Yahoo Finance, 2026-12-16T22:52:14+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T22:52:14+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUERLZXZhcUJ2eWVLaG5RejF3QU5BUUNVXzZIRFBTWDRnOXZjaVRSY0RwX011emNHWTRpTzFyLVJRUjNoT2J4cnl1N2lPYk8yd19ILTRmSDdKVkwtTFZYTWd2aF9jR1VDVzZxcHVpTFNkNmJTU1BpOFVNYWtEczdYRHNEaC1Dc3M1a1liazlEVHJpekdWTnBPbVZ6OUk3ZVM1S2JHM1psbmJVa21keE1XbUJWREZlMDBoYjNrVjFHWjNuMnVPdU1GVXAtSXVicnFo?oc=5",
+      "title": "Canadian Pacific Kansas City Ltd. stock falls Wednesday, underperforms market",
+      "snippet": "MarketWatch, 2026-12-16T21:31:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-16T21:31:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.361,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2Z2UlBWVkpNUnRSR0YyOG5BNmlsWjdEazZjS0xDaGV4VkJ6bWQ1bUd6Z29BU3NmUkw1N2Z5aXFGcWRPZVhKRVlMWlVFekNjRGJTVUJXTDlUREV6eTliQ2lqeVVlbENTcTlfV3pWN0RwSnZyMDljcl9kRzZMc2NxLXR2Sy1LUWNmVHppLTN2TEJPdkZTYk1UcGdzUzA5UlhkRXBuNXVB?oc=5",
+      "title": "Amazon Escalates Its Fight With New York City, Warns 5,000 Jobs Are at Risk",
+      "snippet": "TipRanks, 2026-12-16T15:47:07+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-16T15:47:07+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.7,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGdXV0lWNmp5Z2dMTW5rU3cyS2IweDd2Y3lZN1RQMzBWa1FWR1J0bXY5V0VkRkdBZG0wbl9oQ3NCRUpaWDVPY2Vyb05WT3lPdVVkM3pLaW5rWk5FRDAxRmVFZGJBMFVyd1JqWWlHRk13S3RQSmZ1R2VwbENpWWJYX2JINWNxZFRZZTc4MzhpTzc5ZHhJZ3hSNEk4ZHhNRDBMVGhpMFh5cTVFbmdfeXVqWlk1alBvN0pUa3F3dmZrd2VYNXNQ?oc=5",
+      "title": "Canadian Pacific Kansas City stock: TCU members ratify agreement",
+      "snippet": "AD HOC NEWS, 2026-12-16T14:43:49+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-16T14:43:49+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CHCO/history",
+      "title": "CHCO daily price history (Yahoo Finance)",
+      "snippet": "close 124.83 on 2026-12-17",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726854.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000726854.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000194/chco-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000062/chco-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-25",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000190/chco-20261026.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-26",
+      "published_date": "2026-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 121730,
+      "volume_vs_avg_20d": 1.16,
+      "return_20d_pct": -10.12,
+      "return_5d_pct": -5.09,
+      "dividend_last": {
+        "ex_date": "2026-10-15",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.61,
+      "dividend_yield_ttm_pct": 2.89
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "WV",
+      "source_url": "https://data.sec.gov/submissions/CIK0000726854.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000194/chco-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000190/chco-20261026.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-25",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000062/chco-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726854.json",
+      "point_in_time": "facts filed on or before 2026-12-17",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 81917000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 322344000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 34609000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 130053000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2.44,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.17,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 14076100,
+        "as_of": "2026-11-02",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 201379000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 150000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1757119563,
+      "pe_ttm": 13.61
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp600"
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "ticker": "TRV",
+  "date": "2026-12-16",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-16",
+  "news_cutoff": "2026-12-16T21:00:00Z",
+  "generated_at": "2026-12-19T06:57:11Z",
+  "collected_at": "2026-12-19T06:57:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Travelers\" stock after:2026-12-12 before:2026-12-17",
+  "news_stats": {
+    "raw": 55,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 7,
+    "irrelevant_or_spam": 25,
+    "dup": 2,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUk9hdGFjVWpqOU1oREVXVTFYdTJkclAxX0dUaXlTcEt5OGFGSWQ2anYwaHRQVUJzN0Utb3lUWl9BZDBLUC1jUHI4WmJSbzQ2algyR1dLVXlnX0NrSTl5SmdCbUE1NWpFS2RyUVBsai1HQ3FsQm9lMjlVdEdmRy10cDVpSjRHN0lmbE9ZUF9ubFlCZw?oc=5",
+      "title": "Travelers share tips for a smoother holiday journey",
+      "snippet": "WWLP, 2026-12-16T20:05:17+00:00",
+      "publisher": "WWLP",
+      "published": "2026-12-16T20:05:17+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.599,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX2JMSEhSYTQwVGdmNFA4QlVjQWdYVWhiUVpmVnN6WEN4TzBNNHZVa2RsR1VtM19XN0VWSnVJTjhOOTV3aWNydXg2QUNIVHcxUUl4aDVSS1V5WWtvRTFWWTh5ZGZkTUV4c0dtc19VVS1mM0pGaDExOEhTempZQ2F0NUFRbF9vMEFxT2JFZTN3UDBHa2RYV2UyOS1EdmQ3MnA4cVZjcW9fVDdPUG9VcnRydzJ3?oc=5",
+      "title": "Survey: 86% of business travelers would let AI handle routine bookings",
+      "snippet": "Buffalo News, 2026-12-16T19:30:10+00:00",
+      "publisher": "Buffalo News",
+      "published": "2026-12-16T19:30:10+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjBEMXpFdXdjX19CUXMtR2pmUVRkZ2hjbWd5VjdKRUdFZGlMMXFIZVlGSjVTTXBSVjdJUC1BMW5tS0tHYTloWi1CdzllTUl1UEwyRGtKR3hTRnRwQ0pXcVR3VjdJRTU0Yk5WNUdMMW5BYzhXQVpoM1Z3RW5nR3lhUzF0MThzRldtWFE?oc=5",
+      "title": "The Refundable Ticket Math Most Travelers Get Wrong",
+      "snippet": "SmarterTravel, 2026-12-16T18:22:16+00:00",
+      "publisher": "SmarterTravel",
+      "published": "2026-12-16T18:22:16+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.521,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcUd3aFlZamRDdmxLZU1sdktCNTJGN3lZa0hya0tPWW94cnAzNk01X1l0cVZJczc0ekRlck83ZjVPWkFBVTQ5VFZLWGxNU3BfSS1XOEdEOThKdkJfLTdUdzBLN0pTeWFuVzJCMXNhYTd5dy1wekdkWVVqVlhwbEZZMnY1R3Q?oc=5",
+      "title": "Michael Burry just bought a luggage brand most travelers know",
+      "snippet": "TheStreet, 2026-12-16T16:47:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-12-16T16:47:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYnJrNnZvRTVPSldiRUloVUZzYXZGNFlBemxYejJjUmZIV2YzbEdtM0oxN0JPemRXSnFUWmFOQTBhWFdmOUxTWGdoaHNWUWd3QXFkVVgyTlJCRkZJeThqaF9tSGNNbHJ1eEdXSFRDaVUwVWNPVFlaUDRlUHg3SmRzQ2V0T2FXMk0zMmdWWVRQR19Pc255aURDaUJIV0t0bEpSdkVCNzZyRGVvdw?oc=5",
+      "title": "Ontario International Airport expects 357,000 holiday travelers, with Friday marking the busiest day",
+      "snippet": "Yahoo Finance, 2026-12-16T13:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T13:00:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.402,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2JJSF9ad1RxREQ1eEJ2cnFKLU82ZDBxVUF2QzNSaWI2d2NTdUtjcjBPOVhzOUpYZnhpQVR2anhMTEc4dTBoYmE2dHRwTW9xOFRSaGhlbjN5dE5UaGRUZ1R2QlNyRjA3b1Rlb0l5Rk9hSExpX3hBQ1U3QWx1eUpIZ1gySmtiWk53TVFVMjQ0aHotU2QtWEV3MmU1R0pidlU?oc=5",
+      "title": "Seven in 10 travelers in the 2026 Traveloka Recap booked somewhere new",
+      "snippet": "Yahoo Finance, 2026-12-16T03:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T03:00:00+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQW9HNWFhZXJEa2ZYdmp6SE9sRjdabTk4Mlhqb0dlZ1EwZ3BnQnJFcU93UGlDQ2RwRGFncnNnbkVjN2d4cDJscF9yQ1BKZnJtLXhsQ1BSbjBHaTItckhIeEc5SzhmUmgzZjJLbFVMYnY2cXB1UXowNWNPNlhzLWx5X0FKZDFaX0R6U0tyMzZLRm9VVGROZVNBVkoyWHg1MWRGcTEw?oc=5",
+      "title": "Tethr's Retractable Steel-Cable Phone Leash Offers Travelers an Added Layer of Security",
+      "snippet": "Yahoo Finance, 2026-12-15T12:51:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T12:51:00+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTE5fdFQ3YS13cDRia0M5MDlTcXEtR0JxOUFUNXp3TGlzYWxubFZfZV9oQUdtTlJHSE9DUEJueS1JRm1CVmpUaVhRTzVZcGNxand4cGhoWHpqT2ZJdlFDcVZ5Q0t0YUtiMzZBY1hocU5tdmk2TTgzbmVnSUo4TXRfVkFyaVc1LWVnbGhUdkdER2VfeDM0cTZrZEZ2TGZ0ODBUc0laXzVYTWFqRlJMTTBMVzduSG41TmdldUVVQTJMeDFsMC15RFRteGV2OHg2bWRzZC1IWER0SGszVGdzOHc?oc=5",
+      "title": "If the Airline Cancels Your Holiday Flight, You Can Demand Cash. 7 Refunds Travelers Miss, and Exactly How to Get Them",
+      "snippet": "Money Talks News, 2026-12-15T09:00:18+00:00",
+      "publisher": "Money Talks News",
+      "published": "2026-12-15T09:00:18+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.402,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaDZVNXR3ZWxmMzQxRnBRN3hEVVpUYll4SkIxNlZ0MllPTDRjRVVVOG5SaDJwNDJvblFSTGpmeGVrMlpVVWhPLUdreW94NUk5N0wwWHI1OWVHeGZ1dnFzdEIzTUF5V1NQSGE2N3Ita2V2NVNFTXZTN1A3U2NhZjNDZU5pOTRWenVoMGc?oc=5",
+      "title": "Wrapped The Travelers Companies Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "snippet": "CryptoRank, 2026-12-15T08:47:52+00:00",
+      "publisher": "CryptoRank",
+      "published": "2026-12-15T08:47:52+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQejV0eHV4UDhOcVZHaFYyM2haNUFDR2o5UnBlYXd1TDdsaEd0R2Q3bGdVdHlnU2tvNjJ1aXFkdWVmRl9ISWtKZldvUnlCZTNHMFA5STVBOVF0SzJ1dG5jUVdGSFVWWEcyTmV5cUtFWEE5QUQwZVp0Z3NZaWxsckhFTk9jUVlLUnRQZE1zOUJjTEZ0VkRKYV95SG96NS16Wks0M1pDdnhza3RxUQ?oc=5",
+      "title": "What Porter Pilots' 72-Hour Strike Notice Means for Holiday Travelers",
+      "snippet": "Around Prague, 2026-12-15T06:53:45+00:00",
+      "publisher": "Around Prague",
+      "published": "2026-12-15T06:53:45+00:00",
+      "published_date": "2026-12-15",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TRV/history",
+      "title": "TRV daily price history (Yahoo Finance)",
+      "snippet": "close 371.97 on 2026-12-16",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-16",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000086312.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000181/trv-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-16",
+      "published_date": "2026-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000180/trv-20261016.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-16",
+      "published_date": "2026-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1460500,
+      "volume_vs_avg_20d": 1.44,
+      "return_20d_pct": -6.44,
+      "return_5d_pct": -8.42,
+      "dividend_last": {
+        "ex_date": "2026-12-10",
+        "amount": 1.25
+      },
+      "dividends_ttm": 4.85,
+      "dividend_yield_ttm_pct": 1.3
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "MN",
+      "source_url": "https://data.sec.gov/submissions/CIK0000086312.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-10-16",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000181/trv-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000180/trv-20261016.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000086312.json",
+      "point_in_time": "facts filed on or before 2026-12-16",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 12412000000,
+        "latest_quarter_filed": "2026-10-16",
+        "concept": "us-gaap:Revenues",
+        "ttm": 48921000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1904000000,
+        "latest_quarter_filed": "2026-10-16",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 8318000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 9.2,
+        "latest_quarter_filed": "2026-10-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 38.62,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 204946347,
+        "as_of": "2026-10-09",
+        "filed": "2026-10-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 766000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-16",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 5861000000,
+        "as_of": "2014-12-31",
+        "filed": "2015-02-12",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 76233892694,
+      "pe_ttm": 9.63
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Property & Casualty Insurance",
+      "tier": "sp500"
+    }
+  }
+}

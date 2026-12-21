@@ -1,0 +1,323 @@
+{
+  "ticker": "MSTR",
+  "date": "2026-12-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-18",
+  "news_cutoff": "2026-12-18T21:00:00Z",
+  "generated_at": "2026-12-21T15:07:34Z",
+  "collected_at": "2026-12-21T15:07:34Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"MicroStrategy\" stock after:2026-12-14 before:2026-12-19",
+  "news_stats": {
+    "raw": 42,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 7,
+    "irrelevant_or_spam": 11,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajhKT3lhb2lhcjZkT3VCYkhwVjdNeDFzeEkxMHpfNmJUR3Z5SVZuSzJpLVhBM3NVeVNHR05URlUyWm8ySDRaNU5va2RlS2VZT1NEYnVDQmZ6bXU3WDJRM1RaSTlTeEpUbXE5dnJLY21Ebmh1bDcwTm9UU0FEdlE1MWdGZS0yVnlVdGU3dkVHb29ZVWI3cHZseEwxQWxFU1l2?oc=5",
+      "title": "Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks",
+      "snippet": "Yahoo Finance, 2026-12-18T16:10:59+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T16:10:59+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5czdhdS0taHh1TzNySWRFa1JmMGxlb0NkWlVwQk9IcWpuLXFQdnJvY1kyaXJ2aS1tV2VfRjJSQVhXSmtENTZoYUs1RGFabTYzWXlUeW9ES2xQM25ZdWVuVE0wVUZCQ1RsRzdrb21HRGMxdWw0elE?oc=5",
+      "title": "MicroStrategy Shareholders Are Paying $3.7 Billion to Fix a Stock Sale Gone Wrong",
+      "snippet": "BeInCrypto, 2026-12-18T13:19:17+00:00",
+      "publisher": "BeInCrypto",
+      "published": "2026-12-18T13:19:17+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnYtYXdYUmxsWDlFbURPMFJyQjE1TDRGS2RkSjVpVTRqbTQzQXFndzgyWGhqS3RiYlhmaFJMVjYzXzRodzBzTmg2bjFYRE56cnpCNjI5OGVIQ2RUdmtscm1kaDUxeFJfYmZCUGd1QmxMNG9LMEpWY2htaGQyVUNJa3A3TVAzNC1oNFhPaThWUjZLZ3hmWDhKajRNSmQ?oc=5",
+      "title": "MicroStrategy (MSTR) Stock Price Prediction: $56.18 tests support as analysts still flag wide upside to $215.27",
+      "snippet": "Blockchain News, 2026-12-18T08:14:00+00:00",
+      "publisher": "Blockchain News",
+      "published": "2026-12-18T08:14:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.637,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDR4VEFpc0FRYXR3VW51WjlYOS1RSDBGN0dvcmdWVjNkRDFMMHhBeDJOMTE0VTdCY2hBNmpIR3g0aUtPLWRtRldvdm9qWWRtdVA3S2NyRGduSndEOU8wYk9sN1ZzS3lnRVBHTVJsd2Vmb1BWcXFncmkxVzZxTFREcHMtRlNCWnRuczFkcw?oc=5",
+      "title": "Leverage Shares -3x Short MicroStrategy ETP - USD: Performance & Quotes, SMST Stock Price on CBOE Exchange",
+      "snippet": "www.marketscreener.com, 2026-12-18T08:11:00+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-18T08:11:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXUyUUpnWW1UbkY1dVJiX2RpSFhMUWtwaTZnZTVkTExoSjVnNHA4Qmo2U2RkR19ZaUQ2aHdtLS1Cc1pSb3ZGUmtqbVZfZHQ5QmtCVWUyeUdLdExxbW9qZDRYVURWMmVJSlZZaGwycTYzU3NyS2cydDFCZ2FjaFM3QlFzYWFJQlZRNE1jck1XWE9hTE96ZDRjVHNfYXRNUEx3Q3JCaXdMOVh6MGtk?oc=5",
+      "title": "Strategy Over-Issued STRC, Its Investor Relations Head Says, as MSTR Closes at $56.76",
+      "snippet": "FinanceFeeds, 2026-12-17T15:34:45+00:00",
+      "publisher": "FinanceFeeds",
+      "published": "2026-12-17T15:34:45+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWVoYjE0OEFTR21LdlF5c2ZSdzNRbzViYjM1WTRXbGRuNjBHZE9KSFoyb21PTy00Xzh6NjduZHlPMWVFQ3pTQ0hXRDN4MlFGZl90QUZRWGUybFZPYk1WRzBHQVRsWV9KX01GUDNQWUFLSWhTUnNNeEkwYnkwTklreW45YkhjeHpmcWM5LUlNRU9CVF8tdjNKRXh4eTB6UQ?oc=5",
+      "title": "A $10 Billion Clock Is Running Against MicroStrategy's Bitcoin Plan",
+      "snippet": "Yahoo Finance, 2026-12-17T15:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-17T15:00:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TSU5XR1dodUZIdy11TXdVNUp5SjRhWHNLWXBobTRVVjFrTHNRX21XZnVJN2NuSEw2RHJFQ2xpSVMyMHAwa3pCQW9XSVgyOHJKN0hEb2EwMG9qeW1YN3plTDEyLWFlTDBiZjdQcEttQ29GQkw0bUI3WFNWMVcxZw?oc=5",
+      "title": "MicroStrategy Stock Closes at a 52-Week Low of $53.63 After 26,967 Bitcoin Change Wallets",
+      "snippet": "FinanceFeeds, 2026-12-17T11:23:43+00:00",
+      "publisher": "FinanceFeeds",
+      "published": "2026-12-17T11:23:43+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvUEplRWdYZURucTZLWDFVZUFqWmFXSWpRdXpQQnRFLVNPS1ZkRVlta1FMVjk4b0FvcUFoeEdjNEg1R3dBaG1CclNVZG5zLW1HbF9rdmJ6UE4tbURjNVlVR1AxNi1XcWM3ZkxjQ3E5aWpCeW1veE9v?oc=5",
+      "title": "Strategy (NasdaqGS:MSTR) Stock Forecast & Analyst Predictions",
+      "snippet": "Simply Wall St, 2026-12-17T08:00:00+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-17T08:00:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaERrQkIyaEJzdWZBXzFTRktxbjBBMHN0ZGpBbzE1VWx5MnBZMkZWd3p6WG02emotWGVYTkdhbmJYTGJSU3BHYzJRUGpvSmhvV3IwZDg0anNjWDdQaTdtYmNFNkpHaFdEdC04Q2R1ZTZXczJzRzVwM3c2QVBQLUlabU1KdTVVbnAza2J3U2R0bXZWSHozbUpZRTUwRnJvUQ?oc=5",
+      "title": "MicroStrategy's (3,3) Game: From Infinite Flywheel to Death Spiral",
+      "snippet": "KuCoin, 2026-12-16T16:26:23+00:00",
+      "publisher": "KuCoin",
+      "published": "2026-12-16T16:26:23+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.599,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93Q1BDeXh2WV9rbTA3RzJHeHR5aWZHeVNyMEN0WkpYRTF1RXczMXc1VEx4UDVXY2syX0pveXJLd2JGNW5jUWJPNFltM0JYUmtDcFB1R0wxa3BRV3V2dU1hSndleGdwdDY1ZFE1X0cwcw?oc=5",
+      "title": "MicroStrategy Inc (Derivatives) Price (MSTR/USD) Today | Live Price, Market Cap & Chart",
+      "snippet": "Binance, 2026-12-16T12:19:00+00:00",
+      "publisher": "Binance",
+      "published": "2026-12-16T12:19:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm",
+      "title": "SEC 8-K filed 2026-12-16",
+      "snippet": "items 8.01",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MSTR/history",
+      "title": "MSTR daily price history (Yahoo Finance)",
+      "snippet": "close 59.15 on 2026-12-18",
+      "published_date": "2026-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001050446.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6199 Finance Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-02",
+      "published_date": "2026-11-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261026.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 36933825,
+      "volume_vs_avg_20d": 1.05,
+      "return_20d_pct": -31.32,
+      "return_5d_pct": -1.68
+    },
+    "company": {
+      "sic": "6199",
+      "industry": "Finance Services",
+      "exchanges": [
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq",
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001050446.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 8,
+      "10-Q": {
+        "filing_date": "2026-11-02",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,5.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261026.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/mstr-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 3800,
+      "value_bought": 0,
+      "value_sold": 212762,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/ownership.xml"
+      ],
+      "net_shares": -3800,
+      "net_value": -212762,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
+      "point_in_time": "facts filed on or before 2026-12-18",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 125427000,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 495083000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 19118933000,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": -14512166000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 47.78,
+        "latest_quarter_filed": "2026-11-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -52.33,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "cash": {
+        "value": 2501456000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-02",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5669745000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-02",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Technology",
+      "sub_industry": "Software",
+      "tier": "ndx"
+    }
+  }
+}

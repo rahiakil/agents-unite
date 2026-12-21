@@ -1,0 +1,338 @@
+{
+  "ticker": "ANET",
+  "date": "2026-12-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-18",
+  "news_cutoff": "2026-12-18T21:00:00Z",
+  "generated_at": "2026-12-21T15:15:24Z",
+  "collected_at": "2026-12-21T15:15:24Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Arista\" stock after:2026-12-14 before:2026-12-19",
+  "news_stats": {
+    "raw": 56,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 9,
+    "irrelevant_or_spam": 7,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVpKcmpielllVFpiaGxfZTdUM0lUUE9fV0NOV0gyQVdVZldfMUdVN1M4OHg0WkdpYnFIemtOQ1NJcUFVTExqOVpFYzJQekRZYmRkNy16NGVUdEpCejBaZjRaSzlqSlIzSWZ2c2pNSkZjX19qODdzUDFkN1JoQlBEZFlId3VWdjIyYlZ0Sm82X3FnMUh1Smc?oc=5",
+      "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
+      "snippet": "Yahoo Finance, 2026-12-18T18:33:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T18:33:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1hNcUFUamloSVRuVDlqeE1uMG5GTmVnb1YxUHU4enE2NDdlOFFPTHdMMkw3OVFCMUJzM1BLdkJiRW9oNTBOWjBWTVZIcFdKOVdKZlo2V2JYQTF6TDFBZXV4VW8tU1hZeUFBRGRDS1VlMDFpT3BwWS1zWGpaeXA2RDFYd1JVREM4TWhjazBZZC1vNDYtUHpVY0xLVGEzdVlJNEt0LVhxa3B3bXJEYmc?oc=5",
+      "title": "Is Arista Stock Paying You Enough For The Swings?",
+      "snippet": "Trefis, 2026-12-18T14:48:17+00:00",
+      "publisher": "Trefis",
+      "published": "2026-12-18T14:48:17+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZkNNTmMtMHBzMVZMa251TVJMaTY1MDFsTmYtMG40TGFZcm9IWFNBdFg3LXAzY0FnS1VPSjk1ZC02OXhWVGlmbHNsYTZwdUEzZlN0UW51eEY4Z2VoVWVEclVRSkRMaklRMFRSOTRPaE8xeExFLW96Vi1Md2YyTnVnWTZmQUJGQmNvSEFVZ1hKNDJVYndpaDhydWpFdzh5b2RmZGFMeGtBam8teDJvYnhXNVd0Smp2YUpmbnVMN2Z6R2ZjSVFRYl9n0gHMAUFVX3lxTE5SNnYzR01FOWh6V0puamRlSGJUei1LUTVVT2Q0NGViZE02YjBDdlljY29DX0hEVkc2QnF6NTY2b2dJY1VqVVhLaWw0UXpna1Yta1BxUTNRT0FSMzB0MTdUN0NUR0JmcENjTDNCakhScUhnZXdRclFZaFdQYnNmSXhwd2o2OFBiRDJ5dDd4R2NJVmFLcXJhN1A2d3dNbDU2YWh3clliczlYTzQydkx4Wkt3MkRSdFVlVFhsLTVTZDVKZndsOElueE1CMnJyYQ?oc=5",
+      "title": "Arista Networks (ANET) Stock Could Be 22% Overvalued As AI Demand Builds",
+      "snippet": "Simply Wall St, 2026-12-18T09:11:01+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-18T09:11:01+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYmI3ak9zOW5kVzRzOXFTM1JWSE9SVVVLakVoOHVyLUtUQ2ZRRmlpc0t6NjA5VlZZQ1Q2aHBvdHE2ME5HWnhJdE5RcmNIQXV4UEtsRkdwYndfVE1KUkowSExhd3RKMl83bXR4UFRKejR6UGxHZkVfb1FQN0lZVnJiX2xBVHQ5ekFrcmNiSHAxd095ZlVWNC15Z3psOHZvRE9ramFvQU12U0tfenhRQUUzbkdzRTBSRE52?oc=5",
+      "title": "Andreas Bechtolsheim sells $57.4M in Arista Networks stock By Investing.com",
+      "snippet": "Investing.com India, 2026-12-18T05:50:40+00:00",
+      "publisher": "Investing.com India",
+      "published": "2026-12-18T05:50:40+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVhPSWU1a0g3RURHUUIxM3MzN01RODJucVJCVGhON0lOTTBaUGphRUZET29VTEdSRUlWbVhmZHhyTDI1V241YlpjNEtZcmtjY0ZXRlY1T1dJam00RllLTTkyS2s3OEV2amRYRHNuaVFJOTJ5NUtFaWVvaFNKSU1hanh6T0lIdEVrNXJxVXd5eWwwaWw0Z2l6REhJdW5BT0Mzc0NQTXhLOGwxUHZMaTI4aW5TOTZkMVlJN1E?oc=5",
+      "title": "Arista Networks (NYSE:ANET) Shares Up 7.7% - Here's What Happened",
+      "snippet": "MarketBeat, 2026-12-17T22:25:24+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-17T22:25:24+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlpQTTlzOXZxVnh6VkY1M016cmRrRHVneFI0TUQ0SGxhY1pLbE1HNlVFeFhzeWNGeGZHOGhPR0N5VS1Ua3F1aUlzWW1xVXdBRWUzUk1KY3FOU1hhM1JnVi1QeHl3aGdnNGZyTTdDY1UzR0g3UmxqRzBtanRaZUpUc3o5ZXR3TE9tVWhNWWhUbTlmLVJFTGNjeG1kVTlBRjQ3ZjMtQkRxUEljYWlfRGVaRVRjWEVWMFVieTBBMXluUlJQSzQ?oc=5",
+      "title": "Arista Networks (NYSE:ANET) Stock Jumps 6% Today as AI Networking Names Rally on Chip Rebound",
+      "snippet": "kalkine.com, 2026-12-17T19:34:00+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-12-17T19:34:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.807,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlNZa1NnY0x4YV8yMjY0TXlqZmktajZCcy1xQzgxT3ctM2RRX0xLZ2I3WWc2X0pGTjEweVJRVnp2Q0ozVUZMa0VMNkYxenZZbWVfd0NMWFh2NjRvOXpQWUtaSnZ1UFpHdmt6VjdXZTh0bmRjTEpWMnVsWTByNW5sRFc0cExtbUNNYU42MlZ3X203YThEVzAtM3MyQks3WGRHamZuVWlxUXpFT2s3SkE?oc=5",
+      "title": "Arista Networks stock hits all-time high at 217.47 USD",
+      "snippet": "Investing.com, 2026-12-17T19:03:21+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-17T19:03:21+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGc1VEJqSVNjZDZoTFExeU9SOVRrV3VuTGJpSjRXamtkbktfVVhPY0NKMzdhdk1hdzNOS2Z4V0UtQUtUdExYbV84VWEwREVyWmlFLU1keUNReFRJTmRfOE8xdldCT2V2TktiRlIyc01LWmNPSkFVZ1Jwa0lMREo5NHozLWxTdC1UR3R6X2o5eUxoVkIyOWhtX1h1Y05tQ2pvcDdiWjFJNUZyV1BMM19HOWZxTS1QQWZORktzTl8tY0c?oc=5",
+      "title": "Arista Networks Stocks Climb 4.5% as AI Networking Names Rebound",
+      "snippet": "TradingView, 2026-12-17T17:55:32+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-17T17:55:32+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlJKMXJnTnV6bU5uV0N2N3U3YXdFdUI2WkR0Wjd6ZXpoVUlVd1NqekpuUnRjTHdxWUp3T2FIa00zNS1PZ1RRODJTbGx5TFZNTFB1Ny11aFgtaWtGYjZWV2JqNU82cHlQUVZqTDZSVHN6bXdLSHhNZVZYa0pPdjZ1T3lZYU80bi05MG5F?oc=5",
+      "title": "Arista Networks Inc Stock (ANET) Moved Up by 4.08% on Dec 17: What Investors Need To Know",
+      "snippet": "TradingKey, 2026-12-17T15:15:51+00:00",
+      "publisher": "TradingKey",
+      "published": "2026-12-17T15:15:51+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkY5blJINGkyOVJLNnNxTldxaWV3aVpJTHZlYk9DeU9hbERseVM2WHdqSVF3bnp0VXREVS03dERsNHZ0TEhqSUFuandWRTl0VHB3c3ZOS01HUFVxekd3MUJVc1JGYU9XTmV0YVN0T2h5YTNwRVMtSkM2bXNJMzFzNHNpdHgtTzU0UkEtQWRvNFA4TXBG?oc=5",
+      "title": "Why Did Arista Stock Jump?",
+      "snippet": "Yahoo Finance, 2026-12-17T13:08:26+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-17T13:08:26+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ANET/history",
+      "title": "ANET daily price history (Yahoo Finance)",
+      "snippet": "close 226.2 on 2026-12-18",
+      "published_date": "2026-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001596532.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3576 Computer Communications Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-17",
+      "published_date": "2026-02-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000336/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000332/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000330/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000328/edgardoc.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 7911985,
+      "volume_vs_avg_20d": 1.94,
+      "return_20d_pct": 19.31,
+      "return_5d_pct": 19.33
+    },
+    "company": {
+      "sic": "3576",
+      "industry": "Computer Communications Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001596532.json"
+    },
+    "filings": {
+      "form4_30d": 30,
+      "form4_90d": 44,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-17",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 5,
+      "buys": 0,
+      "sells": 22,
+      "shares_bought": 0,
+      "shares_sold": 307250,
+      "value_bought": 0,
+      "value_sold": 58835022,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000336/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000334/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000332/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000330/edgardoc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000328/edgardoc.xml"
+      ],
+      "net_shares": -307250,
+      "net_value": -58835022,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
+      "point_in_time": "facts filed on or before 2026-12-18",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3657600000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 11890100000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1560400000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 1240603511,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.24,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.77,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1263402335,
+        "as_of": "2026-10-29",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2289600000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 0,
+        "as_of": "2014-06-30",
+        "filed": "2014-08-08",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 60.0
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Communications Equipment",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "ticker": "PYPL",
+  "date": "2026-12-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-17",
+  "news_cutoff": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-22T19:54:44Z",
+  "collected_at": "2026-12-22T19:54:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"PayPal\" stock after:2026-12-13 before:2026-12-18",
+  "news_stats": {
+    "raw": 36,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 2,
+    "irrelevant_or_spam": 9,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hOVZuWHhGUThVZzQxZFVsZTZ2SERsSkhrcHN5cVVubmgtc3BfWTZCM0RFOElnckdUOGkyX0hUSmpPdmtPN0dQTDI1Uk5ldjRZWFpwcUVmRV8?oc=5",
+      "title": "Does New Product Chief Change The Bull Case For PayPal (PYPL)?",
+      "snippet": "Webull, 2026-12-17T20:47:32+00:00",
+      "publisher": "Webull",
+      "published": "2026-12-17T20:47:32+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTW1lNDF3SzVBVWxlUnVBeDhVRGMtYkFwZ3B1VUR6emo1Qkg5Tk5EaGpHdFZlLU9xLXZ3VDI3d3lQdTZINXl6SVZHeEViWXdJTVBWaHJoSmF5cVBoMW9lS05kMVNwN0J2NkNXS1FhMFJaUkQ2TE1rVE11MWY2VWRiMFVockdTR01vcTFv?oc=5",
+      "title": "eBay Paid $1.5B for PayPal in 2002; PayPal Is Worth $44.6B",
+      "snippet": "FourWeekMBA, 2026-12-17T19:40:45+00:00",
+      "publisher": "FourWeekMBA",
+      "published": "2026-12-17T19:40:45+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.226,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc1l6VnpITUxVdTFZaEV5R0paNFZrcUhFSTN4eDdUVjVHUHoyelVJN09Jd0V2TFpHTVlXaE81cjVIN2tTYTNrTEJaRHl0dHJkdGE0OE5hR1hXMVJnbU5BT2dBS1VLNHdQNkkxMDNlVDJOSGtiUVIyMVlvWGV6NDJQYWtZeTM5Sl84U2pOQjVIZFo2ckxISENjZ3JzZFVPRFk4Qmw5YnNmNFJ0bk9iSWdva1c1LUpvRlVNdGFoUEIyME40RHZaQ0w2eEFSbnVWaG9PRkVaR0N3dDQ5NW12d1REUg?oc=5",
+      "title": "American Express vs. PayPal: Which Stock Is a Better Buy for 2027?",
+      "snippet": "The Globe and Mail, 2026-12-17T19:12:32+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-17T19:12:32+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTNWWG1Ha053Y2FlbUFTcWtpME1saGxnc2xIWXVzUzBfdXRBd2ZhRmlGc3QwdnJlY1V1R09vQmdKX2pXN09KZC1ZMHRDQmFNUVRMdXFZeW8tQkV3QkZiNER2a3ZKZW8zbVNYSEVmS01OVHo5ZmdJT09LM3pDMllTWGNtUmhhRVU?oc=5",
+      "title": "An analysis favors American Express over PayPal...",
+      "snippet": "Pluang, 2026-12-17T16:33:25+00:00",
+      "publisher": "Pluang",
+      "published": "2026-12-17T16:33:25+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3czOExYRlNhRklPa2xNdmV2cVVURHBQUXlmdXFRNTlwZ1dEa2dkM2ZIWlVfekpSNER4NlMzUlJWYktrck4zaUxOYTlOMS1neEV2cjhzdGM0Tnp5eF9ZTWxZVU0zUEFTOHFsMnBKSk5TSXVvOHM0MUY0bmRac1BGMDZWMlE4N3BjY3dXOEluY0U2dG15ci0tQTJoUXNpOElnMVRNdHQ1QjhUYzZOU01RaTAyMjdrR0lYVXZzUGJyaHM?oc=5",
+      "title": "PayPal evaluates strategic alternatives for Zettle: Axios Pro",
+      "snippet": "TradingView, 2026-12-17T15:05:33+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-17T15:05:33+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTJSb0FCRGFvVTFzbmtMRUQyd1I5UFZBeEY4d3VTRDJ5UzllY2R1ejBlYno4ZjRxQlhzWE5RcTlNejJjWkI2cjlQZmpHbXJ4ZzdqT0lXLW45UUR3RzdDVU9fdlVlMkJac3FVMHBYWjBLQmZOTjNBZmdISlA4MVhiZEt3MTYwMFZCX0xNUks3bFFIS0xzMzhPQ2UxRXIxaUhXdVd0UlQ1aTRQYlQwOVFuaVVkeTg?oc=5",
+      "title": "Autonomous Research Adjusts PayPal Price Target to $46 From $51",
+      "snippet": "www.marketscreener.com, 2026-12-17T13:26:00+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-17T13:26:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xV19WNW1QOWpGWE92NXl1Y19OeGRDeml1NjU2Y0FjU3BZQ01aVmxQY1FFNEZoazVOcTVnOFA3Sk5Cc0ZpNXhzOG83Znp2Mi0wUXYybzctMnBzZw?oc=5",
+      "title": "PayPal USD Price (PYUSD/USD) Today | Live Price, Market Cap & Chart",
+      "snippet": "Binance, 2026-12-17T03:38:00+00:00",
+      "publisher": "Binance",
+      "published": "2026-12-17T03:38:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1dOVVJzdmNzYjRlaUNmOUxkZllPWDlPZGFDV2lZSjlUZWt6Ni1UQ2FpaUxoR3h0ZEMxcV9OOVhJZmJZa3ZUVjB0cFg2RTZxOUxrSlRrV3N1NUNsRGZCRmpZMEZEdHp0NUd4Q1dJYWZocDQtNTBmTmxzMkhfNnRQRjRuNXAxQ1RJaGFzSm5wWVBKX0hH?oc=5",
+      "title": "Paypal (PYPL) Stock Moves 1.17%: What You Should Know",
+      "snippet": "Yahoo Finance, 2026-12-16T21:45:05+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T21:45:05+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnNFdkpNRXFfX1RxNmdUSkZCbzNsUmVvbVpmUE9RZVVwck5vM0RoRDFneWhMa2g2Z09hc1pGZFQtVUMwVWVUOFpqUll5Zm1CWl9FZ1RRdjM5MEFJZkhzZWVsa21aQmxhaWM2Mnkxc1BldXh4U3lvaVdxcXZuZ0prS2ZTNHNMS1UtYUxMcVJTN2JkLVdZWXpxMlhZMVFQRjVpb09UelRQVnlXdFk4LTNsak53TU0?oc=5",
+      "title": "PayPal\u2019s Bedi Has 2,266 Shares Withheld for Taxes",
+      "snippet": "StockTitan, 2026-12-16T21:31:12+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-16T21:31:12+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU1NOUFlU2RqdmVZQk91LUhNazRjX0w1T281cE12WkxoOHdqMmJSWllSSzk5WGk0ZzBlN1JwTUlGbXVya0JjLURVQjZqQmtQWVRmSW5hWG8taW9PZVNPYVRqaG00LXJvS05OVk5ZbkxEcG9ZZU5FWm5rOGJaZUFfbDhBNVA5QS1ZZk9CempweENfV1VXbzRmWUg3YkhrQ3haaFk1YTBFeFhuZlJNWlVSNnlxMWo?oc=5",
+      "title": "PayPal Chief Fin & Op Officer Miller Receives 12,004 Shares",
+      "snippet": "StockTitan, 2026-12-16T21:30:39+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-16T21:30:39+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PYPL/history",
+      "title": "PYPL daily price history (Yahoo Finance)",
+      "snippet": "close 54.24 on 2026-12-17",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001633917.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-27",
+      "published_date": "2026-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-03",
+      "published_date": "2026-02-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl-20261027.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-27",
+      "published_date": "2026-10-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499437/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499431/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 9767130,
+      "volume_vs_avg_20d": 0.79,
+      "return_20d_pct": -6.31,
+      "return_5d_pct": -0.59,
+      "dividend_last": {
+        "ex_date": "2026-12-04",
+        "amount": 0.14
+      },
+      "dividends_ttm": 0.56,
+      "dividend_yield_ttm_pct": 1.03
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001633917.json"
+    },
+    "filings": {
+      "form4_30d": 13,
+      "form4_90d": 17,
+      "10-Q": {
+        "filing_date": "2026-10-27",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl-20261027.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-03",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499437/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1633917/000119312526499431/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
+      "point_in_time": "facts filed on or before 2026-12-17",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 8584000000,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:Revenues",
+        "ttm": 34295000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1073000000,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4727000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.26,
+        "latest_quarter_filed": "2026-10-27",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.28,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 830658298,
+        "as_of": "2026-10-21",
+        "filed": "2026-10-27",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 20089000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-27",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 10939000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-27",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 45054906084,
+      "pe_ttm": 10.27
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Transaction & Payment Processing Services",
+      "tier": "sp500"
+    }
+  }
+}

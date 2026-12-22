@@ -1,0 +1,327 @@
+{
+  "ticker": "TFC",
+  "date": "2026-12-17",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-17",
+  "news_cutoff": "2026-12-17T21:00:00Z",
+  "generated_at": "2026-12-22T19:54:44Z",
+  "collected_at": "2026-12-22T19:54:44Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Truist Financial\" stock after:2026-12-13 before:2026-12-18",
+  "news_stats": {
+    "raw": 23,
+    "no_date": 0,
+    "after_cutoff": 5,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmJSVGQxQ2ViN3Vvc0FpTk8xX2RQblBfZWp2MXpna1dYWXppQjl0OXZFaTBucXlpTzNVdzNOb2VZVHN3TWc1WEJMWWNydWI5QkJQUllJMm41SnI0TXcwMlZ6dHRhT3RxVjhpanR6RHUxdGk3UDVFYkV4SzJ6TlJZeDVQQXJfSk9tZHBOT3pEaHI2NTVQYVV4NjRfX3FnU2NDQ3l1OWJvLW51NG9QWmdvZC1CNDcxWk9nVXRVVDEzb0x0M2o4TjJZ?oc=5",
+      "title": "Truist Financial stock appoints PSEG chief Ralph LaRossa to board",
+      "snippet": "AD HOC NEWS, 2026-12-17T15:42:04+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-17T15:42:04+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSURqUjdZenJGTlJteDRLckU3dFVTTEw1eHZzaE5oUF82aTF0ZzA5QnZac3gxcGRWUFdFbDY1QUV5SzNsaUNOV1ZYWWEyNTJMOGpURVFScllUdHNjdnRFSmJfM0VQbUN1OXpFMkVFS05JYXMyM3hqeVdTTFNhRUZ4NnphSkdBZmxhbjNzTldGaDdWTXhTMkowSVE0RExlV09PTkZha3JsTksySUlfUWNVQWVzOUpYbUp4VEJIb2xmS25pVTVHSWh3eDlMZS1VZS04bjhoYW9UcEg4OVFkWHplVGdPRE53OG1XQ1NIUm43dEp1aHphV3VUUGIwS2xYVFZKMVVZQVJta2dheUJuUlE?oc=5",
+      "title": "Bank of America (BAC): Truist Financial Maintains \u201cBuy\u201d Rating Despite Modest Price Target Cut to $57",
+      "snippet": "The Globe and Mail, 2026-12-17T07:59:24+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-17T07:59:24+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTNDNXRpWGRKZF9aZjIxdEZYYTU5c1Vfc2xvMnY1RktRVDktUmZPYUdiWkxILW05TmwxSlRpUEdnZzlGdGN6VHVWaUhiNEZpZmVmbVVfdlRPUHpMRG1mT3JoMC1hLUFXVHRxbTY4LXdWTmdXWmRPREJwZDlGMEZoZFVRUVhHWDVSRFE1RWQ2N3JYaDUxRk52bUFnZGxBM0VCcnQ5ZTY3WV9vQW1aQmhNNzdhaXl2TUhMZEpHM2pfeFI1ckFyWm5ZaTF5THl4bFJWR2ZhRDZZSVZFbUxldkpFejA2NzhrZw?oc=5",
+      "title": "Truist Financial Corp. stock outperforms competitors on strong trading day",
+      "snippet": "MarketWatch, 2026-12-16T21:50:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-16T21:50:00+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQnU0eGhIcmF0Q1pZOUJmZ0pIN3VrZXVpcDA4UnZEYTVMaEFHc2w1Y0lSY1BvMWo4ZVo1b2FvbmpQUnZfNDQ3RmtVQUFybXY2UFlTZkcyR2V1R3pkNm5FWkVWQ1Rwd3diQ0ZvUVJjY3p1dkVLSHRnZmVEd2FTalNnRkNBYlZFQXpBVjZ1UHlYT1hZNkl6bUdaNEY3V2Fvb0t5blNrRkVoMkVuUzJCa1ZsTjdoT3VwMGE4WFlHSWx4TExrdlc0TE1IbVR3?oc=5",
+      "title": "TRUIST FINANCIAL CORP Initial Statement of Beneficial Ownership",
+      "snippet": "StockTitan, 2026-12-16T21:44:16+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-16T21:44:16+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR19yWTEtdkd4SFdiQndVdmpTZHc2NGdKWGJ1NTduanZ5dkdmTGoxdjZhMV9yU3BsSEdHMkx5VVM5cWdyenU3ZmtsWU5RNDdNUGg1TVRWRUItUnBCMEptcElSSE5zcHJFR3g5dDJJOUlydEpXME5pNm9DZHB6QmEwWVhOSFJYZkRwZjNIN09ZVmQzQnlycGVQTEhfNXhrMnhySmdfdW1lNXU3V0YycEE?oc=5",
+      "title": "Truist Financial Names Ralph A. LaRossa to Both Boards",
+      "snippet": "StockTitan, 2026-12-16T21:32:45+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-16T21:32:45+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzM0UE4xeUVnVm81Wm9iVTVnXzVzOUlwX2tscW9lNXgtektST2RsRWtzX0plMnU5OWRmOWxpR010R3ZFb2M4QWl4cE42SHNmdmJ2RGNfc29Fckg0eHJWZXJ2R1lIbV9TbmdISHRvX2ZQVk5aNXNsQjlUVDZrSXFSQ3U5ZnU3dGVYMERSQUswdFFWeUktTWJhN3BmYnN2YW9uSzItTXRmODZBRkNGWWhEdW5MRm5scS1fVVU3MndpYUxxU1l3WklkbVowenNyWGM?oc=5",
+      "title": "Occidental Petroleum (NYSE:OXY) Stock Price Target Cut by Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:38+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:38+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ3l6cnNfMG5YS241YXlpbWlkZ0tZaTI3NHVmbEE1WnE0S1lwMUhfT3RpZUNhQngwWHBnNUlpNDhHY21STTRnQ0lJeXNrMGU5ZG91T2N0aVZjSHp5VFg5emVtVjV4Ni13blktZWRWTmNnZWNNUTZoNWJRX3Z5QnNDN1h3Z0I4Q0cwdTdwNlRjai1RSGtzakxkT1JzdkxudGIwN214aTY5cklYN1pyOXVPem1hRkNkamdLVjY1X2puWm1iNVpsRE5XVHZiN015amM?oc=5",
+      "title": "Targa Resources (NYSE:TRGP) Stock Price Target Lowered at Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUGJZSXVIV1V4NlpBSGNvWDRrZWM0XzcwTUdEdW56cnYyXzNCUkM5TTJEVXZJYVhkalFGMl9QN0pMcERQeTNVSkQtQmNIY01DTkN1dmJyVURFQkQzQ21SZ1hLZTNDMWtpeE5PUVlSTzZNTHMzYUJsV1VaYzcwMnlCRnpKeS03QlI4Y3BZanloclRBZDNQa1NRWkxLd192dEJoUkRFdVZQbTBOTGFPY1BlblgwYkFGY1dfSElWSS1WRHA3QVp1dmVpOA?oc=5",
+      "title": "Ovintiv (NYSE:OVV) Stock Gets Price Target Trim from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2M1dDExdHZjOFZRMDRXellxcV9xM2lmQ0FxYVJici1qOHRKTE5OMTBnVE0zU0pjNWxhWTVSZ1VMdDVIWndTa295OHdvV3FVVDYyOVpMX2ZtSjVnaFQ0WDk0dW94SnV4ZFg3VE5nRGdVd2FhRmhRSWtPYzhZQXNSUzBMdlVCeU15SGtCVjVwM3V0SWRSeFYwdGsyRXoxa1dtNmc3MHRPTGg1QV9tbGM1WTFPX3JDQU04dkcw?oc=5",
+      "title": "ONEOK (NYSE:OKE) Stock Price Target Cut by Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbGc5X0FCRXF5Ym1zaG1SMERmNEJ2MWRkSXF3OG1SVzhoZVp6cDJ6M3VpMEsxWDRjVHVmMjFmdkRNbWdhUlYwMWhuRVlQSFRhc0VmaFBmWmF0OEcxYWJYOWdid283eDJVaHlRQkg1cVVmSlJPVXkwcUthTng0enRabU1NTFpJczB4WUZyeHVjQnU4YWxYaEo1al8tOTREZ0dTME5PcFg4MlMwa2tDQXg5c1B0R090TldiYS1pVzZRWFZ3RDAwWnc?oc=5",
+      "title": "Mplx (NYSE:MPLX) Stock Gets Price Target Trim from Truist Financial",
+      "snippet": "MarketBeat, 2026-12-16T17:13:37+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-16T17:13:37+00:00",
+      "published_date": "2026-12-16",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000135/tfc-20261214.htm",
+      "title": "SEC 8-K filed 2026-12-16",
+      "snippet": "items 5.02,7.01,9.01",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/TFC/history",
+      "title": "TFC daily price history (Yahoo Finance)",
+      "snippet": "close 41.88 on 2026-12-17",
+      "published_date": "2026-12-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-17",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000092230.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000129/tfc-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-24",
+      "published_date": "2026-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/tfc-20261016.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-16",
+      "published_date": "2026-10-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000137747726000005/f4_a1eus00000aelzfmav-live.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 8317625,
+      "volume_vs_avg_20d": 1.55,
+      "return_20d_pct": -12.27,
+      "return_5d_pct": -2.45,
+      "dividend_last": {
+        "ex_date": "2026-11-13",
+        "amount": 0.52
+      },
+      "dividends_ttm": 2.08,
+      "dividend_yield_ttm_pct": 4.97
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "NYSE",
+        "NYSE",
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NC",
+      "source_url": "https://data.sec.gov/submissions/CIK0000092230.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2026-10-28",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000129/tfc-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-16",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/tfc-20261016.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-24",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/92230/000137747726000005/f4_a1eus00000aelzfmav-live.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092230.json",
+      "point_in_time": "facts filed on or before 2026-12-17",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 6030000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 23966000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 684000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 4869000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.57,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.94,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1198488000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 45472000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 53373000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 50192677440,
+      "pe_ttm": 10.63
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Diversified Banks",
+      "tier": "sp500"
+    }
+  }
+}

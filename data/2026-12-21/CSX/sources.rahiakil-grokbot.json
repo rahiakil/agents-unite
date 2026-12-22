@@ -1,0 +1,279 @@
+{
+  "ticker": "CSX",
+  "date": "2026-12-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-21",
+  "news_cutoff": "2026-12-21T21:00:00Z",
+  "generated_at": "2026-12-22T20:33:16Z",
+  "collected_at": "2026-12-22T20:33:16Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"CSX\" stock after:2026-12-17 before:2026-12-22",
+  "news_stats": {
+    "raw": 38,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 18,
+    "irrelevant_or_spam": 10,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3FqYnkteTROZDN3R0QtVnB0MjBicDIxdWp5SlNvNmFQbW5GWlB5MXRPYnBvdHNTYXdKVGQ4N3dCZDV6Q05HbWpHU0ZERnB2NlRBTnFiSDEtMnhjUEkzRXYyRVF3R1ZMdkNlM1J3Z0lXbFI4ZVBwTEFaTmJVajN4U051cGpOU2xNUmNCRjA1ZnpVNTN5NVdr?oc=5",
+      "title": "CSX Strengthens Railroad Safety With 24/7 Operations Support Desk",
+      "snippet": "Nasdaq, 2026-12-21T15:54:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-21T15:54:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.818,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYWJjbVNlemppS3ZCQ256MXEwLUJmVmhpMzN1bXl6bWcxS0oxdXRhdTVFZ2ktZVZlWU1ick51M2RBTC1scUR0R3dzdVJuSFNIVEkzWkpFTTVPUW9DMWdFN1V3dFVFekdpTVJwUE1IY2t3X2hvSFRESXBQOWt3OXkyd1kySWVwUFI2Mk5SNGliZFVxcHNvM3VoVUxueEhvWkFZQWFMMWg0dE5QZVRhZ25kNFRyckJZZw?oc=5",
+      "title": "CSX Corp. stock: Commerce rescinds rail coupler review",
+      "snippet": "AD HOC NEWS, 2026-12-21T14:42:57+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-21T14:42:57+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHF5b3BFVVhoYVZpV01DYmgwY0xpa3Y5cFI4eXMtMGt6UGg1QzRicTRkeE1YTXVFUTg5Tmw2T1M0VTJzSjY4Y0dPS1ZuQnVoOXJfMnBrT3dkTUhlWWVjenVsU08wUlZCeVJ2Y3JnV09zdFdMZHMyNUZkaXcwNS1kaEJCRE9uN1lk?oc=5",
+      "title": "CSX unveils No. 200 locomotive after nearly 7,000 votes",
+      "snippet": "Railway Supply, 2026-12-21T08:28:38+00:00",
+      "publisher": "Railway Supply",
+      "published": "2026-12-21T08:28:38+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS3BveEo3YVg0cGhPTDIzM1NMYklLVURTLVRwOG83Z3RpRHY5N25TWUt4d242YkJDQVdWTHpiVDQ4MUs2RVNwb3RtUm40TG1HREN2U0VMZXJxa1l5Qy1BN0dkZWQwOUlRZ3pyeW1tU3lUdVdNYlB3V2IxSjQ3M1BpUDQxWVZuTW1NVW5peElB?oc=5",
+      "title": "Union Pacific faces BNSF, CSX push to see second TRRA deal",
+      "snippet": "Railway Supply, 2026-12-20T10:21:04+00:00",
+      "publisher": "Railway Supply",
+      "published": "2026-12-20T10:21:04+00:00",
+      "published_date": "2026-12-20",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQjU5UUMtOTdIakxRU1ZsaEVmWlpPYjgwUHh0blljRllacnlPRmZDcEs0SlBQdmo4WUJncUZDOWFZWTlWTEJNMlBOck81NHJ1T0RJcnlXbDhDakMzTE9GOEpYMTlpMm5GaXpoTmNCY3ZPOVExcDBuc2JkOVNGNUlta0E1R3RfcHJvYkN6cU9US1hyQ3Fsb1pjc1FuUTNJS2szUGNpdElpM09aZ2xtSGVzS09VVEZJWXBnSFN6OU81ZExpSS13?oc=5",
+      "title": "CSX Rejected at $49.09 Resistance",
+      "snippet": "Stock Traders Daily, 2026-12-19T18:56:02+00:00",
+      "publisher": "Stock Traders Daily",
+      "published": "2026-12-19T18:56:02+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.511,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWRyMWdDYjk2SVcyN0VTclBsWUE4RVpxSkJ3U19GZXBiN2RoU2JnZjFUUkU0T3N4VjZ6WTVTOWFYT2w3dXVxbjFPclhoejgwaFRKVEcySHoyOU5rVFBORWdsZmo4a0hUSktZMnM0aEpQS2htQkR5aHZJOXVDS1hXU1RCY3F0dUNYeG1zNWdERkJrMl92c2pjaEFQVzFGdHpnMk5HRTlXZXNuZl9FMzdFNEp3Z2FxazV4TlNwdg?oc=5",
+      "title": "CSX Corp. stock outperforms competitors on strong trading day",
+      "snippet": "MarketWatch, 2026-12-18T21:40:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-18T21:40:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4ZHBKaHB0V0VwcUR2bHdoT29GYWlINmJaTGhlbmtoYmxucFlaYXo2ZkdDeThyOUlWOWJhR29HdHJxRUdkRGp2Wmp0blA2LThUNTBsUTdRVkw3N1lMSUdnUFhoTUU?oc=5",
+      "title": "CSX (CSX) Stock Forecast and Price Target 2026 $CSX",
+      "snippet": "MarketBeat, 2026-12-18T08:00:00+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-18T08:00:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "day",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CSX/history",
+      "title": "CSX daily price history (Yahoo Finance)",
+      "snippet": "close 48.1 on 2026-12-21",
+      "published_date": "2026-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277948.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000277948.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4011 Railroads, Line-Haul Operating",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000040/csx-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-21",
+      "published_date": "2026-10-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000039/csx-20261021.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-21",
+      "published_date": "2026-10-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/277948/000119312526501342/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 11680485,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": -2.04,
+      "return_5d_pct": 0.48,
+      "dividend_last": {
+        "ex_date": "2026-11-30",
+        "amount": 0.14
+      },
+      "dividends_ttm": 0.56,
+      "dividend_yield_ttm_pct": 1.16
+    },
+    "company": {
+      "sic": "4011",
+      "industry": "Railroads, Line-Haul Operating",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000277948.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2026-10-21",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000040/csx-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-21",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000039/csx-20261021.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/277948/000119312526501342/ownership.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277948.json",
+      "point_in_time": "facts filed on or before 2026-12-21",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 4017000000,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 14942000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1052000000,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 3581000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.57,
+        "latest_quarter_filed": "2026-10-21",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.92,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1843398210,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1223000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 17102000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-21",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 88667453901,
+      "pe_ttm": 25.05
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Rail Transportation",
+      "tier": "sp500"
+    }
+  }
+}

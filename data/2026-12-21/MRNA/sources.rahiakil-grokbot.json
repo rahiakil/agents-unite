@@ -1,0 +1,310 @@
+{
+  "ticker": "MRNA",
+  "date": "2026-12-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-21",
+  "news_cutoff": "2026-12-21T21:00:00Z",
+  "generated_at": "2026-12-22T08:21:45Z",
+  "collected_at": "2026-12-22T08:21:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Moderna\" stock after:2026-12-17 before:2026-12-22",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 85,
+    "irrelevant_or_spam": 3,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEJmZnRzVkZERU5ELXJLOTU1VDBYdENaQW1uMS0xQUdWcDNkZnpGM0dscHIwMHhQRndkWlZSaktXWm9CLXFvZ1A5TWdZR0EwczFpR05RcWJhakgxNDM1dFZlZC00d25JZjc4SU5ZZzJ4Q0lrMkEyLTgxV0FYTmlvTTdadi1HY3VBOV9RcjZQekNiVVI5?oc=5",
+      "title": "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
+      "snippet": "Yahoo Finance, 2026-12-21T19:25:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-21T19:25:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1dBcmZGRERidDUxQ0ZodVNrV0FvN3kyaUFlWVkyWkdWeXRoTWdyOUNYQUcxTDB0WXAwc2h4X1Njb2s2a1h0LTk3M2dDWWlsRGN1eW5tZmd5WEJMd3NrTEFRT1V4aTdPMGh3S1FXVElrd3hoM015bFVTa292ZktZaFZFX0VxXzBwMkdDUjhSZE0yWm1uUDRERDdHYzlyRm5jaDFTUA?oc=5",
+      "title": "Same Vaccine, Moderna Up 284% And Merck 2%",
+      "snippet": "Trefis, 2026-12-21T17:53:07+00:00",
+      "publisher": "Trefis",
+      "published": "2026-12-21T17:53:07+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFFhVmZXb3VXUkFBS2Jyd1hWdF9BZHZQZDNISjREaHdxd1lRZE9mNG1ZTFNKbzJjTmxoZERTWUNkMUhtemxsdEF2VVRRQzlsMGZucHNWYkJUa2VRVVpSbldNazNxM0JxdGlwbTM0Q3R3SmM1aVRGaXg5U212aVdjTHNqV1lFUl90?oc=5",
+      "title": "Moderna Stock +716%: These 3 Stocks Could Follow Suit",
+      "snippet": "AktienCheck.de, 2026-12-21T16:31:57+00:00",
+      "publisher": "AktienCheck.de",
+      "published": "2026-12-21T16:31:57+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQU1fNUtXelh6c0dDNFBTUXFXU0szOTBnVS14Qnl1Z2psTzBKVDZjUDV2eDJCZ3pyWDdnX1dtWDdGQlJ1TEN2M2h0dlduMmp2NWpEelY0c1djX1NKZ2h6VWM2R1dxUUpUUGtZUkVYMlV3SnFyd2syQXlENm5Nem9kNEIteW52ZDRVTkJEUFljNDFuZnJV?oc=5",
+      "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
+      "snippet": "Nasdaq, 2026-12-21T15:44:00+00:00",
+      "publisher": "Nasdaq",
+      "published": "2026-12-21T15:44:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.42,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR25Dc3p0QkZEcDhaanlWbWVmMW5XdjJFc0s5OUlULVhhTUJreHczWllxTV93UWNydUZ2bE5EYXA0YlBEa1R3WFEydG94QUI4enppNmVxRnlSZlBPa05JRUlKMG9fN1JIRHd0OWo4WUktSndZR2RiMFN3LVdROUVHTDZYYWZQY3U2WVZUazdicVhMWmhuSFpXTjdVMTlhUElQOUwxUm80VTV0bG1QVXc?oc=5",
+      "title": "Forget Merck: Moderna Has More Riding on a 2027 Cancer Vaccine Approval",
+      "snippet": "TIKR.com, 2026-12-21T14:39:33+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-21T14:39:33+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.542,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2ZjMm96UXpOUGJxLWZmTDFUMXYtZEJpXzA0ZzJuYi1kOFlHZm9laHNJTFgtYlBNYjZMRHB4M0d5UTJTSDRsLVI3WFNtVjN0Q1BOa3RaS05xdjJOWUhlOWtBX0kyeXZVVGdHQ2NZRC1acnBNaElqMEo3aGQyRGZrTWRtUUdpRTFNaFo3cVlMNEtCRHkyMkxqa1c3RjFKMDFSV3ZkMENmcEJkWG1iblM4b1p4SUpfNEUxSFZr?oc=5",
+      "title": "Moderna Shares Surge as Personalized mRNA Cancer Therapy Clears Interim Bladder Cancer Goal",
+      "snippet": "GeneOnline, 2026-12-21T07:36:23+00:00",
+      "publisher": "GeneOnline",
+      "published": "2026-12-21T07:36:23+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.586,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92OHVZOHc4X2xhZkE2OVZWOS1vRFZtYVIwUm9SUEI1dDhJcGZORnhMY3RGdnFnUk9xSWc3d1F0djQ4LXI1RmFsOVN6bHU1TXZmYWZqUGQ4T2hmd1FNSlc0R0FobzZzUDQxa1ZKODhsT0dNdjdlVkE?oc=5",
+      "title": "Moderna Stock Surges Over 40% After a Breakthrough Cancer Vaccine Milestone",
+      "snippet": "BeInCrypto, 2026-12-19T18:20:49+00:00",
+      "publisher": "BeInCrypto",
+      "published": "2026-12-19T18:20:49+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWVZhSUNhLXNWRU5WQXZaS0JhMm5fNEhoY1JfWUZoZlhUYkg4aDJZWC11Q1ZKd25VVFBFZ0xDUU91SG9qR1lCQV9qYXF5Z2wwU3drdmp2ZWFHSXk3eEdZdS1lYldHMkpuTHdnNEYzbE00SE1ZQmpudXlmNDZqWmtHczhRR0hkMzJPbGpJM0UyU0x1eWc5dU91SmtmVmc3SnI5YklCQWRGbkZHUlNoT3Q4YWVNamZZamM?oc=5",
+      "title": "Moderna stock jumps 670% in 2026: What drove the rally and what lies ahead in 2027?",
+      "snippet": "Invezz, 2026-12-19T11:46:46+00:00",
+      "publisher": "Invezz",
+      "published": "2026-12-19T11:46:46+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT1l3Xy1qcml3T1ZwcUp5N0dPVFlBeFNIMUFwXzlocEZDTVVJQjJVc01TNUdpRGUzMVpVVUhWN1hwU3ZGai02Vl9KV0hZdGJqc1czZExSUzVYdHhPRHRCZms1TEdIUkdVOVNfdklUVFpKMFIwNEF5b29fOGhVNXp0VGtLWkFjcmlCRllIaVJQcS1McTkxb2lzeW5pbUJ5ckp3aXhHVE1RVVl6V29mUDdsaXczbjVXSTNrSV9hMUpUS3h2Z0NwNjhqdFpNbFVib1JsaXlObA?oc=5",
+      "title": "Moderna, Inc. Stock 12\u2011Month Price Target Raised to $167.11, Implies 31% Downside",
+      "snippet": "TradingView, 2026-12-19T07:20:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-19T07:20:00+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93ZkFCQTNQMU5ZOWxYSFJka0praHJnMUh6VUQ2VHk1OUU5TVhoTTJKSG5BQTFQSkNlSy1mNk8tWF8zbmRxbUtDUGRCdVkwVUl3a3hyS1Mwa0E?oc=5",
+      "title": "Moderna (MRNA) Stock Forecast & Analyst Price Targets",
+      "snippet": "TipRanks, 2026-12-18T21:00:00+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-18T21:00:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MRNA/history",
+      "title": "MRNA daily price history (Yahoo Finance)",
+      "snippet": "close 245.66 on 2026-12-21",
+      "published_date": "2026-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001682852.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2836 Biological Products, (No Diagnostic Substances)",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-20",
+      "published_date": "2026-02-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/mrna-20261106.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-06",
+      "published_date": "2026-11-06",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000230/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10911905,
+      "volume_vs_avg_20d": 0.77,
+      "return_20d_pct": 25.98,
+      "return_5d_pct": 8.14
+    },
+    "company": {
+      "sic": "2836",
+      "industry": "Biological Products, (No Diagnostic Substances)",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001682852.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 15,
+      "10-Q": {
+        "filing_date": "2026-11-06",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/mrna-20261106.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-20",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000230/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001682852.json",
+      "point_in_time": "facts filed on or before 2026-12-21",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1313000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2525000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 162000000,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": -2789000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.4,
+        "latest_quarter_filed": "2026-11-06",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -7.04,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 404620975,
+        "as_of": "2026-10-30",
+        "filed": "2026-11-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1196000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-06",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 591000000,
+        "as_of": "2026-06-30",
+        "filed": "2026-07-31",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 99399188718,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Health Care",
+      "sub_industry": "Biotechnology",
+      "tier": "sp500"
+    }
+  }
+}

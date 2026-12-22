@@ -1,0 +1,295 @@
+{
+  "ticker": "UVV",
+  "date": "2026-12-21",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-21",
+  "news_cutoff": "2026-12-21T21:00:00Z",
+  "generated_at": "2026-12-22T08:21:45Z",
+  "collected_at": "2026-12-22T08:21:45Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Universal\" stock after:2026-12-17 before:2026-12-22",
+  "news_stats": {
+    "raw": 40,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 12,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQUtXa2liWDJtUjQ1RENYZkt5NnN6SVhpQkNKdEkyVlAxMmJZTEcycGJRMzYybndmSWxwSzFzek5vcnFvX0pzOWR5MWxZdmFLY0NFM3VXYVB6Y2N5VjVfWWgtbTk2dzBObjdQdDJTS0RvMjVzeWxVbU5PTnVCa29mQld4eDNIRnZtck9wUVNaN1BxQ3dwQWtjZTZDVnowa0ZiR2tMZWhZWVRtemktZk1HcHdteFUtVGFqNmlpX09taEc4QnQ2TUhWbmwyVnZTRjBYWlh5Nk1LUjRTNnBXWWZFS1hNMFk0NkNOSzdUdW1xTVQ1Y0MxRUgyUTRMQktIX0ZNeVphck1nbnJUZlNUWk1BQnA0eUJJOXc?oc=5",
+      "title": "TA Universal Investment Holdings Ceases to Be Tabcorp Substantial Holder on Dec. 16, 2026 After 122,738,032-Share Relevant-Interest Decrease",
+      "snippet": "TipRanks, 2026-12-20T22:32:03+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-20T22:32:03+00:00",
+      "published_date": "2026-12-20",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTJZdFhRLUt6WlVVcTR5RG03VzhkaFNOTXY5Nzd0ejFrcXdhMmw1OEVxdThTWHdwSnFHQi1qSkExUFR2ZjRRbERkSUdZMnBpeDVYdERNMC1rcFVMWjZUOXYybDctMDdXNi0ydXFxbWFaeVNvNElxMXUtZ1BQTmxRWW9PTGo3NUFfTGRrZmdTSmtWcjhYRm8yTGdGZmY0SnJrQkVTUTdVRk1HclQwQ01LWGFLV2hZeS11?oc=5",
+      "title": "Universal Electronics director sells $172,375 in stock",
+      "snippet": "Investing.com, 2026-12-20T12:59:19+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-20T12:59:19+00:00",
+      "published_date": "2026-12-20",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQlFacjBxdVM4RzR3dFhJbzhidm5IV09vYjFNZkNPM0lqNXM5N2hfTlFKNFdqQ0NaSTNaYjZZamo0TzUwaDMzWHFoeWxKOFI0a2RpQzFXSTVwQlZsaGl5V1FielFjeTNyNzIzMUlLTVlIcjhtcEhNMUZVVkRWTHNmdGl3Tk11TFJLZGxmZE1BYnRjaUQxMUloYWd5WVpMbERQbVczRU15cjVDTHpjZUg5SFZEcHQ5SktXX0k2SU1qczF3el9lZzkxU0ZiTWR5MmFxN2RwRVMzWVQ?oc=5",
+      "title": "Carborundum Universal Allots 58,594 Equity Shares Under ESOP Plan 2016 on 19 December 2026",
+      "snippet": "TipRanks, 2026-12-19T13:44:14+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-19T13:44:14+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1d4UXFOZHFUVld0eW93VWlfLWRsdFRYbnc0bHg4S3hFaGR4amhxeHg3RFNyS0EzTXBZR2QxMG81QTRfaGhwdGFHb0tBQVNKazFuRXlkTzB3SzNFQXM1ZndNTjVnSGs2SGRTTE5uRWR3VjgzamEzZm51MnBaSW83VE1JQUNUWV84cEk2bll5T0VnLVhqazNXbE5uakI1bU1DYzJ2SjJoRnpjbzNNZk0wYXllNkE1eXh6WnZBZTV6UVNOUjZr?oc=5",
+      "title": "Universal Autofoundry promoter group stake rises to 4.31% after open market buy",
+      "snippet": "scanx.trade, 2026-12-19T10:37:11+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-19T10:37:11+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zZXFBMmYtOTBzeEc1RDI4eU5XRXBScU5CbXd2ZkhzMk1rUk91NGF3MFZJWUtDRzhhOV9WQ3ZQSGplU3gtd0FBeVl1aWVHcWdIM2ZYb0M1emRjTnhHbk1F?oc=5",
+      "title": "UVICR1 Technical Analysis - Universal Insurance Company Ltd (Right Shares)",
+      "snippet": "Investify, 2026-12-19T09:52:12+00:00",
+      "publisher": "Investify",
+      "published": "2026-12-19T09:52:12+00:00",
+      "published_date": "2026-12-19",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhqZlg5dExGS3F6QlpjaktucmNsczVSR0lrblpVNnduampBeVFiSnctU3pXX2tPZHVWLXNfMFJiVU9wR2Jzdi0tbVdjMldDZFRRb3ZOdFdsSWxlM2Q0dUtlQmFWcU1oTzlDZVBVS2ozbWhTYVhhQ2Jab29rWXdoLUFGMC1NY1hRU1pvc1JHREdaYVRiUjhnRm95OElFWXNDdjBTX2hqZlM0RTdlc3J1WjdabVhxRW15akxtYnEtUWlMREREMGZfVENZckFIMG8?oc=5",
+      "title": "Universal Insurance Holdings executive chairman sells $892,039 in stock",
+      "snippet": "Investing.com, 2026-12-19T02:03:09+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-19T02:03:09+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdHBER1oyam9GaW10bFJlc184UkZrWm5LQ3k2S1FiZHZJVTM5X2h0dzc3NWx0UnVVR2QtSzc2TDhOVXpiSzNNaElReTV2SVQ1MzVJZlBTdlNrQjAzOGJ0RThnRDhEQ3FMdjZaRTRRQnVIejR4Y0VLRVpFTmlOVUEtOTEza1oyVUJsQWhCcWNjZldDRHYtck9Nd2hYQlNTQQ?oc=5",
+      "title": "Sean Downes Sells 20,000 Universal Insurance Shares at $44.60",
+      "snippet": "kalkine.com, 2026-12-19T01:30:55+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-12-19T01:30:55+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0VsY2V2UFhvVl9IYmNWRjVrUnJYNW5ON0p0enZCc043TFAtdGJDM3dpU1RCQ1BER2VjZVpRSEdtU2kxRGc1RjdTYXY0enJnTXVMRHZPRHh3ZWRyY3hySGV2MVA5WGxHeXI3c21uUUM1MjBPUWNtb0FhQmk1SXFoRXQwbXBHWHhqMkJNTG9pU1gxaGpFTV9GNDYzZE12aWdOVU5kNTdrZTUzY0c3MGJTQ1Ita0hXQ1lINS1fR0RKSEN5YmtUTXNR?oc=5",
+      "title": "Universal Insurance Executive Chairman Sold Shares Worth Over $892K",
+      "snippet": "TradingView, 2026-12-19T01:21:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-19T01:21:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVFobjZ2ZjZwVXgxbGs2ZlQwN3FXQzFlc2NsODYtOGdHT2FLVlYxazJ0bE5naVRqZmI1ODV4Q0hVcGZRaV9RX2JCUjN1S2VXT3JTOU1Pb2JHUklxYm9aYUhzMzRack9BZEp2VnZKQkQ2V09IZXZBMERPMHFGVEVEYkl4NjlxYkpUaTctUlpZMjNDOVpCdEVPc3Vuel9obk5WUDlqR1hydnZ0V0ppSFR6cDFldlRDR0V3SjFub1VfVS1qLWs?oc=5",
+      "title": "Universal Insurance Executive Chairman Downes Sells 20K Shares",
+      "snippet": "StockTitan, 2026-12-19T01:21:00+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-19T01:21:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWUxdGRTZks4Vm4zR3p6RV9hcVZvOWVjRXdseEZLY0V2aVJVVG05bU52RHQtX2x2NzFBM2JjRUlUa1FDX1h4VlFIMC1GQmFoWEVFM2VybmZtUGdvRVJJdzUtTFJSYlZEZThXclgxUnB2elNkUE5LeXJIMFRMa0Q1ZTEtblQxNFdkajNnZGVkWkdMMFNvT0tjb2t4ZFVqd3dOM1BTenY1U3lKMjA0eE1mcUtKSVdUc0lhaWhKUWpmTzNZVlU?oc=5",
+      "title": "Universal Insurance Director Schindler Gifts 4,005 Shares",
+      "snippet": "StockTitan, 2026-12-19T00:53:00+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-19T00:53:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/UVV/history",
+      "title": "UVV daily price history (Yahoo Finance)",
+      "snippet": "close 34.82 on 2026-12-21",
+      "published_date": "2026-12-21",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000102037.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-21",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000102037.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5150 Wholesale-Farm Product Raw Materials",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026070176/uvv-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026039511/uvv-20260331.htm",
+      "title": "SEC 10-K filed 2026-06-01",
+      "published_date": "2026-06-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026070172/xbrl-20261104.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 594635,
+      "volume_vs_avg_20d": 0.83,
+      "return_20d_pct": 8.04,
+      "return_5d_pct": -1.33,
+      "dividend_last": {
+        "ex_date": "2026-10-09",
+        "amount": 0.83
+      },
+      "dividends_ttm": 3.3,
+      "dividend_yield_ttm_pct": 9.48
+    },
+    "company": {
+      "sic": "5150",
+      "industry": "Wholesale-Farm Product Raw Materials",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0331",
+      "state": "VA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000102037.json"
+    },
+    "filings": {
+      "form4_30d": 3,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026070176/uvv-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026070172/xbrl-20261104.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-06-01",
+        "report_date": "2026-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/102037/000162828026039511/uvv-20260331.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000102037.json",
+      "point_in_time": "facts filed on or before 2026-12-21",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 617371000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 2680637000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-03-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 17379000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": -40108363,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-03-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.5,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": -0.11,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2026-03-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 24927007,
+        "as_of": "2026-11-02",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 47021000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 617011000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 867958384,
+      "pe_ttm": null,
+      "pe_note": "TTM EPS is zero or negative"
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Tobacco",
+      "tier": "sp600"
+    }
+  }
+}

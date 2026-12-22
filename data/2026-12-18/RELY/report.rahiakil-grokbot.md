@@ -1,0 +1,84 @@
+---
+ticker: RELY
+date: 2026-12-18
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.07
+lexicon_score: 0.07
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-18
+news_cutoff: 2026-12-18T21:00:00Z
+generated_at: 2026-12-22T20:48:14Z
+collected_at: 2026-12-22T20:48:14Z
+---
+
+# Sentiment
+
+Sentiment score: 0.07 (neutral, lexicon)
+
+Backfilled report generated 2026-12-22T20:48:14Z from sources published at or before the 2026-12-18 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.07 over 10 headline(s) from the 72 hours before the close; 2 read positive, 0 negative, 8 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Remitly Global (NASDAQ:RELY): High Growth Momentum Meets Breakout Setup (ChartMill, 2026-12-18)
+- Remitly review for South Asia [2027] (WorldFirst, 2026-12-18)
+- Remitly Global stock outlines fintech expansion for 2027 (AD HOC NEWS, 2026-12-17)
+- Remitly Global, Inc.: 12-Monats-Kursziel auf $31,34 gesenkt, Aufwärtspotenzial von 32% (TradingView, 2026-12-16)
+- Remitly Global, Inc. Stock 12‑Month Price Target Cut to $31.34, Implies 32% Upside (TradingView, 2026-12-16)
+- Rothschild & Co initiates coverage of Remitly Global at Neutral, sets price target at $26.38 (TradingView, 2026-12-16)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-18 close (AD HOC NEWS, ChartMill, Investing.com, The Globe and Mail, TradingView, WorldFirst, Yahoo Finance, marketscreener.com). Price data from Yahoo Finance daily bars dated on or before 2026-12-18. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-18 (US close) |
+| Close | 26.68 |
+| Prev close | 25.59 |
+| Change % | +4.26% |
+| Volume | 8,170,900 |
+| 52w range | 12.10 to 28.00 |
+| 52w position | 91.7% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Transaction & Payment Processing Services |
+| SEC industry (SIC) | 7389 Services-Business Services, NEC |
+| Volume vs 20d avg | 2.23x |
+| 5d return | +5.31% |
+| 20d return | +33.03% |
+| Market cap (close x shares) | 5.71B |
+| P/E (TTM diluted EPS) | 15.51 |
+| Revenue TTM | 1.90B (to 2026-09-30) |
+| Revenue latest quarter | 509.84M (to 2026-09-30, filed 2026-11-04) |
+| Net income TTM | 363.73M (to 2026-09-30) |
+| Net income latest quarter | 67.55M (to 2026-09-30, filed 2026-11-04) |
+| Diluted EPS TTM | 1.72 |
+| Shares outstanding | 214.01M (as of 2026-11-02) |
+| Cash | 671.14M (as of 2026-09-30) |
+| Long-term debt | 0.00 (as of 2026-09-30) |
+| Last 10-Q | filed 2026-11-04 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-18 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-11-04 |
+| Form 4 filings | 9 in 30d, 12 in 90d |
+
+# Notable Events
+
+- analyst action: Remitly Global, Inc. Stock 12‑Month Price Target Cut to $31.34, Implies 32% Upside

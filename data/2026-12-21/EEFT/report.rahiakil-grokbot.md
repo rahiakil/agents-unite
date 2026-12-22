@@ -1,0 +1,81 @@
+---
+ticker: EEFT
+date: 2026-12-21
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.16
+lexicon_score: 0.16
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-21
+news_cutoff: 2026-12-21T21:00:00Z
+generated_at: 2026-12-22T08:21:45Z
+collected_at: 2026-12-22T08:21:45Z
+---
+
+# Sentiment
+
+Sentiment score: 0.16 (neutral, lexicon)
+
+Collected 2026-12-22T08:21:45Z by a deterministic script from sources published at or before the 2026-12-21 4:00 pm ET close.
+
+Lexicon score +0.16 over 3 headline(s) from the 72 hours before the close; 2 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- EEFT Holds $67.68 Support, Eyes $74.84 Resistance (Stock Traders Daily, 2026-12-21)
+- Euronet Worldwide (NASDAQ:EEFT) Carries a Trimmed 2026 Outlook Into Its Final Quarter of the Year (kalkine.com, 2026-12-21)
+- Euronet Worldwide (EEFT) Jumps 4.0%, GF Score 84/100 (GuruFocus, 2026-12-18)
+
+# Sources
+
+3 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-21 close (GuruFocus, Stock Traders Daily, kalkine.com). Price data from Yahoo Finance daily bars dated on or before 2026-12-21. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-21 (US close) |
+| Close | 70.55 |
+| Prev close | 70.07 |
+| Change % | +0.69% |
+| Volume | 572,100 |
+| 52w range | 57.48 to 83.97 |
+| 52w position | 49.3% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Transaction & Payment Processing Services |
+| SEC industry (SIC) | 6099 Functions Related To Depository Banking, NEC |
+| Volume vs 20d avg | 0.59x |
+| 5d return | +2.74% |
+| 20d return | +9.55% |
+| Market cap (close x shares) | 2.59B |
+| P/E (TTM diluted EPS) | 9.69 |
+| Revenue TTM | 4.39B (to 2026-09-30) |
+| Revenue latest quarter | 1.16B (to 2026-09-30, filed 2026-11-04) |
+| Net income TTM | 277.00M (to 2026-09-30) |
+| Net income latest quarter | 113.80M (to 2026-09-30, filed 2026-11-04) |
+| Diluted EPS TTM | 7.28 |
+| Shares outstanding | 36.74M (as of 2026-11-04) |
+| Cash | 2.40B (as of 2026-09-30) |
+| Long-term debt | 1.71B (as of 2026-09-30) |
+| Last 10-Q | filed 2026-11-04 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-26 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-27 |
+| Form 4 filings | 0 in 30d, 0 in 90d |
+
+# Notable Events
+
+- earnings: Euronet Worldwide (NASDAQ:EEFT) Carries a Trimmed 2026 Outlook Into Its Final Quarter of the Year

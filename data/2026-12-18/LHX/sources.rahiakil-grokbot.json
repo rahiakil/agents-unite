@@ -1,0 +1,291 @@
+{
+  "ticker": "LHX",
+  "date": "2026-12-18",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-18",
+  "news_cutoff": "2026-12-18T21:00:00Z",
+  "generated_at": "2026-12-23T19:49:48Z",
+  "collected_at": "2026-12-23T19:49:48Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"L3Harris\" stock after:2026-12-14 before:2026-12-19",
+  "news_stats": {
+    "raw": 41,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 10,
+    "irrelevant_or_spam": 4,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE5KZjk3czY5eEJuNXhJSUtvSWltMEwwX2ZPeUd2Q3k1NDBFMmpUSEtMdFB3TF9WOVd4Um91TGZUXzl3YVQtSi1aeXBXa1FxUlJCeTZZSWF4SDFESVJkWmo0SF9xTk5tUE81UmNxTzYyTW9HRUd3bUx5RFFfOXdHcUFGZVJBRlNpNlk2b2dCUkFuS3I4?oc=5",
+      "title": "L3Harris Breaks Ground on $1 Billion Virginia Expansion",
+      "snippet": "Yahoo Finance, 2026-12-18T21:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T21:00:00+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVZJdlVrd3FxcHo2OTBuWFQyRnhOR0xsWERJZzZhejVDWHR1R2VuRTFOT2tKRVJNYUExWUlONE8tWEV6Zm9pYzhXOTlEbjVSN2ZUMFRUeW1xWlAxRFFVeGlqUEdwZGJYWXkzT193Szh2ellBc3AyWTRIb1F6UUNaYXBuNUJDZ0NuSndBWDVqTjdvYzZXMGhKNHJEOUxCV2hjVmVvUE5HdWlHbGRnMGRuWlFsZlM?oc=5",
+      "title": "Grace Meng reports Alphabet purchases, L3Harris stock sale",
+      "snippet": "Investing.com, 2026-12-18T17:15:08+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-18T17:15:08+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPelVvR2lTWnQ5WTZCejlNVXdlTUxSdG50MTluS0VhdjhuN3FIUGpGZ3A2M09pbE1BM1Z1VXgwdzNvUmtEYXVCZW1sMi1oM090UUhRWFpzeXpTSkJaSUpYSUpKQ2gwZWpRZTROeUlFNG1wTndUaFZXQmo2TVlySEJhNnFJT1BrWWM5bGZpeHI2a3FqZnJTUVM2QlhrTFprWEVTR3E0S2lTcFdsNnM?oc=5",
+      "title": "Grace Meng reports Alphabet buys and L3Harris sale",
+      "snippet": "Investing.com, 2026-12-18T16:43:05+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-18T16:43:05+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3RSWGxrQ3pYVTFCMndQYjdkVmw3dG9HZEpFaXFvZ1hlNnp5SnRKWndWZkJOWXM5MGk4bF9sYzk3aC1WZzFGVnV2UEEzdmo1dTRkU0s5bUpFeTNSZUZud0FoOGRTeHBTbGUyU3Utbk1naVEzRGRzUnhSMVdVcGRpOEZXRWNhMHQ1LXl0eEwtOERvQ0VYam1EMTVubVhlSEFEUEE1M1lDWUdEYVF4YVlrNFVxS0lfUzdBVzZTbGNVUzRmTDlBcTE3RWg2TF9fUFM3U2E3Rm1LTVMxQdIB3wFBVV95cUxPNngxRFZBanRVWnBwbU9zSkx6RmhZVWVpcTlTT2ZUSmpTOHBEcllXNnRaMlNlY0FsMFVBUldWQ1dnZTNJV2F4eVhIU0NQeVFnQ1V6Z3NJaUE3QVp4VFdRQmZKZE15QlpHa09YZ2tSQmd1VkZjZ0JQYkU1OW5FLXNFMmJnS2E1M095cGtWUHRYUjZVWjJUd3BBNy13a2hESnRLb24wTkh3d2oxUDFuWGlScGQweDNHMHVwNGNvcEltS0dqOUhpbFFFMU13U3BhQ3dZR3JyZlJlVEJCY28zV1M0?oc=5",
+      "title": "Is L3Harris Technologies (LHX) Cheap On Its $6 Billion Army Extension And PrSM Test?",
+      "snippet": "Simply Wall St, 2026-12-18T13:12:14+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-18T13:12:14+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORlJCTW1WbEJVMXJhaFh2Rjg3cWI0RlI3RVJaTlBncnh5b1c5VDRjaXlNRmREUTRaQjFkRExCRGQ2WTAxSTdERVZoWE5GcVFrTVU5cXI0b0w3TDBmY044NmlnMEE5eFo2UnhwT293VnY2Vm1LRjdaVU5KNDR6T3Qxak44Q0hJSGpQWTFGYnMwX0l1RVBKbzVLSFNhd3FZZVN0MVRRNFJaNzd5QWRRaEcyZA?oc=5",
+      "title": "Grace Meng reports Alphabet buys and L3Harris sale By Investing.com",
+      "snippet": "Investing.com Australia, 2026-12-18T11:28:50+00:00",
+      "publisher": "Investing.com Australia",
+      "published": "2026-12-18T11:28:50+00:00",
+      "published_date": "2026-12-18",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZnRpeTFSZ0pNVV9JeFFZMFU2NHZrUW9LMVM0cjNid09vNGw1YVJjRXJCQ1lKaGZOam9ULWhJOV9TeTRsbk5RZzlvb0IxYWFRZkRNcnF6R0loNlhJcHZtNnBaNFZnLVFRYWllZnRkajItc2U1VHhpY0Y5MERFZV9QRlNZdzdSV19jcWdvbWU4Unlrd3hRWGxMeGJHcUhSTEdNR0xsLUhCMUE5LVk5TFhJSGNn?oc=5",
+      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+      "snippet": "Investing.com, 2026-12-18T01:09:05+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-18T01:09:05+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRW43Umh4Ny1OVk1HWVdUWXFwZ2twTzBjVjBBOFlPdHl2dmRKeEIwWjJLT0NydXRJaXdJdTRycF9Vb0kzNzdhRjk0QzVkOG1Xek42VTR1MDl5eXlVT293eUVlbHZSQkI1TEludUtmUGMwcWZxb0Fma0xSdnlWVFhSbU1kaXkwWmNwQzR6Z1c0Q2tCWWRMUTZSNkFEVENVYUw3YldJN2x3U1VNSU5PWHYxWlk5MGo?oc=5",
+      "title": "RBC Capital raises L3Harris Technologies price target to $295",
+      "snippet": "scanx.trade, 2026-12-17T23:26:28+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-17T23:26:28+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWlnVnVYYkFiSDRHak9GN3lfWjd1RGZZUWk0azdJMzFkY25wYTAtUWZWTlFyRjRJOFJzcnl5QTZoUm54blZFWDdMQlJqUWZsdndnMVVtQkVTanBpVUN0aGRBVU11WVFTNF9oZWprd2drbElCMEw2OTBWcllqTUVONWdqN3JzdnU3SDFucThB?oc=5",
+      "title": "Parsons hires L3Harris sector chief Tony Calderon as its new CFO",
+      "snippet": "MLQ.ai, 2026-12-17T19:04:59+00:00",
+      "publisher": "MLQ.ai",
+      "published": "2026-12-17T19:04:59+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQWdLMHBtZk1rNzZHR2o0MHlhbEJER0VDZjZIYXdoWVNiUlhZcnlRLWN4M3VXeTEtVnpUdjlfS1g2Rm9nR082VUlWc3VreFVwd3dlanBWUGhTODA4R0Z4bDdwYXRGdHFQQWdPR1p6cWpxS0V0cmluYWxXZlhoSzZHOWc0cFc0MjRWOWFPS1Mxd3RmcC1idXNnSWl4dmwzWm1iMS15UzRn?oc=5",
+      "title": "Grace Meng reports Alphabet buys, L3Harris sale",
+      "snippet": "Investing.com, 2026-12-17T18:20:57+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-17T18:20:57+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOExiNkdaQzhQWEhPTjdsZ251eVV3UjZHQ1pSb1NSSlZXRmFncWlZMzNtcXFOUU5NLXpXazhObldrZV9IM1R2elJVbGZzMGFGWkJHenpEOURwRFdVSjdEMC1ZbXNMZy1WdlItN3RGVUZVWE5tTlZSOGxVaUNuc0VkMXFuZVh3Q2p5bjJuYnl2V041TmtBRF9sUHpGUEc4TFpuNGJVSVl1dTIzU1VFVWZnVmczYw?oc=5",
+      "title": "Grace Meng reports Alphabet buys, L3Harris stock sale By Investing.com",
+      "snippet": "Investing.com UK, 2026-12-17T17:08:00+00:00",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-17T17:08:00+00:00",
+      "published_date": "2026-12-17",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/LHX/history",
+      "title": "LHX daily price history (Yahoo Finance)",
+      "snippet": "close 264.01 on 2026-12-18",
+      "published_date": "2026-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-18",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000202058.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3812 Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000087/hrs-20261002.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm",
+      "title": "SEC 10-K filed 2026-02-12",
+      "published_date": "2026-02-12",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000084/hrs-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1157805,
+      "volume_vs_avg_20d": 1.48,
+      "return_20d_pct": 2.91,
+      "return_5d_pct": -0.71,
+      "dividend_last": {
+        "ex_date": "2026-12-04",
+        "amount": 1.25
+      },
+      "dividends_ttm": 5.0,
+      "dividend_yield_ttm_pct": 1.89
+    },
+    "company": {
+      "sic": "3812",
+      "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0102",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000202058.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-10-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000087/hrs-20261002.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000084/hrs-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-12",
+        "report_date": "2026-01-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json",
+      "point_in_time": "facts filed on or before 2026-12-18",
+      "revenue": {
+        "latest_quarter_end": "2026-10-02",
+        "latest_quarter": 6060000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-10-02",
+        "latest_quarter": 613000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 2011000000,
+        "ttm_end": "2026-10-02",
+        "ttm_basis": "FY 2026-01-02 + YTD 2026-10-02 - YTD 2025-10-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-10-02",
+        "latest_quarter": 3.29,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.79,
+        "ttm_end": "2026-10-02",
+        "ttm_basis": "FY 2026-01-02 + YTD 2026-10-02 - YTD 2025-10-03"
+      },
+      "shares_outstanding": {
+        "value": 186200733,
+        "as_of": "2026-10-23",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2471000000,
+        "as_of": "2026-10-02",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9181000000,
+        "as_of": "2026-10-02",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 49158855519,
+      "pe_ttm": 24.47
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

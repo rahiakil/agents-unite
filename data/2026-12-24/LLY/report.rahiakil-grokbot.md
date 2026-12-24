@@ -1,0 +1,87 @@
+---
+ticker: LLY
+date: 2026-12-24
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.05
+lexicon_score: 0.05
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-24
+news_cutoff: 2026-12-24T18:00:00Z
+generated_at: 2026-12-24T19:46:29Z
+collected_at: 2026-12-24T19:46:29Z
+---
+
+# Sentiment
+
+Sentiment score: 0.05 (neutral, lexicon)
+
+Collected 2026-12-24T19:46:29Z by a deterministic script from sources published at or before the 2026-12-24 1:00 pm ET early close.
+
+Lexicon score +0.05 over 10 headline(s) from the 72 hours before the close; 4 read positive, 1 negative, 5 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Johnson & Johnson valuation metrics compared with Eli Lilly and Merck (scanx.trade, 2026-12-24)
+- Eli Lilly shares see mixed momentum as support holds above $1,285: weekly analysis (Traders Union, 2026-12-24)
+- What Could Still Lift Eli Lilly Stock? (Trefis, 2026-12-24)
+- Truist Sees Eli Lilly Stock Reaching $1,708 After 15 Deals in 2026 (GuruFocus, 2026-12-23)
+- Lilly, Pfizer, and Amgen eyeing GLP-1 headliners in 2027 (LLY) (Seeking Alpha, 2026-12-23)
+- What Eli Lilly’s Worst Falls Did to $500,000 (Trefis, 2026-12-23)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-24 close (AD HOC NEWS, Benzinga, GuruFocus, Seeking Alpha, Traders Union, Trefis, Yahoo Finance, scanx.trade). Price data from Yahoo Finance daily bars dated on or before 2026-12-24. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-24 (US close) |
+| Close | 1,349.81 |
+| Prev close | 1,329.23 |
+| Change % | +1.55% |
+| Volume | 880,046 |
+| 52w range | 850.51 to 1,475.25 |
+| 52w position | 79.9% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Health Care / Pharmaceuticals |
+| SEC industry (SIC) | 2834 Pharmaceutical Preparations |
+| Volume vs 20d avg | 0.29x |
+| 5d return | +1.87% |
+| 20d return | -3.05% |
+| Market cap (close x shares) | 1.27T |
+| P/E (TTM diluted EPS) | 43.75 |
+| Revenue TTM | 86.46B (to 2026-09-30) |
+| Revenue latest quarter | 24.40B (to 2026-09-30, filed 2026-10-29) |
+| Net income TTM | 27.58B (to 2026-09-30) |
+| Net income latest quarter | 6.45B (to 2026-09-30, filed 2026-10-29) |
+| Diluted EPS TTM | 30.85 |
+| Shares outstanding | 940.75M (as of 2026-10-26) |
+| Cash | 4.88B (as of 2026-09-30) |
+| Long-term debt | 46.99B (as of 2026-09-30) |
+| Dividends TTM | 6.9200 (0.51% yield) |
+| Last dividend | 1.73 ex 2026-11-13 |
+| Last 10-Q | filed 2026-10-29 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-12 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-29 |
+| Form 4 filings | 5 in 30d, 29 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- None identified

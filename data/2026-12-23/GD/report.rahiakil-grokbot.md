@@ -1,0 +1,87 @@
+---
+ticker: GD
+date: 2026-12-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.36
+lexicon_score: 0.36
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-23
+news_cutoff: 2026-12-23T21:00:00Z
+generated_at: 2026-12-24T08:16:36Z
+collected_at: 2026-12-24T08:16:36Z
+---
+
+# Sentiment
+
+Sentiment score: 0.36 (bullish, lexicon)
+
+Collected 2026-12-24T08:16:36Z by a deterministic script from sources published at or before the 2026-12-23 4:00 pm ET close.
+
+Lexicon score +0.36 over 10 headline(s) from the 72 hours before the close; 8 read positive, 1 negative, 1 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- General Dynamics stock: Canada awards ammunition contract (AD HOC NEWS, 2026-12-23)
+- General Dynamics (GD), Why Is It Getting More Attention Now? (Simply Wall St, 2026-12-23)
+- Wall Street Zen Upgrades General Dynamics (NYSE:GD) to Strong-Buy (MarketBeat, 2026-12-23)
+- General Dynamics Stock: $220bn Backlog and Key Risks (Admirals, 2026-12-22)
+- General Dynamics Corporation Market Cap - NYSE:GD (TradingView, 2026-12-22)
+- General Dynamics (GD) Just Flashed Golden Cross Signal: Do You Buy? (Nasdaq, 2026-12-22)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-23 close (AD HOC NEWS, Admirals, Envanter Medya, MarketBeat, MarketWatch, Nasdaq, Simply Wall St, TradingView). Price data from Yahoo Finance daily bars dated on or before 2026-12-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-23 (US close) |
+| Close | 379.17 |
+| Prev close | 378.31 |
+| Change % | +0.23% |
+| Volume | 595,700 |
+| 52w range | 306.77 to 400.00 |
+| 52w position | 77.7% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Industrials / Aerospace & Defense |
+| SEC industry (SIC) | 3730 Ship & Boat Building & Repairing |
+| Volume vs 20d avg | 0.53x |
+| 5d return | +5.62% |
+| 20d return | +7.86% |
+| Market cap (close x shares) | 102.46B |
+| P/E (TTM diluted EPS) | 24.23 |
+| Revenue TTM | 56.52B (to 2026-10-04) |
+| Revenue latest quarter | 14.57B (to 2026-10-04, filed 2026-10-30) |
+| Net income TTM | 4.66B (to 2026-10-04) |
+| Net income latest quarter | 1.23B (to 2026-10-04, filed 2026-10-30) |
+| Diluted EPS TTM | 15.65 |
+| Shares outstanding | 270.22M (as of 2026-10-04) |
+| Cash | 4.39B (as of 2026-10-04) |
+| Long-term debt | 6.26B (as of 2026-10-04) |
+| Dividends TTM | 6.2700 (1.65% yield) |
+| Last dividend | 1.59 ex 2026-10-09 |
+| Last 10-Q | filed 2026-10-30 (period 2026-10-04) |
+| Last 10-K | filed 2026-01-30 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-30 |
+| Form 4 filings | 7 in 30d, 13 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- analyst action: Wall Street Zen Upgrades General Dynamics (NYSE:GD) to Strong-Buy

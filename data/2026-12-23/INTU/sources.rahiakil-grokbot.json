@@ -1,0 +1,322 @@
+{
+  "ticker": "INTU",
+  "date": "2026-12-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-23",
+  "news_cutoff": "2026-12-23T21:00:00Z",
+  "generated_at": "2026-12-24T08:16:36Z",
+  "collected_at": "2026-12-24T08:16:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Intuit\" stock after:2026-12-19 before:2026-12-24",
+  "news_stats": {
+    "raw": 42,
+    "no_date": 0,
+    "after_cutoff": 7,
+    "before_window": 6,
+    "irrelevant_or_spam": 14,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1ljTTRyY2VpY2V5REI0OUFXS0RmRmJteW5iazJzWlVILTBaZTdJdWYwY05Bbzg3OGI2X1JMWi1GOEdDV1VyR2k0dDZ5MXJ5RktGNFdQTFBMWDRXVTVMQTIzbG5Fek9NajRoaElmbV9lZ3J0MTRXQ3pzVHV0YjNmUkRGZDg5bzVxRW45c09oQXRnS3d6ZUlKam4ySXhCaU1yWXlEQ1hkS1FlLWt2N0E?oc=5",
+      "title": "Citigroup Adjusts Price Target on Intuit to $320 From $343",
+      "snippet": "marketscreener.com, 2026-12-23T15:25:16+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-23T15:25:16+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSERiMzM2YXhkQzhTWFRBVGlMZFg1U3pDaU1rZHVRNk1oM01VaGY0TThuVEdqUGZrSXBvSlJ1V0ZTNkd5MlpOR0xYOUFJYk1fRjRIekh6cFVnNWVOOElyZUxjYVloMGVoWHJuZ05YeDVzVlJUZ0sxa3AtTk5LYTdxVUY3VmpUaTVIQjdMWnpaTHFPNDVJclVqLVRrUGNFTkhIWVpjdVd6N3JVRXF4R2FZUFR3?oc=5",
+      "title": "Intuit stock EUR 259.78, down 0.35% before Xetra",
+      "snippet": "AD HOC NEWS, 2026-12-23T06:51:23+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-23T06:51:23+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81Wi1HRU5wU19kQm9BaDIyS2FoRDJlZXYtazNDQnZSV096UzRmWDViODd2LVMzQlFWeFAtQVplX003TE1YZWZqOEQ3VV9kUm5qUmxvX08wVkc?oc=5",
+      "title": "Intuit Login: One Account for TurboTax and QuickBooks",
+      "snippet": "Digital Boom, 2026-12-22T19:11:16+00:00",
+      "publisher": "Digital Boom",
+      "published": "2026-12-22T19:11:16+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UUVdtNl93SWJVdFRsM0RhZXNyaHZMOXpsWWlrbmlVblplUEZtSG1BZ3JRakxMa0JqMGZiZk9YMjlWaVluM1NjZklGZkJvNi16OFVKeDJjWERPMDBXM1UzM082cDgzTlhSbkVtQks0djBNUzNmd1E?oc=5",
+      "title": "Intuit Inc. Market Cap - BMV:INTU",
+      "snippet": "TradingView, 2026-12-22T15:58:25+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-22T15:58:25+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHFSZDhvS0dWek02dWdLZzRUU1EtMzJBS3FmNXRPLXZ1ZnBRU2ZKX0pkOV9aZUFmcGk1SkJBbkxpUFY2UDRBTEJwTVhoS2cyOW5vcGp0eU9PR3RsMnJIZE9ha18xeE4ySENqRzZmckM4Y21qVnl0SURMcVliSi1BSUpDSThBMFEyZDF6eHIzdTVIaUx0emFLOWxLU2oySFR0dF8zWDdTRkhEYTZhZEFBck1GbFpRak5oVVl6czc4VmsxUVo2bUtuT0dwbWVyUFJUeGk3bXRjVEE?oc=5",
+      "title": "Intuit Stock Analysis: Price, Volume, Profit and EPS",
+      "snippet": "Kalkine India, 2026-12-22T12:38:00+00:00",
+      "publisher": "Kalkine India",
+      "published": "2026-12-22T12:38:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNckI5RXg4RDgxQnY1NTZpalh3X1RBSkRsS0wxdmwyX1ZYTk4zSGFtSk1YZkpaLTJJamZyVUN3a29fNXdrdU9hY1lnSXZkMjhaU2stb2h3M2lBdnA2dmV0VVBKUnRncmhMd1V1VWxYNWstbXRwZFFWeVQxZ0xFTDNrbHJYRzY2Y2NKVE5UNFRzZ0VVcXFmSlRvZVV3WHlfalV2V0xicXk5cW5jSlBEcWhzcTJmRERjZw?oc=5",
+      "title": "What Is The One Risk Every Intuit Investor Should Know?",
+      "snippet": "Trefis, 2026-12-22T11:02:58+00:00",
+      "publisher": "Trefis",
+      "published": "2026-12-22T11:02:58+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdW9HdUJ2dzYtczNXRndMSmdYcVpZcVdwU05jNlZGZ0hFM2FleFJwQzMyZ0xJbzJoajNwRk9hcVZEZnMwQXZhd1ltVzV1VnU5WkpKNnd4dW9LVjFmNndXb3UzTTRnRXV0SVVpM1BCbmw4UTBfSktiTEZod2s0akMxY010NnZVVDBVUUVWMmFkVDVJQ3g0TXI2Yg?oc=5",
+      "title": "Intuit: An Irreplaceable Data Moat Strengthened By AI",
+      "snippet": "Seeking Alpha, 2026-12-22T10:58:20+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-22T10:58:20+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.421,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXV1eUZVdW9kUEZFR19USUdGT09RbWI5Rnp0OVZUa0p6Z3Zad1o2N2dLb1Y5ajRKb1ZoMFBKeVpQLU5EZGNjSXQ2RHJMOWRDaEZVUjFsWWI1ZjhybTJsRmhZbGlPNS1NajA1X3hIa0NXY2RSeWs4WFlxQTZqZHh6Qzd1V19vcWRNT1RaMS11aFBHQkdRamdLVUVmVnVreVEzekFlLS1hYy14Y3B0cnptS3lB?oc=5",
+      "title": "Intuit stock EUR 259.00, down 1.13% before Xetra",
+      "snippet": "AD HOC NEWS, 2026-12-22T07:02:32+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-22T07:02:32+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UmhwUndxYTIweEpGZG1adHBsYnBlUThBWFYyTkxlWXp6bmg2VDBsQm12eUdzb0JQaW1HU2hmeVZ4cDlScUpnYXpzalNpNFR3bXdTSFZySDhrdFBUdjNN?oc=5",
+      "title": "Intuit Inc. Stock | Price | Dividend | News (886053, US4612021034)",
+      "snippet": "extraETF, 2026-12-22T05:54:18+00:00",
+      "publisher": "extraETF",
+      "published": "2026-12-22T05:54:18+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVQ2bG9OWHhHbWlyMzFPUHVjd3VOX1F0T28wQ3Buc0ZTMWFBMjRnTzJHT2FBWm42SE1wcUpROGwzRU5ZQW8zX2U2aHpzRE5LeXFtY1o5UGJZRndQMDRLb3U0eldMdk5vRVQ3QXA4d1NWTW5FbWIzWFR4bG5KS3hBSEVCU1NkUU1PTEVKMGVaRmMwZmpmbzZyX1p6RzAycDJkTi1UdEtpNkF5LUk4c3RrQUhublJpUmtuaWR3UHZBNEJVY2JEY0sw?oc=5",
+      "title": "Intuit (NASDAQ:INTU) Cuts Its Revenue Outlook and Exits Mailchimp to Fund Repurchases",
+      "snippet": "Kalkine Media, 2026-12-21T23:08:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-21T23:08:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/INTU/history",
+      "title": "INTU daily price history (Yahoo Finance)",
+      "snippet": "close 279.0 on 2026-12-23",
+      "published_date": "2026-12-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000896878.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7372 Services-Prepackaged Software",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm",
+      "title": "SEC 10-Q filed 2026-11-19",
+      "published_date": "2026-11-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "title": "SEC 10-K filed 2026-09-09",
+      "published_date": "2026-09-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/intu-20261119.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-19",
+      "published_date": "2026-11-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081118/wk-form4_1798059901.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/wk-form4_1797547546.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4106885,
+      "volume_vs_avg_20d": 0.65,
+      "return_20d_pct": -0.15,
+      "return_5d_pct": 3.38,
+      "dividend_last": {
+        "ex_date": "2026-10-08",
+        "amount": 1.38
+      },
+      "dividends_ttm": 4.98,
+      "dividend_yield_ttm_pct": 1.78
+    },
+    "company": {
+      "sic": "7372",
+      "industry": "Services-Prepackaged Software",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0731",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000896878.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 22,
+      "10-Q": {
+        "filing_date": "2026-11-19",
+        "report_date": "2026-10-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-19",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/intu-20261119.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-09-09",
+        "report_date": "2026-07-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 11,
+      "shares_bought": 0,
+      "shares_sold": 25498,
+      "value_bought": 0,
+      "value_sold": 6829061,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/896878/000162828026081118/wk-form4_1798059901.xml",
+        "https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/wk-form4_1797547546.xml"
+      ],
+      "net_shares": -25498,
+      "net_value": -6829061,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json",
+      "point_in_time": "facts filed on or before 2026-12-23",
+      "revenue": {
+        "latest_quarter_end": "2026-10-31",
+        "latest_quarter": 4354000000,
+        "latest_quarter_filed": "2026-11-19",
+        "concept": "us-gaap:Revenues",
+        "ttm": 21917000000,
+        "ttm_end": "2026-10-31",
+        "ttm_basis": "FY 2026-07-31 + YTD 2026-10-31 - YTD 2025-10-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-10-31",
+        "latest_quarter": 695000000,
+        "latest_quarter_filed": "2026-11-19",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4815000000,
+        "ttm_end": "2026-10-31",
+        "ttm_basis": "FY 2026-07-31 + YTD 2026-10-31 - YTD 2025-10-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-10-31",
+        "latest_quarter": 2.61,
+        "latest_quarter_filed": "2026-11-19",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 17.54,
+        "ttm_end": "2026-10-31",
+        "ttm_basis": "FY 2026-07-31 + YTD 2026-10-31 - YTD 2025-10-31"
+      },
+      "shares_outstanding": {
+        "value": 264015000,
+        "as_of": "2026-11-12",
+        "filed": "2026-11-19",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 9146000000,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-19",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 6422000000,
+        "as_of": "2026-10-31",
+        "filed": "2026-11-19",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 73660185000,
+      "pe_ttm": 15.91
+    },
+    "universe": {
+      "sector": "Information Technology",
+      "sub_industry": "Application Software",
+      "tier": "sp500"
+    }
+  }
+}

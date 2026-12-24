@@ -1,0 +1,364 @@
+{
+  "ticker": "EBAY",
+  "date": "2026-12-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-23",
+  "news_cutoff": "2026-12-23T21:00:00Z",
+  "generated_at": "2026-12-24T08:16:36Z",
+  "collected_at": "2026-12-24T08:16:36Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"eBay\" stock after:2026-12-19 before:2026-12-24",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 8,
+    "before_window": 1,
+    "irrelevant_or_spam": 41,
+    "dup": 3,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzV5Zm9ZVWc5dllKZWNnMVhuRl9PZEdkZVczejZZQjFuQm82NGFDOFFUZHE0TTNPTFY3RjZtMXVkYVR4UEhsR2dJcUt1c3lTVlRmdXVHU3M0aDJ1cXJSNmZhbXN6VDBlY25nVENmeHl3NnIwOThocGsxXzlrNm9UVXV0UTZCV0xqQk9fVzRPelBJRWhYNV9lMHdhWlFndGZWQUg3VTNNbEtFa3M?oc=5",
+      "title": "eBay\u2019s Q3 2026 Earnings Offer Investors Plenty of Room for Bullish Optimism",
+      "snippet": "Sports Illustrated, 2026-12-23T20:45:00+00:00",
+      "publisher": "Sports Illustrated",
+      "published": "2026-12-23T20:45:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.791,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUFndHlKNlV1ZEpyNWMxWk4tV2dPWkhKZG9FQ3pObWN4TTZNZHJjeHh4cndVS1dqU2s5dGNxQ0dxblNTekk1RVpRQ2hENmtyWXFXS2hvYi1KMll5OUFSZjR6eVUzQmVrOV9BNzlLckpNSG1RSXprdEVkR3ZzT2hJSFdjTXEwN216eDY3SEgwQ1VYdlgzcjRCNFVTTlVjTW1QaE13OUw3bkVna1ZmaHZxSHBITFZuNWQ5bURpTjhn?oc=5",
+      "title": "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
+      "snippet": "TradingView, 2026-12-23T20:40:33+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-23T20:40:33+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.649,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSmt1VjU5N0lfSnJ6TEpsaGFiQk5mdE9YMWRnUmg5OGdhemVQaEwydkRhTUs3ZkZGUVdPWklocUJaNk0yTnRzVHNDRnhvczhfX1Nta1FzQTd6TlVYbW5pWXZaM3dSMGQwVzNBSVJn?oc=5",
+      "title": "EBAY Dec 2026 108.000 put (EBAY261224P00108000) interactive stock chart",
+      "snippet": "Yahoo Finance Australia, 2026-12-23T19:18:24+00:00",
+      "publisher": "Yahoo Finance Australia",
+      "published": "2026-12-23T19:18:24+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBab0s3b05MUEFpQ2JScGdNYWpuTUh3dk9mcE5odXdMYUJBMHRoaVExLTlkYzFsSFZsRjNYamlwUjd4eHpxX25Dd2RtVFlXZEExMFVtQXlSRmNIdlFIQVY1RHNweEN1RDVmXzBEVXl3?oc=5",
+      "title": "EBAY Dec 2026 140.000 call (EBAY261224C00140000) interactive stock chart",
+      "snippet": "Yahoo Finance UK, 2026-12-23T17:29:58+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-23T17:29:58+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaHdfc09aWUZkUDFRR3hhaWRncjF1cjRtbF9BVkRTN2FNRmxmaGhoajh1SHZuNWtDeFN6UFdkd1hfWDI1OGJCcXotY1pWU0Q1MGpPUnFVUTN5dndPZGVXOHRaSGJaVnU0dW1CNjVFOEJlT2ozbjNfVDZydjBrUldFczRPeGdseG5xVUE5Tmx3eHJFalV2b3FaSzNieE5Fci1ENnVrWnpn?oc=5",
+      "title": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+      "snippet": "Yahoo Finance, 2026-12-23T17:28:43+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T17:28:43+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.052,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdW1xRFVOd00tUEc5WnJrLXB6SHFTbzR3TVRsdU80YjN2cHQ2SnJyZFpocTYwYjNJRWk2NVpwaU5TeS15TmlCV3VEZHdvRTZjbndEQmIyR05JUXFqSzNiREdPcGU0LUpxRS1yMWJ6bUVWR004eDZ5OWFlTk1sdUhfYnBjVjFGR1kwSnY1YWpHd1lycC1DRF93M01VdnVlRGFScWc?oc=5",
+      "title": "Can eBay Stock Bounce Back 40% From Here?",
+      "snippet": "Trefis, 2026-12-23T16:45:44+00:00",
+      "publisher": "Trefis",
+      "published": "2026-12-23T16:45:44+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYllaUDFqWldVaUNFMjBqNk15ODAtNF9QclRNYy1oSGxnTTRFREUxVVVGaVdYSnJaQjhZeWltZ29EdDllVFhkckVwb1VoN2JvYXVvNVZiSDZ0YlE4WEVvX1pmandTN3I4SnNFTnl4OU90d0pWVXBOWERkTUp2dXUyZk1Udw?oc=5",
+      "title": "GameStop\u2019s Takeover Pursuit Puts eBay in a Lose-Lose Position",
+      "snippet": "Barron's, 2026-12-23T16:34:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-12-23T16:34:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jeHk2cUF3ekdBVzdNT2VGbmR5Vm50YkMtbkcwU1ZYckdjbl9MSU52VzZkbG0xVGF2YUt0NGp2dXJ0Yy1NVTRsUFl0MjhvNXppcDRaalNsb0pOQUtWemtETnQwcUZ3NjFUNHpiWUZn?oc=5",
+      "title": "EBAY Dec 2026 131.000 call (EBAY261224C00131000) interactive stock chart",
+      "snippet": "Yahoo Finance UK, 2026-12-23T15:39:18+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-23T15:39:18+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wWlc2TXRQYlRaVVJQS2Vpa3VJejJsRTNFbVpwQ3h3UUxSRGlGQWNjUGktMjZxdW04cVp0NV9NNExIaWM0VnQxYy1TM1Q2UjdIVk1jTjdDNldvREdmbktMcnFiZkRYVl9JUjdBZ3ZDZXUyVE9UdGxQa1ZpZlhsdw?oc=5",
+      "title": "eBay downgraded by Erste Group",
+      "snippet": "Quantisnow, 2026-12-23T14:37:25+00:00",
+      "publisher": "Quantisnow",
+      "published": "2026-12-23T14:37:25+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.494,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1taVRuQUNnODNVcXMxSXhkVF9CMGhzM1NIZHZydno3YzZPc2dzazA2d2U2MXJ5azZOajZydHRHTkpFNUtqUXZIcHdTeVJVZXd1UER6cjdrd2VfLW1yanUzdQ?oc=5",
+      "title": "EBAY261224P00117000 Interactive Stock Chart | EBAY Dec 2026 117.000 put Stock",
+      "snippet": "Yahoo Finance, 2026-12-23T14:07:20+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T14:07:20+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/EBAY/history",
+      "title": "EBAY daily price history (Yahoo Finance)",
+      "snippet": "close 98.3 on 2026-12-23",
+      "published_date": "2026-12-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001065088.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7389 Services-Business Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/ebay-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-19",
+      "published_date": "2026-02-19",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/ebay-20261028.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000269/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000267/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000265/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000263/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000261/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000259/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000257/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000254/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5601895,
+      "volume_vs_avg_20d": 0.61,
+      "return_20d_pct": -13.6,
+      "return_5d_pct": -2.87,
+      "dividend_last": {
+        "ex_date": "2026-12-04",
+        "amount": 0.31
+      },
+      "dividends_ttm": 1.24,
+      "dividend_yield_ttm_pct": 1.26
+    },
+    "company": {
+      "sic": "7389",
+      "industry": "Services-Business Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001065088.json"
+    },
+    "filings": {
+      "form4_30d": 18,
+      "form4_90d": 28,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/ebay-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-28",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000209/ebay-20261028.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-19",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 10,
+      "shares_bought": 0,
+      "shares_sold": 72775,
+      "value_bought": 0,
+      "value_sold": 7219535,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000269/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000267/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000265/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000263/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000261/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000259/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000257/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000254/form4.xml"
+      ],
+      "net_shares": -72775,
+      "net_value": -7219535,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065088.json",
+      "point_in_time": "facts filed on or before 2026-12-23",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3206000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 12394000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 497000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 2099000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1.12,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 4.7,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 439000000,
+        "as_of": "2026-10-23",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 1166000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+      },
+      "long_term_debt": {
+        "value": 5134000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": 43153700000,
+      "pe_ttm": 20.91
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Broadline Retail",
+      "tier": "sp500"
+    }
+  }
+}

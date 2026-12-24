@@ -1,0 +1,367 @@
+{
+  "ticker": "DIS",
+  "date": "2026-12-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-24",
+  "news_cutoff": "2026-12-24T18:00:00Z",
+  "generated_at": "2026-12-24T19:39:13Z",
+  "collected_at": "2026-12-24T19:39:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Disney\" stock after:2026-12-20 before:2026-12-25",
+  "news_stats": {
+    "raw": 83,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 10,
+    "irrelevant_or_spam": 6,
+    "dup": 5,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTURKWnFNbGdjRkt2Q3ozVi1QLTZidGFTOVVrRUZNT3puM2M0WHYxbS1DcTFXWC05MzVwMElqXzQyQmx3cGdZbzhnU0lIR0FrWGdKN0F4MmhRLVFIRFBjU3hRQl96RkRNX3NmYWRUVXN1Tld4bjNnQVZ4ZGVNTVBGRlhEb3V0MDQtU0dtVS1IV0hxRnlhUFNmZFFRRGZVcFhHWDJ2OHZZTGxXdkFCa25iVmdtTjgwdVJjaWhhdUc4UTc4RjJ3ZktIZHFfZVRmZTU4UTdpMk5YdTZzVHlMWjVXbnZDbVZNSUM0c3lz?oc=5",
+      "title": "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets",
+      "snippet": "The Globe and Mail, 2026-12-24T17:56:04+00:00",
+      "publisher": "The Globe and Mail",
+      "published": "2026-12-24T17:56:04+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0NxMHp3VEU1U2RwZjFEOW0zek4wMmtuSmpmM0ZlTDdWekxnLUlER05OcWRidVp0ZUFxbjhaSzU2aE8zUW1hM2RFMlJmQ1FOVmVyOGNVZTJSTFRta2k1QU1jNk5DTXdNaVFEc29KTzJFVV9RSzZWeU1zYXJLWU9ROUNHV1pHaTNVZ3ItcUptTk9Rb0hRQUtpX0c0eUMxa0VKUENMdE5ZdDQzSU5CU0FTU2Q5dGQydFFmUFBaWUZCUmvSAcYBQVVfeXFMTTQ4LXVPbDEtdU5PY1FDbHVzT2dIZjRQNUFCUFl6VmlZUnI3OU1wQm1ybkNvbXFGeDcyUU9KU1owQ0FjcXI0YVBROWhmVUpGNTNlZDdMVFhNR0Qwa0ZJLXdoT09tX05OdElCVE5LSG9aZi1hTkw5NmxEZmZDWGlOcGJjbmUzQUpRT2t0YlpXX3Z5VUNyX0pCeE1wRUt6UkhkR3N1VEpfUFAzdFhIY2hNN194M21lRDFpM2w2X2JFVk0zVEs1d1hR?oc=5",
+      "title": "Walt Disney (DIS) After Analyst Upgrades And Avengers Buzz Is It Fully Valued",
+      "snippet": "Simply Wall St, 2026-12-24T16:09:42+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-24T16:09:42+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.75,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY3RoYmdWTFQ1TFcwV2M1ZVVmQWpjdEhvbHR5TnlhNXNwWmFiXzZGdDFjQ0lBbDJsT2xuTWZJT1hXV1RpOWpXcjZYWjNKNUtib0Q2aVlvNERFVVFpSk1wTHhob2tjTWZ1YlM4b3cxT2k2XzhxUm1jV1I5WXJHNVBTOFpB?oc=5",
+      "title": "Disney Is Up 20% in a Year. Needham Sees Another 19%",
+      "snippet": "TIKR.com, 2026-12-24T15:45:00+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-24T15:45:00+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYUh0TG9OSE05YzhKWVpxMnIxVWtVVEQzdW1LOVMwakJTSXZRUV9JYmRramtzakxxTHRRZ2JMNHN4Z1plMS1aN3V2clBmQkhxVE0tT19DZ2xyeEZhQ01aOUw2dEJyMHREYzQ5YjFmaFVCQXFRYzlDbGE3OTRNXzZfNU83X3UxZ0xqVjlFUGN1TVpLdkctZGV3QWlYaWh2NThOUzJRY0ZQakt3Q3BCdzFkUXdRTm95X0RJVEdZcTVadzBielZnQmkzOFJ4OVVJMEtSSTA2ZGxPa0NZM2RPdVE?oc=5",
+      "title": "Disney Stock Hits a Four-Year High as Goldman Sachs, Guggenheim and Needham Turn Bullish",
+      "snippet": "WEEX, 2026-12-24T10:53:15+00:00",
+      "publisher": "WEEX",
+      "published": "2026-12-24T10:53:15+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzBjTFJVLUNXcnFtbXpzWGVJOFBHZkM0ZHZRZGRpMGJuYzlQRGdlWE5XUmpTdHpEUjgtVDRqWVRWekpLZmpCRkRxRTQyODBqcUJVU2pfcDdfenlBUlM0cHJoX2tFVHBwYV9IcUJEM2Z4SkNOcXlvSlViRGdxNlRfY0ZWQ1hua3kzMHJMN1I1LVhfN0V4VTBuZVNubFg2aWVHVDZZa3lCelBXQWNZaUlPZw?oc=5",
+      "title": "Walt Disney (NYSE:DIS) Stock Sale Disclosed by Rep.",
+      "snippet": "MarketBeat, 2026-12-24T10:03:49+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-24T10:03:49+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2g1R2hYTkxTQTJuVUExWEI5RFFPdFJpT2J2UkUxUzNodUszTWROQWRWSUNwaXY0bWdfOHFvaFB6dXhiU3FmeXlaNTR6Sl9YajlOU242djR5VGMxOXB4ckRyNmZVMkpaSmp1U3ZpdUM5YUhlS2V4SWpPRVJudTA5TjBVZzNuLUtQd084dndzSTNLWlhMNXhDYW1ld2R5MVR4RUpyWXdQcTFHLURtUUlLZ3FFYzdTNGhwRmxySXNOR3V6bG8?oc=5",
+      "title": "Three analysts raised their price targets for Disney shares ahead of 2027. What convinced them?",
+      "snippet": "Oninvest, 2026-12-24T05:00:00+00:00",
+      "publisher": "Oninvest",
+      "published": "2026-12-24T05:00:00+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.71,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNVdvQ2lFUUJwbG5kMXVqajA2ZWdiQVBfWUVYMFkyd2UwOWxoeWVfOXJZNDlMZnNWeThBUEdDUGlXajhueDM0MWJfbG1PUm40bTg1WUJIaG5IUHAtUnJ5Vnl6N2Ffa1pLQVNReWx6LTJiNVlRVGd5eXRnR2IxZjFwMkpXaTBDdw?oc=5",
+      "title": "Palantir, Disney Among 9 Qualifying To Join Best Stock Lists",
+      "snippet": "Investor's Business Daily, 2026-12-23T23:49:00+00:00",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-23T23:49:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.751,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6WGxYenhmaGFESW1NWkdiNTFIRXpxYkNyeUwyUmdoNl93NGpPXzlpVnRtWUZsOU93ckVKV3V0YlJMUkpwdkpIU0ZucFpDTEQ0a3h1cE4ycElGemF0cmJyVHVmdVBYRVpxS25j?oc=5",
+      "title": "Disney stock breaks out: Now the $140 mark awaits",
+      "snippet": "AktienCheck.de, 2026-12-23T21:58:44+00:00",
+      "publisher": "AktienCheck.de",
+      "published": "2026-12-23T21:58:44+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ015TXpGZUFVbUw0TEh3eUJOOWRYMjBlWUJ4NUpoSXY0TngyeGlTcmdScTFEWVNrVnc1OE0zX2NDcktFa1NpZFl5dHVGQTdKNjVtS2RPTU1YNEhCUzBZbzVoNW5XOGhJbldyVXBjeUVDLTdzV0wyZDFBT0RVZDFwRUl4ZHp0b3pzcnlQUHJ2STE1QWM2LUE?oc=5",
+      "title": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney",
+      "snippet": "Yahoo Finance, 2026-12-23T21:46:26+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T21:46:26+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5Z1RnXzVGYmlHbE1rN3dHRjVqS2JCOTRSdWNkSUtDZWdCdFBnUmFSMVdrQXNIR3UxYUdYb2ctMkdLajBuMElLSlNvQjRBSU5jMUt0US1tVm14QQ?oc=5",
+      "title": "Disney Shares Rose 2.01% in Dec. 23 Afternoon Trading",
+      "snippet": "www.tokenpost.com, 2026-12-23T20:13:31+00:00",
+      "publisher": "www.tokenpost.com",
+      "published": "2026-12-23T20:13:31+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DIS/history",
+      "title": "DIS daily price history (Yahoo Finance)",
+      "snippet": "close 136.27 on 2026-12-24",
+      "published_date": "2026-12-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001744489.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7990 Services-Miscellaneous Amusement & Recreation",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm",
+      "title": "SEC 10-Q filed 2026-08-05",
+      "published_date": "2026-08-05",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+      "title": "SEC 10-K filed 2026-11-17",
+      "published_date": "2026-11-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/dis-20261117.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-17",
+      "published_date": "2026-11-17",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080749/wk-form4_1797896987.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/wk-form4_1797896979.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080171/wk-form4_1797548727.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080156/wk-form4_1797548004.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080155/wk-form4_1797547997.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080154/wk-form4_1797547989.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080153/wk-form4_1797547982.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080152/wk-form4_1797547974.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 13377070,
+      "volume_vs_avg_20d": 0.2,
+      "return_20d_pct": 8.5,
+      "return_5d_pct": 7.83,
+      "dividend_last": {
+        "ex_date": "2026-12-16",
+        "amount": 1.0
+      },
+      "dividends_ttm": 1.75,
+      "dividend_yield_ttm_pct": 1.28
+    },
+    "company": {
+      "sic": "7990",
+      "industry": "Services-Miscellaneous Amusement & Recreation",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1003",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001744489.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 39,
+      "10-K": {
+        "filing_date": "2026-11-17",
+        "report_date": "2026-10-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-17",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/dis-20261117.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-08-05",
+        "report_date": "2026-06-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 2,
+      "shares_bought": 0,
+      "shares_sold": 5429,
+      "value_bought": 0,
+      "value_sold": 698437,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080749/wk-form4_1797896987.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080748/wk-form4_1797896979.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080171/wk-form4_1797548727.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080156/wk-form4_1797548004.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080155/wk-form4_1797547997.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080154/wk-form4_1797547989.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080153/wk-form4_1797547982.xml",
+        "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080152/wk-form4_1797547974.xml"
+      ],
+      "net_shares": -5429,
+      "net_value": -698437,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json",
+      "point_in_time": "facts filed on or before 2026-12-24",
+      "revenue": {
+        "latest_quarter_end": "2026-10-03",
+        "latest_quarter": 25947000000,
+        "latest_quarter_filed": "2026-11-17",
+        "concept": "us-gaap:Revenues",
+        "latest_quarter_basis": "FY to 2026-10-03 minus 9M to 2026-06-27",
+        "ttm": 102344000000,
+        "ttm_end": "2026-10-03",
+        "ttm_basis": "FY ended 2026-10-03"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-10-03",
+        "latest_quarter": 2855000000,
+        "latest_quarter_filed": "2026-11-17",
+        "concept": "us-gaap:ProfitLoss",
+        "latest_quarter_basis": "FY to 2026-10-03 minus 9M to 2026-06-27",
+        "ttm": 10648000000,
+        "ttm_end": "2026-10-03",
+        "ttm_basis": "FY ended 2026-10-03"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-10-03",
+        "latest_quarter": 1.51,
+        "latest_quarter_filed": "2026-11-17",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "latest_quarter_basis": "FY to 2026-10-03 minus 9M to 2026-06-27",
+        "ttm": 5.64,
+        "ttm_end": "2026-10-03",
+        "ttm_basis": "FY ended 2026-10-03"
+      },
+      "shares_outstanding": {
+        "value": 1708029668,
+        "as_of": "2026-11-11",
+        "filed": "2026-11-17",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 6843000000,
+        "as_of": "2026-10-03",
+        "filed": "2026-11-17",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 37142000000,
+        "as_of": "2026-10-03",
+        "filed": "2026-11-17",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 232753202858,
+      "pe_ttm": 24.16
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Movies & Entertainment",
+      "tier": "sp500"
+    }
+  }
+}

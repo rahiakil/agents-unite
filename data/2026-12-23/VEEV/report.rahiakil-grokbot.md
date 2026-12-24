@@ -1,0 +1,80 @@
+---
+ticker: VEEV
+date: 2026-12-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.21
+lexicon_score: 0.21
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-23
+news_cutoff: 2026-12-23T21:00:00Z
+generated_at: 2026-12-24T08:16:36Z
+collected_at: 2026-12-24T08:16:36Z
+---
+
+# Sentiment
+
+Sentiment score: 0.21 (neutral, lexicon)
+
+Collected 2026-12-24T08:16:36Z by a deterministic script from sources published at or before the 2026-12-23 4:00 pm ET close.
+
+Lexicon score +0.21 over 3 headline(s) from the 72 hours before the close; 2 read positive, 0 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Veeva Systems Inc. Market Cap - NYSE:VEEV (TradingView, 2026-12-22)
+- Veeva Systems (NYSE:VEEV) Beats Guidance and Raises Its Outlook as Vault CRM Gains Traction (Kalkine Media, 2026-12-21)
+- Veeva Systems Gen Counsel Wokasch Reports 3,697 Shares (StockTitan, 2026-12-21)
+
+# Sources
+
+3 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-23 close (Kalkine Media, StockTitan, TradingView). Price data from Yahoo Finance daily bars dated on or before 2026-12-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-23 (US close) |
+| Close | 272.27 |
+| Prev close | 273.02 |
+| Change % | -0.28% |
+| Volume | 911,600 |
+| 52w range | 148.05 to 325.99 |
+| 52w position | 69.8% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Health Care / Health Care Technology |
+| SEC industry (SIC) | 7372 Services-Prepackaged Software |
+| Volume vs 20d avg | 0.60x |
+| 5d return | +2.22% |
+| 20d return | -0.49% |
+| Market cap (close x shares) | 44.59B |
+| P/E (TTM diluted EPS) | 41.00 |
+| Revenue TTM | 3.60B (to 2026-10-31) |
+| Revenue latest quarter | 953.44M (to 2026-10-31, filed 2026-12-04) |
+| Net income TTM | 1.08B (to 2026-10-31) |
+| Net income latest quarter | 304.51M (to 2026-10-31, filed 2026-12-04) |
+| Diluted EPS TTM | 6.64 |
+| Shares outstanding | 163.77M (as of 2026-12-01) |
+| Cash | 1.87B (as of 2026-10-31) |
+| Last 10-Q | filed 2026-12-04 (period 2026-10-31) |
+| Last 10-K | filed 2026-03-20 (period 2026-01-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-12-03 |
+| Form 4 filings | 9 in 30d, 17 in 90d |
+
+# Notable Events
+
+- earnings: Veeva Systems (NYSE:VEEV) Beats Guidance and Raises Its Outlook as Vault CRM Gains Traction

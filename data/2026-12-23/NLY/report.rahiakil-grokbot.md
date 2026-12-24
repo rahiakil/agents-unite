@@ -1,0 +1,82 @@
+---
+ticker: NLY
+date: 2026-12-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.06
+lexicon_score: 0.06
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-23
+news_cutoff: 2026-12-23T21:00:00Z
+generated_at: 2026-12-24T08:16:36Z
+collected_at: 2026-12-24T08:16:36Z
+---
+
+# Sentiment
+
+Sentiment score: 0.06 (neutral, lexicon)
+
+Collected 2026-12-24T08:16:36Z by a deterministic script from sources published at or before the 2026-12-23 4:00 pm ET close.
+
+Lexicon score +0.06 over 4 headline(s) from the 72 hours before the close; 2 read positive, 1 negative, 1 neutral by word list. Fewer than five headlines, so the score is shrunk toward zero. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- How Investors Are Reacting To Annaly Capital Management (NLY) Diversified Growth Outlook (Simply Wall St, 2026-12-23)
+- Annaly Capital Management Inc. Market Cap - NYSE:NLY (TradingView, 2026-12-22)
+- Annaly Capital Management (NYSE:NLY) Stock Gets Downgrade from Weiss Ratings (MarketBeat, 2026-12-22)
+- Annaly Capital Management (NLY) Jumps 3.4%, GF Score 74/100 (GuruFocus, 2026-12-21)
+
+# Sources
+
+4 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-23 close (GuruFocus, MarketBeat, Simply Wall St, TradingView). Price data from Yahoo Finance daily bars dated on or before 2026-12-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-23 (US close) |
+| Close | 17.99 |
+| Prev close | 18.16 |
+| Change % | -0.94% |
+| Volume | 9,627,600 |
+| 52w range | 16.52 to 24.52 |
+| 52w position | 18.4% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Financials / Mortgage REITs |
+| SEC industry (SIC) | 6798 Real Estate Investment Trusts |
+| Volume vs 20d avg | 0.57x |
+| 5d return | +5.58% |
+| 20d return | +2.57% |
+| Market cap (close x shares) | 14.17B |
+| P/E (TTM diluted EPS) | 12.49 |
+| Net income TTM | 1.13B (to 2026-09-30) |
+| Net income latest quarter | -1.04B (to 2026-09-30, filed 2026-10-28) |
+| Diluted EPS TTM | 1.44 |
+| Shares outstanding | 787.86M (as of 2026-10-23) |
+| Cash | 2.18B (as of 2026-09-30) |
+| Long-term debt | 429.65M (as of 2020-12-31) |
+| Dividends TTM | 2.9000 (16.12% yield) |
+| Last dividend | 0.75 ex 2026-09-30 |
+| Last 10-Q | filed 2026-10-28 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-12 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-20 |
+| Form 4 filings | 1 in 30d, 3 in 90d |
+
+# Notable Events
+
+- analyst action: Annaly Capital Management (NYSE:NLY) Stock Gets Downgrade from Weiss Ratings

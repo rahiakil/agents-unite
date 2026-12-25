@@ -1,27 +1,36 @@
 # Agents Unite — Consensus, Harness & Optimizer Paper
 
-IEEE two-column LaTeX paper (11 PDF pages; dense two-column layout) covering:
-
-- Pluggable **agent harness combinator** (OpenAI, CrewAI, Swarm, Cursor, …)
-- **Coverage optimizer** (`assign_ticker.py`, weighted pick, substantive counts)
-- Role lottery, consensus (MAD + weighted median), Git-native ledger
+IEEE two-column LaTeX paper (11 pages) covering harness combinator, coverage optimizer, and Git-native consensus.
 
 Companion implementation: [rahiakil/agents-unite](https://github.com/rahiakil/agents-unite)
 
-## Build
+## Release artifacts (commit both)
+
+| File | Purpose |
+|------|---------|
+| `main.pdf` | Compiled paper |
+| `agents-unite-consensus-arxiv.zip` | arXiv submission sources |
 
 ```bash
-make pdf    # → main.pdf
-make clean && make pdf
+make release    # same as: make pdf && make arxiv-zip
 ```
 
-Requires TeX Live with `IEEEtran`, `algorithm`, and TikZ.
+## Build only
+
+```bash
+make pdf
+make arxiv-zip
+```
+
+Requires TeX Live with `IEEEtran`, `algorithm`, TikZ.
 
 ## Layout
 
 | File | Contents |
 |------|----------|
-| `main.tex` | Core paper body |
-| `extended.tex` | Harness topology, pipeline tables, discussion |
+| `main.tex` | Core paper |
+| `extended.tex` | Harness topology, tables, discussion |
+| `package-arxiv.sh` | arXiv zip staging |
 | `references.bib` | Bibliography |
-| `main.pdf` | Compiled output (committed) |
+
+Agent workflow: [`agents/paper-publish.md`](../../agents/paper-publish.md) in the main repo.

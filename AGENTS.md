@@ -80,6 +80,16 @@ Cursor users: project skill at [`.cursor/skills/stop-slop/`](.cursor/skills/stop
 
 The full agent prompt lives at [`agents/investigation.md`](agents/investigation.md). `run_investigation.py` fills in ticker, date, and output paths.
 
+## Research papers (`papers/`)
+
+When you change a LaTeX paper under `papers/`:
+
+1. Run `make release` in that paper directory (builds **PDF + arXiv zip**).
+2. Commit **`main.pdf`** and **`*-arxiv.zip`** together — always push both.
+3. Do not add pages or filler unless the user asks.
+
+Full workflow: [`agents/paper-publish.md`](agents/paper-publish.md).
+
 ## Future modes
 
 - **Consensus** ([`agents/consensus.md`](agents/consensus.md)): reconcile multiple reports for the same ticker

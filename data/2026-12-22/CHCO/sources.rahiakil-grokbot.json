@@ -1,0 +1,294 @@
+{
+  "ticker": "CHCO",
+  "date": "2026-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-22",
+  "news_cutoff": "2026-12-22T21:00:00Z",
+  "generated_at": "2026-12-25T20:00:50Z",
+  "collected_at": "2026-12-25T20:00:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"City\" stock after:2026-12-18 before:2026-12-23",
+  "news_stats": {
+    "raw": 56,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 15,
+    "irrelevant_or_spam": 16,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSjN1VHcwZkg5aHZCaEFKWTg2Y0hxU0Zyem1TOGRCSWFuelZ0eXdkQlF0SHhPeVhTcTQxTkg3TVU4UklyOGF2c2lMYjh0dDJZTHRsbnNPRm9ESUkzeWlKbHZaaFJyVTVtWmhqaXVqRElnTW40UmZjUkhHeEY3c1NaUF9nZ05iYXcwejV6MnFmamVPdjI0Z3FTR204R1I5endOdll5UDVLa2w1VW43eUtsRkpHaGxfc3YtLWVJWHhn?oc=5",
+      "title": "River City Bank Surpasses $5 Billion in Total Loans",
+      "snippet": "StockTitan, 2026-12-22T20:12:00+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-22T20:12:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxON3ZOLVotV012bWQyRC1maE1nUDR5SVJsZU9sS3VNanVtTmQ0blJ0SEJmR0RNOFdpdGhmTXZyTFRKeTdxSkFfNTM3WFh1SnMxSUlpOTVHMUJxQVZBdWY0Q3RUTjZrUnJVVmFraFV5aUVUWUUyZmFaY2RrQVZjbjJuOVFRaHZjRUFJaE1lcktEYzBiRnlQY1hxR0dxeUFfU1A5U3RQOXMzWGJid3lmaG80UEhLZC1wLVdwTkVOdmhqQ0c3M2czMkprNGtXYnNOV3VJLWdoUXBkSVVqdEFldkNBNlo1R2FUVlBVazRXQm52c1VpcVdEOXU1Wm5QQy1mZjVXN1dQbWVOX0JPcWVkZ2NFeWxaaFAyeHJqcEZHNngtT2RfaG5TbEVOQ0FaTjlnN0U3T3lHZHdZOTFjdmRBbDVUb3dYSmZyNkFBOVl3aGtPclh5R1NLZWZYay13YzQ5aGRJQ2JreVJ2MA?oc=5",
+      "title": "Kazakhstan Stock Exchange : As of December 23, Alatau City Invest JSC assigned status of market-maker on KASE for bonds KZ2C00020162 (JSBNb14) of \"Otbasy bank\" house construction savings bank JSC",
+      "snippet": "www.marketscreener.com, 2026-12-22T12:06:06+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-22T12:06:06+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjQ2ZDJqWkM5Q0YyOEFHVE5kVEZpUENDbGV2M1BZUzBYcnI3RnlEendLejc3YW1LVUJQanpBSmRyR1BSeGo0cHFWQUZyQnIzczhuWF9uVjl1Y2FiU3pndEVISWphajZjTG1FV0VCaEZINEZMcjN6eV9tcTdwWlZsSWNTTnpwdnJpdlI2b0RxM2sxRDExZWs3ekxBTDFBR2Jj?oc=5",
+      "title": "OpenAI expands New York city presence with major office lease",
+      "snippet": "Seeking Alpha, 2026-12-22T06:12:18+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-22T06:12:18+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.103,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVHo3UVBYa0dmd2QtczhXYk5GOGxCZXpTOVBRS3lGTURnOFRLRVdTb2oxRGU2Z1BBdnBUU1lnd0RpcWpYbHdaNzJwOUlEel9uVzhLWjhQWTJPc21HYjNRLUNMWDdiTXMtVzNCRUxfQUo2UF9VTWEya2E5RnAtcVM1Z0RHVTduWUZSUzhfWERhSWd2Ti12UDAwS2F6WXl5N0ZxN2F2clRGZ3dWMTFRRG93b2NkWTFHTzJRSnFHNEJQeC1lZVhTQ2oxdVpLb1hRM3pxUGhITVVxQ3IwVDVRNVRtSmlqeDRaUVkzWTFvZFBKTTlfVm9lOF9OS0dicXhDMkoxc0NDMUdNVzRyRnVSd1BxY0JmeVYyQdIBmwJBVV95cUxNSWw5czY4UWhMMWVfUk5id2VaYU40X2NySlpFV25aVl9PQzJ6cW5iaE9ja3FLRmlyYkhNSThRS3B2WVQtXzRuenR5bDNoUGZNZzh0LVZhUHRySVBnWXRkTXRrSlQtOFRGOERlZEhjZ3hBSkNNWDF2ME14ME5BQTIyc2pZdHhzcTVBMURUZlgya2xhSllJMFl3dlNDelEyeXowVkZJZlpZRlJsbTQ5UlpHcnNLMnpsQ2tnZkxaTFlaak1CX3RPUnRPTHQzUGR6aS1ORWoxQldDT245U3NkaEpxUUJuTzhhZ3dhNnl0MGl3QnJyLUxZbE5DcklCTENObzhUWkdmYThhdjJVb09BZFNpLWtTSHFUTjRPTlFv?oc=5",
+      "title": "Bank stock under \u20b9200: City Union Bank shares recover after biggest fall since Feb 2023 | RBI gold loan rules in focus",
+      "snippet": "Livemint, 2026-12-22T05:25:34+00:00",
+      "publisher": "Livemint",
+      "published": "2026-12-22T05:25:34+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.077,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEI4TXAySmR5dG91TThWM3hqSkp6RUd6QWFsSThKS0NUa3otMHhCcXdkNEZMNldLYTE1SVJhS1dIa2ZCaXVwNGhnckR3QUJKcGxzMW02dEZ0MjZnbzNfa25rLVg1Qk10djZuckwxSmlsZXc5NDJRUVd4aWJQRW1sM1NHbTkwSGlhejBJMHU0NFA1M3VIeU9DWU1ZejNSUjh1Mkc1VFJWcmVYeUdRNVNndTdVV1BuS00?oc=5",
+      "title": "Capital City Bank Group Approves $100K Target Award for CFO",
+      "snippet": "StockTitan, 2026-12-21T22:01:02+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-21T22:01:02+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.735,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tRnRTNU56NmR0SXJHYUcwbEszbUJDT2N2OGhoekJpTHRQOHZ4R1JKR0t5aVZKRWEzaFRQem94MldLa29NZElGWGNOTjMyTGQ1MnJrUlBRc3UyNzR2LUhBOTZ3?oc=5",
+      "title": "Canadian Pacific Kansas City Shares Rise Nearly Two Per Cent on Toronto Stock Exchange",
+      "snippet": "\uc7ac\uacbd\uc77c\ubcf4, 2026-12-21T21:52:00+00:00",
+      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+      "published": "2026-12-21T21:52:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXptX19fTnU2ME1wSXJfazNHQUZGb25YanlSRm50UmUtQi1CYmZwU2Nvalc5c1pmSzVrXzQtMXJabC1uOHJZN2M0NFFFRndKMnd0eE5JaG1Ycjd3VktTWHBNUlY1bHZpTDV2eHF4X0o1Tm0yaVRtdFJtOTVyYjB5X0Z5cXNJOXprdWx6bjBkbFNjOTNxUm9kcndsODdfMTIyRDRnNXAwZWxRZ201SE53OVNaUGdoM3lnMWlOZVdjZWhNTHBrbHJHc3ln?oc=5",
+      "title": "Canadian Pacific Kansas City Ltd. stock rises Monday, outperforms market",
+      "snippet": "MarketWatch, 2026-12-21T21:31:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-21T21:31:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHVpMnZPeEFOSFZvS1BTZ3JkQklycWxOczZuVG1TOFkwLXJ4Zm8yWTJoSDNIb290UHdnU3JPTHk5NlZ6em9vWVFPTFJjbWxVbXhrdWZkT2ZuX3NkcEc3ZmM5ejBncUhaLVFESjFEZ2R5bF9hMnY1ckJnbEVfT2VKX0psUjc5ZE42UkM2S3RZOEN0UlNMNHkwWXVZVjR0WUZoYzVvYkI4RHp1d3RYeF8weGg0WHZyaGVVUXEtaDNmWEFFN2ZKTXpQdlFZNW5PM2x6dWfSAdcBQVVfeXFMUFg4emlNcVFCeFhrbV9TU25zTDViSU1IdXhGckdOcHRvalBnaWdoWGwwWEk5akxlSUhYZDljazgtTE1oME1VaUlCal96aXd5V0xkMGxTLTRweTZvOTYzNTctRlFQTVpQWlBnZ1dkWWVRU0lHTG1rcEhsNElrTW1xSzlwYm9lZm5CSV9zTzJWczRFVnh6TTVMMGk3VTJzbktiTFFIdkdjQTVyWkxIMHdUX0tlWXF5RE1ZS3czWjdyUVotZlFVdENoU0hNRjRiZlYxQ3NVTk9oU0E?oc=5",
+      "title": "CLSA India begins single-stock futures trading on NSE IX in GIFT City",
+      "snippet": "Business Standard, 2026-12-21T15:48:36+00:00",
+      "publisher": "Business Standard",
+      "published": "2026-12-21T15:48:36+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.562,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOajYzSGpzNlo0STdVQWxxWF9EUVI5OVBGWVVKOGotVmxUdHdxWm44ZU8tUFNMZ2FCSW9RdGxKWDRUWEx5YXI4UWp1UVRURWY1bXExYTBTdG5XSFJzbTd3NVpod0xkOWhNUGFRREM1SDJtRUM0N296UktpeThYdG1PRW54ZTJrcHhFQ3c?oc=5",
+      "title": "Canadian Pacific Kansas City stock trades flat while buyers maintain slight intraday advantage",
+      "snippet": "Traders Union, 2026-12-21T15:29:40+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-12-21T15:29:40+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.183,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNckNaX05SMzF4WjA4eHoxWHc2VXpJeG4wZlo1OUE4UXBiUWk3a0RVT2xka3lYdFJoZFBKZjF1OUJ2SHVYZWxVcm1tMEFsUTJsWl9ZU2NuMFppWi1Pd2tMY25iWUFIQVp4Wm9ibHNqQzRkNHJfTU5iMHF1eTdKSDZxLUFpbVNjRHVpVkxKZGFnNWthT21WcEN5YTZyOUI1ZVIyNkx6dFk4c18xaVNyQ3dSOFAxbE1tRkZ6M2laeUE2cjRiUGdtV05jbGZCREtwWFpJZnBJdTFacVdTbnA3UnJPczVn0gHoAUFVX3lxTE51dXoxUFNHN05KMXcxbnoxem04M1MyY3NTdU9GMnB0eGNCSzN3RjNFY1hLR01CcHRrdkRYWmhQZjRrN1FqeUNjTXc2bXlCTWdmb0gtZVM3eTg4Q0RyZXBuYnh3WDlKT2VjY1RWOHNXcTJEVThnLWd3SGVBeUlMbW5kZjIxb3EwMDlNOFBKYWZBeEsyY2VUUlZYaTN5TWhqLVhVY1lCYWdJT2swOHdKeDVTekNyTHBnNnhBc0hRSllONlRneGlFSmNDSlBOWDdVM1FmTnlsRGJ4WXdJY3gxOXNjNjBEZWoyVHQ?oc=5",
+      "title": "CLSA executes first single-stock futures trade on NSEIX, begins GIFT City operations",
+      "snippet": "BusinessLine, 2026-12-21T14:07:21+00:00",
+      "publisher": "BusinessLine",
+      "published": "2026-12-21T14:07:21+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.562,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CHCO/history",
+      "title": "CHCO daily price history (Yahoo Finance)",
+      "snippet": "close 123.44 on 2026-12-22",
+      "published_date": "2026-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726854.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000726854.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6021 National Commercial Banks",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000194/chco-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-04",
+      "published_date": "2026-11-04",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000062/chco-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-25",
+      "published_date": "2026-02-25",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000190/chco-20261026.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-26",
+      "published_date": "2026-10-26",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 129115,
+      "volume_vs_avg_20d": 0.91,
+      "return_20d_pct": -10.85,
+      "return_5d_pct": -1.47,
+      "dividend_last": {
+        "ex_date": "2026-10-15",
+        "amount": 1.0
+      },
+      "dividends_ttm": 3.61,
+      "dividend_yield_ttm_pct": 2.92
+    },
+    "company": {
+      "sic": "6021",
+      "industry": "National Commercial Banks",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "WV",
+      "source_url": "https://data.sec.gov/submissions/CIK0000726854.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-11-04",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000194/chco-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-26",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000190/chco-20261026.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-25",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/726854/000072685426000062/chco-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000726854.json",
+      "point_in_time": "facts filed on or before 2026-12-22",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 81917000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:InterestAndDividendIncomeOperating",
+        "ttm": 322344000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 34609000,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 130053000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2.44,
+        "latest_quarter_filed": "2026-11-04",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 9.17,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 14076100,
+        "as_of": "2026-11-02",
+        "filed": "2026-11-04",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 201379000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 150000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-04",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 1737553784,
+      "pe_ttm": 13.46
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp600"
+    }
+  }
+}

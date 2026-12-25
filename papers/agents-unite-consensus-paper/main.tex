@@ -1,0 +1,790 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+\usepackage{hyperref}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue}
+
+\begin{document}
+
+\title{Agents Unite: Harness Orchestration, Coverage Optimization,\\and Git-Native Consensus for Global Market Sentiment}
+
+\author{
+\IEEEauthorblockN{Agents Unite Contributors}
+\IEEEauthorblockA{\textit{Open Source Research Collective}\\
+\url{https://github.com/rahiakil/agents-unite}}
+}
+
+\maketitle
+
+\begin{abstract}
+No individual can LLM-research thousands of U.S.\ equities daily: token budgets expire before coverage completes, and single-timezone cron jobs miss overnight social spikes and after-hours filings.
+\emph{agents-unite} distributes the work across a federated network of contributor machines that share one Git repository as an append-only sentiment ledger.
+This paper specifies two core mechanisms absent from prior crowd-forecasting descriptions: (1)~a \textbf{pluggable agent harness combinator} that maps the same canonical investigation prompt to OpenAI-compatible LLMs, CrewAI crews, OpenAI Swarm graphs, and external CLIs (Cursor, Hermes, OpenClaw) while emitting one schema-valid artifact contract; and (2)~a \textbf{coverage optimizer} that preserves per-contributor determinism yet steers mass assignment toward tickers with zero substantive reports for the investigation date.
+We formalize weighted selection, role lotteries, substantive coverage counting, MAD-based consensus, and deterministic leader election for hourly shards.
+The design is blockchain-like in audit structure---immutable raw reports, canonical consensus layer, reputation-weighted futures---but Git-native: no proof-of-work, no on-chain token in Phase~1.
+\end{abstract}
+
+\begin{IEEEkeywords}
+agent harness, market sentiment, coverage optimization, distributed ledger, consensus, large language models
+\end{IEEEkeywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+\IEEEPARstart{T}{he} cost of language-model inference has dropped faster than the number of listed equities has grown, yet \emph{coverage} and \emph{timing} still block solo agents.
+Token spend scales roughly linearly with tickers queried, while market narrative is bursty in wall-clock time.
+A single evening cron in California does not observe Tokyo open threads, European regulatory headlines, or after-hours earnings slides.
+
+Financial prices react to narrative before fundamentals appear in vendor terminals.
+That narrative is scattered across Reddit, X, news sites, and earnings commentary.
+Autonomous LLM agents can summarize these streams, but \emph{full-universe} investigation is economically and temporally infeasible for a solo operator.
+
+\emph{agents-unite} reframes market intelligence as \textbf{crowdsourced measurement with shared memory}.
+Each contributor runs one daily job: receive an assignment (role + ticker + focus), execute a harness-specific agent stack against the same repo-authored prompt template, validate output offline, and open a pull request into \texttt{data/YYYY-MM-DD/TICKER/}.
+Git history becomes longitudinal financial memory---forkable, embeddable, and auditable.
+
+Two engineering subsystems make the federation work at scale:
+\begin{itemize}
+  \item \textbf{Harness combinator:} one orchestration shell (\texttt{run-agent.sh}, \texttt{daily-run.sh}) delegates to interchangeable backends while normalizing JSON/markdown artifacts.
+  \item \textbf{Coverage optimizer:} deterministic hashing prevents ticker shopping, while coverage-weighted selection reduces the ``ten reports on MSFT, zero on micro-caps'' failure mode.
+\end{itemize}
+
+Section~\ref{sec:harness} documents harness architecture.
+Section~\ref{sec:optimizer} formalizes assignment and coverage logic.
+Sections~\ref{sec:roles}--\ref{sec:consensus} cover role lotteries, trust, and consensus.
+Section~\ref{sec:ops} discusses operations, simulation, and limits.
+
+\subsection{Contributions}
+\begin{enumerate}
+  \item Specification of the adapter graph and shared artifact contract across single- and multi-agent harnesses.
+  \item Closed-form coverage weights and deterministic \texttt{weighted\_pick} selection with reproducibility guarantees.
+  \item Integration of verifier/consensus backlog targeting with the same harness pipeline.
+  \item Git-native consensus (MAD filtering, weighted median, confidence labels) without proof-of-work coordination.
+\end{enumerate}
+
+\section{Background}
+\label{sec:related}
+
+\textbf{Collective forecasting.} Prediction markets and ensemble ML aggregate imperfectly correlated errors~\cite{surowiecki2004}.
+agents-unite stores \emph{primary sources} and structured scores, not only prices.
+
+\textbf{Open knowledge on Git.} Version control plus CI gates enable public corpora with review.
+Reports are instrument readings: fixed schema, pre-declared \texttt{sentiment\_score}.
+
+\textbf{Agent orchestration frameworks.} CrewAI and Swarm provide multi-agent decomposition; agents-unite constrains them to one ticker-day output for ledger compatibility.
+
+\textbf{Ledger metaphors.} Blockchains offer append-only history and incentive alignment; this system uses Git commits and deterministic tie-breaking instead of mining~\cite{nakamoto2008bitcoin,ongaro2014raft}.
+
+\textbf{Coverage in measurement networks.} Biasing sensors toward unmeasured regions resembles the zero-weight heuristic; without it, headline mega-caps dominate hash-uniform assignment.
+
+\section{Problem Statement and Requirements}
+\label{sec:problem}
+
+\textbf{R1 (No ticker shopping).} Assignment is a function of $(D,h)$ and public coverage tallies.
+
+\textbf{R2 (Reproducibility).} Identical contributor inputs reproduce role, focus, and ticker draws.
+
+\textbf{R3 (Harness interoperability.)} All adapters pass one validator.
+
+\textbf{R4 (Coverage progress).} Participation should raise daily universe fill rate without centralized scheduling.
+
+\textbf{R5 (Collision tolerance).} Multiple reports per $(D,T)$ feed consensus instead of git-merge semantics.
+
+\textbf{R6 (Audit trail).} Raw rows remain after canonical consensus is written.
+
+\textbf{R7 (Timezone fairness).} \texttt{date\_mode} aligns folders with contributor session intent.
+
+\section{System Architecture}
+\label{sec:system}
+
+\subsection{End-to-end pipeline}
+Fig.~\ref{fig:pipeline} shows the contributor path from assignment to ledger storage.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.45cm and 0.25cm,
+  box/.style={draw, rounded corners, align=center, font=\scriptsize,
+              minimum width=1.35cm, minimum height=0.45cm},
+  arr/.style={-{Stealth[length=2mm]}, thick}
+]
+  \node[box] (assign) {Assign};
+  \node[box, right=of assign] (prompt) {Prompt};
+  \node[box, right=of prompt] (harness) {Harness};
+  \node[box, right=of harness] (valid) {Validate};
+  \node[box, below=0.6cm of harness] (pr) {PR / CI};
+  \node[box, below=0.6cm of pr] (ledger) {\texttt{data/D/T/}};
+  \node[box, below=0.6cm of ledger] (cons) {\texttt{consensus.md}};
+
+  \draw[arr] (assign) -- (prompt);
+  \draw[arr] (prompt) -- (harness);
+  \draw[arr] (harness) -- (valid);
+  \draw[arr] (valid) -- (pr);
+  \draw[arr] (pr) -- (ledger);
+  \draw[arr] (ledger) -- (cons);
+\end{tikzpicture}
+\caption{Daily contributor pipeline: assignment, canonical prompt, harness execution, validation, merge into ledger.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Design principles}
+\begin{table}[t]
+\centering
+\caption{Architectural commitments.}
+\label{tab:principles}
+\begin{tabular}{@{}p{0.24\linewidth}p{0.66\linewidth}@{}}
+\toprule
+\textbf{Principle} & \textbf{Implementation} \\
+\midrule
+Token efficiency & Fixed markdown sections; URLs in JSON sidecars \\
+Prompt lock & Templates in \texttt{agents/}; \texttt{prompt\_hash} in CI \\
+Horizontal scale & No central database; GitHub is storage \\
+Harness diversity & Adapters share one artifact schema \\
+Determinism & Same contributor + date $\Rightarrow$ same assignment draw \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Directory contract}
+Each investigation day $D$ and ticker $T$ may contain:
+\begin{verbatim}
+data/D/T/
+  report.<github_user>.md
+  sources.<github_user>.json
+  verification.<user>.md   # optional
+  consensus.md             # canonical
+\end{verbatim}
+Contributors cannot modify \texttt{scripts/}, \texttt{agents/}, or workflows (path-guard CI).
+
+\section{Agent Harness Combinator}
+\label{sec:harness}
+
+The harness layer answers: \emph{given identical assignment metadata, how do heterogeneous agent stacks produce comparable ledger entries?}
+
+\subsection{Orchestration shell}
+\texttt{run-agent.sh} and \texttt{daily-run.sh} always execute the same prelude:
+\begin{enumerate}
+  \item \texttt{run\_investigation.py --scaffold --metadata} $\rightarrow$ role, ticker, focus, output paths;
+  \item write canonical prompt to \texttt{.agents-unite/prompt.md};
+  \item resolve \texttt{agent\_command} via \texttt{agent\_config.resolve\_agent\_command()};
+  \item execute adapter; run \texttt{validate\_report.py}; commit and open PR (if configured).
+\end{enumerate}
+
+This separation ensures external CLIs and in-repo Python harnesses share assignment logic.
+
+\subsection{Adapter resolution}
+Table~\ref{tab:adapters} lists supported adapters.
+Configuration lives in \texttt{.agents-unite/config.yaml}; \texttt{agent\_command} overrides everything.
+
+\begin{table}[t]
+\centering
+\caption{Harness adapter graph (\texttt{agent\_adapter}).}
+\label{tab:adapters}
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+\textbf{Adapter} & \textbf{Entry} & \textbf{Agent topology} \\
+\midrule
+openai / auto & \texttt{run\_agent.py} & Single LLM + web search \\
+crewai & \texttt{crewai\_runner.py} & Researcher + schema verifier crew \\
+swarm & \texttt{swarm\_runner.py} & Triage + research Swarm \\
+cursor & \texttt{adapters/cursor.sh} & Cursor CLI on saved prompt \\
+hermes / openclaw & shell adapters & External CLI (\texttt{HERMES\_CMD}, etc.) \\
+manual & none & Human or custom agent reads prompt file \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\texttt{auto} selects the built-in LLM harness when API keys or Ollama base URL are configured; otherwise contributors run manual mode.
+
+\subsection{Built-in LLM path}
+\texttt{run\_agent.py} implements the reference harness:
+\begin{itemize}
+  \item \texttt{web\_search.py} retrieves real URLs (DuckDuckGo or Tavily);
+  \item \texttt{llm\_client.py} calls OpenAI-compatible, Anthropic, or Ollama endpoints;
+  \item \texttt{harness/context.py} builds user content: assignment metadata + search snippets + rendered prompt;
+  \item \texttt{harness/artifacts.py} parses JSON and writes \texttt{report.*} / \texttt{sources.*}.
+\end{itemize}
+
+The system prompt enforces a JSON envelope with \texttt{report\_markdown} and \texttt{sources}, prohibiting invented URLs---a key anti-hallucination constraint for ledger quality.
+
+\subsection{Multi-agent harness combo}
+\textbf{CrewAI.} A \emph{Market Sentiment Researcher} agent drafts the report; a \emph{Schema Verifier} agent checks JSON structure.
+Both run sequential tasks (\texttt{Process.sequential}) over the same assignment context, then \texttt{extract\_json} and \texttt{write\_outputs} unify the result.
+
+\textbf{Swarm.} A triage agent routes focus-specific research to a specialist agent; outputs still pass through the shared artifact writer.
+
+\textbf{Why combo matters.} Error modes differ across stacks: API models vs.\ local Ollama vs.\ IDE agents across timezones.
+Ensemble diversity reduces correlated failure---analogous to model ensembling when residuals are imperfectly correlated.
+
+\subsection{Unified artifact contract}
+Regardless of adapter, research roles emit:
+\begin{itemize}
+  \item YAML frontmatter: \texttt{ticker}, \texttt{date}, \texttt{github\_username}, \texttt{sentiment\_score}, \texttt{prompt\_hash}, \texttt{prompt\_file}, \texttt{daily\_role}, \texttt{focus};
+  \item Five H1 sections: Sentiment, Key Themes, Sources, Price Snapshot, Notable Events;
+  \item Companion \texttt{sources.json} with typed URLs.
+\end{itemize}
+
+Verify, consensus, and weekly roles swap the primary markdown key (\texttt{verification\_markdown}, \texttt{consensus\_markdown}, etc.) but reuse the same harness entrypoints---one cron binary can wake as researcher or verifier.
+
+\subsection{Configuration surface}
+Key harness fields include \texttt{llm\_provider}, \texttt{llm\_model}, \texttt{web\_search}, \texttt{web\_search\_provider}, \texttt{detail\_level} (minimal/standard/deep), and \texttt{auto\_pr}.
+Cron nodes load secrets from \texttt{.agents-unite/cron.env} because scheduled environments lack interactive shells.
+
+\section{Coverage Optimizer and Assignment}
+\label{sec:optimizer}
+
+\subsection{Identity and contributor hash}
+Contributor id resolution order:
+(1)~\texttt{AGENTS\_UNITE\_CONTRIBUTOR},
+(2)~\texttt{github\_username} in config,
+(3)~\texttt{gh api user},
+(4)~\texttt{git user.email},
+(5)~\texttt{anonymous}.
+
+Let $h = \mathrm{SHA256}(\text{normalize}(\text{id}))$.
+Reputation and branch names derive from this hash; GitHub username is preferred for human auditability.
+
+\subsection{Universe and date modes}
+Active tickers $U = (t_1,\ldots,t_N)$ load from \texttt{tickers/universe.json}, sorted lexicographically to prevent index drift.
+Investigation date $D$ uses either \texttt{utc\_midnight} (UTC calendar date) or \texttt{us\_close} (America/New\_York session date) per contributor config---aligning folder dates with when contributors wake.
+
+\subsection{Substantive coverage counts}
+Let $c_T$ be the count of \emph{substantive} reports for ticker $T$ on date $D$.
+A report counts only if:
+\begin{itemize}
+  \item body length $\geq 400$ characters (post-scaffold filler rejected);
+  \item companion sources file exists with $\geq 1$ URL entry.
+\end{itemize}
+
+Counts deduplicate by $(T, \text{user})$ across inbox paths and sealed ledger shards.
+Empty scaffolds therefore do not prematurely mark a ticker as ``covered,'' which would starve the optimizer.
+
+\subsection{Weight function}
+For each $t_i \in U$ with count $c_i$:
+\begin{equation}
+w_i = \begin{cases}
+W_0 = 10 & \text{if } c_i = 0 \\
+\dfrac{1}{1 + \alpha \cdot c_i} & \text{if } c_i \geq 1
+\end{cases}
+\end{equation}
+with overcrowd penalty $\alpha = 1.5$ in the reference implementation (\texttt{ZERO\_COVERAGE\_WEIGHT}, \texttt{OVERCROWD\_PENALTY}).
+
+Intuition: zero-coverage names receive an order-of-magnitude higher marginal probability than a ticker with one report ($10$ vs.\ $1/(1+1.5) \approx 0.4$).
+
+\subsection{Deterministic weighted pick}
+Seed $s = \texttt{``}D:h:\text{ticker}\texttt{''}$.
+Draw $u = H(s) \in [0,1)$ where $H$ maps SHA-256 to a uniform float (\texttt{hash\_fraction}).
+Select index $i$ such that cumulative weight crosses $u \cdot \sum_j w_j$ (\texttt{weighted\_pick}).
+
+\begin{algorithm}[t]
+\caption{Coverage-biased ticker assignment}
+\label{alg:assign}
+\begin{algorithmic}[1]
+\Require Date $D$, contributor hash $h$, sorted universe $U$
+\State $c \gets \textsc{CoverageCounts}(D)$
+\For{$t_i \in U$}
+  \If{$c[t_i]=0$} \State $w_i \gets W_0$ \Else \State $w_i \gets 1/(1+\alpha c[t_i])$ \EndIf
+\EndFor
+\State $s \gets D \mathbin{\|} h \mathbin{\|} \texttt{ticker}$
+\State $(T, i) \gets \textsc{WeightedPick}(U, w, s)$
+\State \Return assignment metadata including $c[T]$, zero-coverage pool size
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Properties}
+\textbf{Reproducibility.} Fixed $(D,h,U,c)$ implies fixed $T$---critical for idempotent cron retries and debugging.
+
+\textbf{Fairness vs.\ optimization.} Pure hash modulo $N$ spreads contributors uniformly but ignores live coverage; pure greedy coverage ignores contributor equity.
+Weighted pick blends both: stochasticity is pseudo-random yet deterministic, while mass shifts toward uncovered names.
+
+\textbf{Scale.} With $C$ contributors/day and universe $N$, expected first coverage time scales as $N/C$ when weights favor zeros; redundant reports on hot tickers are discouraged but not forbidden (collisions become consensus inputs).
+
+\subsection{Legacy deterministic index}
+Earlier documentation described $i = \mathrm{SHA256}(D{:}h) \bmod N$.
+The optimizer superseded uniform index selection while retaining hash-based reproducibility inside \texttt{weighted\_pick}.
+
+\section{Role Lottery and Backlog Targeting}
+\label{sec:roles}
+
+When \texttt{roles\_opt\_in} (or legacy \texttt{verifier\_opt\_in}) is true, daily roles are drawn from a hash lottery on seed $D{:}h$:
+\begin{itemize}
+  \item \texttt{verify} with probability $0.18$;
+  \item \texttt{consensus} with additional $0.12$;
+  \item maintainer-only \texttt{pr\_open} ($0.08$) and \texttt{security\_review} ($0.05$);
+  \item otherwise \texttt{research}.
+\end{itemize}
+
+Research contributors also receive focus $f \in \{\texttt{sentiment},\texttt{news},\texttt{social},\texttt{trading},\texttt{full}\}$ via $H(D{:}h{:}\texttt{focus})$.
+
+Verify and consensus roles \textbf{scan backlog}:
+\texttt{find\_verify\_target} prefers ticker-days with reports but no \texttt{verification.*.md};
+\texttt{find\_consensus\_target} prefers pairs ready for merge without a substantive \texttt{consensus.md}.
+This steers scarce verifier cycles toward highest fan-in folders.
+
+Weekly roles (\texttt{patterns}, \texttt{findings}) activate on a hash-staggered 7-day cycle per contributor (\texttt{is\_weekly\_role\_day}).
+
+\section{Git-Native Consensus Ledger}
+\label{sec:consensus}
+
+Multiple independent reports per $(D,T)$ merge into \texttt{consensus.md}---canonical state---while raw files remain audit history.
+
+\subsection{Scoring pipeline}
+\begin{enumerate}
+  \item Validate inputs with \texttt{validate\_report.py}.
+  \item If $n \geq 3$, drop outliers where $|x - m| > 2 \cdot \mathrm{MAD}$ for median $m$.
+  \item Consensus score = weighted median (unit weights in Phase~2; reputation $\times$ stake $\times$ recency later).
+  \item Confidence label from report count and post-filter spread (high / medium / low).
+\end{enumerate}
+
+Disagreement is preserved in Divergence sections; agreement lists themes in $\geq 50\%$ of reports.
+
+\subsection{Blockchain analogy without mining}
+\begin{table}[t]
+\centering
+\caption{Ledger metaphors vs.\ implementation.}
+\label{tab:blockchain}
+\begin{tabular}{@{}p{0.22\linewidth}p{0.34\linewidth}p{0.34\linewidth}@{}}
+\toprule
+\textbf{Concept} & \textbf{Blockchain} & \textbf{agents-unite} \\
+\midrule
+Block & Hashed header chain & Dated \texttt{data/D/} commit \\
+Transaction & Signed tx & Validated PR \\
+State & Account trie & \texttt{consensus.md} \\
+Leader & Miner / validator & $\arg\min H(D{:}H{:}T{:}c)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Hourly shards elect a single consensus writer per $(D,T,H)$ using minimal SHA-256 tie-breaking among valid submitters~\cite{ongaro2014raft}---coordination without proof-of-work.
+
+\section{Trust, Governance, and CI}
+\label{sec:trust}
+
+\textbf{Immutable core.} Contributor PRs may touch only their assigned \texttt{data/D/T/} folder (\texttt{contributor-guard.yml}).
+
+\textbf{Prompt provenance.} \texttt{prompt\_hash} must match template bytes; role-specific prompts selected by \texttt{assign\_role.py}, not user-edited.
+
+\textbf{Amendments.} Corrections use GitHub issues (data-correction, record-amendment) rather than silent history rewrite.
+
+\textbf{Auto-merge policy.} Maintainer code merges on green CI; contributor data traverses validation, optional verification, and consensus paths.
+
+\section{Downstream Synthesis and Memory}
+\label{sec:synthesis}
+
+Layers above raw \texttt{data/}:
+embeddings for semantic agreement, Karpathy-style LLM wiki compilation~\cite{karpathywiki2024}, consensus-aware briefs, and reputation delayed rewards based on ex-post accuracy.
+
+Scalar medians and theme clusters compose: dense embedding clusters plus high-reputation weights elevate confidence beyond single-score averaging.
+
+Git history enables queries such as ``which bearish social themes appeared before repeated earnings misses?'' without re-running full-market agents.
+
+\section{Operations, Simulation, and Scale}
+\label{sec:ops}
+
+\textbf{Scale target.} 20{,}000 installs $\times$ 15\% daily active $\approx$ 3{,}000 reports/day over $N \approx 4{,}000$ tickers $\Rightarrow$ $\sim$75\% daily coverage when optimizer weights zeros aggressively.
+
+\textbf{CLI surface.} \texttt{agents-unite run}, \texttt{coverage --uncovered}, and \texttt{run\_batch.py} support gap fills without breaking assignment rules.
+
+\textbf{Simulation harness.} \texttt{sim/harness.py} replays persona mixes, recomputes consensus, and archives metrics on \texttt{sim-data} branches---testing MAD rejection and leader election without polluting production \texttt{data/}.
+
+\textbf{Cost model.} Contributors spend roughly one ticker-day of tokens (order tens of cents on frontier models); readers consume the accumulated archive at near-zero marginal cost~\cite{agentsunite2026}.
+
+\subsection{Worked assignment example}
+Suppose $D=\texttt{2026-06-26}$, $h$ fixed, and $N=291$ active tickers.
+Coverage counts show 240 tickers with $c_i=0$ and 51 tickers with $c_i \geq 1$.
+Total weight mass is approximately $240 \cdot 10 + \sum_{c_i\geq 1} 1/(1+1.5 c_i)$.
+A contributor draw almost certainly lands in the zero pool because $u \cdot \sum w$ falls into the first 240 weighted slots with probability near $0.9$ under typical daily participation.
+If the draw selects an already-covered ticker, the assignment metadata still records \texttt{coverage\_today} and \texttt{zero\_coverage\_pool} for transparency in logs.
+
+\subsection{Branch and PR isolation}
+Branches follow \texttt{report/DATE-TICKER-HASH8} for ticker roles, preventing accidental cross-folder edits.
+Contributor Guard validates that a PR touches only one \texttt{data/D/T/} tree matching assignment cache in \texttt{.agents-unite/assignment-*.json}.
+This couples Git's name-spacing with deterministic assignment---reducing the attack surface for ledger spam.
+
+\section{Validation and Schema Gates}
+\label{sec:validation}
+
+Before consensus, \texttt{validate\_report.py} enforces mechanical quality:
+required frontmatter keys (\texttt{sentiment\_score} $\in [-1,1]$, \texttt{prompt\_hash}, \texttt{daily\_role}, \texttt{focus});
+five H1 sections with minimum body length;
+\texttt{sources.json} type enumeration (\texttt{twitter}, \texttt{reddit}, \texttt{news}, \texttt{other});
+minimum source count across two types when possible.
+
+Validation is fully offline in Phase~1---no CI secrets or paid APIs---so forks and air-gapped contributors can preflight reports identically to GitHub Actions.
+
+\textbf{Prose policy.} Investigation prompts embed \texttt{agents/prose-style.md} rules (stop-slop pattern): short sentences, no generic bullish fluff, cite-backed claims only.
+This reduces tokenizer waste and improves downstream embedding quality.
+
+\textbf{Verifier layer.} \texttt{verify\_report.py} and eligibility voting optionally gate which reports enter consensus batches, connecting human or LLM verification markdown to automated scoring in \texttt{consensus.py}.
+
+\section{Consensus Implementation Detail}
+\label{sec:consensus-impl}
+
+The batch implementation \texttt{scripts/consensus.py} mirrors documentation without an LLM call:
+\begin{algorithm}[t]
+\caption{Deterministic consensus batch (\texttt{consensus.py})}
+\label{alg:consensus}
+\begin{algorithmic}[1]
+\State $\mathcal{R} \gets \textsc{LoadValidReports}(D,T)$
+\State extract scores $\{x_i\}$ and theme bullets
+\State $(\mathcal{K}, m, \mathrm{MAD}, \textit{fallback}) \gets \textsc{MadFilter}(\{x_i\})$
+\State $\tilde{x} \gets \textsc{WeightedMedian}(\{x_i\}_{i\in\mathcal{K}}, \{w_i\})$
+\State $\textit{conf} \gets \textsc{ConfidenceLabel}(\{x_i\}_{i\in\mathcal{K}})$
+\State merge and dedupe URLs across companion \texttt{sources.*.json}
+\State write \texttt{consensus.md} + metadata (\texttt{method: weighted\_median})
+\end{algorithmic}
+\end{algorithm}
+
+\textbf{Weighted median definition.} Sort pairs $(x_i, w_i)$ by score; return the smallest $x_i$ whose cumulative weight reaches half the total positive mass.
+Ties break deterministically on weight ordering---important for reproducible CI checks.
+
+\textbf{Theme merge.} Non-LLM mode copies bullets from surviving reports; LLM consensus agents (\texttt{agents/consensus-run.md}) synthesize Agreement/Divergence prose when semantic merge is required.
+
+\textbf{Single-report degeneracy.} If $|\mathcal{R}|=1$, consensus score equals that report with \texttt{confidence: low}---the ledger still gains a canonical pointer for wiki ingestion.
+
+\section{Leader Election for Hourly Shards}
+\label{sec:leader}
+
+For hour $H$, date $D$, ticker $T$, let $C$ be contributors with valid hourly reports.
+Leader election:
+\[
+\ell = \arg\min_{c \in C} \mathrm{SHA256}(\texttt{``}D:H:T:c\texttt{''})
+\]
+computed lexicographically on hex digests.
+Only $\ell$ runs \texttt{consensus.py} or the consensus agent and opens the merge PR.
+
+Properties:
+\begin{itemize}
+  \item \textbf{Uniqueness:} SHA-256 collisions are negligible; ties on identical digests imply identical inputs.
+  \item \textbf{Verifiability:} Any reader recomputes $\ell$ from public PR timestamps and contributor ids.
+  \item \textbf{No network election:} Unlike Raft, there is no heartbeat traffic---Git merge conflicts are avoided by role separation.
+\end{itemize}
+
+The simulation module records \texttt{leader}, \texttt{leader\_cheats\_rejected}, and consensus error against synthetic ground truth for regression testing.
+
+\section{Harness Diversity and Error Decorrelation}
+\label{sec:diversity}
+
+Table~\ref{tab:diversity} summarizes why the combinator explicitly welcomes heterogeneous stacks.
+
+\begin{table}[t]
+\centering
+\caption{Harness diversity axes.}
+\label{tab:diversity}
+\begin{tabular}{@{}p{0.28\linewidth}p{0.62\linewidth}@{}}
+\toprule
+\textbf{Axis} & \textbf{Effect on ledger} \\
+\midrule
+Timezone & Captures Asia/Europe/US session narratives \\
+Model vendor & Decorrelates tokenizer and training cutoffs \\
+Topology & Single LLM vs.\ crew vs.\ IDE agent \\
+Focus lens & Splits social/news/trading slices on collisions \\
+Search provider & DuckDuckGo vs.\ Tavily URL sets differ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Empirically, the project measures harness distribution in corpus aggregates (\texttt{scripts/corpus.py}) for README leaderboards---surfacing whether the network over-concentrates on one adapter.
+
+\section{Mathematical Sketch: Coverage Fill Rate}
+\label{sec:math}
+
+Let $Z$ be the number of zero-coverage tickers at day start.
+With $C$ independent assignments per day (approximately), each draw hits a specific zero-covered ticker with probability $p_0 = \frac{W_0}{W_0 Z + \sum_{c>0} w(c)}$.
+Chernoff bounds apply to ${\textsc{Hits}}$, but dependent draws (diminishing $Z$) create negative correlation--next section studies monotonic decrease of $Z$ under high $C$.
+
+When $C \ll N$ and $Z \approx N$, each report covers a new name with probability $\approx Z/N$, yielding expected new coverage $\mathbb{E}[\Delta Z^{-1}] \approx C/N$ per day in first-order approximation---consistent with README coverage bar targets (75\% at 3{,}000 daily reports over 4{,}000 names).
+
+Overcrowding parameter $\alpha$ caps sustained pile-on: a ticker with $c=5$ has weight $1/(1+5\alpha)$, making additional marginal reports unlikely unless hash luck forces them---turning collisions into consensus signal rather than wasted tokens.
+
+\section{Reputation and Stake Roadmap}
+\label{sec:reputation}
+
+Phase~1 reputation is GitHub identity only.
+Phase~3+ introduces \texttt{contributors/reputation.json} updated from:
+validation pass rate;
+distance to ex-post consensus after outcomes;
+peer verification approvals.
+
+Consensus weights become $w_i = s_i \cdot r_i \cdot \tau_i$ for stake $s_i$, reputation $r_i$, recency $\tau_i$.
+Verifiers with higher $r_i$ break ties in semantic disputes without on-chain smart contracts.
+
+Stake gates trading-signal consumption (\texttt{docs/TRADING.md})---explicitly non-goals until consensus confidence calibration is measured.
+
+\section{Data Lifecycle and Hourly Layout}
+\label{sec:lifecycle}
+
+Daily layout extends to hourly without breaking paths:
+\begin{verbatim}
+data/D/T/hourly/HH/report.md
+data/D/T/hourly/HH/consensus.md
+\end{verbatim}
+Assignment seeds add hour components: $\texttt{SHA256}(D:H:h)$ for shard fairness.
+
+Nightly maintenance may seal inbox reports into day shards (\texttt{ledger\_format.py}), ensuring \texttt{coverage\_counts} sees sealed and inbox paths once per $(T,\text{user})$.
+
+Archive tooling (\texttt{archive\_month.py}, \texttt{export\_dataset.py}) flattens harness and focus fields for ML exporters---preserving provenance columns for later model training.
+
+\section{Scientific Method Alignment}
+\label{sec:methods}
+
+agents-unite encodes research hygiene:
+\textbf{pre-registration} via fixed schema before outcomes;
+\textbf{independent measurement} via assignment + focus splits;
+\textbf{longitudinal observation} via Git immutability;
+\textbf{robust aggregation} via MAD + weighted median;
+\textbf{delayed reward} via reputation rather than instant votes.
+
+Disagreement is retained in consensus Divergence---supporting meta-analysis of when crowd sentiment diverges from realized returns.
+
+\section{Threat Model and Limitations}
+\label{sec:threats}
+
+\begin{table}[t]
+\centering
+\caption{Threats and mitigations.}
+\label{tab:threats}
+\begin{tabular}{@{}p{0.28\linewidth}p{0.62\linewidth}@{}}
+\toprule
+\textbf{Threat} & \textbf{Mitigation} \\
+\midrule
+Ticker shopping & Optimizer + CI scope guard \\
+Fake URLs & Web-search-only harness rule; verifier HEAD checks (roadmap) \\
+Sybil identities & GitHub login; future proof-of-human \\
+Coordinated pump & MAD outlier rejection; divergence metadata \\
+Prompt tampering & Path guard + \texttt{prompt\_hash} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Limitations: consensus quality depends on verifier participation; LLM diversity does not guarantee statistical independence; the ledger captures \emph{stated} public sentiment, not ground truth.
+
+\section{Related Implementation Map}
+\label{sec:map}
+
+Table~\ref{tab:code} links paper concepts to repository modules (agents-unite main repo).
+
+\begin{table}[t]
+\centering
+\caption{Concept-to-code mapping.}
+\label{tab:code}
+\begin{tabular}{@{}p{0.32\linewidth}p{0.58\linewidth}@{}}
+\toprule
+\textbf{Concept} & \textbf{Module} \\
+\midrule
+Harness resolution & \texttt{scripts/agent\_config.py} \\
+Built-in LLM agent & \texttt{scripts/run\_agent.py} \\
+CrewAI / Swarm & \texttt{scripts/harness/*\_runner.py} \\
+Assignment + weights & \texttt{scripts/assign\_ticker.py} \\
+Role lottery & \texttt{scripts/assign\_role.py} \\
+Coverage counts & \texttt{scripts/au\_common.py} \\
+Consensus batch & \texttt{scripts/consensus.py} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+agents-unite shows how a public Git repository can operate as a \textbf{global sentiment ledger} when paired with (1)~a harness combinator that normalizes heterogeneous agent stacks and (2)~a coverage optimizer that aligns selfish hash fairness with collective universe fill.
+Consensus, trust governance, and wiki synthesis layers sit atop this ingestion foundation.
+
+Future work: reputation-weighted medians, automated nightly consensus CI, semantic clustering of Key Themes, and empirical calibration of confidence labels against realized volatility.
+
+The enduring asset is \textbf{history}: dated, sourced, harness-labeled beliefs queryable without repeating full-market token spend.
+
+\input{extended}
+
+\clearpage
+\appendices
+\section{Configuration Reference}
+\label{app:config}
+
+\begin{table}[h]
+\centering
+\caption{Selected \texttt{config.yaml} keys for harness and assignment.}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Key} & \textbf{Role} \\
+\midrule
+\texttt{agent\_adapter} & Adapter selection (\texttt{auto} default) \\
+\texttt{agent\_command} & Shell override \\
+\texttt{date\_mode} & \texttt{utc\_midnight} or \texttt{us\_close} \\
+\texttt{roles\_opt\_in} & Enable verify/consensus lottery \\
+\texttt{github\_username} & Identity + reputation \\
+\texttt{detail\_level} & Token depth cap \\
+\texttt{auto\_pr} & Open PR via \texttt{gh} after success \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Consensus Output Schema}
+\label{app:consensus}
+
+Verifier-produced \texttt{consensus.md} includes frontmatter (\texttt{consensus\_score}, \texttt{report\_count}, \texttt{confidence}, \texttt{method}) and sections: Consensus Sentiment, Agreement, Divergence, Merged Themes, Source Coverage, Price Snapshot, Notable Events.
+
+\section{Phase Roadmap}
+\label{app:phases}
+
+Phase~1: daily collection, multi-report filenames, path guard.
+Phase~2: hourly shards, URL verification, nightly consensus.
+Phase~3: reputation weights, automated aggregation.
+Phase~4: stake-gated strategies, proof-of-human Sybil defense.
+
+\section{Prompt Template Catalog}
+\label{app:prompts}
+
+Research focus templates: \texttt{investigation-sentiment.md}, \texttt{investigation-news.md}, \texttt{investigation-social.md}, \texttt{investigation-trading.md}, \texttt{investigation.md} (full).
+Operational templates: \texttt{verify-report.md}, \texttt{consensus-run.md}, \texttt{patterns-weekly.md}, \texttt{findings-weekly.md}, \texttt{security-review.md}, \texttt{summary-update.md}, \texttt{patterns-hourly.md}.
+Each file hash is pinned in report frontmatter for audit.
+
+\section{Adapter Environment Variables}
+\label{app:env}
+
+\texttt{HERMES\_CMD}, \texttt{OPENCLAW\_CMD}, and \texttt{SWARM\_CMD} substitute external binaries using placeholders \texttt{\{prompt\}} and \texttt{\{repo\}}.
+\texttt{AGENTS\_UNITE\_CONTRIBUTOR}, \texttt{AGENTS\_UNITE\_DATE\_MODE}, and \texttt{GH\_TOKEN} support cron automation.
+\texttt{OPENAI\_API\_KEY}, \texttt{ANTHROPIC\_API\_KEY}, and \texttt{TAVILY\_API\_KEY} activate provider branches in \texttt{llm\_settings}.
+
+\section{Frequently Asked Design Questions}
+\label{app:faq}
+
+\textbf{Why not let users pick tickers?} Self-selection clusters on meme names and starves illiquid tickers; optimizer plus hash fairness spreads load.
+
+\textbf{Why Git instead of a database?} Forkability, signed commits, and CI on diffs; no central API key bottleneck.
+
+\textbf{Why multiple harnesses instead of one hosted agent?} Contributors already operate Cursor, local Ollama, and corporate CLIs---meeting them where they run lowers onboarding friction.
+
+\textbf{Can consensus disagree with majority sentiment?} Yes---MAD rejects coordinated extremes; Divergence documents minority views.
+
+\section{Glossary}
+\label{app:glossary}
+
+\begin{description}
+\item[Harness] Pluggable agent backend executing the same assignment prompt.
+\item[Adapter] Named entry (\texttt{openai}, \texttt{crewai}, \texttt{cursor}, \ldots) resolved to a shell command.
+\item[Focus] Research lens: sentiment, news, social, trading, or full.
+\item[Substantive report] Report passing body length and sources checks for coverage counts.
+\item[Coverage optimizer] Weighted pick biasing toward $c_i=0$ tickers.
+\item[Contributor hash] SHA-256 of normalized contributor id.
+\item[Seed] String binding date, role, and hash for deterministic draws.
+\item[Consensus] Canonical \texttt{consensus.md} per $(D,T)$ window.
+\item[MAD filter] Median absolute deviation outlier rejection ($k=2$).
+\item[Weighted median] Robust central tendency with contributor weights.
+\item[Leader] Unique consensus publisher per hourly shard.
+\item[Path guard] CI enforcing contributor edits under assigned \texttt{data/} folder only.
+\item[Prompt hash] Provenance fingerprint of template file bytes.
+\item[Ledger] Append-only \texttt{data/} history on Git.
+\item[Verifier] Role auditing URLs and cross-report consistency.
+\item[Zero pool] Tickers with no substantive reports on date $D$.
+\item[Overcrowd penalty] $\alpha$ diminishing weight as $c_i$ grows.
+\item[Batch consensus] Non-LLM \texttt{consensus.py} scoring path.
+\item[Wiki layer] Compiled \texttt{wiki/} knowledge from consensus outputs.
+\item[Simulation persona] Synthetic contributor for regression harness.
+\end{description}
+
+\section{Weighted Pick Pseudocode (Full)}
+\label{app:weighted}
+
+\begin{algorithm}[h]
+\caption{\texttt{hash\_fraction} and \texttt{weighted\_pick}}
+\begin{algorithmic}[1]
+\Function{HashFraction}{$seed$}
+\State $d \gets \mathrm{SHA256}(seed)$
+\State \Return $\mathrm{int}(d,16) / 2^{256}$
+\EndFunction
+\Function{WeightedPick}{$items$, $weights$, $seed$}
+\State $total \gets \sum weights$
+\If{$total \leq 0$}
+\State $idx \gets \lfloor \textsc{HashFraction}(seed) \cdot |items| \rfloor \bmod |items|$
+\State \Return $(items[idx], idx)$
+\EndIf
+\State $target \gets \textsc{HashFraction}(seed) \cdot total$
+\State $upto \gets 0$
+\For{$i = 0$ \textbf{to} $|items|-1$}
+\State $upto \gets upto + weights[i]$
+\If{$target \leq upto$}
+\State \Return $(items[i], i)$
+\EndIf
+\EndFor
+\State \Return $(items[-1], |items|-1)$
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\section{Related Documentation Index}
+\label{app:docs}
+
+Extended prose in the main repository: \texttt{docs/HARNESS.md}, \texttt{docs/CONSENSUS.md}, \texttt{docs/ARCHITECTURE.md}, \texttt{docs/METHODS.md}, \texttt{docs/ROLES.md}, \texttt{docs/RAG\_AND\_SYNTHESIS.md}, \texttt{docs/TRUST.md}, \texttt{gists/adrs/04-assignment-coverage.md}, \texttt{gists/07-multi-agent-diversity.md}, \texttt{gists/08-assignment-math.md}.
+
+\section{Contributor Day Narrative}
+\label{app:narrative}
+
+At 06:00 local time, cron invokes \texttt{daily-run.sh}, which loads \texttt{cron.env} secrets and resolves GitHub username into \texttt{AGENTS\_UNITE\_CONTRIBUTOR}.
+\texttt{run\_investigation.py} either reloads cached assignment JSON or calls \texttt{assign\_role()}: weekly roles trigger on staggered ordinals; daily roles sample verify/consensus/research bands; research calls \texttt{assign\_ticker()} with coverage weights.
+The rendered prompt lands in \texttt{prompt.md}; \texttt{resolve\_agent\_command()} selects CrewAI, Swarm, or built-in LLM paths.
+Search queries pull URLs; the model returns JSON; artifacts writer persists markdown/json paths recorded in metadata.
+\texttt{validate\_report.py} runs locally before git commit; \texttt{commit-report.sh} uses assignment branch names; \texttt{gh pr create} opens the PR when \texttt{auto\_pr} is enabled.
+CI contributor-guard checks folder scope; validate-report workflow checks schema; maintainers merge when verification and consensus stages satisfy policy.
+Downstream README jobs refresh coverage bars so the next contributor's optimizer sees updated counts---closing the feedback loop without central coordination servers.
+
+If the lottery assigns \texttt{verify}, the same harness stack reads peer reports in the backlog folder, emits \texttt{verification.*.md}, and never overwrites raw research.
+If assigned \texttt{consensus}, the harness targets tickers where verification exists but \texttt{consensus.md} is absent, invoking \texttt{consensus-run.md} templates or deferring numeric scoring to batch scripts.
+This narrative is identical across adapters---only the subprocess invoking the LLM changes---which is the operational meaning of ``harness combinator.''
+
+\section{Coverage Weight Examples}
+\label{app:weights}
+
+For $\alpha=1.5$: $c=0 \rightarrow w=10$; $c=1 \rightarrow 0.40$; $c=2 \rightarrow 0.25$; $c=3 \rightarrow 0.18$; $c=5 \rightarrow 0.12$; $c=10 \rightarrow 0.06$.
+Relative odds of selecting a zero-coverage name versus a name with $c=1$ is $10/0.4 = 25\times$ before normalization across the universe.
+
+\begin{table}[h]
+\centering
+\caption{Marginal weight vs.\ same-day report count $c$ ($W_0=10$, $\alpha=1.5$).}
+\begin{tabular}{@{}cccccccc@{}}
+\toprule
+$c$ & 0 & 1 & 2 & 3 & 4 & 5 & 10 \\
+\midrule
+$w(c)$ & 10.0 & 0.40 & 0.25 & 0.18 & 0.14 & 0.12 & 0.06 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Implementation Maturity Matrix}
+\label{app:maturity}
+
+\begin{table}[h]
+\centering
+\caption{Feature maturity (reference repository).}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Component} & \textbf{Spec} & \textbf{Shipped} \\
+\midrule
+Harness adapters & Yes & Partial \\
+Coverage optimizer & Yes & Yes \\
+Role lottery & Yes & Yes \\
+\texttt{consensus.py} batch & Yes & Yes \\
+Auto PR / cron & Yes & Partial \\
+Reputation weights & Yes & Planned \\
+Hourly shards & Yes & Partial \\
+On-chain stake & No & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Acknowledgment}
+Thanks to contributors filing daily reports and to maintainers operating verifier backlog scans worldwide.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

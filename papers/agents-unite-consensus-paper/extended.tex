@@ -1,0 +1,278 @@
+% Included from main.tex — extended technical material for page depth
+
+\section{Investigation Entrypoint and Prompt Rendering}
+\label{sec:investigation}
+
+\texttt{run\_investigation.py} is the single source of truth for what the agent sees.
+After \texttt{assign\_role()} returns metadata, the script:
+\begin{enumerate}
+  \item selects the prompt file from \texttt{PROMPT\_FILES} based on \texttt{daily\_role} and \texttt{focus};
+  \item computes \texttt{prompt\_hash} as a 16-hex prefix of SHA-256 over template bytes;
+  \item renders placeholders (\texttt{\{\{TICKER\}\}}, \texttt{\{\{DATE\}\}}, output paths, contributor slug);
+  \item appends \texttt{prose-style.md} anti-slop rules to every research prompt;
+  \item optionally scaffolds empty markdown/json stubs under \texttt{output\_dir};
+  \item persists assignment cache JSON for idempotent cron retries.
+\end{enumerate}
+
+The metadata JSON plus rendered prompt separate at \texttt{--- PROMPT ---}, consumed by \texttt{run-agent.sh}.
+This boundary lets IDE agents read only the prompt file while Python harnesses ingest full metadata for search query construction.
+
+\subsection{Path construction by role}
+Research roles target \texttt{report.<slug>.md} and \texttt{sources.<slug>.json} where slug derives from GitHub username normalization.
+Verify roles target \texttt{verification.<slug>.md} with verdict frontmatter defaults (\texttt{needs\_revision}).
+Consensus roles target \texttt{consensus.md} as the canonical filename regardless of contributor---only one consensus per $(D,T)$ survives merge policy.
+
+Weekly roles write into \texttt{data/\_patterns/} or \texttt{data/\_findings/} trees, decoupling cross-ticker synthesis from per-ticker folders while remaining under \texttt{data/} guard rules.
+
+\section{Web Search and LLM Client Stack}
+\label{sec:llmstack}
+
+\textbf{Search.} \texttt{build\_search\_query()} combines ticker, focus, and date into a provider-specific query.
+DuckDuckGo mode uses \texttt{duckduckgo-search} when installed; Tavily mode adds API-keyed retrieval suitable for headless servers.
+Search snippets are injected into user content so the model cites real URLs---not fabricated domains.
+
+\textbf{Providers.} \texttt{llm\_client.chat\_completion\_with\_usage} normalizes OpenAI-compatible, Anthropic, and Ollama transports.
+Token usage returns to cost logs (\texttt{measure\_cost.py}) for contributor budgeting studies.
+
+\textbf{JSON repair.} \texttt{harness/artifacts.extract\_json} tolerates markdown fences and minor malformation via \texttt{json\_repair}, reducing cron failures when models wrap JSON in code blocks.
+
+\section{Role Pipeline Stages}
+\label{sec:pipeline-roles}
+
+Table~\ref{tab:pipeline} summarizes the intended trust order documented in \texttt{docs/ROLES.md}.
+
+\begin{table*}[t]
+\centering
+\caption{Daily and weekly role pipeline (representative probabilities when \texttt{roles\_opt\_in} is true).}
+\label{tab:pipeline}
+\begin{tabular}{@{}cllp{0.42\linewidth}@{}}
+\toprule
+\textbf{Stage} & \textbf{Role} & \textbf{Primary output} & \textbf{Notes} \\
+\midrule
+1 & research & \texttt{report.*} + \texttt{sources.*} & Focus splits social/news/trading; assignment optimizer \\
+2 & verify & \texttt{verification.*} & Backlog scan; URL and number audit \\
+3 & consensus & \texttt{consensus.md} & Requires approved verification; MAD + weighted median \\
+4 & pr\_open & GitHub PR & Maintainer-weighted lottery slice \\
+5 & security\_review & PR review comment & Maintainer-only on data PRs \\
+W & patterns / findings & weekly markdown & Hash-staggered 7-day cadence \\
+H & summary\_update & \texttt{\_index} rollup & Maintainer hourly ops \\
+H & patterns\_hourly & hourly pattern file & UTC hour in branch name \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Merge policy separates \textbf{platform code} (maintainer fast path) from \textbf{contributor data} (full pipeline), preserving velocity on validators without weakening ledger trust.
+
+\section{Comparison to Solo LLM Market Research}
+\label{sec:comparison}
+
+\begin{table*}[t]
+\centering
+\caption{Solo full-universe agent vs.\ agents-unite federation.}
+\label{tab:solo}
+\begin{tabular}{@{}p{0.22\linewidth}p{0.36\linewidth}p{0.36\linewidth}@{}}
+\toprule
+\textbf{Dimension} & \textbf{Solo agent sweep} & \textbf{agents-unite} \\
+\midrule
+Token spend & $\mathcal{O}(N)$ tickers/day & $\mathcal{O}(1)$ ticker/day per node \\
+Timezone coverage & Single schedule & Global cron stagger \\
+Error correlation & One model/harness & Many adapters + focuses \\
+History & Ephemeral chat logs & Versioned \texttt{data/} \\
+Redundancy & None unless re-run & Collisions $\rightarrow$ consensus \\
+Governance & User honor system & CI + verifier roles \\
+Forkability & Export manual & \texttt{git clone} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Ledger Integrity and Chain Verification}
+\label{sec:chain}
+
+Optional tooling (\texttt{verify\_chain.py}, \texttt{chain.py}) supports hash-linked narratives across sealed shards---useful for auditing that compaction did not drop contributor rows.
+While not a blockchain, the scripts provide \emph{tamper-evident} checks complementary to Git's native integrity.
+
+\section{Extended Discussion: Operating the Federation}
+\label{sec:discussion}
+
+\textbf{Onboarding.} \texttt{setup.sh} writes config, creates \texttt{.venv}, selects adapter, and optionally installs cron via \texttt{install-cron.sh}.
+New contributors need only GitHub credentials and one API key \emph{or} an external CLI---lowering friction versus hosted-only SaaS agents.
+
+\textbf{Maintainer ops.} Hourly roles (\texttt{summary\_update}, \texttt{patterns\_hourly}) run on designated nodes so contributor crons stay single-shot.
+Global verifier stagger avoids a single UTC hour where all verification must complete.
+
+\textbf{Batch gap fill.} \texttt{run\_batch.py} and CLI \texttt{agents-unite research TICKER} let operators target zero-coverage names without abandoning schema rules---used when cron participation lags behind universe growth.
+
+\textbf{Quality feedback loops.} Live README regeneration (\texttt{generate\_readme.py}) exposes coverage bars and sentiment pulse, nudging contributors toward under-filled sectors visible in the heatmap narrative.
+
+\textbf{Failure recovery.} \texttt{daily-run.sh} retries once then logs failure; verifiers may be alerted via GitHub issues per \texttt{raw/DECISIONS.md}.
+
+\textbf{Future semantic consensus.} Embedding clusters over Key Themes will augment scalar medians; Jaccard overlap on URL sets provides a cheap pre-filter before embedding spend.
+
+\textbf{Ethical boundary.} The system reports crowd-observed tone; it does not execute trades or recommend positions---a constraint enforced in prompts and harness system instructions.
+
+\textbf{Open science.} Dataset exports include harness, focus, and method fields for reproducibility studies across model generations.
+
+\section{Harness Adapter Flow (Reference Topology)}
+\label{sec:harness-fig}
+
+Fig.~\ref{fig:harness} shows how \texttt{resolve\_agent\_command} fans out while converging on \texttt{write\_outputs}.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.7cm and 0.9cm,
+  box/.style={draw, rounded corners, align=center, font=\small,
+              minimum width=2.1cm, minimum height=0.65cm},
+  arr/.style={-{Stealth[length=2.5mm]}, thick}
+]
+  \node[box] (shell) {\texttt{daily-run.sh}};
+  \node[box, below=of shell] (inv) {\texttt{run\_investigation.py}};
+  \node[box, below=of inv] (cfg) {\texttt{agent\_config}};
+  \node[box, below left=1.1cm and 0.2cm of cfg] (llm) {\texttt{run\_agent.py}};
+  \node[box, below=of cfg] (crew) {\texttt{crewai\_runner}};
+  \node[box, below right=1.1cm and 0.2cm of cfg] (ext) {CLI adapters};
+  \node[box, below=1.6cm of cfg] (art) {\texttt{harness/artifacts}};
+  \node[box, below=of art] (val) {\texttt{validate\_report.py}};
+
+  \draw[arr] (shell) -- (inv);
+  \draw[arr] (inv) -- (cfg);
+  \draw[arr] (cfg) -- (llm);
+  \draw[arr] (cfg) -- (crew);
+  \draw[arr] (cfg) -- (ext);
+  \draw[arr] (llm) -- (art);
+  \draw[arr] (crew) -- (art);
+  \draw[arr] (ext) -- (art);
+  \draw[arr] (art) -- (val);
+\end{tikzpicture}
+\caption{Harness combinator: shared assignment and artifact writer; swappable execution backends.}
+\label{fig:harness}
+\end{figure*}
+
+\section{Numeric Consensus Walkthrough}
+\label{sec:numeric}
+
+Consider four research reports with scores $(0.2, 0.35, 0.4, -0.9)$.
+Median $m=0.35$; absolute deviations $(0.15, 0.0, 0.05, 1.25)$ have MAD $=0.1$.
+Threshold $2\cdot\mathrm{MAD}=0.2$ drops $-0.9$ as outlier.
+Remaining scores $(0.2, 0.35, 0.4)$ have spread $0.2$ and $n=3$ $\Rightarrow$ \texttt{confidence: high} under reference thresholds.
+Equal-weight weighted median is $0.35$.
+If a fifth coordinated pump report at $0.95$ arrives, MAD filtering may remove it before it moves $\tilde{x}$, documenting attack resilience without manual moderation.
+
+\section{Simulation and Regression Testing}
+\label{sec:sim}
+
+The \texttt{sim/} package runs persona mixes with \texttt{simulated: true} provenance, separate from production \texttt{data/}.
+Each run archives consensus error, leader alignment, render validity, and forward-return placeholders (\texttt{sim/SCHEMA.md}).
+This enables CI-style checks on \texttt{consensus.py} and leader election without risking contributor data pollution.
+
+\section{Constants and Lottery Parameters}
+\label{sec:constants}
+
+Reference deployment defaults from \texttt{au\_common.py}:
+\texttt{ZERO\_COVERAGE\_WEIGHT}$=10$;
+\texttt{OVERCROWD\_PENALTY}$=1.5$;
+\texttt{VERIFY\_CHANCE}$=0.18$;
+\texttt{CONSENSUS\_CHANCE}$=0.12$;
+\texttt{PR\_OPEN\_CHANCE}$=0.08$;
+\texttt{SECURITY\_REVIEW\_CHANCE}$=0.05$ (maintainer-eligible bands).
+
+These are not tuned by live markets---they are governance constants adjustable via maintainer PRs to core scripts, not contributor data PRs.
+
+\section{Example Contributor Configuration}
+\label{sec:example-config}
+
+\begin{small}
+\begin{verbatim}
+github_username: alice
+agent_adapter: crewai
+roles_opt_in: true
+date_mode: us_close
+detail_level: standard
+llm_provider: openai_compatible
+llm_model: gpt-4o-mini
+web_search: true
+web_search_provider: duckduckgo
+auto_pr: true
+\end{verbatim}
+\end{small}
+
+Alice's cron executes CrewAI's researcher+verifier crew, receives US session dating, may wake as verifier with probability $\approx 0.18$, and auto-opens a PR after validation.
+
+\section{Corpus Analytics and Live README}
+\label{sec:corpus}
+
+\texttt{corpus.py} aggregates sentiment histograms, harness mix, and per-day coverage for README live markers (\texttt{<!-- LIVE:* -->}).
+Automated regeneration on push turns the main repository into a dashboard of federation health---coverage bars, market pulse tables, and leaderboards---without a separate metrics database.
+
+\section{CLI and Packaging Surface}
+\label{sec:cli}
+
+The \texttt{agents-unite} Python package (\texttt{src/agents\_unite/}) exposes commands:
+\texttt{run} (investigation harness),
+\texttt{research TICKER} (manual gap fill),
+\texttt{coverage} (uncovered list),
+wiring scripts for contributors who prefer \texttt{pip install -e .} over shell wrappers.
+
+\section{Hourly and Weekly Ops}
+\label{sec:hourly}
+
+\texttt{run-hourly-ops.sh} forces maintainer roles (\texttt{summary\_update}, \texttt{patterns\_hourly}) with UTC hour embedded in branch names.
+This design decouples high-frequency index updates from per-ticker contributor assignments, preventing path conflicts while keeping \texttt{\_index/} summaries fresh for downstream builders.
+
+\section{Wiki and Second Brain (Deferred)}
+\label{sec:wiki}
+
+Karpathy-style wiki ingestion (\texttt{wiki\_ingest.py}) remains manual until live data shape stabilizes.
+The intended flow compiles consensus-labeled layers into \texttt{wiki/} for semantic search (\texttt{wiki\_search.py}), closing the loop from raw PR $\rightarrow$ canonical consensus $\rightarrow$ compiled knowledge.
+
+\section{Closing Remarks on Harness + Optimizer Coupling}
+\label{sec:coupling}
+
+Without the harness combinator, optimizer improvements would still produce incompatible files across contributor stacks.
+Without the optimizer, harness diversity would cluster on liquid names.
+Together they implement a \textbf{division of labor}: fairness at the assignment layer, interoperability at the execution layer, and robust aggregation at the consensus layer---three separable concerns that map cleanly onto Git-native operations.
+
+\section{Future Empirical Evaluation Protocol}
+\label{sec:eval}
+
+We propose measuring production ledger quality along axes implementable from public Git data:
+\begin{itemize}
+\item \textbf{Coverage half-life:} days until 50\% of universe reaches substantive status at observed participation.
+\item \textbf{Confidence calibration:} frequency of large absolute returns conditional on \texttt{confidence: high} vs.\ \texttt{low}.
+\item \textbf{Harness calibration:} per-adapter validation pass rate and median absolute deviation from consensus.
+\item \textbf{Optimizer efficacy:} Gini coefficient of daily report counts across tickers before/after enabling weights.
+\item \textbf{Verifier latency:} time from first report PR merge to \texttt{consensus.md} merge.
+\item \textbf{Source integrity:} HTTP status distribution on sampled URLs by verdict class.
+\end{itemize}
+
+None of these metrics require proprietary execution data---appropriate for an open ledger research program.
+
+\section{Security Review and PR Open Roles}
+\label{sec:security}
+
+Maintainer-only lottery slices assign \texttt{pr\_open} and \texttt{security\_review} after local validation succeeds.
+\texttt{pr\_open} agents follow \texttt{agents/pr-open.md} to create labeled PRs via \texttt{gh}; \texttt{security\_review} agents comment approve/request-changes on data diffs.
+This separates \emph{authorship} (distributed) from \emph{merge gating} (maintainer-weighted) while keeping the happy path automated for trusted nodes.
+
+\section{Design Lessons for Federated Agent Systems}
+\label{sec:lessons}
+
+\textbf{Lesson 1: Separate measurement from merge semantics.} Git reconciles lines, not beliefs; consensus files must be written explicitly.
+
+\textbf{Lesson 2: Determinism enables debuggability.} Hash-based seeds make support tickets reproducible: contributors can share assignment JSON without exposing secrets.
+
+\textbf{Lesson 3: Optimizers need honest coverage signals.} Counting scaffolds as coverage would collapse optimizer incentives; substantive checks are mandatory.
+
+\textbf{Lesson 4: Adapter diversity is operational, not cosmetic.} Timezone and vendor spread change which URLs appear in \texttt{sources.json}.
+
+\textbf{Lesson 5: Confidence labels are first-class outputs.} Downstream models should down-weight low-confidence consensus the same way they down-weight wide bid-ask spreads.
+
+\textbf{Lesson 6: Keep validators in the contributor pool.} Lottery-selected verifiers scale better than a single maintainer reviewing 3,000 folders nightly.
+
+\textbf{Lesson 7: Document constants.} Weight and probability constants belong in versioned scripts, not contributor YAML, to prevent race-to-bottom weight inflation.
+
+\textbf{Lesson 8: Prefer batch consensus for scores.} LLM merge is optional for themes; medians should be recomputed identically in CI and locally.
+
+\textbf{Lesson 9: Expose coverage publicly.} README live stats convert optimizer behavior into social proof, attracting fills for empty sectors.
+
+\textbf{Lesson 10: Plan for compaction.} Ledger seal/archive paths must preserve per-user keys so coverage counts remain stable after inbox drains.

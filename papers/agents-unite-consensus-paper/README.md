@@ -1,6 +1,6 @@
 # Agents Unite — Consensus, Harness & Optimizer Paper
 
-IEEE two-column LaTeX paper (~12 pages) covering:
+IEEE two-column LaTeX paper (11 PDF pages; dense two-column layout) covering:
 
 - Pluggable **agent harness combinator** (OpenAI, CrewAI, Swarm, Cursor, …)
 - **Coverage optimizer** (`assign_ticker.py`, weighted pick, substantive counts)

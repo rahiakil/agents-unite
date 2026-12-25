@@ -1,0 +1,330 @@
+{
+  "ticker": "BE",
+  "date": "2026-12-24",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-24",
+  "news_cutoff": "2026-12-24T18:00:00Z",
+  "generated_at": "2026-12-25T20:15:15Z",
+  "collected_at": "2026-12-25T20:15:15Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Bloom Energy\" stock after:2026-12-20 before:2026-12-25",
+  "news_stats": {
+    "raw": 88,
+    "no_date": 0,
+    "after_cutoff": 6,
+    "before_window": 16,
+    "irrelevant_or_spam": 16,
+    "dup": 6,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmVnMDE5RDcyTWRBSXRzTnpkcFRZRVdDSnlyWkRYZ0sxU19wM2otYk1iU1cyR0txb1pIWkZuR1NRS0VXdGJnaDFCRC1pLTNZM2RZVUljTVJHUkFJdlNZaFV3YmZoTXh6M1ZwYWhZZGhfN1dMc2FBdURoYS1oanFIWXJXMHVJbkNHbGFrQnpFeHctcl9PSXhmWERR?oc=5",
+      "title": "NIMBY Pushback to Data Centers a Boon for Bloom Energy, CEO Says",
+      "snippet": "EnergyNow.com, 2026-12-24T16:12:36+00:00",
+      "publisher": "EnergyNow.com",
+      "published": "2026-12-24T16:12:36+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.111,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjM2d2xiRkZYSU95VlUzMmJPRncxT1FuZklYbi10QmdWbkE3dU5Yd2FJWjBvekVtekF0dnVBNHJnUU1JVXRzcjRNRlc5b1RNdFB5dHVpNTJvM0dNNDNaS1pqT0FhbEpCN0E2Tkx6b2tNSVdsLVpKelY4Q25xc1lIZlpTNWZESklZWk8tMmtpaw?oc=5",
+      "title": "Bloom Energy Corporation Falls 3% Today",
+      "snippet": "Timothy Sykes, 2026-12-24T14:35:00+00:00",
+      "publisher": "Timothy Sykes",
+      "published": "2026-12-24T14:35:00+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.103,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVEycS1sMERuRXdJdUlaNmxZZ2d1SU43X2dsYzZOZlczTWpFOE9DWC10U1hNcGlud25UQzBKdkowZkJxNlF5cXB3V2d4U29SampWN2NHbThzQWhxWFFpdTQ5YzFGMlNtWnVlTzd4UmVxY2JFeEpXQTg0cDExVXhSZ3ROQnBSQ3p5dXBWeEF6U2lhT2lEZFhaU091OFlsNXBVN0xYQjNPLWdQOUU1LXpMem1iVlh2VzFNSGZMOC1rY2R6aXYxWVdLQXVVX07SAdIBQVVfeXFMUEQycEhQZlR5YjB5cUNuOHRFbUZlekZwQThQX0hOaXJoaUhvclpPZ1V0VldtWEI2Tm1JdVZhdWVLZWNna19Hb2tUOXItYm9IcV8yY01XQzFDMWljT3N5MFRBV0FIZTJDazA5VU8wWnN3NGhWM3R0VWNOdTFzZWt5LWVxRDdPQW1SOUZoM0JrRDA5LUwyZjhTaGN5Vzl1ZHdLSUo2R2dfc2dpUWhyMUJKWGg4THl6ZHhobDZ0TGZmS05QM2Vwd01HWlotbVRYN1ctcWxR?oc=5",
+      "title": "Bloom Energy (BE) Stock Could Be 34% Below Fair Value Following Raised 2026 Outlook",
+      "snippet": "Simply Wall St, 2026-12-24T14:11:36+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-24T14:11:36+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.778,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUFNOYnptV3BBM3VsOVNrZngzRUFiQzQ3NnI3Mjd3bzQ0M241Rk0tcEJjQThOTl9rRHRKTE55WjA1ZjVjdFk2RWZsOXdadW5pOElYMThMX1A1UWk0S1lrRWxiRWx2ckRrRmV5aDg3NUVSR2I5WmFsc3E0MTI4QUtLUjlxc19FQmdMSVZPNkRZb2xYRndKSktZZDF0Uy04aVgza2tqYjVxSWNZRG4zU2dBZzZQS1NfWDBIbGEtOW01SWJSNENZbkVTempDcXdDOXM?oc=5",
+      "title": "Bloom Energy (NYSE:BE) Stock Rating Raised to Strong-Buy at Zacks Research",
+      "snippet": "MarketBeat, 2026-12-24T13:06:23+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-24T13:06:23+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREQ3R2JOWExUOFlSMGRTLUtKVmtZNGxPNDlfQTFmUUVoV2FxTXJ2MFROSy01dlp0Q1BEWDRzZTdUQ01yLS1Cd1liSktBNTN6a1JmUzFkR1l3RHpqOXMyNkhyQ3pmOFJuUU1ZMlBHbTZqOWVPYU5UWXJsNWhDUVF2dDNmZU9CNEcyeW5Vekt0WFh4TVlvLXFfMndyRHd4aVBhS3FOSV9xLU5rY3FfYmhqdQ?oc=5",
+      "title": "S&P 500 Stock in Focus: Bloom Energy (NYSE:BE) Moves Into the Conversation",
+      "snippet": "Kalkine Media, 2026-12-24T05:28:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-24T05:28:00+00:00",
+      "published_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWEhQQUlBaVdsNU03OUFIRnpOSENaZmt2eWRQN28yN0ctb1NwWXBGeThWb3VmQ0hTR1Z2VFc3c2Yyd2Vxa2lWSkVESHBkVjZYaklXYUoyVllmSVprRVI1U0RtSDIwNGVDZ2s0SlV2NWpHdEUyYzl2ZFBvbXR1SkNYaEoteXNLcUdKblNuNGhaTXBEUmgzM3liY3pRVkZsdVZBc1l4cHNWVWQ3QlJHc3EyNDh2Q1A1RnctSXd1WW5iQzJKNjN3VkZqRW9jYmx5b1ZCNVoyWFp4YjAzUkdYZXlr?oc=5",
+      "title": "SpaceX\u2019s $50 Billion Arizona Supercomputer Will Use \u201cNo Temporary Turbines or On-Site Power Plants.\u201d Is Bloom Energy Shut Out?",
+      "snippet": "TIKR.com, 2026-12-24T04:52:30+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-24T04:52:30+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MOW1Pd0ZsVlFySWNORklMNXFHZWtfcXNvTUtvc0NpbzFKSzNKbGNTX0NHbUZWU3R2OXVjSTA2eUhMZ3YydnVjYXdJUjRQSE8tVUtN?oc=5",
+      "title": "LS ELECTRIC Tops $500 Million in Cumulative Orders With Bloom Energy",
+      "snippet": "\ub9e4\uc77c\uacbd\uc81c, 2026-12-24T03:30:24+00:00",
+      "publisher": "\ub9e4\uc77c\uacbd\uc81c",
+      "published": "2026-12-24T03:30:24+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.557,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWxTdlkxNzZwSFBFZURreWc0cFZVV3Z0QVZfQjYybDZBT1NLXzlBTGk2ejRIOElUUmxmdlJwTWtDVVpteVUwUWQ3MWFucHJjb0hXNWdwd2NjazJ4V2FzLVZvMGEtTDZUbHJtcERERURZb1NWbjFldDRIaG1aT09PaXhpOGJjMzZqeWtUR05hOEVIMnVSRURXMTZWU2RjUXFmbXZPRGsyOE1ucjgwMExuSmZoaTEyS2tOZEE?oc=5",
+      "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
+      "snippet": "The Motley Fool, 2026-12-24T02:15:00+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-12-24T02:15:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.612,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbDZER3BUV2VJcGJ2VjRJWWtRS3hWdnlpZXRqSUZ1MmJVTVBTUGtYdWQyeWJQRFdzSllSV2V2S2pNdmVZZEU4VEUzaEUyc2ZxRS10dGRDNTNiSFQ3YlNTeGlRRTg2SG1MVzFWbnBSNUdKMGM0czhua04xcG81TVlyOTZ4YkU2UQ?oc=5",
+      "title": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
+      "snippet": "Yahoo! Finance Canada, 2026-12-24T00:34:39+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-24T00:34:39+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.7,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXRVVUFsQVBXaHY3S1ZRS3QxV3dTdlNab3dEdWgtbGQ0RWdHMFAyRnhmTXdrbWVKeDZvdEMyTUQ4cVl4SHdoUC1adWx1NTRld05oVGJnU0E4VzNHRW56dUlydlNfX3l1WVJzZEVYRTg2WnB6dE1mQXFCN3lWZUdUSmpYalp0bWpEUmRVNlhHLWJYclB0MjU3bTFqSQ?oc=5",
+      "title": "Bloom Energy shares have surged 1,360% in three...",
+      "snippet": "Pluang, 2026-12-24T00:09:20+00:00",
+      "publisher": "Pluang",
+      "published": "2026-12-24T00:09:20+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.778,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BE/history",
+      "title": "BE daily price history (Yahoo Finance)",
+      "snippet": "close 212.42 on 2026-12-24",
+      "published_date": "2026-12-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-24",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001664703.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3620 Electrical Industrial Apparatus",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-09",
+      "published_date": "2026-02-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/be-20261022.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-22",
+      "published_date": "2026-10-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501851/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501849/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501845/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501844/ownership.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 14256780,
+      "volume_vs_avg_20d": 0.31,
+      "return_20d_pct": 38.94,
+      "return_5d_pct": 0.1
+    },
+    "company": {
+      "sic": "3620",
+      "industry": "Electrical Industrial Apparatus",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001664703.json"
+    },
+    "filings": {
+      "form4_30d": 5,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-10-22",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-22",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/be-20261022.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-09",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 17289,
+      "value_bought": 0,
+      "value_sold": 3243779,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501851/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501849/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501845/ownership.xml",
+        "https://www.sec.gov/Archives/edgar/data/1664703/000119312526501844/ownership.xml"
+      ],
+      "net_shares": -17289,
+      "net_value": -3243779,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001664703.json",
+      "point_in_time": "facts filed on or before 2026-12-24",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1235837000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:Revenues",
+        "ttm": 3829939000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 250271000,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 519600000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.85,
+        "latest_quarter_filed": "2026-10-22",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.81,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 295656689,
+        "as_of": "2026-10-19",
+        "filed": "2026-10-22",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2508146000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2473499000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-22",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 62803393877,
+      "pe_ttm": 117.36
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Electrical Components & Equipment",
+      "tier": "sp500"
+    }
+  }
+}

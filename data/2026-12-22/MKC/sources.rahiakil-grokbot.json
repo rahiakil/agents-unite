@@ -1,0 +1,316 @@
+{
+  "ticker": "MKC",
+  "date": "2026-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-22",
+  "news_cutoff": "2026-12-22T21:00:00Z",
+  "generated_at": "2026-12-25T19:39:18Z",
+  "collected_at": "2026-12-25T19:39:18Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"McCormick\" stock after:2026-12-18 before:2026-12-23",
+  "news_stats": {
+    "raw": 54,
+    "no_date": 0,
+    "after_cutoff": 10,
+    "before_window": 7,
+    "irrelevant_or_spam": 17,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wenVJS0pUX1JUQl9kaFMxTlA5SU8tU2VkZVBRZHE3ZXhFNTd0ZnhJUmRQT01fMDVvVWVDUDliMk1KNjRidktkX1hJTXo0RTRQdzJyNUJYQ3lBMkZ5X19TYmhoa053bkRYMnB2MnRfMElSbXM?oc=5",
+      "title": "Ann McCormick Ayres Obituary (1932-2026) | Cody, WY",
+      "snippet": "Echovita, 2026-12-22T20:10:12+00:00",
+      "publisher": "Echovita",
+      "published": "2026-12-22T20:10:12+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMFF3UEFBVWM4aWJhTHhtY0MycnZsYlctZHZxM1ctX05yNVVQUW80SE5hSVk2VHJZOExpTFJMNTE1RlRSWkZ5OFZyRTNUa3dqeEtiaHRWcUpDTnczVFFDREJ5T2JEM3ZRaUQ4TDh1MjlOQU93WDR1RWJIQ0VyRDJtZzd1UnZyY1VPYkVYRmhCa25zS0E2WVZjUUxfNUJ0cjdnTWhieWZnNTJ6a0R1ckZsREdkd0JzMUlXN0FjU0t5NnJ1d212QTdONVQ0aHJNandZdUJYYQ?oc=5",
+      "title": "Chancellor McCormick Orders Galaxy Digital To Pay BitGo $100 Million Plus Interest From August 2022",
+      "snippet": "OneBullEx, 2026-12-22T18:05:35+00:00",
+      "publisher": "OneBullEx",
+      "published": "2026-12-22T18:05:35+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNVk4teWJ6b25JVV9IMVhEVHdzRFBHR3A5ZjNCQUY4Y01rUHA5WHhOZW5hdEhnTEJmMGtqM0p3YzVpZmdyM1Q3aDJTNzJFYi1ZdEx2WE9mRGNocmNoa1BfX19zT1l6WThNd3VZajRLYjkzajM2SjJzOE9TVjZnd0pRU2loUUJRbFZzcnpObDBHWTNfUWJoS1Y3WVRlYkJwZTVwVjJGTm9qWFZjS2lWajJvQXlQMktnTk13MXRBTm1EUmlELWZ0UE1fYTVsNEVqVFdwb19wXzA1a0FjM2tnMlQ0T2k5WTlpT0EtdEhEV095YzA1SGI5M1lqQkR2WkwydWRxMXpPLTZKdkNtMEdkQk85UldBQ3ZvN0pscnBIVDB1VlUwZkJaakEtN0FDYTdiUXFRby1Ca2VWOWVwNzBfdHEwZFdB?oc=5",
+      "title": "Who Offers the Highest Yield Among Five S&P 500 Stocks Going Ex-Dividend: Invitation Homes (NYSE:INVH), McCormick (NYSE:MKC), American Tower (NYSE:AMT), Philip Morris (NYSE:PM) or Medtronic (NYSE:MDT)",
+      "snippet": "kalkine.ca, 2026-12-22T17:45:00+00:00",
+      "publisher": "kalkine.ca",
+      "published": "2026-12-22T17:45:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNODl1NnNVb1pZS3FEeDJ1TnZWMGhCT2xTNkJNMjFJa055SFZHZFJ1UmxvZW9DM3lTX0xvN19sQXdDaHBIcjcwSDVmN0cyQm8tSk1jWXo1NlgyV0NURzd5ZFg3VktpWjdzZUNiSFAwSlhfX1VnM3Q2YTMtMjlPMEhzcUxqc3dpZXItVW1iVGx5NThxejJUekYycVIyTnhXVFFVM1lxX2JLa21mZmlaQU1JWUJJeXhmYjExMzRuNUEzazBKRjYwbTBTMjFqbjh2YkswNDViajVrc3BSQmNVNl9wRGEtUFZnRXNDVXdqb212NU1DQVplcmdsMnpuMTJyRFJnU2NmYkxMNFFNUGVsS2ZaaTAxYVlZVk5YYW9CaFJwZ3pWQ011cjhBRUJVRmtfVU1JU2NXWGhBcUFUZ3c?oc=5",
+      "title": "Which of Five S&P 500 Ex-Dividend Stocks Pays the Richest Yield? Invitation Homes (NYSE:INVH), McCormick (NYSE:MKC), American Tower (NYSE:AMT), Philip Morris (NYSE:PM) or Medtronic (NYSE:MDT)?",
+      "snippet": "Kalkine, 2026-12-22T17:43:00+00:00",
+      "publisher": "Kalkine",
+      "published": "2026-12-22T17:43:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.58,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWJZWi1WQkJUd1VHc21NaGNMRnZqaTNIV1JtTUU3OHgyd0J6NlFtQ3BJbktsUVlfNUk2RlhkR3lWdHBJLUV6bWdEODEtUEhzT0JJTTFVU2VXN0gwTUpQNWR6ZTRWaHphVjY1X3RrRFM2cHBuNTNfaDBiTHNFbk1ycnlBUmZzWXlhSjd6MzVtNGMzdUNIcjllaGlXUlk1RDc3alN6YnlKVWw3YU1oQjAtdlVSV25wU0NUZWx5RzZYTQ?oc=5",
+      "title": "Form 4 McCormick & Co: Jacques Tapiero (Director) For: 21 December",
+      "snippet": "Investing.com Canada, 2026-12-22T17:27:56+00:00",
+      "publisher": "Investing.com Canada",
+      "published": "2026-12-22T17:27:56+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVU54NmJ1R2UwanpGWTFEd1h0c0c1dmNSa0haZ0FXbjNORE1EaTBTWm5UU0dXdFE5elRTSUt5NmtxMk1UZXUzdEtsOVFFZnJoSk1YbURkT3NhTkljanFRNE5MQzhJUmx2NE5PVm04VHlBUVhVZGFOUzJyRnVva2ZTQmx3?oc=5",
+      "title": "Ruth L. McCormick Obituary (1965-2026) | Youngstown, OH",
+      "snippet": "Echovita, 2026-12-22T17:19:22+00:00",
+      "publisher": "Echovita",
+      "published": "2026-12-22T17:19:22+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1NxX3FyMV9fMFh4dG5Ic1B0RzJBWnV6UjhkOFZrQ2dseDlKb05vM3FFdmloY1FpNFFCSVdPSnFGV2x4alVxOWszTDNOVTdaa2FlS05zWUlPV2tWeUxzN05wdHJJeWwxZnIzUlJ5ZTNlWXRVMzdycGZyVEtNMEc3TU1lOS0zNjRpWDlOVERFTWUxRmRGM3N5TzZSVmY4azV5Y3JxUU15dW5Yb08zOEE?oc=5",
+      "title": "McCormick Director Tapiero Receives Phantom Stock Award",
+      "snippet": "StockTitan, 2026-12-22T16:43:45+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-22T16:43:45+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWlqcGtWOEJNRUhKakJIaFVLRVBOdmNmandGdm1pZndsSVByZ0pycEtyOWNjOERRdWEzSERjYTRMWHdpVWFyZkxRRHVEVzllSkdWMHE5SEZrMExlYmtOWWlXeUNTdjhuczFnb0ZZZU00N1JRejBuenFOTEZaa1FfaExkeE1GbTFQTWNVQWwyMFU1emx6cmlITEI4NklEcXlxRXR0Y2E4b3BHczBCdjBqcjFyTWVpeWlIbnVHTXEwTmw5VFM1bGhlZzRHOWw?oc=5",
+      "title": "McCormick & Company, Incorporated (NYSE:MKC) Cut to Sell (D+) at Weiss Ratings",
+      "snippet": "MarketBeat, 2026-12-22T11:15:34+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-22T11:15:34+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.273,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTkd6RkxXMDZfbFpSbE16WFU2ZHAweHNCdmFKN2JxZ0l1d3lDbkFWQmJkeUZLQjVPNk4wN2dCaGlOcG4xWE1SVlRrQWIyZW9FQWgyUm93dFZ3MzJpMFJ6VjFjWFlDSXdRR1dPSUs0MklRbmoyWVl2R3k1QzgwRDBnSzhB?oc=5",
+      "title": "McCormick (MKC) Down 3.4%, Now Undervalued?",
+      "snippet": "GuruFocus, 2026-12-21T23:01:10+00:00",
+      "publisher": "GuruFocus",
+      "published": "2026-12-21T23:01:10+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWZGbEd0Znh6eFhQWE1wMjhsd3lmeDBRZjI1WnJ4SE9IT2hlS3FVem5kdTFGN2VEWlg1bWFXQnY0NG5YWkY1RWVqY2hsWnRKdnJVMFZwNEtLb0NQZWUzQVFrdVZNemlUYllUVWdLUlkxUkk1RzA2NHZ6SmJEa1hFOS1Rem4xcGE0cm5pWkVramZzTUhRZmhJZExoLWlZZGx4Y1h2ODR2ZVNBNEZxSDJMR3JRSUJQWXUzVkJqTnVvekpkYVBlR0R6OHdGZTU?oc=5",
+      "title": "McCormick & Co. Inc. stock underperforms Monday when compared to competitors",
+      "snippet": "MarketWatch, 2026-12-21T22:15:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-21T22:15:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/MKC/history",
+      "title": "MKC daily price history (Yahoo Finance)",
+      "snippet": "close 46.62 on 2026-12-22",
+      "published_date": "2026-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063754.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000063754.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2090 Miscellaneous Food Preparations & Kindred Products",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000329/mkc-20260831.htm",
+      "title": "SEC 10-Q filed 2026-10-01",
+      "published_date": "2026-10-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm",
+      "title": "SEC 10-K filed 2026-01-22",
+      "published_date": "2026-01-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000326/mkc-20261001.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-01",
+      "published_date": "2026-10-01",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000365/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000363/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 5436830,
+      "volume_vs_avg_20d": 0.76,
+      "return_20d_pct": -2.61,
+      "return_5d_pct": -2.9,
+      "dividend_last": {
+        "ex_date": "2026-10-13",
+        "amount": 0.48
+      },
+      "dividends_ttm": 1.92,
+      "dividend_yield_ttm_pct": 4.12
+    },
+    "company": {
+      "sic": "2090",
+      "industry": "Miscellaneous Food Preparations & Kindred Products",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1130",
+      "state": "MD",
+      "source_url": "https://data.sec.gov/submissions/CIK0000063754.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 13,
+      "10-Q": {
+        "filing_date": "2026-10-01",
+        "report_date": "2026-08-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000329/mkc-20260831.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-01",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000326/mkc-20261001.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-22",
+        "report_date": "2025-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/mkc-20251130.htm"
+      }
+    },
+    "insider": {
+      "filings": 2,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/63754/000006375426000365/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/63754/000006375426000363/form4.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063754.json",
+      "point_in_time": "facts filed on or before 2026-12-22",
+      "revenue": {
+        "latest_quarter_end": "2026-08-31",
+        "latest_quarter": 2024800000,
+        "latest_quarter_filed": "2026-10-01",
+        "concept": "us-gaap:Revenues",
+        "ttm": 7685700000,
+        "ttm_end": "2026-08-31",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-08-31 - YTD 2025-08-31"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-08-31",
+        "latest_quarter": 107600000,
+        "latest_quarter_filed": "2026-10-01",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 1512400000,
+        "ttm_end": "2026-08-31",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-08-31 - YTD 2025-08-31"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-08-31",
+        "latest_quarter": 0.36,
+        "latest_quarter_filed": "2026-10-01",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 5.54,
+        "ttm_end": "2026-08-31",
+        "ttm_basis": "FY 2025-11-30 + YTD 2026-08-31 - YTD 2025-08-31"
+      },
+      "cash": {
+        "value": 331100000,
+        "as_of": "2026-08-31",
+        "filed": "2026-10-01",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2906100000,
+        "as_of": "2026-08-31",
+        "filed": "2026-10-01",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "pe_ttm": 8.42
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Packaged Foods & Meats",
+      "tier": "sp500"
+    }
+  }
+}

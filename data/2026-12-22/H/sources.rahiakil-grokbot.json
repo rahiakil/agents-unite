@@ -1,0 +1,329 @@
+{
+  "ticker": "H",
+  "date": "2026-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-22",
+  "news_cutoff": "2026-12-22T21:00:00Z",
+  "generated_at": "2026-12-26T18:04:47Z",
+  "collected_at": "2026-12-26T18:04:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Hyatt\" stock after:2026-12-18 before:2026-12-23",
+  "news_stats": {
+    "raw": 24,
+    "no_date": 0,
+    "after_cutoff": 4,
+    "before_window": 3,
+    "irrelevant_or_spam": 6,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWENDeTExNTNLLVdiUm1fc1diT1NaZE9wVzY4OGFtOEQ2VWpUMFN1TEI5ZHhjMUcxQkNvZ3VIdS1tOTJaRkFBc3d4QzVNbkpWcGE2Vk8taXNENTBIMmdmbzZnYlV0ek1jY3AzUEZ2ZnVLUDhoWFBORGlWUEVGWllOdERyVE9HVHFia0FhNzlSaGQ4S3AxS2trQTEzZmVHWmZXNGVoUEoxQy1xUWw2bnc?oc=5",
+      "title": "Form 8K Hyatt Hotels Corporation For: 22 December By Investing.com",
+      "snippet": "Investing.com India, 2026-12-22T19:29:02+00:00",
+      "publisher": "Investing.com India",
+      "published": "2026-12-22T19:29:02+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zWDFONExiQlRPdHZqem5yRXl0Nm83ek1VblgtZkM3SVZZUUc4UlRpVmZ5YTBiblRpUDcxMzNtdjdqZWpiUFluZzhVZ1F6Vno5WURsT2U4UnNGd0JtLXhfVEZHM182R05mTHNmaDBpV2VxOHlZdEE?oc=5",
+      "title": "Hyatt Hotels Corporation Class A Market Cap - HAM:1HTA",
+      "snippet": "TradingView, 2026-12-22T14:38:18+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-22T14:38:18+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOS11X2NabFcyN3BzVGJqVWVybUZXTTZvS2ZuYzlOMVE5UTBXdENoZF9ZakVXR1VabzROQXlKcjBBYWhYdUxQa3V2Mmx0eXd1b0NQZy1zb0ptQ1oxRjQ5V3Zsc3o0UVN1VW8tSUl5S1pSVWtoU1pGb3BSZjFncmhJUw?oc=5",
+      "title": "Hyatt opens first Grand Hyatt hotel in Mexico\u2019s Cancun city",
+      "snippet": "Yahoo Finance, 2026-12-22T14:31:48+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T14:31:48+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3BLQllmLXBUSl9ONHlCWHhGY2s0ZHB0bXk2eTloUEo5ZEJzMG9LRXFqQXhJYnhYanZIMVhaZTdVd1huVlhCSWdBZUZaNFFQaFJLVjFnS1hZWTlzNmFOaGNYTkYxTGZWWk94X2lGdy1nTXhMMFJGOUNJVnZvMEQ0VjRnVEhVc1lQSEljTmd2RllFSmpiN2ExdTRvdHI?oc=5",
+      "title": "Build strength, Refuel, Recover at Hyatt Regency Danang Resort and Spa",
+      "snippet": "Yahoo Finance, 2026-12-22T10:12:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T10:12:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.494,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3lYdnV0VDNTLThMaXdTaEhndEt1X095d2VhSm1hUUNqSDJrMjBmT3pxUHd1VkJQdlUzelQtSzFONXhZVUJ3dmVNWmgyeHFXaDZVeTJYWXdMczNQaVR5aXVwZU4xT2d3bXZxajQ0YzQ3R2lybmR0NzZFRFppUkhmZ3JWTUFUSVJzNGJfeUxTNWtpOWNtQnp1QXJEQkFzVjJZSlZELXVxUE0ybkc0QzRDMkpxczUxRUlDMi1vR2JpampENkNWQmF1YVMybHZzNXhKbmVNZmo4dnNUdWhuNXdOOERWc0hpUC1x?oc=5",
+      "title": "Hyatt Hotels Corporation Announces Appointment of Anshul Sharma as Communications Director for India & Southwest Asia, Effective October 1, 2026",
+      "snippet": "www.marketscreener.com, 2026-12-22T07:29:00+00:00",
+      "publisher": "www.marketscreener.com",
+      "published": "2026-12-22T07:29:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.477,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVZsZ2MwbW5nTWh4ZE1zVHhWYjZXdmdGdERNc2d0Q3E0UlV3eTZ5TnBYUzk1TUlaenBxWGJxdVBUcDZiUVV6My1IZ05Ua1QyMXUtRjhXN1BiZms4Sktsa1FSOXFIODRIbjlaRXZYakdSZUIwTGdqNXdFTE1sTklpeldEU0JwVjlqNlctZC1yVHZSVTk1Y1RHZjI1WGJjYU1CeFM3cHRfcGY4TlN3V2FEQUtGTVU4dmJQTXlPbFNfeERWTnc?oc=5",
+      "title": "Hyatt in Hot Water Over Ties to Deadly Dog Race: \u2018Bloodied Dogs\u2019 to Protest at Hotel",
+      "snippet": "People for the Ethical Treatment of Animals (PETA), 2026-12-22T01:48:09+00:00",
+      "publisher": "People for the Ethical Treatment of Animals (PETA)",
+      "published": "2026-12-22T01:48:09+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQm5NdTJ5YVdpeDduSXZJeXRtQ09ySS1nMjFTZGdwa1QzanUtYzJ0WXFNWS0zVHUyVkVJZm1fLVRHLTFRX1EwbWw3akZaeW5vYXd0aWNZSFhkWG1oLXVLYVkwWFpPQkg1SGdCZEdMTUZvenYwQlFWZ3c2RzJmM29sTUhpNkRJWkNQUXdMVmhUVTFxWmFsU0FWUGtNRllhdjRva3FnOE0zNkRSUnFlYUJkRGhweUFUUWRrQUxQZThB?oc=5",
+      "title": "Santa-Suited \u2018Husky\u2019 & PETA Elves to Deliver Coal to Hyatt Over Iditarod Dog Deaths",
+      "snippet": "People for the Ethical Treatment of Animals (PETA), 2026-12-21T22:40:09+00:00",
+      "publisher": "People for the Ethical Treatment of Animals (PETA)",
+      "published": "2026-12-21T22:40:09+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0RaNTBYcTVkSFgwcThvZXY1emx2MDlrQTZqbTNnQmQ3cWFwbS16SDIxenVwYTV4ZmNGb1hhU3JWNGxfOUZQRTN6T2wwT2dOUHJBNzV3aHlFQUxEYzlfTC1pQ3RtY1JRenJCTFVXZ3QwVkh4Rm01TEtQTHhBTTRsRGdlNHh6VExZZmFJUXdOaXU5SEJ4V1ZzbHo2UGEycVNWZmc?oc=5",
+      "title": "World of Hyatt Named Official Hotel Sponsor of the Chicago Bears Bringing Fans Closer to the Action",
+      "snippet": "Yahoo Finance, 2026-12-21T20:35:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-21T20:35:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmg5RDVKLWhNVGFzTW9oV2Zpbm1WaGxlb0pid25YZ3pYUEVSUjhjZ1prdllvcEM0U3VsNEQ3WTNob2NReHJYU3ZvX2FoalpUeEJUVU5GVjdybHgyNzJfQ3VaY0dhS1ZoSjlCREJ1TG14QS03cUgtUzBZRUlVUTU2Yll5Y0NqNjM3UThEbWYwWXkwb1YtWEVMeE8tRTNPdjltbklxejN3MUU4akNHM0E?oc=5",
+      "title": "Form 8K Hyatt Hotels Corporation For: 21 December By Investing.com",
+      "snippet": "Investing.com UK, 2026-12-21T16:52:00+00:00",
+      "publisher": "Investing.com UK",
+      "published": "2026-12-21T16:52:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOajAyU1NkcU9HLV81bFBRVmw2QkRxdTFISUZOUEcwUGJ2RHVtc25hQ0d0WTQ2NUhzRElQYVhBLXo4U3B3VGV5QTBvYm9DVnM1RElCOHZZUzZ4TFdoZ1hodVlMaFVzMzJhVWNXT3FBQXV3cHBUNjYteUdLTXRYbk9sTGo4dk5YdlV5QjJwVkhJSThvb1ZzWHFRSw?oc=5",
+      "title": "Grand Hyatt Cancun Beach Resort Opens as the Brand\u2019s First All-Inclusive in Cancun",
+      "snippet": "Yahoo Finance, 2026-12-21T15:19:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-21T15:19:00+00:00",
+      "published_date": "2026-12-21",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/H/history",
+      "title": "H daily price history (Yahoo Finance)",
+      "snippet": "close 181.02 on 2026-12-22",
+      "published_date": "2026-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001468174.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001468174.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 7011 Hotels & Motels",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000034/h-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000029/h-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000162828026080213/wk-form4_1797557677.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000158532226000014/wk-form4_1797557366.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000160350126000004/wk-form4_1797557332.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468174/000184902726000003/wk-form4_1797376858.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 704610,
+      "volume_vs_avg_20d": 0.97,
+      "return_20d_pct": -2.7,
+      "return_5d_pct": -1.05,
+      "dividend_last": {
+        "ex_date": "2026-11-23",
+        "amount": 0.15
+      },
+      "dividends_ttm": 0.6,
+      "dividend_yield_ttm_pct": 0.33
+    },
+    "company": {
+      "sic": "7011",
+      "industry": "Hotels & Motels",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "IL",
+      "source_url": "https://data.sec.gov/submissions/CIK0001468174.json"
+    },
+    "filings": {
+      "form4_30d": 6,
+      "form4_90d": 18,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000034/h-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000029/h-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1468174/000162828026080213/wk-form4_1797557677.xml",
+        "https://www.sec.gov/Archives/edgar/data/1468174/000158532226000014/wk-form4_1797557366.xml",
+        "https://www.sec.gov/Archives/edgar/data/1468174/000160350126000004/wk-form4_1797557332.xml",
+        "https://www.sec.gov/Archives/edgar/data/1468174/000184902726000003/wk-form4_1797376858.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001468174.json",
+      "point_in_time": "facts filed on or before 2026-12-22",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1743000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 7109000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 61000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 192000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.61,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 1.98,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "cash": {
+        "value": 456000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3675000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "pe_ttm": 91.42
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp400"
+    }
+  }
+}

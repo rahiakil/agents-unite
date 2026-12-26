@@ -1,0 +1,336 @@
+{
+  "ticker": "COST",
+  "date": "2026-12-22",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-22",
+  "news_cutoff": "2026-12-22T21:00:00Z",
+  "generated_at": "2026-12-26T18:04:47Z",
+  "collected_at": "2026-12-26T18:04:47Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Costco\" stock after:2026-12-18 before:2026-12-23",
+  "news_stats": {
+    "raw": 84,
+    "no_date": 0,
+    "after_cutoff": 9,
+    "before_window": 26,
+    "irrelevant_or_spam": 7,
+    "dup": 6,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxSGNSR0dnQ1V4MTl6UjBmMThZLV9KdklieHFZLVNPVlg1VHRCZnF3ODV0WkFHWDVWZEFUa01YTEZHNEdGWHVOU2dqWnhBMWx1c0pMbUoyUUZLUHdlUHhNUHRSVEJIN1QzZ18yNmlFdnV3aFVFRGc?oc=5",
+      "title": "Uber Eats Brings Costco Delivery to 47 States in Broad Retail Expansion",
+      "snippet": "BigGo Finance, 2026-12-22T20:53:06+00:00",
+      "publisher": "BigGo Finance",
+      "published": "2026-12-22T20:53:06+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaEptc1BhYjYtZjMteTVFeXduem81eVRvbElCUzRHM0hTSVI4NlRmaVZTQm5senlRZnJSSzl6RDJMV1JPYkxkblFudnY0LS1ycmROUWtyckxBbWlJZnF0aVl6RGlZODlaUVdqUEw2ZEpwM2NDRk9LTnRpLTdyYUJZd2JRajFOMnp5QjJkeEhUZTh0WmFCUXZjUkRRYm03QQ?oc=5",
+      "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
+      "snippet": "Yahoo Finance, 2026-12-22T19:15:27+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T19:15:27+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.25,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakdrS0RPOTZzVzBwWDFJXzVrM2NHa3pxNDV1ZGE2TUw2MktfdXpSSTFYQmYyQm5hT2hIbGJvb3RIYVV3OXdVeGtyM0syVUwyOGplekFLYnZPdWx0YXA5cHpTZWJLa1I2SjZfRVBPaGF5T1FoTHQzSmhCMk01WXZmTEVwM29RbGY2VmZRMUhLVF9NTU5rZjJaMWRoUEFwalItUFBMVw?oc=5",
+      "title": "Costco Officer Rubanenko Proposes Sale of 2,474 Shares | COST SEC Filing - Form 144",
+      "snippet": "StockTitan, 2026-12-22T17:57:12+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-22T17:57:12+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmFiY3hDTkE0QXJFZTMxVm5QUTRFa01OZTdVNjNfSjh6RUY3ZzAwLWRhY1c2SFo1YkpfcTc2ZTVmbTd2QzVkNFZpdnJtdVp6UnBTRmhlUFVIeWVUZy1nTVVxTVVaSHlUTGlxU3dUcEZ3RWV5SVBBQUw0amMySHpPSkpmNzJ0Vi15OXlGTFEzQ3IzdFY3YjA1TU41eXIyd19EZkZnTkRYMUVpWEJLLTYxSHFVdzNMTEF2UWppc2Y3MA?oc=5",
+      "title": "Costco Wholesale Q1FY27 Results: Revenue up 12.7% YoY to $74.36 billion",
+      "snippet": "scanx.trade, 2026-12-22T17:34:46+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-22T17:34:46+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZG1EbVNCNDBLWTRDZ1NpSjIxV1BJT1BMczgyeHYwaDhhcGdhQVY2WnNZV3VJdlpMMEtwdWhBemNkYWZSanNudjRwdFRuWlhXUEZKc0hDNHltSHlVOEFfRTFfSy1sRk8wR2ZOcnZCTjROQVdiWWJSUXM1ekxkWll3LVpTZlc5a2tNMDFKTUVQdVNsOUw1?oc=5",
+      "title": "Costco shares big expansion plans as competition heats up",
+      "snippet": "TheStreet, 2026-12-22T17:13:00+00:00",
+      "publisher": "TheStreet",
+      "published": "2026-12-22T17:13:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ3pwSDloeEdZeWJkb2dWWjJxeUhqRXZQS0FTOW9nRXUwQ2d3SmpmZDlSTFUyWm8yUlN5MlNaeC1NeG1nRWRjcVpDaGtjbE8zQWlBWXE3aGlZRjBsMWNHTWdYNFFmRF9lYktwYUdzNEZQUG8ybmR0aVlCN3Z0VG1JM2Rn?oc=5",
+      "title": "Costco says more Executive member benefits are coming",
+      "snippet": "AOL.ca, 2026-12-22T17:13:00+00:00",
+      "publisher": "AOL.ca",
+      "published": "2026-12-22T17:13:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.434,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXBVcnRsUGc5RzJHSWpKOFk3RWVBcHBFc3Z0cnh2V0FhbThpQUlCT3JZZmU2TVdBb1FxWlcyakJyMktxUnI0aU5vb2ZsSEM1ZHZyTk5CUUg5QTNvclRlYTdLYmN2OE8tS1A4aTJvaHFUQ3FoQzBGcmNETVl2WEhHR0psRWNCb29XV3VCSUtyaEw2SXN2ZzdGWENKcnBibEc4UkttdGRfNE41Zw?oc=5",
+      "title": "Costco Stock (COST) Gains After Tariff Refund Update",
+      "snippet": "TipRanks, 2026-12-22T16:59:41+00:00",
+      "publisher": "TipRanks",
+      "published": "2026-12-22T16:59:41+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOazUybU81ZGYwNHVZZWt6eGdRTm9WbGxFc01DRHp1aGZuZllyUG5zakNWZmE2Y2Jna3lyVWJzX3lqXzQ0Q0ZybTZ1aU5CT3RTNkc0SHZIdmhFNlRYcElfVTNIMGh1UnBpUjl6aE1oV2h2TFlFdEg2T3VXQ2ZGUUllTFhDaFZMd2IwOFd1Nm5rOTF1YlRmU1Y4ZC1DdnJsWG5YZnF3aWFUdVdYSmRNUzRsc2lCS0J2LW5IblNKa2NVWUUzMWVQNTVMcENIc0RaSm9VbTJ1YkMtNHhYTEVhWHJneTY1aE5lVEdzN0VlcWlHNkxtWk5WbjJPbnlIN25qRldiLWRzRw?oc=5",
+      "title": "Costco Tariff Refunds Pass on Lower Prices to Customers: Shoppers Save on Coffee, Beef, Christmas Trees and More",
+      "snippet": "Benzinga, 2026-12-22T16:59:13+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-22T16:59:13+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.34,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2loZHZrMHFGODhpM0hXUGZqUXRMU25hWjFLa1NVcC00NGhVOHdxT0FCQkpLRk9vNlktMFdPRWFaUG92d2FSMVhJaG5ZZkM1WGRuZU1DMVZlVjl6bEl4NWZFX3dUS3BaZllwd3llRXlXMjg5UklTWkpjclY1dHl5UXhyOTEzZ09faEtOVkFSd01QSFNTdVI2azNpVl9OUQ?oc=5",
+      "title": "The tariff payback: Costco plans to selectively lower prices (COST)",
+      "snippet": "Seeking Alpha, 2026-12-22T15:53:31+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-22T15:53:31+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXhIWHpyenQ0LW01OURIYVRPRy10WURoN2tUQWNSLXpNU1liU0RJbEJrd21LUFBpNGJkV0NhNy1WWnR4MzJkOENhX1dXWm80TTdZS3hTc3lYMHpDNURKNWVOeldRTGlwdGtzaXhaZWJrZllCX1FCblRWOHV4TnBLcC1jNkFrSUwtX3R3MXd0cEtSRTVvR09PQkNCRnBiSFR1VVZ2S2JST3UwWTU1NUt2bWJIZldOQWJQSHJscFF0MA?oc=5",
+      "title": "The tariff payback: Costco plans to selectively lower prices",
+      "snippet": "TradingView, 2026-12-22T15:53:31+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-22T15:53:31+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.202,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/COST/history",
+      "title": "COST daily price history (Yahoo Finance)",
+      "snippet": "close 1047.7 on 2026-12-22",
+      "published_date": "2026-12-22",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-22",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000909832.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5331 Retail-Variety Stores",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm",
+      "title": "SEC 10-Q filed 2026-12-16",
+      "published_date": "2026-12-16",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "title": "SEC 10-K filed 2026-10-07",
+      "published_date": "2026-10-07",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-12-10",
+      "published_date": "2026-12-10",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/form4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 2534190,
+      "volume_vs_avg_20d": 0.74,
+      "return_20d_pct": -4.57,
+      "return_5d_pct": 3.55,
+      "dividend_last": {
+        "ex_date": "2026-11-24",
+        "amount": 30.0
+      },
+      "dividends_ttm": 35.71,
+      "dividend_yield_ttm_pct": 3.41
+    },
+    "company": {
+      "sic": "5331",
+      "industry": "Retail-Variety Stores",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "0830",
+      "state": "WA",
+      "source_url": "https://data.sec.gov/submissions/CIK0000909832.json"
+    },
+    "filings": {
+      "form4_30d": 20,
+      "form4_90d": 43,
+      "10-Q": {
+        "filing_date": "2026-12-16",
+        "report_date": "2026-11-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-12-10",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-10-07",
+        "report_date": "2026-08-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+      }
+    },
+    "insider": {
+      "filings": 4,
+      "buys": 0,
+      "sells": 4,
+      "shares_bought": 0,
+      "shares_sold": 7881,
+      "value_bought": 0,
+      "value_sold": 8157374,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/form4.xml",
+        "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/form4.xml"
+      ],
+      "net_shares": -7881,
+      "net_value": -8157374,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "point_in_time": "facts filed on or before 2026-12-22",
+      "revenue": {
+        "latest_quarter_end": "2026-11-22",
+        "latest_quarter": 75767000000,
+        "latest_quarter_filed": "2026-12-16",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 311614000000,
+        "ttm_end": "2026-11-22",
+        "ttm_basis": "FY 2026-08-30 + YTD 2026-11-22 - YTD 2025-11-23"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-11-22",
+        "latest_quarter": 2514000000,
+        "latest_quarter_filed": "2026-12-16",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 9739000000,
+        "ttm_end": "2026-11-22",
+        "ttm_basis": "FY 2026-08-30 + YTD 2026-11-22 - YTD 2025-11-23"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-11-22",
+        "latest_quarter": 5.66,
+        "latest_quarter_filed": "2026-12-16",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 21.93,
+        "ttm_end": "2026-11-22",
+        "ttm_basis": "FY 2026-08-30 + YTD 2026-11-22 - YTD 2025-11-23"
+      },
+      "shares_outstanding": {
+        "value": 443773236,
+        "as_of": "2026-12-09",
+        "filed": "2026-12-16",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 22333000000,
+        "as_of": "2026-11-22",
+        "filed": "2026-12-16",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 3912000000,
+        "as_of": "2026-11-22",
+        "filed": "2026-12-16",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 464941219357,
+      "pe_ttm": 47.77
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Consumer Staples Merchandise Retail",
+      "tier": "sp500"
+    }
+  }
+}

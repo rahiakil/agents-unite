@@ -1,0 +1,88 @@
+---
+ticker: COST
+date: 2026-12-22
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.11
+lexicon_score: 0.11
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-22
+news_cutoff: 2026-12-22T21:00:00Z
+generated_at: 2026-12-26T18:04:47Z
+collected_at: 2026-12-26T18:04:47Z
+---
+
+# Sentiment
+
+Sentiment score: 0.11 (neutral, lexicon)
+
+Backfilled report generated 2026-12-26T18:04:47Z from sources published at or before the 2026-12-22 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.11 over 10 headline(s) from the 72 hours before the close; 5 read positive, 3 negative, 2 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Uber Eats Brings Costco Delivery to 47 States in Broad Retail Expansion (BigGo Finance, 2026-12-22)
+- Costco Cuts Prices After Receiving $305 Million in Tariff Refunds (Yahoo Finance, 2026-12-22)
+- Costco Officer Rubanenko Proposes Sale of 2,474 Shares | COST SEC Filing - Form 144 (StockTitan, 2026-12-22)
+- Costco Wholesale Q1FY27 Results: Revenue up 12.7% YoY to $74.36 billion (scanx.trade, 2026-12-22)
+- Costco shares big expansion plans as competition heats up (TheStreet, 2026-12-22)
+- Costco says more Executive member benefits are coming (AOL.ca, 2026-12-22)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-22 close (AOL.ca, Benzinga, BigGo Finance, Seeking Alpha, StockTitan, TheStreet, TipRanks, TradingView). Price data from Yahoo Finance daily bars dated on or before 2026-12-22. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-22 (US close) |
+| Close | 1,047.70 |
+| Prev close | 1,030.56 |
+| Change % | +1.66% |
+| Volume | 1,874,100 |
+| 52w range | 846.80 to 1,123.67 |
+| 52w position | 72.6% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Consumer Staples / Consumer Staples Merchandise Retail |
+| SEC industry (SIC) | 5331 Retail-Variety Stores |
+| Volume vs 20d avg | 0.74x |
+| 5d return | +3.55% |
+| 20d return | -4.57% |
+| Market cap (close x shares) | 464.94B |
+| P/E (TTM diluted EPS) | 47.77 |
+| Revenue TTM | 311.61B (to 2026-11-22) |
+| Revenue latest quarter | 75.77B (to 2026-11-22, filed 2026-12-16) |
+| Net income TTM | 9.74B (to 2026-11-22) |
+| Net income latest quarter | 2.51B (to 2026-11-22, filed 2026-12-16) |
+| Diluted EPS TTM | 21.93 |
+| Shares outstanding | 443.77M (as of 2026-12-09) |
+| Cash | 22.33B (as of 2026-11-22) |
+| Long-term debt | 3.91B (as of 2026-11-22) |
+| Dividends TTM | 35.7100 (3.41% yield) |
+| Last dividend | 30.0 ex 2026-11-24 |
+| Last 10-Q | filed 2026-12-16 (period 2026-11-22) |
+| Last 10-K | filed 2026-10-07 (period 2026-08-30) |
+| Last earnings 8-K (item 2.02) | filed 2026-12-10 |
+| Form 4 filings | 20 in 30d, 43 in 90d |
+| Insider open-market trades (7d) | 0 buys, 4 sells, net -7,881 shares |
+
+# Notable Events
+
+- legal / regulatory: Costco Officer Rubanenko Proposes Sale of 2,474 Shares | COST SEC Filing - Form 144
+- earnings: Costco Wholesale Q1FY27 Results: Revenue up 12.7% YoY to $74.36 billion

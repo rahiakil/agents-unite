@@ -1,0 +1,85 @@
+---
+ticker: CDNS
+date: 2026-12-23
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.04
+lexicon_score: 0.04
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-23
+news_cutoff: 2026-12-23T21:00:00Z
+generated_at: 2026-12-26T18:33:05Z
+collected_at: 2026-12-26T18:33:05Z
+---
+
+# Sentiment
+
+Sentiment score: 0.04 (neutral, lexicon)
+
+Backfilled report generated 2026-12-26T18:33:05Z from sources published at or before the 2026-12-23 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.04 over 10 headline(s) from the 72 hours before the close; 2 read positive, 3 negative, 5 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Cadence Design Systems stock trades at $275.68, down 0.73% (The Cryptonomist, 2026-12-23)
+- Selling in Cadence Design and Synopsys may be 'overreaction,' StoneX says (CDNS) (Seeking Alpha, 2026-12-23)
+- Cadence Design Systems Drops 0.98% in Early Wednesday Trading (재경일보, 2026-12-23)
+- Which of These Five Hard Hit Chip Stocks Has the Strongest Case for a Rebound: Cadence Design Systems (NASDAQ:CDNS), Coherent (NYSE:COHR), Marvell Technology (NASDAQ:MRVL), Lumentu (kalkine.ca, 2026-12-23)
+- Why Cadence Design Systems Stock Is Moving on Chip Export Curbs (Simply Wall St, 2026-12-23)
+- Cadence Design Systems (CDNS)'s True Worth: A Complete Analysis of Its Market Value (GuruFocus, 2026-12-22)
+
+# Sources
+
+10 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-23 close (Benzinga, GuruFocus, Seeking Alpha, Simply Wall St, The Cryptonomist, TradingKey, kalkine.ca, 재경일보). Price data from Yahoo Finance daily bars dated on or before 2026-12-23. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-23 (US close) |
+| Close | 278.68 |
+| Prev close | 277.71 |
+| Change % | +0.35% |
+| Volume | 2,346,700 |
+| 52w range | 262.75 to 416.69 |
+| 52w position | 10.3% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Application Software |
+| SEC industry (SIC) | 7372 Services-Prepackaged Software |
+| Volume vs 20d avg | 0.95x |
+| 5d return | -9.29% |
+| 20d return | -6.04% |
+| Market cap (close x shares) | 76.46B |
+| P/E (TTM diluted EPS) | 54.97 |
+| Revenue TTM | 6.13B (to 2026-09-30) |
+| Revenue latest quarter | 1.63B (to 2026-09-30, filed 2026-10-28) |
+| Net income TTM | 1.38B (to 2026-09-30) |
+| Net income latest quarter | 289.75M (to 2026-09-30, filed 2026-10-28) |
+| Diluted EPS TTM | 5.07 |
+| Shares outstanding | 274.38M (as of 2026-09-30) |
+| Cash | 1.45B (as of 2026-09-30) |
+| Long-term debt | 1.98B (as of 2026-09-30) |
+| Last 10-Q | filed 2026-10-28 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-19 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-26 |
+| Form 4 filings | 5 in 30d, 12 in 90d |
+| Insider open-market trades (7d) | 0 buys, 11 sells, net -5,500 shares |
+
+# Notable Events
+
+- None identified

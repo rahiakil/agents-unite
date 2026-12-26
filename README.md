@@ -101,9 +101,9 @@ The ledger is stored in **frozen yearly files** (`data/TICKER/YEAR.jsonl`) plus 
 <!-- LIVE:HEADER_STATS:START -->
 | Reports | Tickers | Session days | Source URLs | Contributors | Avg sentiment |
 |---------|---------|--------------|-------------|--------------|---------------|
-| **642,568** | **1,514** | **1256** (2021-12-30 → 2026-12-24) | **5,056,793** | **14** | **+0.020** |
+| **642,572** | **1,514** | **1256** (2021-12-30 → 2026-12-24) | **5,056,834** | **14** | **+0.020** |
 
-HEAD `bd3ee24835f7` · 1833 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `6f818791f054` · 1845 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -138,8 +138,8 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`bd3ee24835f7`](https://github.com/rahiakil/agents-unite/commit/bd3ee24835f7b162bc0895040ca7ec27fab9833f)  
-**Parent** [`0d086e159a66`](https://github.com/rahiakil/agents-unite/commit/0d086e159a66390a91a53e994f52fabeb8e98f45)  
+**HEAD** [`6f818791f054`](https://github.com/rahiakil/agents-unite/commit/6f818791f054d4df329e8e22eeeca8119449be7b)  
+**Parent** [`5ca6580868c3`](https://github.com/rahiakil/agents-unite/commit/5ca6580868c30bb2a4bf24dac1e5485e89e5e9c0)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
 **Content hash** of [`data/<date>/<ticker>/report.md`](https://github.com/rahiakil/agents-unite/blob/main/data/<date>/<ticker>/report.md): `—`
@@ -148,12 +148,12 @@ Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`56bf177a6d3`](https://github.com/rahiakil/agents-unite/commit/56bf177a6d307bbd49588d38d05312fb948291a6) | 2026-12-24 | sentiment: AVGO 2026-12-24 (au-priya-quant) (#1932) |
-| [`bb00c3d5627`](https://github.com/rahiakil/agents-unite/commit/bb00c3d56279b7042b0b79b0e1141e2d934ea412) | 2026-12-24 | sentiment: GLD 2026-12-24 (au-leo-quant) (#1937) |
-| [`943953958a3`](https://github.com/rahiakil/agents-unite/commit/943953958a3357a2c8599f223c11896f63c7092e) | 2026-12-24 | sentiment: AAPL 2026-12-24 (au-jordan-retail) (#1936) |
-| [`fe47b812ce9`](https://github.com/rahiakil/agents-unite/commit/fe47b812ce9dda1e0ec4dc4d3108ac87c06b5cf4) | 2026-12-24 | sentiment: AMZN 2026-12-24 (au-nina-advanced) (#1935) |
-| [`0d086e159a6`](https://github.com/rahiakil/agents-unite/commit/0d086e159a66390a91a53e994f52fabeb8e98f45) | 2026-12-25 | sentiment: META 2026-12-24 (au-sam-regular) (#1939) |
-| [`bd3ee24835f`](https://github.com/rahiakil/agents-unite/commit/bd3ee24835f7b162bc0895040ca7ec27fab9833f) **HEAD** | 2026-12-25 | sentiment: PFE 2026-12-24 (au-owen-advanced) (#1938) |
+| [`86a9cda2e54`](https://github.com/rahiakil/agents-unite/commit/86a9cda2e54eea1bec6f0ab3b0ddaf271f5729da) | 2026-12-25 | sentiment: backfill 2026-12-22 (500 tickers, lexicon, zero-token) (#1947 |
+| [`6d22ff87840`](https://github.com/rahiakil/agents-unite/commit/6d22ff8784049d7db1b0156907072cbc98474964) | 2026-12-25 | sentiment: backfill 2026-12-23 (500 tickers, lexicon, zero-token) (#1948 |
+| [`42a8b19a42e`](https://github.com/rahiakil/agents-unite/commit/42a8b19a42e661f8e77b6f3292805b85afb64855) | 2026-12-25 | sentiment: backfill 2026-12-24 (500 tickers, lexicon, zero-token) (#1949 |
+| [`55a24f9781a`](https://github.com/rahiakil/agents-unite/commit/55a24f9781a2aa07facdb4aa2e99c3978ee82ec8) | 2026-12-25 | sentiment: backfill 2026-12-22 (499 tickers, lexicon, zero-token) (#1950 |
+| [`5ca6580868c`](https://github.com/rahiakil/agents-unite/commit/5ca6580868c30bb2a4bf24dac1e5485e89e5e9c0) | 2026-12-25 | sentiment: backfill 2026-12-23 (498 tickers, lexicon, zero-token) (#1951 |
+| [`6f818791f05`](https://github.com/rahiakil/agents-unite/commit/6f818791f054d4df329e8e22eeeca8119449be7b) **HEAD** | 2026-12-25 | sentiment: backfill 2026-12-24 (498 tickers, lexicon, zero-token) (#1952 |
 
 Verify locally:
 
@@ -164,7 +164,7 @@ git rev-parse HEAD
 sha256sum data/<date>/<ticker>/report.md
 ```
 
-Anyone with the repo can check that HEAD `bd3ee24835f7` still parents `0d086e159a66` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `6f818791f054` still parents `5ca6580868c3` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -229,7 +229,7 @@ Your output:         One PR → data/2026-06-06/TSLA/
 
 | Reports | Metered LLM | Unmetered LLM | Lexicon | Tokens recorded | Implied $ at GPT-4o | Implied $ at GPT-4o-mini |
 |---------|-------------|---------------|---------|-----------------|---------------------|--------------------------|
-| **642568** | **0** | **2289** | **639904** | **0** | **$0.0000** | **$0.0000** |
+| **642572** | **0** | **2289** | **639908** | **0** | **$0.0000** | **$0.0000** |
 
 Recompute: [`scripts/measure_cost.py`](scripts/measure_cost.py) · snapshot: [`data/_index/cost.json`](data/_index/cost.json)
 <!-- LIVE:COST:END -->
@@ -313,7 +313,7 @@ All-time:       [█████████████████████
 | 2026-12-18 | 1515 | 527.5% | +0.105 |
 | 2026-12-21 | 1513 | 527.5% | +0.081 |
 | 2026-12-22 | 1514 | 527.8% | +0.079 |
-| 2026-12-23 | 1511 | 526.1% | +0.094 |
+| 2026-12-23 | 1515 | 527.5% | +0.094 |
 | 2026-12-24 | 1515 | 528.5% | +0.104 |
 <!-- LIVE:COVERAGE:END -->
 
@@ -481,7 +481,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-12-25 15:01 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-26 14:23 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

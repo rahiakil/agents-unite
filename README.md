@@ -103,7 +103,7 @@ The ledger is stored in **frozen yearly files** (`data/TICKER/YEAR.jsonl`) plus 
 |---------|---------|--------------|-------------|--------------|---------------|
 | **642,572** | **1,514** | **1256** (2021-12-30 → 2026-12-24) | **5,056,834** | **14** | **+0.020** |
 
-HEAD `b1f0e97c9b46` · 1856 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
+HEAD `a90aae0041bc` · 1858 commits touch `data/` · [verify on GitHub](https://github.com/rahiakil/agents-unite/commits/main)
 <!-- LIVE:HEADER_STATS:END -->
 
 <!-- LIVE:CHARTS:START -->
@@ -138,8 +138,8 @@ Git is the chain. Not a coin — the same structure: **hash-linked, append-only,
 | Finality | merged pull request |
 | State root | `git rev-parse HEAD` |
 
-**HEAD** [`b1f0e97c9b46`](https://github.com/rahiakil/agents-unite/commit/b1f0e97c9b464a3b7083e2a305c5628d4dfceec2)  
-**Parent** [`dd713fe2d6ea`](https://github.com/rahiakil/agents-unite/commit/dd713fe2d6ea36da3e380879514f27c3f392ff1a)  
+**HEAD** [`a90aae0041bc`](https://github.com/rahiakil/agents-unite/commit/a90aae0041bca49470098390d5002d3ca8c16655)  
+**Parent** [`614ca5890b02`](https://github.com/rahiakil/agents-unite/commit/614ca5890b02bfe63c24f4a175cf2d079bc43ca6)  
 **Genesis** (oldest reachable) [`d467d62df602`](https://github.com/rahiakil/agents-unite/commit/d467d62df602776dcd19151ce8d0d46baf3d4b37)
 
 **Content hash** of [`data/<date>/<ticker>/report.md`](https://github.com/rahiakil/agents-unite/blob/main/data/<date>/<ticker>/report.md): `—`
@@ -148,12 +148,12 @@ Recent blocks:
 
 | Block | When | Subject |
 |-------|------|---------|
-| [`26273dc1310`](https://github.com/rahiakil/agents-unite/commit/26273dc131080e7530574c4d82e85ff2ab511344) | 2026-12-26 | sentiment: backfill 2026-12-22 (500 tickers, lexicon, zero-token) (#1960 |
-| [`acbd788ab70`](https://github.com/rahiakil/agents-unite/commit/acbd788ab7030a3495226ad1fe818dbd20588c58) | 2026-12-26 | sentiment: backfill 2026-12-23 (500 tickers, lexicon, zero-token) (#1961 |
-| [`8d126420ade`](https://github.com/rahiakil/agents-unite/commit/8d126420adefb7c8292e9c95e16667b93730e08e) | 2026-12-26 | sentiment: backfill 2026-12-24 (500 tickers, lexicon, zero-token) (#1962 |
-| [`843de7073a6`](https://github.com/rahiakil/agents-unite/commit/843de7073a6c206d269088cbea6230495bb5a257) | 2026-12-26 | sentiment: backfill 2026-12-22 (499 tickers, lexicon, zero-token) (#1963 |
 | [`dd713fe2d6e`](https://github.com/rahiakil/agents-unite/commit/dd713fe2d6ea36da3e380879514f27c3f392ff1a) | 2026-12-26 | sentiment: backfill 2026-12-23 (498 tickers, lexicon, zero-token) (#1964 |
-| [`b1f0e97c9b4`](https://github.com/rahiakil/agents-unite/commit/b1f0e97c9b464a3b7083e2a305c5628d4dfceec2) **HEAD** | 2026-12-26 | sentiment: backfill 2026-12-24 (498 tickers, lexicon, zero-token) (#1965 |
+| [`b1f0e97c9b4`](https://github.com/rahiakil/agents-unite/commit/b1f0e97c9b464a3b7083e2a305c5628d4dfceec2) | 2026-12-26 | sentiment: backfill 2026-12-24 (498 tickers, lexicon, zero-token) (#1965 |
+| [`ca8f74a394e`](https://github.com/rahiakil/agents-unite/commit/ca8f74a394e228ca8462d060c292ef447da09991) | 2026-12-27 | docs: refresh live README stats, charts, cost, and daily index (#1966) |
+| [`71729624e7f`](https://github.com/rahiakil/agents-unite/commit/71729624e7f0f8273aeb503b2f5c187d10c2645c) | 2026-12-27 | data: seal inbox reports into daily shards (#1967) |
+| [`614ca5890b0`](https://github.com/rahiakil/agents-unite/commit/614ca5890b02bfe63c24f4a175cf2d079bc43ca6) | 2026-12-27 | charts: add daily market mood map (#1968) |
+| [`a90aae0041b`](https://github.com/rahiakil/agents-unite/commit/a90aae0041bca49470098390d5002d3ca8c16655) **HEAD** | 2026-12-27 | api: update accuracy scorecard (#1969) |
 
 Verify locally:
 
@@ -164,7 +164,7 @@ git rev-parse HEAD
 sha256sum data/<date>/<ticker>/report.md
 ```
 
-Anyone with the repo can check that HEAD `b1f0e97c9b46` still parents `dd713fe2d6ea` and that the sample report hashes to the SHA-256 above. That is the proof.
+Anyone with the repo can check that HEAD `a90aae0041bc` still parents `614ca5890b02` and that the sample report hashes to the SHA-256 above. That is the proof.
 <!-- LIVE:CHAIN:END -->
 
 <br>
@@ -481,7 +481,7 @@ Not investment advice. Synthetic demo data in `data/2026-06-05/` is illustrative
 MIT — see [LICENSE](LICENSE).
 
 <!-- LIVE:FOOTER_STAMP:START -->
-_Live sections last regenerated: **2026-12-27 14:45 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
+_Live sections last regenerated: **2026-12-28 18:02 UTC** · [`scripts/generate_readme.py`](scripts/generate_readme.py)_
 <!-- LIVE:FOOTER_STAMP:END -->
 
 <br>

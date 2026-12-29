@@ -1,0 +1,294 @@
+{
+  "ticker": "SLB",
+  "date": "2026-12-23",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-23",
+  "news_cutoff": "2026-12-23T21:00:00Z",
+  "generated_at": "2026-12-29T20:46:38Z",
+  "collected_at": "2026-12-29T20:46:38Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"SLB\" stock after:2026-12-19 before:2026-12-24",
+  "news_stats": {
+    "raw": 27,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 1,
+    "dup": 1,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xQVdWV2NVT28tRFVrMFd3a3JmT0ZqSm5teG9RTUJOdVBLWVVQMGxiQU9uOGdDYWZER19xYlJxSi1ib2tORTBTWC1XV3FWVkpCdDBlMGt6cVJrenQyWG9BNnQ5emVONHZ5Tkt2Qw?oc=5",
+      "title": "SLB Jan 2027 39.000 put (SLB270108P00039000) interactive stock chart",
+      "snippet": "Yahoo Finance UK, 2026-12-23T20:06:30+00:00",
+      "publisher": "Yahoo Finance UK",
+      "published": "2026-12-23T20:06:30+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeFUzZzM4OG5Sb2FlaTAyaV95aXJPVjBaMG9VZFdTRFhYZml6RFh0U0lLRzVXbEdjZ1Vsa0xMUjdTT3o1bWZhNVVhbk1hd3Z2MWNJTVZJYkhZSjNZT0NJYk5UcWVvY1owckFfTjlvNFpzbWZZeFVXUjhpWFZvemN4enhYM1RuT1luMXpBTGRfZ2YyX21QbW9YNEs0VDhsbFc2cm44S3ZSSzZTLU5PZUtzT0RkdzBXUQ?oc=5",
+      "title": "SLB (NYSE:SLB) Kicks Off A Long Shell Program To Bring Tired Oil Wells Back",
+      "snippet": "Kalkine Media, 2026-12-23T18:46:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-23T18:46:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.226,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HLVp0Q0JqNVFxTTFEX0owUngyX1pnVlFKUmJGaGxuWXh6MW9PamlpR3p1MnQ5VTdkWlktcUZOV3VaWXp6azZGSW0wZkMzVVFQMndLT0tUUVR4dTZQMVhF?oc=5",
+      "title": "SLB270917C00065000 Interactive Stock Chart | SLB Sep 2027 65.000 call Stock",
+      "snippet": "Yahoo Finance, 2026-12-23T17:29:44+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T17:29:44+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzM5eTdOdDVPQmE1MUdfLVN6OWU2N1Y0djJSNlJKUS1KbnhiYUdVMFplUWEyZU1yZF9RYnFHNGU2ejhheHdpSjd4QUpiUUlBQm9LQkZjazNQemt0dm9mMWVyWHZrMzY3YU4tTm9TZExtUWt5NHd5aUNLeERLZ3dHMFNCaU5xVGd2YjktNS1tMU9Ja2c5QXc?oc=5",
+      "title": "SLB Starts Three-Year Well Intervention Program in Venezuela Oilfields",
+      "snippet": "Yahoo Finance, 2026-12-23T14:30:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T14:30:00+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFQ5NXVGd0hyZHV0ZklMd0dsSHJNRWgtOTVITHZtWjQ2NDdvejNjZ0IyM0tEdHdhMjBRVHBBLWV1dlJSS3c1TDJWM2VkUWp6Y3lDRHYybE1BaFp3YmVOaWpLUVRkenZoeTdjZXZaUlJHd1FQeTJmQTNpODFDdXBVUjAyTXRMUVY0QTlBRlFuNk1yVzU3ZVAySGFtemoyakdmVlZZZzlRVm5FTjBpYmNvSDVQZw?oc=5",
+      "title": "SLB (NYSE:SLB) Stock Price Target Lowered at Barclays",
+      "snippet": "MarketBeat, 2026-12-23T13:41:41+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-23T13:41:41+00:00",
+      "published_date": "2026-12-23",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.128,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzRnR0VWa0wzVTd5blFMbUh0QXY3WFc2UG5oSE9pRUJtMHBFZVU1dFYzOWozZGZPOTZidkJTNlNHZGQzc3BUaEZXYlVSZGR6VDZyM01QQURYR1hnOFRBQ1JsZjZHN2RaNmowZ1RWRlF1Nm1MQlZWcnNhRnh6YU9zeXBVLW9Zc00tQkVlSUlqVl9jbE9ZbEE?oc=5",
+      "title": "SLB (SLB) Rises As Market Takes a Dip: Key Facts",
+      "snippet": "Yahoo Finance, 2026-12-22T22:00:05+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T22:00:05+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUU1CMkdZWDRnRXlVbXdGS3U3ZkdsYktIeF9CSXhkTFo5eXl0MVplLWo3WlRxNjRjbjNTUGtsZ29OUlNSaG1nQXR6RVNtLURKQU5TZ2lhdTVmdmU0c1d1WUIyLU55SkQ1U0NPWE1OTzNyOHlSOUI1VjRyTU1hdm1UM0hlYVdqX2xMY1RuWWZudkJGUEZvdlhZNmRzaDU2MXBiVUxibDRTV0ZGZjhVakxOOEU3aEYyeklYNFYw?oc=5",
+      "title": "SLB Ltd. stock outperforms competitors on strong trading day",
+      "snippet": "MarketWatch, 2026-12-22T21:45:00+00:00",
+      "publisher": "MarketWatch",
+      "published": "2026-12-22T21:45:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjRtVEpiUC1vTDJWSFJwdkdCbkp1UjgzSHNkbGZiOG1VUDdvX09rU3pDOF9WanpmVGNESjJmVFVZUmFPb05qMS1mVlV3UVd2WGJSR1dxNlpoRGkxNXhCcUVlaWdaTlNmc2dSYzNyMVhjZGV6NU9PREZ6YzFxN2tVeC1RR3dEZW5EeHJOd0tQQXlON1R1WVE4MnFzdF9mUGd5a2JWT3JRSi1XWTBURzlNbmJtdU16c1RwVE1haUNn?oc=5",
+      "title": "SLB starts 3-year Shell contract in Venezuela\u2019s North Monagas",
+      "snippet": "Investing.com, 2026-12-22T18:12:08+00:00",
+      "publisher": "Investing.com",
+      "published": "2026-12-22T18:12:08+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX0tCckRRYVhYMFdWY2llaG81QjA0RExfLVB0aWRsWlJyckREc0J4Q3lmWWdSTndNWXllZERod3RLYk10WUFObWFtMkl3MHFLZUM5STJuR095LWlKWF84TkFMam9sRl9kVU5XdGtRbFNVNFJMWE04SWFPcXhVV2t0V21XN1haR2FNcDl2cXdvazV3ZGVH?oc=5",
+      "title": "SLB Announces Date for Fourth-Quarter and Full-Year 2026 Results Conference Call",
+      "snippet": "Yahoo Finance, 2026-12-22T18:00:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T18:00:00+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTy1mY3czdmJaeFEwd1hkUXZ6dUhacjBpald6WUU0dlhJeUdCcklJcU84UDVHTl90N3IzNzMyaHV5TGpWREtUczYxUTdtZ0h4eF9VSGtDZzFBX0g0d0RLX1prYlpUWndkcnNTVFRQeHB1WUo2T2tSTUJpZkc4ellSUlR6akU1bWIwd0d6TXJlR1BwS3Jfa25aUjJUWmY1bHVDWTBWOTM4d0Z3UEw5?oc=5",
+      "title": "SLB starts three-year well intervention program in Venezuela for Shell (SLB:NYSE)",
+      "snippet": "Seeking Alpha, 2026-12-22T15:43:32+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-22T15:43:32+00:00",
+      "published_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.273,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/SLB/history",
+      "title": "SLB daily price history (Yahoo Finance)",
+      "snippet": "close 46.38 on 2026-12-23",
+      "published_date": "2026-12-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000087347.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-23",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000087347.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 1389 Oil & Gas Field Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526435577/slb-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-28",
+      "published_date": "2026-10-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-23",
+      "published_date": "2026-01-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526429435/d151271d8k.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-23",
+      "published_date": "2026-10-23",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 10780090,
+      "volume_vs_avg_20d": 0.8,
+      "return_20d_pct": -1.3,
+      "return_5d_pct": 10.69,
+      "dividend_last": {
+        "ex_date": "2026-12-02",
+        "amount": 0.295
+      },
+      "dividends_ttm": 1.18,
+      "dividend_yield_ttm_pct": 2.54
+    },
+    "company": {
+      "sic": "1389",
+      "industry": "Oil & Gas Field Services, NEC",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "P8",
+      "source_url": "https://data.sec.gov/submissions/CIK0000087347.json"
+    },
+    "filings": {
+      "form4_30d": 2,
+      "form4_90d": 6,
+      "10-Q": {
+        "filing_date": "2026-10-28",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526435577/slb-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-23",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526429435/d151271d8k.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-23",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/slb-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000087347.json",
+      "point_in_time": "facts filed on or before 2026-12-23",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 9449000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 36887000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 735000000,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 3097000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.5,
+        "latest_quarter_filed": "2026-10-28",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 2.08,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 1476000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 2621000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:Cash"
+      },
+      "long_term_debt": {
+        "value": 11147000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-28",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 68456880000,
+      "pe_ttm": 22.3
+    },
+    "universe": {
+      "sector": "Energy",
+      "sub_industry": "Oil & Gas Equipment & Services",
+      "tier": "sp500"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "AGCO",
+  "date": "2026-12-28",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-28",
+  "news_cutoff": "2026-12-28T21:00:00Z",
+  "generated_at": "2026-12-29T21:14:54Z",
+  "collected_at": "2026-12-29T21:14:54Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"AGCO\" stock after:2026-12-24 before:2026-12-29",
+  "news_stats": {
+    "raw": 10,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 7,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaFdtQXhIWHNvTWNUWnpKNllkTHhMalNVUDJEWThGVkhjbnpKVFlLZnFVRzkxWmV1b3B4THRtcHh3cVREaG5vRWs1ckZpUWl2RERjTjI1eXY3VXFpbTU1bEVfSEprYVJrUWIwS2g2Tmhwc0FZa1J0NDU2U0J5b0ROM2xQeXJsbVVDblN4WDdvdkwyWTlwSDluV19LaUwzYUhGaGR5TUtRRzZ0WWl1bklVTl9PVDZVOGZCOWxHU0dMMHlGUktVOW8xV3Y2X1BfTTh4OXpLQ1hWS1NKOXB0aHJqYQ?oc=5",
+      "title": "Key facts: AGLT orders top $300 million; GXO, AGCO plan sites; program hits 40, signs eight",
+      "snippet": "TradingView, 2026-12-25T08:00:00+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-25T08:00:00+00:00",
+      "published_date": "2026-12-25",
+      "date_precision": "day",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/AGCO/history",
+      "title": "AGCO daily price history (Yahoo Finance)",
+      "snippet": "close 99.42 on 2026-12-28",
+      "published_date": "2026-12-28",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880266.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-28",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000880266.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3523 Farm Machinery & Equipment",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000077/agco-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-13",
+      "published_date": "2026-02-13",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000075/agco-20261029.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-29",
+      "published_date": "2026-10-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000179754326000008/wk-form4_1797855909.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 775280,
+      "volume_vs_avg_20d": 0.52,
+      "return_20d_pct": -9.07,
+      "return_5d_pct": 4.15,
+      "dividend_last": {
+        "ex_date": "2026-11-16",
+        "amount": 0.3
+      },
+      "dividends_ttm": 1.19,
+      "dividend_yield_ttm_pct": 1.2
+    },
+    "company": {
+      "sic": "3523",
+      "industry": "Farm Machinery & Equipment",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0000880266.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 5,
+      "10-Q": {
+        "filing_date": "2026-10-29",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000077/agco-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-29",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000075/agco-20261029.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-13",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm"
+      }
+    },
+    "insider": {
+      "filings": 1,
+      "buys": 0,
+      "sells": 1,
+      "shares_bought": 0,
+      "shares_sold": 556,
+      "value_bought": 0,
+      "value_sold": 51994,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/880266/000179754326000008/wk-form4_1797855909.xml"
+      ],
+      "net_shares": -556,
+      "net_value": -51994,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880266.json",
+      "point_in_time": "facts filed on or before 2026-12-28",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2262500000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 10135300000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 50000000,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 270400000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 0.75,
+        "latest_quarter_filed": "2026-10-29",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 3.89,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 68950835,
+        "as_of": "2026-10-26",
+        "filed": "2026-10-29",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 415100000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 2140700000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-29",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 6855092016,
+      "pe_ttm": 25.56
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Agricultural & Farm Machinery",
+      "tier": "sp400"
+    }
+  }
+}

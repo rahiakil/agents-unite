@@ -1,0 +1,119 @@
+{
+  "ticker": "CCEP",
+  "date": "2026-12-29",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-29",
+  "news_cutoff": "2026-12-29T21:00:00Z",
+  "generated_at": "2026-12-30T08:15:01Z",
+  "collected_at": "2026-12-30T08:15:01Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Coca-Cola Europacific Partners\" stock after:2026-12-25 before:2026-12-30",
+  "news_stats": {
+    "raw": 6,
+    "no_date": 0,
+    "after_cutoff": 1,
+    "before_window": 0,
+    "irrelevant_or_spam": 3,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlpKOG9VN25mSXFMcVFJRnVGT2xJVG4zaGpGUTgzT1N5SjNlVlRZejV6NWM4emk3Y1AtbUEwc01BaW54dG1FcTlvQl94b2VpbXFET2xOQVk2MDUyNkRySUlSQ01ULWNkYWhhR1ZwUG40aVplWWhjMGkxUzhjdXRma1JSMG9xaUk0WW1xbk80YzVnR3NWd3ZYM0swMDB1N0NZVTJsaGVEVFFKanRIWU5Hd2pqVllwemUybThN?oc=5",
+      "title": "Form 144 COCA-COLA EUROPACIFIC PARTNERS plc For: 29 December By Investing.com",
+      "snippet": "Investing.com South Africa, 2026-12-29T15:17:27+00:00",
+      "publisher": "Investing.com South Africa",
+      "published": "2026-12-29T15:17:27+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVhwekhaZ1BzNjlsejF5Zm0xTGJ1SVFlN3NScnA1SHIxZFdmU2dVMzZYdHp2LXI1a2dlQzQ0NEFEeFdtZ0hhMVlueGNackJqYVpyRWhOYy1LMTNiUUZ6TF91N1ZmV3ViYlJiUEZSZDBVdmFWRUMyMUw0VDdHVFdJZlJWVVFQSVVvLVJwU3QtZkdsUnlVVjV6M056N3dma1o3TURTWGZOdEpyb2wyZUtHdg?oc=5",
+      "title": "Coca-Cola Europacific Officer Galvin Proposes Sale | CCEP SEC Filing - Form 144",
+      "snippet": "StockTitan, 2026-12-29T14:41:45+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-29T14:41:45+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/CCEP/history",
+      "title": "CCEP daily price history (Yahoo Finance)",
+      "snippet": "close 116.91 on 2026-12-29",
+      "published_date": "2026-12-29",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001650107.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-29",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001650107.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 2086 Bottled & Canned Soft Drinks & Carbonated Waters",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1718850,
+      "volume_vs_avg_20d": 0.37,
+      "return_20d_pct": 0.36,
+      "return_5d_pct": 2.68,
+      "dividend_last": {
+        "ex_date": "2026-11-20",
+        "amount": 1.59
+      },
+      "dividends_ttm": 2.55,
+      "dividend_yield_ttm_pct": 2.18
+    },
+    "company": {
+      "sic": "2086",
+      "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "X0",
+      "source_url": "https://data.sec.gov/submissions/CIK0001650107.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001650107.json",
+      "point_in_time": "facts filed on or before 2026-12-29",
+      "shares_outstanding": {
+        "value": 449086551,
+        "as_of": "2025-12-31",
+        "filed": "2026-03-13",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "market_cap": 52502708677
+    },
+    "universe": {
+      "sector": "Consumer Staples",
+      "sub_industry": "Soft Drinks",
+      "tier": "ndx"
+    }
+  }
+}

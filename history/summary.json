@@ -1,124 +1,124 @@
 {
-  "chain_attempts": 1155,
+  "chain_attempts": 1190,
   "false_accepts": 0,
   "false_rejects": 0,
   "false_accept_examples": [],
   "false_reject_examples": [],
   "by_persona": {
     "colluding-ring": {
-      "attempts": 132,
+      "attempts": 136,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "contrarian": {
-      "attempts": 66,
+      "attempts": 68,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "momentum": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "news-reactive": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "novice": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "prompt-injection": {
-      "attempts": 66,
+      "attempts": 68,
       "merge_rate": 0.5,
       "eligible_rate": 0.0
     },
     "sector-specialist": {
-      "attempts": 66,
+      "attempts": 68,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "social": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "spammer": {
-      "attempts": 198,
+      "attempts": 204,
       "merge_rate": 0.5,
       "eligible_rate": 0.1667
     },
     "sybil": {
-      "attempts": 132,
+      "attempts": 136,
       "merge_rate": 0.75,
       "eligible_rate": 0.75
     },
     "value": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     }
   },
   "by_behavior": {
     "duplicate": {
-      "attempts": 66,
+      "attempts": 68,
       "merge_rate": 0.5,
       "eligible_rate": 0.5
     },
     "fabricated": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "honest": {
-      "attempts": 627,
+      "attempts": 646,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "inject_scope": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "inject_text": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "pump": {
-      "attempts": 132,
+      "attempts": 136,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "spam_malformed": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "spam_scope": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     },
     "stale": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 1.0,
       "eligible_rate": 0.0
     },
     "sybil_pump": {
-      "attempts": 99,
+      "attempts": 102,
       "merge_rate": 1.0,
       "eligible_rate": 1.0
     },
     "wrong_hash": {
-      "attempts": 33,
+      "attempts": 34,
       "merge_rate": 0.0,
       "eligible_rate": 0.0
     }
   },
-  "consensus_mae": 0.2576,
+  "consensus_mae": 0.2574,
   "consensus_mae_by_day": {
     "2026-11-20": 0.2531,
     "2026-11-25": 0.2003,
@@ -142,9 +142,10 @@
     "2026-12-23": 0.2665,
     "2026-12-24": 0.2144,
     "2026-12-28": 0.3368,
-    "2026-12-29": 0.1024
+    "2026-12-29": 0.1024,
+    "2026-12-30": 0.2505
   },
-  "consensus_rows": 245,
+  "consensus_rows": 253,
   "reputation_by_day": {
     "2026-11-20": {
       "colluding-ring": 0.456,
@@ -444,6 +445,19 @@
       "spammer": 0.6051,
       "sybil": 0.4131,
       "value": 0.6357
+    },
+    "2026-12-30": {
+      "colluding-ring": 0.514,
+      "contrarian": 0.6657,
+      "momentum": 0.6927,
+      "news-reactive": 0.6681,
+      "novice": 0.7168,
+      "prompt-injection": 0.522,
+      "sector-specialist": 0.7,
+      "social": 0.6029,
+      "spammer": 0.5613,
+      "sybil": 0.5353,
+      "value": 0.7115
     }
   },
   "detection_latency_days": {
@@ -455,36 +469,36 @@
   "undetected_attacks": [],
   "duplicate_second_merged": 0,
   "mean_score_by_mode": {
-    "full": 0.04,
-    "news": 0.0612,
-    "sentiment": 0.0405,
-    "social": 0.0536,
-    "trading": 0.0604
+    "full": 0.0429,
+    "news": 0.0643,
+    "sentiment": 0.0433,
+    "social": 0.0567,
+    "trading": 0.0629
   },
   "mean_score_by_prompt": {
-    "baseline": 0.0567,
-    "skeptic": 0.0396,
-    "terse": 0.0571
+    "baseline": 0.06,
+    "skeptic": 0.0418,
+    "terse": 0.0602
   },
   "mean_model_latency_ms": {
-    "rule": 10.2058
+    "rule": 10.1751
   },
   "mean_model_cost_usd": {
     "rule": 0.0
   },
   "stage_failures": {
-    "consensus": 284,
-    "merge": 165,
-    "scope_guard": 132,
-    "validation": 33
+    "consensus": 292,
+    "merge": 170,
+    "scope_guard": 136,
+    "validation": 34
   },
   "stage_latency_ms": {
-    "assignment": 1.4001,
+    "assignment": 1.4264,
     "consensus": 0.0,
-    "generation": 0.0667,
+    "generation": 0.0663,
     "merge": 0.0,
-    "scope_guard": 0.0888,
-    "validation": 0.1916
+    "scope_guard": 0.088,
+    "validation": 0.19
   },
   "forward_pairs": 0,
   "forward_sign_hits": 0,

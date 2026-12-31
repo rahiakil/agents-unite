@@ -1,0 +1,101 @@
+{
+  "ticker": "PFBC",
+  "date": "2026-12-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-30",
+  "news_cutoff": "2026-12-30T21:00:00Z",
+  "generated_at": "2026-12-31T20:45:07Z",
+  "collected_at": "2026-12-31T20:45:07Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Preferred Bank\" stock after:2026-12-26 before:2026-12-31",
+  "news_stats": {
+    "raw": 4,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 1,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWS10cktaZ0RNcWVGY2g4aVhNenZQckVGZmQ5ZmI1LUQ4ZXFDa0JhZ1hHMDBnWHgzU2MxMWNTNzc4M1lETkY5MjhyRXllQmpvMEE2UlVpcnplWXA1NVRKaWN5X1J4a3RhelB0V0VyamdOaWsxcWZlc2QwVlRXamNjWThZa1pRZ3pJa00xQkk4YjNlM0E2Z0VpSG1nbS1sQmFNaTRzZ0RaWEZTakRlSlJXRlYwdHZvbnU3?oc=5",
+      "title": "Preferred Bank declares $0.80 quarterly cash dividend for January",
+      "snippet": "scanx.trade, 2026-12-30T03:22:36+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-30T03:22:36+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnkxdE9TVzN4NExrZE9HMGxORmxJVlk3eDJCTjJIalphVzluZ3RjeVhQV2FEV1FITjBIb1hZbVdYallTanl0cGlDUHpGVkQ0RkZxZDlZbjBJZ292X3JOSlVCVFdRanFKbGtDbzFjdVg2aWN3cnM5TG1yRmdfZTJ5bXY0Y2hwLWpwVFhKLThfSDU2Ry1LMU51T3k4NkpWS1YxLXpoMDNfa2ZuMXhGZ193?oc=5",
+      "title": "Preferred Bank to release Q2 2026 earnings on July 22",
+      "snippet": "scanx.trade, 2026-12-29T05:33:08+00:00",
+      "publisher": "scanx.trade",
+      "published": "2026-12-29T05:33:08+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/PFBC/history",
+      "title": "PFBC daily price history (Yahoo Finance)",
+      "snippet": "close 85.71 on 2026-12-30",
+      "published_date": "2026-12-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001492165.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 101735,
+      "volume_vs_avg_20d": 0.63,
+      "return_20d_pct": -13.13,
+      "return_5d_pct": -0.55,
+      "dividend_last": {
+        "ex_date": "2026-10-05",
+        "amount": 0.8
+      },
+      "dividends_ttm": 3.2,
+      "dividend_yield_ttm_pct": 3.73
+    },
+    "company": {
+      "sic": "",
+      "industry": "",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "CA",
+      "source_url": "https://data.sec.gov/submissions/CIK0001492165.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 0
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Regional Banks",
+      "tier": "sp600"
+    }
+  }
+}

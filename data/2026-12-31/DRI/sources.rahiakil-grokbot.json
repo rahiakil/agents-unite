@@ -1,0 +1,364 @@
+{
+  "ticker": "DRI",
+  "date": "2026-12-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-31",
+  "news_cutoff": "2026-12-31T21:00:00Z",
+  "generated_at": "2026-12-31T21:28:11Z",
+  "collected_at": "2026-12-31T21:28:11Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Darden Restaurants\" stock after:2026-12-27 before:2027-01-01",
+  "news_stats": {
+    "raw": 25,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 12,
+    "irrelevant_or_spam": 0,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVFpMU05WWi1XUUxTb1VSRjNSMHdubjRfcVNJMThZbmJTS1VYbU4zUWFVZDBoZkJSaUFFUXVFdjNDMlk3LVRucDl4a0lDdlZndTlOVk5ZbURLcGVhLXEzN0tYZmREdXVGTUVnTEN4bndhbUd2Y0lqS0c0VHV1cXpZUnhLc21vZHVvN1hEU21MQkd6QlJBYmpsRkx2eHVBbzNqSDExNDBjTVo1dkFHN2tlSHZORjVDbFpQZHM4bHFyY0dLWnQ5cFoxRUNuTEctSEx5NmRJUmlvYlBHYW_SAeABQVVfeXFMTy1CUlV3bGRaV0htSkNJMTVOaVl6b3ZCb3owR1V6T0RlYUhzNTRMWktZWUxTRW1UZUEtRmk1OWpFX0ZDMzdyZDJJWXd0WUVEcmJ3RE1id01kMDF1UDZrdDQtRDBFWkxLX0QtaXh5LTRNeEU0TlF1QzhXVG54VHE5dFdvM2YxUkdPaWo3TEFBRGRqcFBneFBqeWktbUlWV3pIbG91OXFUUDk5ZXI4UmstVzF4dHl2eGRtdEROU1MyS09nTFMzWU84MzdYenNCZ0g2dVhIdHFITGMySk1NSUpJLU4?oc=5",
+      "title": "President of Business Development Of Darden Restaurants Sold 45% Of Their Shares",
+      "snippet": "Simply Wall St, 2026-12-31T11:00:51+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-31T11:00:51+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjBBcW1LLVdXdlFOLURyRkR0MFl6ZE5zUXBETUxIQi11WTRFMFNYSU9MQ0g4UEZORTYyaW9pNjNiWnhwMnlBdWw3YS1WV1FtdzBLNmc5blNpcXRLSW5kRG51ODA1R1B3TDA2dEpIS3JjbFZ6QkJBdWZabmF0YnlPVUlhQ2wyRVI0MGhScThFbjRuOEN0dzk2YmswVG1vX2M?oc=5",
+      "title": "Missed Darden Restaurants (DRI)'s Run? What Holders Had To Believe",
+      "snippet": "Yahoo Finance, 2026-12-31T02:24:22+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T02:24:22+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU09DQXZReTU2R2xHV3ZSUVRFLTlBWmtRRFVWRmtudE5JcEh3YlNlNHhjalYxWjFiQUJ1MkxiVjNtcl9maDQtWEdCNERhVU9wVDhqXzhqbUNkeVhNTDRVZXk5RFNOZWhaZFVxYXFfcHNxUER2QmZORTJ5ZVlXS0l3ek1WMUt0T2dTOERXaExhRDJPaFZEMlRDMVBmT01QQQ?oc=5",
+      "title": "Darden Restaurants (DRI) Stock May Be Near Fair Value On Cash Flow",
+      "snippet": "Yahoo Finance, 2026-12-30T23:11:56+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T23:11:56+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.572,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUtUZGtGb25iQlA5R3pUOEtKTHNFa2tMVi10Mng5TWlnNEtxR194NVc0cjF2MktHSVpKazhTN1RpUWZHbXhEeXlZaHlCUXZZVWRLNVFreDYwUHB2bjlDS3J6RzdWd0hVUk12R0xKNDUtM0luc0hnaHdUWkJ6bzgxQTlLWENJbVZUTnJrSGpZd2xYaWpHRUl1TzZlX3YwYU0?oc=5",
+      "title": "Darden Officer Vennam Proposes Sale of 19,577 Shares | DRI SEC Filing - Form 144",
+      "snippet": "StockTitan, 2026-12-30T21:15:31+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-30T21:15:31+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnhnNk4wckY0Y21UeWpzR1RkRklQeUNqMGxreFc5WVZYVUJ3dXZjTEJCYkdjbTZFWlBKVk90MUpRVGkyb3BoNks3aHJnNVhfdVVQRjBKSHU5U09lTXo1VzlNVDJhWDJWcHlYWkotVnZQSzJoek1DQXR1WDBNdm1jZG1MaklJS1JDMVM0RUpta2c?oc=5",
+      "title": "DRI: SEC Form 144 filed by Darden Restaurants Inc.",
+      "snippet": "Quantisnow, 2026-12-30T21:15:13+00:00",
+      "publisher": "Quantisnow",
+      "published": "2026-12-30T21:15:13+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUxGbUVjcjJDT2VSNzA3cm9ZNWxfOGNtSERNa2VUWlZqNkt0TGQ5QTEwREJTTUJrZ21PbUxraFczdkUyeThySzZlZkhzR0lxdFFsMmJPRlNoSi13UlprTUJSd1Yway12S3JfbHNBYnNBWlVIN0dTSXFhckF4RmZ3aF9CVS1PNXZhLTUxLXNSbUVjbmRLU0ZubkExTWVqb2M?oc=5",
+      "title": "Darden Restaurants Officer Martin Proposes $5.15M Share Sale | DRI SEC Filing - Form 144",
+      "snippet": "StockTitan, 2026-12-30T21:09:37+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-30T21:09:37+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjNHcE5nSzNZbzhJaDIwSnRTVnMxeDZWLTZ2ODQ3SUhZQ2wxdFJWVkM4M3NneW4zZ0pNYmN5VTJGdVNLR2M0TXdFdVpwWnNpZDdUT3k4MlJndlBxMmxoWE11OW90cl9GclFvRTBOWWE1YVBFNzRFd1llUndUU3Rfa19WbmlVcTAzbDlnUUZnSDFqcE4wRzI0RUVCZjQ2NzFn?oc=5",
+      "title": "Why Darden Restaurants (DRI) Is Getting Attention Today",
+      "snippet": "Yahoo Finance, 2026-12-30T14:10:11+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T14:10:11+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFg2TUtkTUdpY3dPTThOclNwMk1rT0JSMUU0YmVjYmh2RmRhVVFhUUpHWXF4V0lXMEpuZ1VnWkJ6Qzd1OTZvcGlQVHZtaFlQd2xoMWFpSHo1T25wUlJLN1UyeVlnR045UWMtUUxBSDVONkJNY0FFeGZHSGtTUE5vbzg3MGJjSHYxMEhYLUNyM3VKdlgtblVGZUlUVEFReGxzT2dPYXRiT20yT21BRlZUMmJHYUlvTmJWZG1hT3NGSy1QbVNt?oc=5",
+      "title": "Darden Restaurants: Burrowes Todd Sells $8 Million In Stock",
+      "snippet": "Benzinga, 2026-12-30T13:05:16+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-30T13:05:16+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFQ2S0VqSzlocWVRekJwNDhyS1JHcnRBZUZDY3ZnMDNuUWJrdF9RUm1yTkxtdnlUSkN2T21TR3cxQzd0U1dGVGJRbVVOU0V2a2hfa0lsWEM5eGFJUE0zWC1GZFVrWmpGTXg3M1VVcG1yaXJ0SnpnN2RReHB6RWhQQmloSVowMkQwbEc4aThELUt6V3FkQ2JtVGJ5Wm9DV2xPRGNvakh4ZnNtdlJXbWxvTWljY2cwa1RIalhEZ1czY3dSV1Q0U2tBX0VkTDdhYjBQdjR2Sm9n?oc=5",
+      "title": "Form 4 Darden Restaurants : Todd Burrowes (Group Pres, Pres, Chuy\u2019s) For: 24 December By Investing.com",
+      "snippet": "Investing.com South Africa, 2026-12-29T21:35:21+00:00",
+      "publisher": "Investing.com South Africa",
+      "published": "2026-12-29T21:35:21+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWo1Z0t4aU9nR2VQYlN2UGtKeHIxUDdEdE9sdlBkQ0U5dktGcGdwRGQ1VDV4ajVRQ1VfdFlkQ3M4ejNYeS1tSWVoMVZmNmRiWWk5aUpoZUgxTkRDeVZWUVRGWVJQVEh6dWJuTzBMZWMxVmRia2dlRXlnV0liVVdmLTdPRVJLTlhYaDB0UVR3eldwd3NBcUdqUld2T3NPbzVCTkxJS0dTRU8xcm9uSjdpRHp2R2x1bVdMdzRrXzNkVQ?oc=5",
+      "title": "Darden Restaurants (NYSE:DRI) Insider Sells $8,264,801.35 in Stock",
+      "snippet": "MarketBeat, 2026-12-29T20:21:17+00:00",
+      "publisher": "MarketBeat",
+      "published": "2026-12-29T20:21:17+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/DRI/history",
+      "title": "DRI daily price history (Yahoo Finance)",
+      "snippet": "close 244.71 on 2026-12-31",
+      "published_date": "2026-12-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0000940944.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 5812 Retail-Eating  Places",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000042/dri-20260830.htm",
+      "title": "SEC 10-Q filed 2026-10-02",
+      "published_date": "2026-10-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/dri-20260531.htm",
+      "title": "SEC 10-K filed 2026-07-24",
+      "published_date": "2026-07-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/dri-20261218.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-12-18",
+      "published_date": "2026-12-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009878/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009875/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009855/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009853/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009851/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009849/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000122520826009847/doc4.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 1177425,
+      "volume_vs_avg_20d": 0.35,
+      "return_20d_pct": -0.03,
+      "return_5d_pct": 0.56,
+      "dividend_last": {
+        "ex_date": "2026-10-09",
+        "amount": 1.62
+      },
+      "dividends_ttm": 6.24,
+      "dividend_yield_ttm_pct": 2.55
+    },
+    "company": {
+      "sic": "5812",
+      "industry": "Retail-Eating  Places",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "0530",
+      "state": "FL",
+      "source_url": "https://data.sec.gov/submissions/CIK0000940944.json"
+    },
+    "filings": {
+      "form4_30d": 11,
+      "form4_90d": 13,
+      "earnings_8k": {
+        "filing_date": "2026-12-18",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/dri-20261218.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-10-02",
+        "report_date": "2026-08-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000042/dri-20260830.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-07-24",
+        "report_date": "2026-05-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/dri-20260531.htm"
+      }
+    },
+    "insider": {
+      "filings": 8,
+      "buys": 0,
+      "sells": 10,
+      "shares_bought": 0,
+      "shares_sold": 46375,
+      "value_bought": 0,
+      "value_sold": 11352340,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009879/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009878/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009875/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009855/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009853/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009851/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009849/doc4.xml",
+        "https://www.sec.gov/Archives/edgar/data/940944/000122520826009847/doc4.xml"
+      ],
+      "net_shares": -46375,
+      "net_value": -11352340,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
+      "point_in_time": "facts filed on or before 2026-12-31",
+      "revenue": {
+        "latest_quarter_end": "2026-08-30",
+        "latest_quarter": 3200300000,
+        "latest_quarter_filed": "2026-10-02",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+        "ttm": 13366500000,
+        "ttm_end": "2026-08-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-08-30 - YTD 2025-08-24"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-08-30",
+        "latest_quarter": 233400000,
+        "latest_quarter_filed": "2026-10-02",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 1182300000,
+        "ttm_end": "2026-08-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-08-30 - YTD 2025-08-24"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-08-30",
+        "latest_quarter": 2.05,
+        "latest_quarter_filed": "2026-10-02",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 10.29,
+        "ttm_end": "2026-08-30",
+        "ttm_basis": "FY 2026-05-31 + YTD 2026-08-30 - YTD 2025-08-24"
+      },
+      "shares_outstanding": {
+        "value": 113143224,
+        "as_of": "2026-09-21",
+        "filed": "2026-10-02",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 228600000,
+        "as_of": "2026-08-30",
+        "filed": "2026-10-02",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 1636100000,
+        "as_of": "2026-08-30",
+        "filed": "2026-10-02",
+        "concept": "us-gaap:LongTermDebt"
+      },
+      "market_cap": 27687278345,
+      "pe_ttm": 23.78
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Restaurants",
+      "tier": "sp500"
+    }
+  }
+}

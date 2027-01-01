@@ -1,0 +1,288 @@
+{
+  "ticker": "ECHO",
+  "date": "2026-12-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-31",
+  "news_cutoff": "2026-12-31T21:00:00Z",
+  "generated_at": "2027-01-01T21:06:50Z",
+  "collected_at": "2027-01-01T21:06:50Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"EchoStar\" stock after:2026-12-27 before:2027-01-01",
+  "news_stats": {
+    "raw": 11,
+    "no_date": 0,
+    "after_cutoff": 0,
+    "before_window": 3,
+    "irrelevant_or_spam": 1,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZlktZzFCZnpHZTZERlU2XzVZM25YU3FJeTl3ZXFIejh5T2dtWS0zek9lSDVOTE5DRXV5dXRXU1ZDTVJDTEt4a1dlS3J3Z002RG04SFlrdzFySkx2UmtsdEs1RE13ZnlUNmZBVENxRkQ4Q2sxMXhCbzNOSTNrajRrblBuYTBLS2NfazFlUDNfZ05pSW9OUlhmelU4LWxMc1g3bm53X2xQYlRWMV9HTjZKSXRDQ2FGeEhUZUhfV0U4SERZSTBMSk9Za05UcjhqY1plbHdVbGctRmVrSWY2MUp5NzFYTkY1T2s?oc=5",
+      "title": "Form 4 EchoStar Corporation: Katherine E. Flynn (Director, Chief People Officer) For: 28 December By Investing.com",
+      "snippet": "Investing.com South Africa, 2026-12-31T00:06:20+00:00",
+      "publisher": "Investing.com South Africa",
+      "published": "2026-12-31T00:06:20+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTmFacThmanJETGJad0llTEN6SjFzSEltbENFY3RseXBFeGVPamJqX213T3RQQlNGVTlkMnRxQmE3Ql9venNtUjVNVU0xTnJfajNvT2ltSjJBU2lDZHFTSURlU3dDUFE1NGpHWUwzR1paenVJZVBGb0tCRlgxSUJ0TFYwUEVNSUNnNnRENkhkalZzVjN0dkRIWW5UZ0h1NmlpaU42UndQTTF3UEQxWXEwQlFxNnVaTkZ0RXNpRGNRQXpZeWZVc0NDOHp0alItT296QVJqZGh6eXNvRFhxZUIwLVV0RHAzdnBNZGJhS1B3dXBmUQ?oc=5",
+      "title": "Form 4 EchoStar Corporation: Charles W. Ergen (Director, 10% Owner, CHAIRMAN, PRES and CEO) For: 28 December",
+      "snippet": "Investing.com Nigeria, 2026-12-30T23:57:38+00:00",
+      "publisher": "Investing.com Nigeria",
+      "published": "2026-12-30T23:57:38+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDVrWThPVTB3R3NvMVlQX0xQNGZVSFVqRTFOWlFIVHZ1dFNTNHU4S2Y4NGowdFIzXzgxSEk1QzQ0aWp4MVh1VDdIY3dCam9qQWJfMldMcl81V25lb0dDTGU2S1hOS1c2RTBMQlBNU0U3UXFuUGhhQTFQT3NzdXhqZFlDaWVYOHNyNHYxQ2p5VThYdkN6b0RrS1lUc1kyV3hGRGd0QUI4X1dJZXVnMW53S3NpQXRWc3dqRHV1eE5BcGh4cXdjMG5BZGhEaFdRWWdnNEx0cHR3b2JHMHNYUEw2R0F5ZnQ?oc=5",
+      "title": "Form 4 EchoStar Corporation: Cantey Ergen (Director, 10% Owner, SENIOR ADVISOR) For: 28 December",
+      "snippet": "Investing.com India, 2026-12-30T23:44:49+00:00",
+      "publisher": "Investing.com India",
+      "published": "2026-12-30T23:44:49+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQldBV2FUenBKQTR3QkJTbTJDdkNTQi1FdHc4ejVQMEt4S1JPS3BKOGk1M242WTZMSjF3OHlKVmNPUHJrV0RLNkpIQWEtejFnbTlCWWJkTC1lSzNrbjVmd3pVT3BZdEIyeDZNYUFnUUFjRFNVY1o0WUxoNENnOUxuR0dYZjJibGIwS2VMdDF1Z0RJQQ?oc=5",
+      "title": "Ergen Exercises 575,373 EchoStar Options on Dec 28",
+      "snippet": "kalkine.com, 2026-12-30T23:18:58+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-12-30T23:18:58+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeWhUMEJVVG5OdC1uNGViQmdWal9QV0Rsb1h5VEFNcFpQX2ZQR0ZaT19uUk5MY1NSSjRlYzZWTk5BQ2thYkVnQ0hDRVdYQmp3RlNNWVhWSElCWDBQbEoxODVmeVZHYzRSVFI1ZjF4eXVPS2xPVlNRWkN0dUNERjNnSFRhRm9qVVRycFF1eFJlWVJodVo3Y0c0ajFwYUVoZkx5d3c?oc=5",
+      "title": "Katherine Flynn Receives 370 EchoStar Shares at $0.00 on Dec 28",
+      "snippet": "kalkine.com, 2026-12-30T23:18:54+00:00",
+      "publisher": "kalkine.com",
+      "published": "2026-12-30T23:18:54+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGllbzNkNkJKTkpJY3UwMXlmb2JiNHVWZXRfZUVHUHZVb0FWVGtMVWFPWDRuRC0yWUhkblNTbldVU1hrSU5scVhFZnRPTVp4UlVWNzNYWWFDc3BKSWU5SmdYLTZXUkhmZm00aHNvdmlqc0h2ZklLVm1NclVXaEtsS0djMVhwNG8yTFR5M3NmZGZrNEs0VXFQSjY4RUVaVmlJWUpiZC1nQWFBdk9fZHE1a1Qta0N3S1oybEpQbWxrQVc?oc=5",
+      "title": "Why Is EchoStar (ECHO) Recasting Its Future With A $20 Billion Spectrum Deal?",
+      "snippet": "Simply Wall St, 2026-12-30T16:10:05+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-30T16:10:05+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1EwYjVWWUx4em1pa3lpRTZCTmZRN3d4bkdkaGt3dmQxbTNTSUxaYjFPa3N1NE5IV3BUYWRWcXhvZXU5VTI4MXA3YlZOeG9FaWdlYVVUQnJzbGhBemZRc0M0MER4aVNNMjZ6M0dpcnM2SVpKeVRoVGlEaXN0SFZxZWJYMUlGQ1U5ZEwyVE9leXh4SkpvS1E?oc=5",
+      "title": "EchoStar Corp SEC Filing (Nov 21, 2025)",
+      "snippet": "StockTitan, 2026-12-29T00:17:55+00:00",
+      "publisher": "StockTitan",
+      "published": "2026-12-29T00:17:55+00:00",
+      "published_date": "2026-12-28",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/ECHO/history",
+      "title": "ECHO daily price history (Yahoo Finance)",
+      "snippet": "close 98.9 on 2026-12-31",
+      "published_date": "2026-12-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001415404.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4899 Communications Services, NEC",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+      "title": "SEC 10-Q filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm",
+      "title": "SEC 10-K filed 2026-03-02",
+      "published_date": "2026-03-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm",
+      "title": "SEC 8-K item 2.02 filed 2017-02-24",
+      "published_date": "2017-02-24",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000113853826000008/form4-12302026_061203.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000216227326000008/form4-12302026_061201.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000090454826000017/form4-12302026_061201.xml",
+      "title": "SEC Form 4",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 3266620,
+      "volume_vs_avg_20d": 1.38,
+      "return_20d_pct": 4.25,
+      "return_5d_pct": -4.03
+    },
+    "company": {
+      "sic": "4899",
+      "industry": "Communications Services, NEC",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "NV",
+      "source_url": "https://data.sec.gov/submissions/CIK0001415404.json"
+    },
+    "filings": {
+      "form4_30d": 4,
+      "form4_90d": 7,
+      "10-Q": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-02",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2017-02-24",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1415404/000141540417000012/a8-kxearningsrelease.htm"
+      }
+    },
+    "insider": {
+      "filings": 3,
+      "buys": 0,
+      "sells": 0,
+      "shares_bought": 0,
+      "shares_sold": 0,
+      "value_bought": 0,
+      "value_sold": 0,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1415404/000113853826000008/form4-12302026_061203.xml",
+        "https://www.sec.gov/Archives/edgar/data/1415404/000216227326000008/form4-12302026_061201.xml",
+        "https://www.sec.gov/Archives/edgar/data/1415404/000090454826000017/form4-12302026_061201.xml"
+      ],
+      "net_shares": 0,
+      "net_value": 0,
+      "window": "Form 4 filed in the 7 days to the session date, open-market codes P and S only"
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001415404.json",
+      "point_in_time": "facts filed on or before 2026-12-31",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1127611000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "ttm": 12167278000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2782249000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 24335833000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 9.57,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 34.11,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 47687039,
+        "as_of": "2020-09-30",
+        "filed": "2020-11-05",
+        "concept": "us-gaap:CommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 13501812000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 9642155000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 2.9
+    },
+    "universe": {
+      "sector": "Communication Services",
+      "sub_industry": "Wireless Telecommunication Services",
+      "tier": "sp500"
+    }
+  }
+}

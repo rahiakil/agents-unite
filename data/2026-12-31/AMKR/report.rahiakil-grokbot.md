@@ -1,0 +1,86 @@
+---
+ticker: AMKR
+date: 2026-12-31
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: -0.05
+lexicon_score: -0.05
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-31
+news_cutoff: 2026-12-31T21:00:00Z
+generated_at: 2027-01-01T21:27:26Z
+collected_at: 2027-01-01T21:27:26Z
+---
+
+# Sentiment
+
+Sentiment score: -0.05 (neutral, lexicon)
+
+Backfilled report generated 2027-01-01T21:27:26Z from sources published at or before the 2026-12-31 4:00 pm ET close. Not collected live.
+
+Lexicon score -0.05 over 5 headline(s) from the 72 hours before the close; 1 read positive, 2 negative, 2 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Amkor Technology (NASDAQ:AMKR) Reaches New 52-Week Low - What's Next? (MarketBeat, 2026-12-31)
+- Amkor Technology stock hits 52-week low at $28.94 (Investing.com, 2026-12-31)
+- Amkor Technology, Inc. (AMKR) Stock Forecasts (Yahoo Finance, 2026-12-30)
+- Amkor Technology (AMKR) Sees a More Significant Dip Than Broader Market: Some Facts to Know (Yahoo Finance, 2026-12-29)
+- Amkor Technology, Inc. Insider Trading Activity (StockTitan, 2026-12-28)
+
+# Sources
+
+5 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-31 close (Investing.com, MarketBeat, StockTitan, Yahoo Finance). Price data from Yahoo Finance daily bars dated on or before 2026-12-31. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-31 (US close) |
+| Close | 29.33 |
+| Prev close | 29.83 |
+| Change % | -1.68% |
+| Volume | 2,771,400 |
+| 52w range | 28.87 to 96.68 |
+| 52w position | 0.7% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Semiconductors |
+| SEC industry (SIC) | 3674 Semiconductors & Related Devices |
+| Volume vs 20d avg | 0.91x |
+| 5d return | -4.49% |
+| 20d return | -15.40% |
+| Market cap (close x shares) | 7.27B |
+| P/E (TTM diluted EPS) | 11.73 |
+| Revenue TTM | 7.46B (to 2026-09-30) |
+| Revenue latest quarter | 1.99B (to 2026-09-30, filed 2026-10-27) |
+| Net income TTM | 619.48M (to 2026-09-30) |
+| Net income latest quarter | 190.61M (to 2026-09-30, filed 2026-10-27) |
+| Diluted EPS TTM | 2.50 |
+| Shares outstanding | 247.81M (as of 2026-10-20) |
+| Cash | 1.80B (as of 2026-09-30) |
+| Long-term debt | 2.32B (as of 2026-09-30) |
+| Dividends TTM | 0.3360 (1.15% yield) |
+| Last dividend | 0.084 ex 2026-12-09 |
+| Last 10-Q | filed 2026-10-27 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-20 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-26 |
+| Form 4 filings | 12 in 30d, 35 in 90d |
+| Insider open-market trades (7d) | 0 buys, 0 sells, net 0 shares |
+
+# Notable Events
+
+- None identified

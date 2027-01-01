@@ -1,0 +1,280 @@
+{
+  "ticker": "BRK.B",
+  "date": "2026-12-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-31",
+  "news_cutoff": "2026-12-31T21:00:00Z",
+  "generated_at": "2027-01-01T21:27:26Z",
+  "collected_at": "2027-01-01T21:27:26Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Berkshire\" stock after:2026-12-27 before:2027-01-01",
+  "news_stats": {
+    "raw": 100,
+    "no_date": 0,
+    "after_cutoff": 11,
+    "before_window": 23,
+    "irrelevant_or_spam": 18,
+    "dup": 12,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2FyWHFXdURxUVNYMUMzZUpMTU8wVnNfVWZSaldEUWZjUnoyM29GYklBamlLemJqMWhtVjU2OVZDRllWTVVXalo4RS1zS2czUGJXeE91MkxLQ2k5elJKN2M3Yl9QaFdzbkFmUHYwdnBuSEg4cjBLZ2paQVRrY3dRdXJNcnk0NVFM?oc=5",
+      "title": "Warren Buffett\u2019s final wish leaves Berkshire facing a major risk",
+      "snippet": "Yahoo Finance Singapore, 2026-12-31T19:17:00+00:00",
+      "publisher": "Yahoo Finance Singapore",
+      "published": "2026-12-31T19:17:00+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.079,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1I3b2JfTW5PRlk4dkVqemJmMkF0WGM5M2xtdm9TSERBa3FQLW42aWZBcHJhTmtLOFpqbUJuNUhQSHdFYUVTSUJpUDBLS2FKTGNFQkFKWnpONWs2bWhrRHR2U1kxZUNDZEJSOHlRN3Y1a2FDNlh0MUVRTko3MnllT0Nobkc2dExkSzN5UGFHQQ?oc=5",
+      "title": "Berkshire Hathaway Stock Beat Its Wannabes in 2026. Don\u2019t Bet Against It in 2027.",
+      "snippet": "Barron's, 2026-12-31T18:51:00+00:00",
+      "publisher": "Barron's",
+      "published": "2026-12-31T18:51:00+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.459,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjVyN2s2WVJMa2hlempXdUE4SU9BMExtWVpfVmVSczRiZGlMVzBJb0Q4WDRnQkl6X0VaczlWaDg2QUQxV2hubnd1Y2lXbUlfOHZHTHhKQWFKVzdBNHNsYXNkRnJCVzJrU2swSXpfdExka3N0eHBPN3JJNDJZVElldGZ5aHI3OFVzQU16X0tXaDhfYTJ4bnc?oc=5",
+      "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+      "snippet": "Yahoo Finance, 2026-12-31T18:32:02+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T18:32:02+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.459,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QWG9HTHlFQ1IyNGw1TDdCY2xQRkU3RFZvc2ppdVFDQ1lqY1poeDdaaFNCR3E4NHBrWGlRYU1VUXA1Y1JmVTVHak1CLWZMZmxnVjEydEhVUzVhandlMV9ZUl9sY1NBUQ?oc=5",
+      "title": "ETFs Investing in Berkshire Hathaway Inc. Class B (GEM) Stocks",
+      "snippet": "TradingView, 2026-12-31T16:26:19+00:00",
+      "publisher": "TradingView",
+      "published": "2026-12-31T16:26:19+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbEJqOVMza3FTamNYNHc3RlNNMFJkYnhTdGRkaFhWSUdvS3JMQ0VTcUdaSEN2cHN6bjZPRG1FcUNQY25EaU81Q3hVRTNqU0FaVXlLaG52RWo5eEEtUzhIdllhbkVWNjBKdGdyUjhTaC1CMmgtdEN1aHV4X0VKLVAyb2tfNXFQMThTWmViNzVNT0hEUllSVUtxX1BKS3Vyd2thZ243d0dSVG53Z2hSTlIzc3dxSG5vTXB3VXJ3dlotc3VjLUNRdW9Ic2xaWTkteC1DZUhaMEhJTUM?oc=5",
+      "title": "Berkshire Hathaway, Agnico Eagle Mines and a Tech Stock on CNBC\u2019s \u2018Final Trades\u2019",
+      "snippet": "Benzinga, 2026-12-31T12:55:50+00:00",
+      "publisher": "Benzinga",
+      "published": "2026-12-31T12:55:50+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUdqQTlGSU9qbE56cW82UWUtajYxeU9COHlXQk1qTFY0ZFdlM3VDQkxSZE81STlnSkNmdy1OR1p5UVgzRGR6NjZERUpzckhaZFNsajVGVDR1UFBZVlg2MXhpSThTTXNBWU1femxNcHp2Q2FzUVU3Mk1xcHNncUtyWmpTeGRyX0c1VElJUVA4WTVBQXpyWUhCUnZmNm5DMFY4U2FIbVBobWhsUFEyZkItUDJyTWFzRDZtUDh2cW1ZN2xELVg4Ui1TYlNNZ3Qyblo0ZkhZVDh5cklJNnpmVWxZUG5scS3SAeoBQVVfeXFMT0JDU2czWFhDSjVZSFhLLVVsY0ZqS2VudERkNktHODNuOF9Wel9KcVlaUklJWER1V3d4VFBaNDZnTTV0cTVPRTlZTmFFZUxJLUlLN21DVHFKUFdPY0JfV3Zsb21TNzVQSk1vUHNrZzFzTV9CSnhiWGRVdmFvUTRMWXBXMkpSUXB5OFBzQ00zTDBHUDhZQjlDbW44eldhX1lqdDNWbVY3SWJsQ0hLWG1Odmp4aXd3X3dnbnhCbV9CN3BYNUNSRlp0Yjd4V0VrMnJKc1ljb3k5WldtV0FLWExIdnhUN0lkRVFSenZB?oc=5",
+      "title": "Berkshire Hathaway (BRK.A) Adds Fresh Deals And Buybacks, Is The Stock Now Expensive?",
+      "snippet": "Simply Wall St, 2026-12-31T11:08:16+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-31T11:08:16+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.318,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNckp0d3RZUWo2MkZlTFdfMUNYa3ZmcExCc1BrTW9CYVJCRloxdFI0NXJRWDdIdGRET0ZCdjN2R1BUTTI5MGF0eGQtMjVVNmVWd0tBZWJOY01iNE52dVVpMVFMMW5jeGw3Qm5ZT2l2YjFmZlZMaFNUSWVtQm02WUNaYjFnc0J4QV9id2lXbzlvSHFHUVpfQUtrbEs5Rzg1eUNKS3p0SXF2V1BGencwWkExVDEwZFh3T3JYeXI1Z1VMUTZ4MUhZaEVUMWd3YjZNLVRpYm91dzJkNGt5OFBiR2Q1U1M3MVhseG9BeGlFcGEyQmw?oc=5",
+      "title": "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
+      "snippet": "The Motley Fool, 2026-12-31T10:06:02+00:00",
+      "publisher": "The Motley Fool",
+      "published": "2026-12-31T10:06:02+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.026,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGYxR0NraFZUMURjU0d6bEpLUWFrZTVpWUJQalRYbnJrcV9JUEpWR2FWUnd6N1R6eWxYVDQycHJPRHRFdEFheFRIelA2eUVtbG43QXI3Undjb1lSUGhLelZQb2hCZEtVb1d1cThMbTE0RWN0Wk9PSWJwb0pyNkY4X3pEZ1BFR3FIdms2ZGJjekVMQlpqNTdSWWpPWGk5cFVoLWhYQmNPTTM3U3NnSDFGMnBxY2E5bTRUbVRDcEdHSTdHcDYzNkJlVw?oc=5",
+      "title": "43% of a $7.1 Billion Fund\u2019s Stock Portfolio Is in 3 Stocks. Berkshire Hathaway Has Gained 18% Since Sept. 30",
+      "snippet": "TIKR.com, 2026-12-31T02:37:30+00:00",
+      "publisher": "TIKR.com",
+      "published": "2026-12-31T02:37:30+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.382,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVI0cnF0QVhlbjFiZGJRR3pjNHhKdzNUdGJoQl8yWnFZek52bmdHZGlhUGJ5WVV3SHJndVU0QlFJbGJxZVo0MWhyZU4yM1hYbGZlckNnbGRON2VsMlpLWjlOSUU4eUFfQ3pXVTB5M2hJZkJ2Z3dtaXhGWndpZFVmdldGUy1sV0twZ2FBRG0weVYwcUR2cW5v?oc=5",
+      "title": "Berkshire Hathaway (BRK-B) Is Up 18% Since September. Can It Compound Without Buffett?",
+      "snippet": "Yahoo Finance, 2026-12-30T20:45:26+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T20:45:26+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTm9heHFybkI2amNEUmNaUDFjRWlIT2ZLNG1XRThsT1NCODNOemVCUGVsdE9LMUFsWkhGNFdMcmNfRzhjZENEa3BPd0Y4YzhpNU40RUJtQjZYdTlUeFdjdHlrVWhkMzR3WHBDR3hBRHhndXh2MnVHLXZHYjJHWS1GSzJJazB2TmVnQzdXVVBWcER5dFhjQllIYw?oc=5",
+      "title": "Will Berkshire Hathaway Step Up Share Buybacks in 2027?",
+      "snippet": "The Acquirer's Multiple, 2026-12-30T20:34:30+00:00",
+      "publisher": "The Acquirer's Multiple",
+      "published": "2026-12-30T20:34:30+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.296,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BRK-B/history",
+      "title": "BRK.B daily price history (Yahoo Finance)",
+      "snippet": "close 587.01 on 2026-12-31",
+      "published_date": "2026-12-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001067983.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 6331 Fire, Marine & Casualty Insurance",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-09",
+      "published_date": "2026-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "title": "SEC 10-K filed 2026-03-02",
+      "published_date": "2026-03-02",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-09",
+      "published_date": "2026-11-09",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 4960325,
+      "volume_vs_avg_20d": 0.72,
+      "return_20d_pct": 1.92,
+      "return_5d_pct": 0.27
+    },
+    "company": {
+      "sic": "6331",
+      "industry": "Fire, Marine & Casualty Insurance",
+      "exchanges": [
+        "NYSE",
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001067983.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 9,
+      "earnings_8k": {
+        "filing_date": "2026-11-09",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm"
+      },
+      "10-Q": {
+        "filing_date": "2026-11-09",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-03-02",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+      "point_in_time": "facts filed on or before 2026-12-31",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 105647000000,
+        "latest_quarter_filed": "2026-11-09",
+        "concept": "us-gaap:Revenues",
+        "ttm": 395362000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 22186000000,
+        "latest_quarter_filed": "2026-11-09",
+        "concept": "us-gaap:ProfitLoss",
+        "ttm": 77404000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2013-12-31",
+        "latest_quarter": 3035,
+        "latest_quarter_filed": "2014-03-03",
+        "concept": "us-gaap:EarningsPerShareBasic"
+      },
+      "shares_outstanding": {
+        "value": 941481,
+        "as_of": "2011-04-29",
+        "filed": "2011-05-06",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 41658000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-09",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived"
+    },
+    "universe": {
+      "sector": "Financials",
+      "sub_industry": "Multi-Sector Holdings",
+      "tier": "sp500"
+    }
+  }
+}

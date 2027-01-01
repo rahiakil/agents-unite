@@ -1,0 +1,299 @@
+{
+  "ticker": "BKNG",
+  "date": "2026-12-30",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": true,
+  "as_of": "2026-12-30",
+  "news_cutoff": "2026-12-30T21:00:00Z",
+  "generated_at": "2027-01-01T21:20:13Z",
+  "collected_at": "2027-01-01T21:20:13Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Booking Holdings\" stock after:2026-12-26 before:2026-12-31",
+  "news_stats": {
+    "raw": 21,
+    "no_date": 0,
+    "after_cutoff": 2,
+    "before_window": 2,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vSUtxTzJrTFllYlhvazU3MDU1a0tta1ctVFNtTk1haHpXM2xtajFRcE1PemZmeE93dnh2ZFFnX2ZzWGRibUp6MWVHeE1jY1lON3NSUWN5ZVloeDEyQTNZWWFn?oc=5",
+      "title": "Booking Holdings Shares Decline Amid Broad Travel Industry Weakness",
+      "snippet": "\uc7ac\uacbd\uc77c\ubcf4, 2026-12-30T17:38:00+00:00",
+      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+      "published": "2026-12-30T17:38:00+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.477,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX2prWlhjVzRoaFViNWdLNzZydDN0MWtQaXZVcTZsMEtmZmhJUEpRT2lBOGNNb2twakRIQlpUTkFnc0t6dDR1dHo3ejBDZWVFcWd4T2t1VUoyU2dDbnhFUldFeUVmcVk3NVJTbWx3dWNFS2M0cTNQNHdPT096NWtpNlh0Q1dNRnJSTFF3OFFyNGZ1cHZwRnNnZDlKTnVQNFktNy01RV9kZFFSdGRqZWl1SU04TFV1X0w3XzBnZkNoV0tEeW5BZTV1V0Rqbw?oc=5",
+      "title": "Rosenblatt Adjusts PT on Booking Holdings to $180 From $210, Maintains Buy Rating",
+      "snippet": "marketscreener.com, 2026-12-30T13:02:15+00:00",
+      "publisher": "marketscreener.com",
+      "published": "2026-12-30T13:02:15+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOTlOOUJvY1hlelBqWmdHd2psXzdHQTZLY2lzY0lVYlNPR2dLcHNHZjlWamlHbnNnYkFVQ2xvZVBjRzIwd2pBZGtvU2hhZ2lyUnp5U3c5NDRKVklkeGNiQW9TeXZsOVh1T0p0UjhEaU9lQ1BNekk5YWgzT2JMRWptcF9BQWh0TmF4QW9LTnlmZmphcXA3a0VVTHB3d3QyZjdGVWZZbnZFU0Vqb1BPTW5peHZuNzN1R0l3UFE4N1JpSWY?oc=5",
+      "title": "Booking Holdings stock gains 0.90% to EUR 140.70 premarket",
+      "snippet": "AD HOC NEWS, 2026-12-30T07:30:24+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-30T07:30:24+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2NURUE4WVpFY0hZQzNkU1FwZDZtM1hQSUI3WElYTWp5N3RBTFpQVngyYmZmYnJKaVdCNzFfRk5kS2dTVGRZTElmSWlVODRoNE10TzhZaFRaZHczeHlrVFA0OEo3aDRJSFNOUDJHNXdQdllGa3BBclgzNUhqMjN0dFdaX0R2c3ZjUjdFWnFGSHlFQVpTMzFFV3FDdEJaSkpNYnlUNzBieVVTZE9vSXlUZTRFYkY4RUI0cVlWcWQyalozaUtCSEhIZXgtdVNrdTBibkHSAdcBQVVfeXFMT3RnQTE0dkdySkp6TzJkZjZtWVlVM2RqMTJSQXI2YzdYbXprQzVUU1V3Zk1HNDdia3AyNVlySkRacFNoMFo4b0FBSVQtUVY3bzRKMXotUlF2aXNfbXhnaFFTOXlwaHAwZXhiZGRTazZMTEZqd1JNdm5rQjVEcmhwa2diMkJDbXIxUTZpOEJHSUdBZ2hOMVFpVnFhWEUyRjc5S3BCMUVhVXE0WXU5WkwxXzVKaHo1VmRjUHo3VFZZRGNSMnNsUkg0UEhWSHZJbVAxeG9ROUtxbG8?oc=5",
+      "title": "Why Booking Holdings (BKNG) Is Getting Attention Today",
+      "snippet": "Simply Wall St, 2026-12-30T05:14:18+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-30T05:14:18+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHVnZHZVbXpLa1RGRjc4am9Uc2NNZXZFNG8xem11MWtmVFRTdHMyc0tDcm8xR2xoeTZMSEVrUzhZUmh5RkFnSWd2VnowSkxxNlhLSV9ZSGxWRmpFckp1bFBWSzNlbm9BY1VSYjYzVmRDYnQxSWRuTEJMYmJ1LURUZDNtelN1Q1ZOYjQyWHdQLTI1UDlfQWc?oc=5",
+      "title": "Could Lower Free Cash Flow Alter The Investment Case For Booking Holdings (BKNG)?",
+      "snippet": "Yahoo Finance, 2026-12-29T22:05:57+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-29T22:05:57+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.361,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vUVI3Z3Jkaml6S0U1Q2dVREVPQkR1OTdzckVVSDBTRkNDTG8wdDVHeTFVaUxlWEtNZENHaS1WMW9HaVJMRXNRSjJOSjM5ZWpieWdZdGVvQnNXN0lOM0l4YTRn?oc=5",
+      "title": "Booking Holdings Edges Lower Amid Broad Travel Sector Weakness",
+      "snippet": "\uc7ac\uacbd\uc77c\ubcf4, 2026-12-29T16:53:00+00:00",
+      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+      "published": "2026-12-29T16:53:00+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.557,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWExXdGhlM1pTSEtNU3Z3a2VfRDNJYlBMWXFUbnFjQlFVUVRNZFYwYTg4dUMyVGpuVnRDMEVZXzk5Qm5BTXBUc2dPV0paWTBoYy1aZUNLM1plaUJrYXE3TTBGaWdxVVhBYnlFREJmSE41ODBEUnV6Q0pxc1RTdGppOVQ5WGtDSzZ2XzVXVzVYX3FpNmc3eTFF?oc=5",
+      "title": "What's behind Booking Holdings's latest 2.1% stock pullback?",
+      "snippet": "Traders Union, 2026-12-29T16:43:55+00:00",
+      "publisher": "Traders Union",
+      "published": "2026-12-29T16:43:55+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY25iaVlBSk9XVnE2RFhrcjBPUTFiMkNOeXBKTm8xSS1XTXRHX1VWcW12MDE5el9mV2RNUVJzR0tvZW8tTzZyVEU5NHgyLVRiQ1lvRVhxMDM4d0JZN2g2N2lHQ1hpNkp3NFdrc1lTMnhBc2k2Q2hneGs4TVhadnlDRm5OcjNZeFJsaU5BaldRRUM5UzQ3aHlyR3FDMGJKdFF4TG5fLXBIMTEyN2pqNGxkaEJkLV9PUXVSMmUwV2ZB?oc=5",
+      "title": "Booking Holdings: Amazon Didn\u2019t End Target And AI Won\u2019t End Booking Holdings Either",
+      "snippet": "Seeking Alpha, 2026-12-29T14:55:53+00:00",
+      "publisher": "Seeking Alpha",
+      "published": "2026-12-29T14:55:53+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.178,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43b2VldVdoSnhoc3dtZEcyd1hoeWtueUFtQ0t1UTNMc1hFcFMyWkRqc3U3dG5vWkJodEZ1N0h6M0g4VVRMYjJ0Y19wUHFBdmFTWWc?oc=5",
+      "title": "Booking Holdings Inc (LSE: 0W2Y) Stock Price, News & Analysis",
+      "snippet": "Kalkine, 2026-12-29T14:27:00+00:00",
+      "publisher": "Kalkine",
+      "published": "2026-12-29T14:27:00+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVEtrbHZtRkZIZHRuam00VW5fQkpEZ0lfeldfZ1dNM0l4R1hLQ0p2U3RMLTJZa29RQkNJYzVCb01wbXNGcmU4bXJDcHlTZmF5amdSWFIwaWZsMVhyVkhvR2o1WHNwRXBYSnRhYjVMdkpsTGxVWXNQY2UxUTdaSkRrZWxPbW91emR1aEhmTE1maVRGM2M3Q2pXQVFhd3NtQlVhYjhMQWhwanZHbk5nQ2o0ZG9fSkdzR1ZkN2lsSWdKTm9uLWo2UHc?oc=5",
+      "title": "Booking Holdings stock to stop new domestic China hotel bookings",
+      "snippet": "AD HOC NEWS, 2026-12-29T11:44:39+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-29T11:44:39+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": -0.296,
+      "sentiment": "bearish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/BKNG/history",
+      "title": "BKNG daily price history (Yahoo Finance)",
+      "snippet": "close 146.78 on 2026-12-30",
+      "published_date": "2026-12-30",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-30",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001075531.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 4700 Transportation Services",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm",
+      "title": "SEC 10-Q filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm",
+      "title": "SEC 10-K filed 2026-02-18",
+      "published_date": "2026-02-18",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/bkng-20261103.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-11-03",
+      "published_date": "2026-11-03",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 6339290,
+      "volume_vs_avg_20d": 0.58,
+      "return_20d_pct": -2.65,
+      "return_5d_pct": -3.96,
+      "dividend_last": {
+        "ex_date": "2026-12-11",
+        "amount": 0.42
+      },
+      "dividends_ttm": 1.68,
+      "dividend_yield_ttm_pct": 1.14,
+      "split_last": {
+        "date": "2026-04-06",
+        "ratio": "25:1"
+      }
+    },
+    "company": {
+      "sic": "4700",
+      "industry": "Transportation Services",
+      "exchanges": [
+        "Nasdaq"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "DE",
+      "source_url": "https://data.sec.gov/submissions/CIK0001075531.json"
+    },
+    "filings": {
+      "form4_30d": 1,
+      "form4_90d": 4,
+      "10-Q": {
+        "filing_date": "2026-11-03",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/bkng-20261103.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-02-18",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json",
+      "point_in_time": "facts filed on or before 2026-12-30",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 8893000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:Revenues",
+        "ttm": 28126000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 2717000000,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:NetIncomeLossAvailableToCommonStockholdersBasic",
+        "ttm": 7178000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 3.62,
+        "latest_quarter_filed": "2026-11-03",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 169.11,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 743701257,
+        "as_of": "2026-10-26",
+        "filed": "2026-11-03",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 16044000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 18074000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-11-03",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": null,
+      "market_cap_note": "share count looks like a single share class; market cap not derived",
+      "pe_ttm": 0.87
+    },
+    "universe": {
+      "sector": "Consumer Discretionary",
+      "sub_industry": "Hotels, Resorts & Cruise Lines",
+      "tier": "sp500"
+    }
+  }
+}

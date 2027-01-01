@@ -1,0 +1,86 @@
+---
+ticker: TER
+date: 2026-12-29
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.21
+lexicon_score: 0.21
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: true
+preliminary: false
+as_of: 2026-12-29
+news_cutoff: 2026-12-29T21:00:00Z
+generated_at: 2027-01-01T21:34:45Z
+collected_at: 2027-01-01T21:34:45Z
+---
+
+# Sentiment
+
+Sentiment score: 0.21 (neutral, lexicon)
+
+Backfilled report generated 2027-01-01T21:34:45Z from sources published at or before the 2026-12-29 4:00 pm ET close. Not collected live.
+
+Lexicon score +0.21 over 7 headline(s) from the 72 hours before the close; 5 read positive, 1 negative, 1 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Teradyne stock falls amid seller pressure and weak momentum (Traders Union, 2026-12-29)
+- What's behind Teradyne's latest 2.9% stock pullback? (Traders Union, 2026-12-29)
+- TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC? (TradingView, 2026-12-29)
+- Teradyne (TER) Jumps 3.5%, GF Score 89/100 (GuruFocus, 2026-12-28)
+- Teradyne Stock: 5.75-Million Put Right in the Midst of Price Gains (AktienCheck.de, 2026-12-28)
+- How Investors Are Reacting To Teradyne Stock As Robotics Turns Profitable (Webull, 2026-12-27)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-29 close (AktienCheck.de, GuruFocus, The Cryptonomist, Traders Union, TradingView, Webull). Price data from Yahoo Finance daily bars dated on or before 2026-12-29. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-29 (US close) |
+| Close | 220.31 |
+| Prev close | 228.06 |
+| Change % | -3.40% |
+| Volume | 2,671,600 |
+| 52w range | 190.91 to 487.91 |
+| 52w position | 9.9% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Information Technology / Semiconductor Materials & Equipment |
+| SEC industry (SIC) | 3825 Instruments For Meas & Testing of  Electricity & Elec Signals |
+| Volume vs 20d avg | 0.84x |
+| 5d return | -9.82% |
+| 20d return | -6.89% |
+| Market cap (close x shares) | 34.40B |
+| P/E (TTM diluted EPS) | 25.12 |
+| Revenue TTM | 5.00B (to 2026-09-27) |
+| Revenue latest quarter | 1.31B (to 2026-09-27, filed 2026-10-30) |
+| Net income TTM | 1.38B (to 2026-09-27) |
+| Net income latest quarter | 347.74M (to 2026-09-27, filed 2026-10-30) |
+| Diluted EPS TTM | 8.77 |
+| Shares outstanding | 156.12M (as of 2026-10-26) |
+| Cash | 460.74M (as of 2026-09-27) |
+| Long-term debt | 0.00 (as of 2014-12-31) |
+| Dividends TTM | 0.5200 (0.24% yield) |
+| Last dividend | 0.13 ex 2026-11-23 |
+| Last 10-Q | filed 2026-10-30 (period 2026-09-27) |
+| Last 10-K | filed 2026-02-19 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-28 |
+| Form 4 filings | 7 in 30d, 15 in 90d |
+
+# Notable Events
+
+- None identified

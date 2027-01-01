@@ -1,0 +1,294 @@
+{
+  "ticker": "NOC",
+  "date": "2026-12-31",
+  "github_username": "rahiakil",
+  "focus": "sentiment",
+  "backfill": false,
+  "as_of": "2026-12-31",
+  "news_cutoff": "2026-12-31T21:00:00Z",
+  "generated_at": "2027-01-01T08:49:31Z",
+  "collected_at": "2027-01-01T08:49:31Z",
+  "harness": "agents-unite-nightly-script",
+  "method": "lexicon-vader-fin-v1+nightly-script-v1",
+  "score_source": "lexicon",
+  "llm_tokens": 0,
+  "preliminary": false,
+  "news_query": "\"Northrop Grumman\" stock after:2026-12-27 before:2027-01-01",
+  "news_stats": {
+    "raw": 26,
+    "no_date": 0,
+    "after_cutoff": 3,
+    "before_window": 10,
+    "irrelevant_or_spam": 2,
+    "dup": 0,
+    "error": null
+  },
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVRuTnQ0a3cyNEJrX2JGeWFMRDNhUm9TVDNXUG1tckh5Nno3ZEZVSXNNY1d0N3B1M3JOYmNHUE9JT1RPeEM4TVBXOXdHc3NXWDYzSjE5cWNnWG4tUjFHQkNzSDhhdlBmTjMxTFVra3dXNUdDLThuWk14VmhqV2QxNURqaWwycXdMUzYtT2dBQk4?oc=5",
+      "title": "Northrop Grumman Corporation (NOC) Stock Forecasts",
+      "snippet": "Yahoo! Finance Canada, 2026-12-31T13:59:25+00:00",
+      "publisher": "Yahoo! Finance Canada",
+      "published": "2026-12-31T13:59:25+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRjVtRTB6a1RDeDFHcGhMcTBLYXhraTRBbGVzSF9haXNmbzExZW5qOGxSbmdiMnk1bm5oRWhUTkpiMWNqb0c4c2c1eThoRHhmc25MOTE4R3M5NTlFSERBd1ZrZHUyNFJGUDJkeWswQmk1UGlYaThmMnpCamFMOWwwVjlHR2lpb2xHTV9qdWsyZTdTdzBiM0ZSbklvcDVvblpGU01BUG15TUw0NmZhOC1KbFZRVE10QXZPSmM2WVhsZ3ltT2RoZ09NM05MRTM1cWd00gHWAUFVX3lxTE5pRjVQYnRTcWhHdklpTkY4MFpBOXN3d1BnMmFYZ0JzV3NOV2otQXRsUkZzcE5uVXB2dDVILUMwRGREVDlNT2praU9DX1diZ0h4c2pQd0NqaFRSWXY0eE04dG00QW9fcThKN0dKZk51Z0VJdzhkd3paVWZrcGlqb01qUlBpQXFneEpRSlNRdlBtVmlYN0tyamlMSVF3U0lCczJPSEJNd0RlRW1nVVV1R2ZHcEtBYWxKYzVXbmMxei1lU1A2OGRnQ3FmcVRXT1dkWEZZNEtwUFE?oc=5",
+      "title": "Northrop Grumman (NOC) Lifted Guidance, Is It Still A Bargain?",
+      "snippet": "Simply Wall St, 2026-12-31T12:11:03+00:00",
+      "publisher": "Simply Wall St",
+      "published": "2026-12-31T12:11:03+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.202,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0NMQk9FaGxEODIyZ1daYnVWc3Z1Umt4cFU5WUpMZkR0Z0trMXF1Rl9qcnlCaDl2dDNJV1RhSWlsS3BzOFBXREdrWGs2dFNSR24tem9OR1p6dkE4cjYta0w4ZWJYenBRcFEwdEw4VC12VlJkbkZ4TzUzZDFKT0RoTDlKTWYwU2J4ckJlUTMweUpFX1F0TkRjdjFQZ2JRNVJGTERQNA?oc=5",
+      "title": "How Raised 2026 Guidance At Northrop Grumman Stock Has Changed Its Investment Story",
+      "snippet": "Yahoo Finance, 2026-12-31T12:10:26+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T12:10:26+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.25,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnFvUE5may1EaFhxcDNfc2d3RFhrcmY4aWwtWEJjYjFuc0REQjBfekRNc0dyNkdxOXJIOS04Slo4TVpBOVF4RzVuLUF1bHo3dGN6Y3BMZW1QRGFNLWNFRldLd21DRVdmUy1KR014N09GbkF6Qkh6ZUVQSmRNVmJ3T3hSRWo1T2RHU3RkNzdLbU84VmwyUUQ0dHh4VQ?oc=5",
+      "title": "Northrop Grumman (NOC) Stock May Be Fairly Priced Following Lunar Base News",
+      "snippet": "Yahoo Finance, 2026-12-31T11:07:09+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T11:07:09+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDNBVTJEVnRFaUtiSWZfTjZVLTRfb2ZOWEplX1pKRnU0VWtfNkh3czJ1ZnVhczM2dXVWODg5dmVVVngyX25ZRDJyZHZ3anZMVnBCV3ZXR0pFOHVlcjRDTlVORlRJbzNHQlBpaWFCVFNsYUszaUdjMVN1NVY1cmJHZnNEUVFMYkNkVDVzbmh2RnprWDBib2FuQ1hB?oc=5",
+      "title": "Northrop Grumman (NOC) Just Put Itself Back In The Spotlight",
+      "snippet": "Yahoo Finance, 2026-12-31T05:31:43+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T05:31:43+00:00",
+      "published_date": "2026-12-31",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNDFraVVWQzN0TzZvNHljRWFBTTljLTRTRFFDWVZidmdQTWZQRUJtRXAwNlh4QmdxMDF3MjJUTmRGazBSQzRqR0R5b0RRNXNlZzF2Mi0xVVpLblpCQzlMZFUwSXA4TGdPU1JncExBYXdsOEprc3NZUHViYm1UbVBWSWI0cHRJY0hER1dFTnVqLXRSNmhwR1hUN3p3TzdXNFp1N1g5ZEkxaFV6TmFfaTQyNU5uZDNjaERBUm9Z?oc=5",
+      "title": "Northrop Grumman (NYSE:NOC) Gives Back An Early Pop As Defense Budget Stalls",
+      "snippet": "Kalkine Media, 2026-12-30T17:58:00+00:00",
+      "publisher": "Kalkine Media",
+      "published": "2026-12-30T17:58:00+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.128,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MTmo5WkdmWlpIQUd3RTRMOTl4U0Vsc1Z1SUF5WmFvOXFqUF85WWtpaTlyUGlTOGFVRjMxX0hQc1BLLWpCbkxac21za1NFd1pJVjh4M1YyMjdNWGJMcFNoOVB3?oc=5",
+      "title": "Northrop Grumman Shares Close Higher Amid Defense Sector Volatility",
+      "snippet": "\uc7ac\uacbd\uc77c\ubcf4, 2026-12-30T17:34:00+00:00",
+      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+      "published": "2026-12-30T17:34:00+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.542,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZVpNRk9OVWRrbEMzTjAyS0txdDRVUG1UeXhPdGF1dGxpVHFseENUdFVWSVdMUEhCOXBoaEdvcy1SNHRIMTd5YUY4Q0Y2N2pRRHNhYTZCb0Y1UEUxTkxfUk1UZVR4emZTZEpWYXhyZFR0OTdnZWl6SUVzb2UwLUFpLW1EWFNUdWRPMDJBRHdrRWVicGZXb25VbVU0dG00UWhrLUZJSDV5UmUzdWpucTBYc2pOU3FxdDQ1dDY2NVN6OGdTU1U3Y3c?oc=5",
+      "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide By Investing.com",
+      "snippet": "Investing.com Canada, 2026-12-30T12:28:21+00:00",
+      "publisher": "Investing.com Canada",
+      "published": "2026-12-30T12:28:21+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.077,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObk52NEltZjI1VFN0UkE2UTJid1Q0bVBGRWttRlZ3WEltZVp5ZU5RakF3M1YzY29oU3JLMXdVNHdIblhQb3VDeDRQWlJGLVVYWkJDMmZfVTlwWXAwUHd4Wk1DdkRQVVBGbDY3Y1dpM1dzNmtCbjB4N05JUjBwSUpaNGwwUEY0N3NyZUgyUHJDaFRHaGxPdUZ6cVFITGstRXl3c2E4MjJLUHM1eFJONWk1OUI0WEpWVmRwS3FET3pDUjlrd1BzaFdZ?oc=5",
+      "title": "Northrop Grumman stock: Navy selects company for new SEWIP vehicle",
+      "snippet": "AD HOC NEWS, 2026-12-30T12:23:01+00:00",
+      "publisher": "AD HOC NEWS",
+      "published": "2026-12-30T12:23:01+00:00",
+      "published_date": "2026-12-30",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.0,
+      "sentiment": "neutral"
+    },
+    {
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVZrNlAwbmJ6NmJVVld3RlYxTk81Y2dHY0tnTzhra3hlVmhwNXRqM3IzYmFtS2I5RkpIT2R0c25EblB2UjhNUGVLakk5WmZsdWVjRGVFeVZHbXNUODEwWUt1Ynk5c25tY2Zlc0RaUFRISGl6VVRXclJ3S1BGRkxGeFpTTHExTDZfTWNFR2R5Sk8?oc=5",
+      "title": "BA vs. NOC: Which Stock Is the Better Investment Pick Right Now?",
+      "snippet": "Yahoo Finance, 2026-12-29T11:15:00+00:00",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-29T11:15:00+00:00",
+      "published_date": "2026-12-29",
+      "date_precision": "timestamp",
+      "lexicon_compound": 0.44,
+      "sentiment": "bullish"
+    },
+    {
+      "type": "other",
+      "url": "https://finance.yahoo.com/quote/NOC/history",
+      "title": "NOC daily price history (Yahoo Finance)",
+      "snippet": "close 586.22 on 2026-12-31",
+      "published_date": "2026-12-31",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133421.json",
+      "title": "SEC XBRL company facts (fundamentals)",
+      "snippet": "facts filed on or before 2026-12-31",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://data.sec.gov/submissions/CIK0001133421.json",
+      "title": "SEC EDGAR submissions (profile, filing index, Form 4)",
+      "snippet": "SIC 3812 Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000038/noc-20260930.htm",
+      "title": "SEC 10-Q filed 2026-10-20",
+      "published_date": "2026-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
+      "title": "SEC 10-K filed 2026-01-27",
+      "published_date": "2026-01-27",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    },
+    {
+      "type": "other",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-20261020.htm",
+      "title": "SEC 8-K item 2.02 filed 2026-10-20",
+      "published_date": "2026-10-20",
+      "date_precision": "day",
+      "sentiment": "neutral"
+    }
+  ],
+  "market_data": {
+    "price": {
+      "volume_avg_20d": 729215,
+      "volume_vs_avg_20d": 0.56,
+      "return_20d_pct": 3.64,
+      "return_5d_pct": 1.32,
+      "dividend_last": {
+        "ex_date": "2026-11-30",
+        "amount": 2.47
+      },
+      "dividends_ttm": 9.72,
+      "dividend_yield_ttm_pct": 1.66
+    },
+    "company": {
+      "sic": "3812",
+      "industry": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+      "exchanges": [
+        "NYSE"
+      ],
+      "fiscal_year_end": "1231",
+      "state": "",
+      "source_url": "https://data.sec.gov/submissions/CIK0001133421.json"
+    },
+    "filings": {
+      "form4_30d": 0,
+      "form4_90d": 2,
+      "10-Q": {
+        "filing_date": "2026-10-20",
+        "report_date": "2026-09-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000038/noc-20260930.htm"
+      },
+      "earnings_8k": {
+        "filing_date": "2026-10-20",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-20261020.htm"
+      },
+      "10-K": {
+        "filing_date": "2026-01-27",
+        "report_date": "2025-12-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm"
+      }
+    },
+    "fundamentals": {
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133421.json",
+      "point_in_time": "facts filed on or before 2026-12-31",
+      "revenue": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 11122000000,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:Revenues",
+        "ttm": 43591000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "net_income": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 1124000000,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:NetIncomeLoss",
+        "ttm": 4520000000,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "eps_diluted": {
+        "latest_quarter_end": "2026-09-30",
+        "latest_quarter": 7.91,
+        "latest_quarter_filed": "2026-10-20",
+        "concept": "us-gaap:EarningsPerShareBasic",
+        "ttm": 31.75,
+        "ttm_end": "2026-09-30",
+        "ttm_basis": "FY 2025-12-31 + YTD 2026-09-30 - YTD 2025-09-30"
+      },
+      "shares_outstanding": {
+        "value": 142064489,
+        "as_of": "2026-10-15",
+        "filed": "2026-10-20",
+        "concept": "dei:EntityCommonStockSharesOutstanding"
+      },
+      "cash": {
+        "value": 3744000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-20",
+        "concept": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      },
+      "long_term_debt": {
+        "value": 14433000000,
+        "as_of": "2026-09-30",
+        "filed": "2026-10-20",
+        "concept": "us-gaap:LongTermDebtNoncurrent"
+      },
+      "market_cap": 83281044742,
+      "pe_ttm": 18.46
+    },
+    "universe": {
+      "sector": "Industrials",
+      "sub_industry": "Aerospace & Defense",
+      "tier": "sp500"
+    }
+  }
+}

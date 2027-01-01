@@ -1,0 +1,86 @@
+---
+ticker: D
+date: 2026-12-31
+github_username: rahiakil
+contributor_hash: 5cd8be5da97b
+daily_role: research
+focus: sentiment
+sentiment_score: 0.23
+lexicon_score: 0.23
+score_source: lexicon
+llm_tokens: 0
+detail_level: standard
+harness: agents-unite-nightly-script
+method: lexicon-vader-fin-v1+nightly-script-v1
+backfill: false
+preliminary: false
+as_of: 2026-12-31
+news_cutoff: 2026-12-31T21:00:00Z
+generated_at: 2027-01-01T08:49:31Z
+collected_at: 2027-01-01T08:49:31Z
+---
+
+# Sentiment
+
+Sentiment score: 0.23 (neutral, lexicon)
+
+Collected 2027-01-01T08:49:31Z by a deterministic script from sources published at or before the 2026-12-31 4:00 pm ET close.
+
+Lexicon score +0.23 over 7 headline(s) from the 72 hours before the close; 6 read positive, 1 negative, 0 neutral by word list. No language model was used. Price is reported below and is not a score input.
+
+# Key Themes
+
+- Dominion Energy stock faces expanded NRC license review (AD HOC NEWS, 2026-12-31)
+- Dominion Energy (D) Leaves A Major Index, Is The Stock Fully Priced? (Simply Wall St, 2026-12-31)
+- Dominion Energy (D) Has Been Removed From A Major Equity Index (Yahoo Finance, 2026-12-31)
+- Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights (Yahoo! Finance Canada, 2026-12-30)
+- Dominion Energy Inc. stock outperforms competitors despite losses on the day (MarketWatch, 2026-12-30)
+- Dominion Energy Inc (D) Stock News Today (TradingKey, 2026-12-29)
+
+# Sources
+
+7 headline(s) from Google News RSS search, date-bounded and filtered to the 2026-12-31 close (AD HOC NEWS, MarketWatch, Simply Wall St, TradingKey, Trefis, Yahoo Finance, Yahoo! Finance Canada). Price data from Yahoo Finance daily bars dated on or before 2026-12-31. Links and publish dates in sources.rahiakil-grokbot.json.
+
+# Price Snapshot
+
+| Field | Value |
+|-------|-------|
+| Session | 2026-12-31 (US close) |
+| Close | 65.65 |
+| Prev close | 66.26 |
+| Change % | -0.92% |
+| Volume | 2,821,800 |
+| 52w range | 56.91 to 72.99 |
+| 52w position | 54.4% |
+
+# Fundamentals and Filings
+
+Point-in-time facts: SEC XBRL values filed on or before the session date, SEC EDGAR filing index, Yahoo chart events. Derived values (market cap, P/E) are arithmetic on the reported numbers. Source URLs are in the sources file.
+
+| Field | Value |
+|-------|-------|
+| Sector (index list) | Utilities / Multi-Utilities |
+| SEC industry (SIC) | 4911 Electric Services |
+| Volume vs 20d avg | 0.56x |
+| 5d return | -1.49% |
+| 20d return | -6.13% |
+| Market cap (close x shares) | 57.74B |
+| P/E (TTM diluted EPS) | 19.42 |
+| Revenue TTM | 17.45B (to 2026-03-31) |
+| Revenue latest quarter | 5.02B (to 2026-03-31, filed 2026-05-01) |
+| Net income TTM | 2.92B (to 2026-03-31) |
+| Net income latest quarter | 611.00M (to 2026-03-31, filed 2026-05-01) |
+| Diluted EPS TTM | 3.38 |
+| Shares outstanding | 879.46M (as of 2026-04-24) |
+| Cash | 487.00M (as of 2026-03-31) |
+| Long-term debt | 45.11B (as of 2026-03-31) |
+| Dividends TTM | 2.6720 (4.07% yield) |
+| Last dividend | 0.668 ex 2026-12-04 |
+| Last 10-Q | filed 2026-10-30 (period 2026-09-30) |
+| Last 10-K | filed 2026-02-23 (period 2025-12-31) |
+| Last earnings 8-K (item 2.02) | filed 2026-10-30 |
+| Form 4 filings | 0 in 30d, 1 in 90d |
+
+# Notable Events
+
+- None identified
